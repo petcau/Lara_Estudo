@@ -1,0 +1,234 @@
+/* Decola ENEM — resolução passo a passo das questões de cálculo.
+   Monta os passos a partir da explicação da questão e anima a figura:
+   os valores usados em cada passo são destacados no desenho. */
+(() => {
+  const button = document.querySelector("#solution-button");
+  const dialog = document.querySelector("#solution-dialog");
+  if (!button || !dialog) return;
+
+  const title = document.querySelector("#solution-title");
+  const figure = document.querySelector("#solution-figure");
+  const text = document.querySelector("#solution-text");
+  const math = document.querySelector("#solution-math");
+  const counter = document.querySelector("#solution-counter");
+  const progressBar = document.querySelector("#solution-progress-bar");
+  const previousButton = document.querySelector("#solution-prev");
+  const nextButton = document.querySelector("#solution-next");
+  const closeButton = document.querySelector("#solution-close");
+  const questionText = document.querySelector("#question-text");
+
+  let steps = [];
+  let stepIndex = 0;
+
+  const currentQuestion_ = () => (typeof quizQuestions !== "undefined" && typeof currentQuestion !== "undefined"
+    ? quizQuestions[currentQuestion]
+    : null);
+  const isCalculation = (question) => Boolean(question && (question.tipo === "Cálculos" || question.calculo));
+
+  /* ---------- Montagem dos passos ---------- */
+  function splitSentences(explanation) {
+    return String(explanation || "")
+      .split(/(?<=[.!?])\s+(?=[A-ZÀ-Ú0-9(−-])/)
+      .map((sentence) => sentence.trim().replace(/\.$/, ""))
+      .filter(Boolean);
+  }
+
+  // Separa a frase em parte narrativa e expressão matemática.
+  function splitNarrativeAndMath(sentence) {
+    if (!sentence.includes("=")) return { narrative: sentence, expression: "" };
+    const colon = sentence.indexOf(":");
+    if (colon > 0 && colon < sentence.indexOf("=")) {
+      return { narrative: sentence.slice(0, colon).trim(), expression: sentence.slice(colon + 1).trim() };
+    }
+    const words = sentence.split(/\s+/);
+    const start = words.findIndex((word, index) => {
+      const clean = word.replace(/[,;]$/, "");
+      if (/^[(\d]/.test(clean)) return true;
+      if (/^[A-Za-z]{1,3}\(/.test(clean)) return true;
+      return /^[A-Za-z]{1,3}$/.test(clean) && words[index + 1] === "=";
+    });
+    let narrative = start <= 0 ? "" : words.slice(0, start).join(" ").replace(/[,]$/, "");
+    let expression = start <= 0 ? sentence : words.slice(start).join(" ");
+    // "n = 10: 10 × 7 ÷ 2 = 35" → a substituição vai para o texto e a conta fica na linha.
+    const substitution = expression.match(/^([^:]+=[^:]+):\s*(.+)$/);
+    if (substitution) {
+      narrative = `${narrative} ${substitution[1]}`.trim();
+      expression = substitution[2];
+    }
+    return { narrative, expression };
+  }
+
+  // Uma igualdade encadeada vira vários passos: cada "=" aparece em um passo.
+  function progressiveParts(expression) {
+    if (/\s(e|ou)\s|,/.test(expression)) return [expression];
+    const parts = expression.split(/\s=\s/);
+    if (parts.length < 3) return [expression];
+    const result = [];
+    for (let end = 2; end <= parts.length; end += 1) result.push(parts.slice(0, end).join(" = "));
+    return result;
+  }
+
+  function buildSteps(question) {
+    const answer = question.alternativas[question.correta];
+    const built = [{
+      title: "Entenda o que é pedido",
+      narrative: question.pergunta,
+      lines: [],
+      focus: question.pergunta,
+      unknown: true,
+    }];
+    const lines = [];
+    splitSentences(question.explicacao).forEach((sentence) => {
+      const { narrative, expression } = splitNarrativeAndMath(sentence);
+      if (!expression) {
+        built.push({ title: "A ideia que resolve", narrative: sentence, lines: [...lines], focus: sentence });
+        return;
+      }
+      progressiveParts(expression).forEach((partial, index, all) => {
+        const current = [...lines, partial];
+        built.push({
+          title: built.length === 1 ? "Monte o cálculo" : "Calcule",
+          narrative: index === 0
+            ? (narrative ? `${narrative.replace(/[:.]$/, "")}:` : (/\d/.test(partial) ? "Substitua os valores:" : "Escreva a fórmula:"))
+            : "Continue a conta:",
+          lines: current,
+          focus: partial,
+          newLine: true,
+          growing: index > 0,
+        });
+        if (index === all.length - 1) lines.push(partial);
+      });
+    });
+    built.push({
+      title: "Resposta",
+      narrative: "Confira o resultado com as alternativas.",
+      lines: [...lines, `Resposta: ${answer}`],
+      focus: answer,
+      newLine: true,
+      final: true,
+      answer,
+    });
+    return built;
+  }
+
+  /* ---------- Figura com destaques ---------- */
+  function figureMarkup(question) {
+    if (question.diagrama && typeof createGeometryQuestionDiagram === "function") return createGeometryQuestionDiagram(question.diagrama);
+    if (question.visualGeometria && typeof createGeometryWorkedDiagram === "function") return createGeometryWorkedDiagram(question.visualGeometria, 0, question, true);
+    return "";
+  }
+
+  const normalize = (value) => String(value).replace(/\s+/g, " ").replace(",", ".").trim().toLowerCase();
+
+  function tokensOf(source) {
+    const found = String(source).match(/\d+(?:[.,]\d+)?\s?(?:°|cm²|cm³|cm|m²|m³|dm³|m|L|%)?/g) || [];
+    return found.map((token) => normalize(token)).filter((token) => token.length > 0);
+  }
+
+  function highlightFigure(step) {
+    const labels = [...figure.querySelectorAll("svg text")];
+    labels.forEach((node) => {
+      node.classList.remove("is-active", "is-answer");
+      if (node.dataset.original !== undefined) node.textContent = node.dataset.original;
+    });
+    const tokens = tokensOf(step.focus);
+    labels.forEach((node) => {
+      const content = normalize(node.textContent);
+      const isUnknown = /^(x|\?|.*= ?\?)$/.test(content) || content.includes("?");
+      if ((step.unknown || step.final) && isUnknown) node.classList.add("is-active");
+      else if (tokens.some((token) => token && (content === token || content.includes(token)))) node.classList.add("is-active");
+    });
+    if (step.final && step.answer && step.answer.length <= 12) {
+      labels.forEach((node) => {
+        const content = node.textContent.trim();
+        if (content === "x" || content === "?") {
+          node.dataset.original = content;
+          node.textContent = `${content} = ${step.answer}`;
+          node.classList.add("is-answer");
+        }
+      });
+    }
+  }
+
+  /* ---------- Exibição ---------- */
+  function render() {
+    const step = steps[stepIndex];
+    title.textContent = step.title;
+    text.textContent = step.narrative;
+    math.replaceChildren();
+    step.lines.forEach((line, index) => {
+      const row = document.createElement("div");
+      const isLast = index === step.lines.length - 1;
+      row.className = "solution-line";
+      if (isLast && step.newLine) row.classList.add("is-new");
+      if (isLast && step.final) row.classList.add("is-final");
+      if (isLast && step.growing) {
+        const parts = line.split(/\s=\s/);
+        const known = parts.slice(0, -1).join(" = ");
+        const fresh = document.createElement("span");
+        fresh.className = "solution-fresh";
+        fresh.textContent = ` = ${parts[parts.length - 1]}`;
+        row.append(document.createTextNode(known), fresh);
+        row.classList.remove("is-new");
+      } else {
+        row.textContent = line;
+      }
+      math.appendChild(row);
+    });
+    counter.textContent = `Passo ${stepIndex + 1} de ${steps.length}`;
+    progressBar.style.width = `${((stepIndex + 1) / steps.length) * 100}%`;
+    previousButton.disabled = stepIndex === 0;
+    nextButton.textContent = stepIndex === steps.length - 1 ? "Concluir ✓" : "Próximo passo →";
+    highlightFigure(step);
+  }
+
+  function open() {
+    const question = currentQuestion_();
+    if (!isCalculation(question)) return;
+    steps = buildSteps(question);
+    stepIndex = 0;
+    const markup = figureMarkup(question);
+    figure.innerHTML = markup;
+    figure.hidden = !markup;
+    dialog.hidden = false;
+    document.body.classList.add("solution-open");
+    render();
+    nextButton.focus();
+  }
+
+  function close() {
+    dialog.hidden = true;
+    document.body.classList.remove("solution-open");
+    button.focus();
+  }
+
+  function go(delta) {
+    const target = stepIndex + delta;
+    if (target >= steps.length) return close();
+    if (target < 0) return;
+    stepIndex = target;
+    render();
+  }
+
+  button.addEventListener("click", open);
+  closeButton.addEventListener("click", close);
+  previousButton.addEventListener("click", () => go(-1));
+  nextButton.addEventListener("click", () => go(1));
+  dialog.addEventListener("click", (event) => { if (event.target === dialog) close(); });
+  document.addEventListener("keydown", (event) => {
+    if (dialog.hidden) return;
+    if (event.key === "Escape") close();
+    if (event.key === "ArrowRight") go(1);
+    if (event.key === "ArrowLeft") go(-1);
+  });
+
+  // Mostra o botão apenas nas questões de cálculo e fecha a janela ao trocar de questão.
+  function sync() {
+    button.hidden = !isCalculation(currentQuestion_());
+    if (!dialog.hidden) close();
+  }
+  if (questionText) new MutationObserver(sync).observe(questionText, { childList: true, characterData: true, subtree: true });
+  sync();
+
+  window.decolaResolucao = { buildSteps };
+})();

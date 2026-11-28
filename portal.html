@@ -21,7 +21,7 @@
       rel="stylesheet"
     />
     <link rel="stylesheet" href="style.css?v=20261127-7" />
-    <link rel="stylesheet" href="decola.css?v=20261128-6" />
+    <link rel="stylesheet" href="decola.css?v=20261128-7" />
   </head>
   <body class="page-portal">
     <div class="page-shell">
@@ -262,6 +262,10 @@
                   <span aria-hidden="true">✦</span>
                   APRENDER
                 </button>
+                <button id="solution-button" class="solution-button" type="button" aria-haspopup="dialog" aria-controls="solution-dialog" hidden>
+                  <span aria-hidden="true">▶</span>
+                  RESOLUÇÃO
+                </button>
                 <p id="feedback" class="feedback" aria-live="polite"></p>
               </div>
               <button id="next-button" class="primary-button" type="button" disabled>
@@ -399,5 +403,31 @@
     <script src="learning-guides.js?v=20261128-6"></script>
     <script src="script.js?v=20261128-10"></script>
     <script src="decola.js?v=20261128-2"></script>
+
+    <div id="solution-dialog" class="solution-overlay" role="dialog" aria-modal="true" aria-labelledby="solution-title" hidden>
+      <div class="solution-window">
+        <header class="solution-header">
+          <div>
+            <span class="solution-kicker">Resolução passo a passo</span>
+            <h3 id="solution-title">Passo 1</h3>
+          </div>
+          <button id="solution-close" class="solution-close" type="button" aria-label="Fechar resolução">×</button>
+        </header>
+        <div class="solution-progress" aria-hidden="true"><span id="solution-progress-bar"></span></div>
+        <div class="solution-body">
+          <div id="solution-figure" class="solution-figure"></div>
+          <div class="solution-content">
+            <p id="solution-text" class="solution-text"></p>
+            <div id="solution-math" class="solution-math" aria-live="polite"></div>
+          </div>
+        </div>
+        <footer class="solution-footer">
+          <button id="solution-prev" class="secondary-button" type="button">← Passo anterior</button>
+          <span id="solution-counter" class="solution-counter">1 de 1</span>
+          <button id="solution-next" class="primary-button" type="button">Próximo passo →</button>
+        </footer>
+      </div>
+    </div>
+    <script src="resolucao.js?v=20261128-1"></script>
   </body>
 </html>
