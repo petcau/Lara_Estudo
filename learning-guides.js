@@ -680,7 +680,7 @@ const figurasExemploGeometria = {
   areaQuadrado: { tipo: "quadrado", lado: "9 cm", interno: "A = ?" },
   areaLosango: { tipo: "losango-calculo", diagonalMaior: "14 cm", diagonalMenor: "8 cm" },
   areaTrapezio: { tipo: "trapezio-calculo", baseMaior: "12 cm", baseMenor: "8 cm", altura: "5 cm" },
-  propriedadesDiagonais: { tipo: "losango-calculo", diagonalMaior: "D", diagonalMenor: "d · 90°" },
+  propriedadesDiagonais: { tipo: "losango-calculo", diagonalMaior: "D", diagonalMenor: "d" },
   areaEPerimetroRetangulo: { tipo: "retangulo", base: "10 cm", altura: "h = ?", interno: "A = 70 cm²" },
   escalaArea: { tipo: "retangulo", base: "4 → 12 cm", altura: "2 → 6 cm", interno: "8 → 72 cm²" },
   nomesPoligonos: { tipo: "poligono-calculo", n: 8, centro: "8 lados", detalhe: "octógono" },

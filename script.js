@@ -711,7 +711,7 @@ function geometryPointAtDistance(vertex, point, distance) {
   };
 }
 
-function geometryAngleLabelPoint(vertex, pointA, pointB, minDistance = 34) {
+function geometryAngleLabelPoint(vertex, pointA, pointB, minDistance = 46) {
   const unit = (point) => {
     const length = Math.hypot(point.x - vertex.x, point.y - vertex.y) || 1;
     return { x: (point.x - vertex.x) / length, y: (point.y - vertex.y) / length };
@@ -721,7 +721,7 @@ function geometryAngleLabelPoint(vertex, pointA, pointB, minDistance = 34) {
   const angle = Math.acos(Math.max(-1, Math.min(1, first.x * second.x + first.y * second.y)));
   const bisector = { x: first.x + second.x, y: first.y + second.y };
   const length = Math.hypot(bisector.x, bisector.y) || 1;
-  const distance = Math.min(80, Math.max(minDistance, 20 / Math.sin(angle / 2)));
+  const distance = Math.min(85, Math.max(minDistance, 24 / Math.sin(angle / 2)));
   return { x: geometryRound(vertex.x + bisector.x / length * distance), y: geometryRound(vertex.y + bisector.y / length * distance + 5) };
 }
 
@@ -1164,7 +1164,7 @@ function getGeometryWorkedSpecs(visual) {
     ],
     "triangulo-area": [
       { tipo: "triangulo-area", base: "8 cm", altura: "6 cm" },
-      { tipo: "triangulo-area", base: "8 cm", altura: "6 cm · 90°" },
+      { tipo: "triangulo-area", base: "8 cm", altura: "6 cm" },
       { tipo: "triangulo-area", base: "8 cm", altura: "6 cm" },
       { tipo: "triangulo-area", base: "8 cm", altura: "6 cm", area: "A = 24 cm²" },
     ],
@@ -1199,7 +1199,7 @@ function getGeometryWorkedSpecs(visual) {
     ],
     "triangulo-segmentos": [
       { tipo: "mediana", partes: ["6 cm", "6 cm"], total: "12 cm" },
-      { tipo: "triangulo-area", base: "10 cm", altura: "8 cm · 90°" },
+      { tipo: "triangulo-area", base: "10 cm", altura: "8 cm" },
       { tipo: "bissetriz", partes: ["40°", "40°"], total: "80°" },
       { tipo: "mediatriz", distancias: ["", ""], partes: ["5 cm", "5 cm"] },
     ],
@@ -1240,7 +1240,7 @@ function getGeometryWorkedSpecs(visual) {
     ],
     losango: [
       { tipo: "losango-calculo", diagonalMaior: "lado 5 cm", diagonalMenor: "lado 5 cm" },
-      { tipo: "losango-calculo", diagonalMaior: "D = 8 cm", diagonalMenor: "d = 6 cm · 90°" },
+      { tipo: "losango-calculo", diagonalMaior: "D = 8 cm", diagonalMenor: "d = 6 cm" },
       { tipo: "losango-calculo", diagonalMaior: "8 cm", diagonalMenor: "6 cm" },
     ],
     trapezio: [
@@ -1288,7 +1288,7 @@ function getGeometryWorkedSpecs(visual) {
     "volume-capacidade": [
       { tipo: "bloco", comprimento: "5 cm", largura: "4 cm", altura: "3 cm" },
       { tipo: "cubo", aresta: "3 cm" },
-      { tipo: "cubo", aresta: "1 dm · V = 1 dm³ = 1 L" },
+      { tipo: "cubo", aresta: "1 dm", interno: "1 dm³ = 1 L" },
       { tipo: "bloco", comprimento: "40 cm", largura: "25 cm", altura: "20 cm" },
     ],
     "circulo-area": [
@@ -1315,20 +1315,20 @@ function createGeometryWorkedDiagram(visual, index = 0, question = null, isMain 
     const close = "</svg>";
     if (index === 1) return `${open}
       <path d="M35 190h140L85 103.397Z" fill="#eee9ff" stroke="#7157d9" stroke-width="5"/><path d="M275 190h140l-90-86.603Z" fill="#e8f8f1" stroke="#2b9b74" stroke-width="5"/>
-      <text x="105" y="218" text-anchor="middle">7 cm</text><text x="49" y="148">5 cm</text><text x="69" y="181">60°</text>
-      <text x="345" y="218" text-anchor="middle">7 cm</text><text x="289" y="148">5 cm</text><text x="309" y="181">60°</text><text x="240" y="30" text-anchor="middle">LAL: 5 cm · 60° · 7 cm</text>${close}`;
+      <text x="105" y="218" text-anchor="middle">7 cm</text><text x="52" y="140" text-anchor="end">5 cm</text><text x="84" y="181">60°</text>
+      <text x="345" y="218" text-anchor="middle">7 cm</text><text x="292" y="140" text-anchor="end">5 cm</text><text x="324" y="181">60°</text><text x="240" y="30" text-anchor="middle">LAL: 5 cm · 60° · 7 cm</text>${close}`;
     if (index === 2) {
       const first = triangleFromBaseAngles(35, 190, 145, 45, 70);
       const second = { points: first.points.map((point) => ({ x: point.x + 250, y: point.y })) };
       return `${open}<path d="${trianglePath(first)}" fill="#eee9ff" stroke="#7157d9" stroke-width="5"/><path d="${trianglePath(second)}" fill="#e8f8f1" stroke="#2b9b74" stroke-width="5"/>
-        <text x="108" y="218" text-anchor="middle">8 cm</text><text x="58" y="178">45°</text><text x="153" y="178">70°</text>
-        <text x="358" y="218" text-anchor="middle">8 cm</text><text x="308" y="178">45°</text><text x="403" y="178">70°</text><text x="240" y="30" text-anchor="middle">ALA: 45° · 8 cm · 70°</text>${close}`;
+        <text x="108" y="218" text-anchor="middle">8 cm</text><text x="78" y="181" text-anchor="middle">45°</text><text x="142" y="172" text-anchor="middle">70°</text>
+        <text x="358" y="218" text-anchor="middle">8 cm</text><text x="328" y="181" text-anchor="middle">45°</text><text x="392" y="172" text-anchor="middle">70°</text><text x="240" y="30" text-anchor="middle">ALA: 45° · 8 cm · 70°</text>${close}`;
     }
     const scale = index === 3 ? 2 : 1;
     const values = scale === 2 ? ["6 cm", "8 cm", "10 cm"] : ["3 cm", "4 cm", "5 cm"];
-    return `${open}<path d="M45 190V70h90Z" fill="#eee9ff" stroke="#7157d9" stroke-width="5"/><path d="M285 190V70h90Z" fill="#e8f8f1" stroke="#2b9b74" stroke-width="5"/>
-      <text x="90" y="60" text-anchor="middle">${values[0]}</text><text x="30" y="135">${values[1]}</text><text x="100" y="125">${values[2]}</text>
-      <text x="330" y="60" text-anchor="middle">${values[0]}</text><text x="270" y="135">${values[1]}</text><text x="340" y="125">${values[2]}</text><text x="240" y="30" text-anchor="middle">${values.join(" · ")} nos dois</text>${close}`;
+    return `${open}<path d="M62 190V70h90Z" fill="#eee9ff" stroke="#7157d9" stroke-width="5"/><path d="M300 190V70h90Z" fill="#e8f8f1" stroke="#2b9b74" stroke-width="5"/>
+      <text x="107" y="60" text-anchor="middle">${values[0]}</text><text x="54" y="135" text-anchor="end">${values[1]}</text><text x="121" y="140">${values[2]}</text>
+      <text x="345" y="60" text-anchor="middle">${values[0]}</text><text x="292" y="135" text-anchor="end">${values[1]}</text><text x="359" y="140">${values[2]}</text><text x="240" y="30" text-anchor="middle">${values.join(" · ")} nos dois</text>${close}`;
   }
   if (!question?.diagrama && visual === "triangulo-existencia" && index === 1) {
     return `<svg viewBox="0 0 480 240" role="img" aria-label="Segmentos de quatro, cinco e nove centímetros alinhados, sem formar triângulo"><rect x="4" y="4" width="472" height="232" rx="20" fill="#fff"/>
@@ -1341,9 +1341,9 @@ function createGeometryWorkedDiagram(visual, index = 0, question = null, isMain 
       <path d="M28 174 78 54h150l-50 120Z" fill="#eee9ff" stroke="#7157d9" stroke-width="5"/>
       <path d="M78 54v120" stroke="#2b9b74" stroke-width="4" stroke-dasharray="8 6"/>${geometryRightAngleMarker({ x: 78, y: 174 }, { x: 78, y: 54 }, { x: 178, y: 174 }, 20)}
       <path d="M272 54h180v120H272Z" fill="#e8f8f1" stroke="#2b9b74" stroke-width="5"/>${geometryRightAngleMarker({ x: 272, y: 174 }, { x: 272, y: 54 }, { x: 452, y: 174 }, 20)}
-      <text x="128" y="207" text-anchor="middle">b = 10 cm</text><text x="61" y="115" text-anchor="middle">h = 4 cm</text>
-      <text x="362" y="207" text-anchor="middle">b = 10 cm</text><text x="255" y="115" text-anchor="middle">h = 4 cm</text>
-      <text x="150" y="125" text-anchor="middle">A = 40 cm²</text><text x="362" y="125" text-anchor="middle">A = 40 cm²</text>
+      <text x="128" y="207" text-anchor="middle">b = 10 cm</text><text x="86" y="150">h = 4 cm</text>
+      <text x="362" y="207" text-anchor="middle">b = 10 cm</text><text x="284" y="100">h = 4 cm</text>
+      <text x="150" y="104" text-anchor="middle">A = 40 cm²</text><text x="362" y="150" text-anchor="middle">A = 40 cm²</text>
     </svg>`;
   }
   if (!question?.diagrama && visual === "poligono-convexidade" && isMain) {
@@ -1368,7 +1368,7 @@ function createGeometryWorkedDiagram(visual, index = 0, question = null, isMain 
       <rect x="4" y="4" width="472" height="232" rx="20" fill="#fff"/>
       <path d="M95 190H405M95 190L${x} ${y}" stroke="#7157d9" stroke-width="6" stroke-linecap="round"/>
       <path d="M155 190 A60 60 0 0 0 ${geometryRound(95 + 60 * Math.cos(radians))} ${geometryRound(190 - 60 * Math.sin(radians))}" fill="none" stroke="#df7a30" stroke-width="5"/>
-      <text x="175" y="155" text-anchor="middle">${angle}°</text><text x="240" y="222" text-anchor="middle">${angle === 45 ? "90° ÷ 2 = 45°" : angle === 30 ? "60° ÷ 2 = 30°" : `medida exata: ${angle}°`}</text>
+      <text x="${geometryRound(95 + 92 * Math.cos(radians / 2))}" y="${geometryRound(190 - 92 * Math.sin(radians / 2) + 5)}" text-anchor="middle">${angle}°</text><text x="240" y="222" text-anchor="middle">${angle === 45 ? "90° ÷ 2 = 45°" : angle === 30 ? "60° ÷ 2 = 30°" : `medida exata: ${angle}°`}</text>
     </svg>`;
   }
   if (!question?.diagrama && visual === "hexagono-inscrito") {
@@ -1377,11 +1377,11 @@ function createGeometryWorkedDiagram(visual, index = 0, question = null, isMain 
       <rect x="4" y="4" width="472" height="232" rx="20" fill="#fff"/><circle cx="240" cy="120" r="88" fill="#f8fbff" stroke="#bcd5f4" stroke-width="4"/>
       <path d="${polygonPath(points)}" fill="#e7f2ff" fill-opacity=".7" stroke="#3278c8" stroke-width="5"/>
       <path d="M240 120 L${geometryPoint(points[1])} M240 120 L${geometryPoint(points[2])}" stroke="#7157d9" stroke-width="4"/>
-      <text x="296" y="93">r = 4 cm</text><text x="240" y="220" text-anchor="middle">lado = 4 cm · ângulo central = 60°</text>
+      <text x="262" y="88" text-anchor="middle">r = 4 cm</text><text x="240" y="220" text-anchor="middle">lado = 4 cm · ângulo central = 60°</text>
     </svg>`;
   }
   if (!question?.diagrama && visual === "losango" && index === 0) {
-    return `<svg viewBox="0 0 480 240" role="img" aria-label="Losango com quatro lados de cinco centímetros"><rect x="4" y="4" width="472" height="232" rx="20" fill="#fff"/><path d="M240 25 425 120 240 215 55 120Z" fill="#eee9ff" stroke="#7157d9" stroke-width="5"/><text x="145" y="74">5 cm</text><text x="335" y="74">5 cm</text><text x="145" y="180">5 cm</text><text x="335" y="180">5 cm</text></svg>`;
+    return `<svg viewBox="0 0 480 240" role="img" aria-label="Losango com quatro lados de cinco centímetros"><rect x="4" y="4" width="472" height="232" rx="20" fill="#fff"/><path d="M240 25 425 120 240 215 55 120Z" fill="#eee9ff" stroke="#7157d9" stroke-width="5"/><text x="130" y="54" text-anchor="middle">5 cm</text><text x="350" y="54" text-anchor="middle">5 cm</text><text x="130" y="196" text-anchor="middle">5 cm</text><text x="350" y="196" text-anchor="middle">5 cm</text></svg>`;
   }
   if (!question?.diagrama && visual === "area-composta" && index === 1) {
     return `<svg viewBox="0 0 480 240" role="img" aria-label="Duas áreas retangulares somadas"><rect x="4" y="4" width="472" height="232" rx="20" fill="#fff"/><path d="M45 65h270v130H45Z" fill="#e8f8f1" stroke="#2b9b74" stroke-width="5"/><path d="M315 117h120v78H315Z" fill="#eee9ff" stroke="#7157d9" stroke-width="5"/><text x="180" y="220" text-anchor="middle">10 × 6 = 60 cm²</text><text x="375" y="220" text-anchor="middle">4 × 3 = 12 cm²</text><text x="240" y="35" text-anchor="middle">60 + 12 = 72 cm²</text></svg>`;
@@ -1655,7 +1655,7 @@ function createGeometryQuestionDiagram(spec) {
   if (spec.tipo === "triangulo-area") return `${open("Triângulo com base e altura indicadas")}
     <path d="M55 190 245 38 425 190Z" fill="#eee9ff" stroke="#7157d9" stroke-width="5"/>
     <path d="M245 38V190" stroke="#2b9b74" stroke-width="5" stroke-dasharray="9 7"/>${geometryRightAngleMarker({ x: 245, y: 190 }, { x: 245, y: 38 }, { x: 425, y: 190 }, 20)}
-    ${label(240, 222, spec.base)}${label(278, 112, spec.altura, "start")}${spec.area ? label(100, 64, spec.area, "start") : ""}${close}`;
+    ${label(240, 222, spec.base)}${label(256, 132, spec.altura, "start")}${spec.area ? label(100, 64, spec.area, "start") : ""}${close}`;
 
   if (spec.tipo === "triangulo-altura") return `${open("Altura perpendicular ao lado oposto")}
     <path d="M55 195 235 35 425 195Z" fill="#e7f2ff" stroke="#3278c8" stroke-width="5"/>
@@ -1693,7 +1693,20 @@ function createGeometryQuestionDiagram(spec) {
     return `${open("Triângulo isósceles com medidas indicadas")}
       <path d="${trianglePath(triangle)}" fill="#e8f8f1" stroke="#2b9b74" stroke-width="5"/>
       ${geometrySideTicks(left, apex, 1)}${geometrySideTicks(apex, right, 1)}
-      ${label(apex.x, apex.y + 36, spec.vertice || "")}${spec.medidasLados || !spec.vertice ? label(leftSideLabel.x, leftSideLabel.y, spec.esquerda || "") : label(left.x + angleInset, left.y - 18, spec.esquerda || "")}${spec.medidasLados || !spec.vertice ? label(rightSideLabel.x, rightSideLabel.y, spec.direita || "") : label(right.x - angleInset, right.y - 18, spec.direita || "")}${spec.base ? label(240, 220, spec.base) : ""}${spec.perimetro ? label(25, 25, spec.perimetro, "start") : ""}${close}`;
+      ${(() => {
+        const apexSpot = geometryAngleLabelPoint(apex, left, right, 40);
+        const leftSpot = geometryAngleLabelPoint(left, apex, right, 40);
+        const rightSpot = geometryAngleLabelPoint(right, apex, left, 40);
+        const narrow = Math.abs(rightSpot.x - leftSpot.x) < 46;
+        const sides = spec.medidasLados || !spec.vertice;
+        const leftText = sides
+          ? label(leftSideLabel.x, leftSideLabel.y, spec.esquerda || "")
+          : narrow ? label(geometryRound(left.x - 6), geometryRound(left.y + 22), spec.esquerda || "", "end") : label(leftSpot.x, leftSpot.y, spec.esquerda || "");
+        const rightText = sides
+          ? label(rightSideLabel.x, rightSideLabel.y, spec.direita || "")
+          : narrow ? label(geometryRound(right.x + 6), geometryRound(right.y + 22), spec.direita || "", "start") : label(rightSpot.x, rightSpot.y, spec.direita || "");
+        return label(apexSpot.x, apexSpot.y, spec.vertice || "") + leftText + rightText;
+      })()}${spec.base ? label(240, 220, spec.base) : ""}${spec.perimetro ? label(25, 25, spec.perimetro, "start") : ""}${close}`;
   }
 
   if (spec.tipo === "triangulo-lados-calculo") {
@@ -1768,24 +1781,40 @@ function createGeometryQuestionDiagram(spec) {
   }
 
   if (spec.tipo === "triangulo-tres-externos") {
+    // Percurso esquerda → direita → topo → esquerda: cada lado é prolongado no mesmo sentido,
+    // formando um ângulo externo por vértice (a soma dos três é 360°).
     const internos = spec.medidas.map((externo) => 180 - externo);
     const leftAngle = internos[0];
     const rightAngle = internos[1];
     const leftTangent = Math.tan(leftAngle * Math.PI / 180);
     const rightTangent = Math.tan(rightAngle * Math.PI / 180);
     const ratio = leftTangent * rightTangent / (leftTangent + rightTangent);
-    const width = 145 / ratio;
-    const triangle = triangleFromBaseAngles((480 - width) / 2, 200, width, leftAngle, rightAngle);
+    const width = Math.min(280, 112 / ratio);
+    const triangle = triangleFromBaseAngles((480 - width) / 2 - 10, 168, width, leftAngle, rightAngle);
     const [left, apex, right] = triangle.points;
-    const leftExtension = { x: 30, y: 200 };
-    const rightExtension = { x: 450, y: 200 };
-    const scale = 0.48;
-    const apexExtension = { x: apex.x + (apex.x - right.x) * scale, y: apex.y + (apex.y - right.y) * scale };
-    return `${open("Triângulo em escala angular com um ângulo externo em cada vértice")}
+    const extend = (from, to, length) => {
+      const size = Math.hypot(to.x - from.x, to.y - from.y) || 1;
+      return { x: to.x + (to.x - from.x) / size * length, y: to.y + (to.y - from.y) / size * length };
+    };
+    const rightExtension = extend(left, right, 80);
+    const apexExtension = extend(right, apex, 52);
+    const leftExtension = extend(apex, left, 52);
+    const spots = [
+      geometryAngleLabelPoint(left, leftExtension, right, 46),
+      geometryAngleLabelPoint(right, rightExtension, apex, 46),
+      geometryAngleLabelPoint(apex, apexExtension, left, 46),
+    ];
+    return `${open("Triângulo com um ângulo externo em cada vértice, todos no mesmo sentido")}
       <path d="${trianglePath(triangle)}" fill="#eee9ff" stroke="#7157d9" stroke-width="5"/>
-      <path d="M${geometryPoint(leftExtension)}L${geometryPoint(left)}M${geometryPoint(right)}L${geometryPoint(rightExtension)}M${geometryPoint(apex)}L${geometryPoint(apexExtension)}" fill="none" stroke="#7157d9" stroke-width="5" stroke-linecap="round"/>
-      <path d="${geometryAngleArc(left, leftExtension, apex, 31)} ${geometryAngleArc(right, apex, rightExtension, 31)} ${geometryAngleArc(apex, apexExtension, left, 31)}" fill="none" stroke="#df7a30" stroke-width="4"/>
-      ${label(left.x - 42, left.y - 31, spec.externos[0])}${label(right.x + 48, right.y - 31, spec.externos[1])}${label(apex.x - 20, apex.y - 39, spec.externos[2])}${close}`;
+      <path d="M${geometryPoint(right)}L${geometryPoint(rightExtension)}M${geometryPoint(apex)}L${geometryPoint(apexExtension)}M${geometryPoint(left)}L${geometryPoint(leftExtension)}" fill="none" stroke="#7157d9" stroke-width="5" stroke-linecap="round" stroke-dasharray="10 7"/>
+      <path d="${geometryAngleArc(left, leftExtension, right, 30)} ${geometryAngleArc(right, rightExtension, apex, 30)} ${geometryAngleArc(apex, apexExtension, left, 30)}" fill="none" stroke="#df7a30" stroke-width="4"/>
+      ${spots.map((spot, index) => {
+        const vertex = [left, right, apex][index];
+        const dx = spot.x - vertex.x;
+        if (dx < -8) return label(geometryRound(spot.x + 14), spot.y, spec.externos[index], "end");
+        if (dx > 8) return label(geometryRound(spot.x - 14), spot.y, spec.externos[index], "start");
+        return label(spot.x, spot.y, spec.externos[index]);
+      }).join("")}${close}`;
   }
 
   if (spec.tipo === "angulo-interno-externo") {
@@ -1808,7 +1837,7 @@ function createGeometryQuestionDiagram(spec) {
     <path d="M35 190 120 45 205 190Z M275 190 360 45 445 190Z" fill="#e7f2ff" stroke="#3278c8" stroke-width="5"/>
     ${label(25, 211, spec.primeiro[0])}${label(120, 35, spec.primeiro[1])}${label(215, 211, spec.primeiro[2])}
     ${label(265, 211, spec.segundo[0])}${label(360, 35, spec.segundo[1])}${label(455, 211, spec.segundo[2])}
-    ${label(spec.lados[0].startsWith("AB") ? 76 : 164, 119, spec.lados[0])}${label(spec.lados[1].startsWith("DE") ? 316 : 404, 119, spec.lados[1])}
+    ${spec.lados[0].startsWith("AB") ? label(70, 158, spec.lados[0], "start") : label(170, 158, spec.lados[0], "end")}${spec.lados[1].startsWith("DE") ? label(310, 158, spec.lados[1], "start") : label(410, 158, spec.lados[1], "end")}
     <path d="${spec.lados[0].startsWith("AB") ? "M72 112l12-7M312 112l12-7" : "M152 112l12 7M392 112l12 7"}" stroke="#df7a30" stroke-width="5" stroke-linecap="round"/>${close}`;
 
   if (spec.tipo === "triangulos-retangulos-congruentes") return `${open("Dois triângulos retângulos congruentes com catetos correspondentes")}
@@ -1824,14 +1853,14 @@ function createGeometryQuestionDiagram(spec) {
     ${geometryRightAngleMarker({ x: 240, y: 200 }, { x: 240, y: 139 }, { x: 425, y: 200 }, 17, "#df7a30", 3)}
     ${geometryRightAngleMarker({ x: 294.3, y: 79.9 }, { x: 240, y: 139 }, { x: 425, y: 200 }, 13, "#df7a30", 3)}
     ${geometryRightAngleMarker({ x: 185.7, y: 79.9 }, { x: 240, y: 139 }, { x: 55, y: 200 }, 13, "#df7a30", 3)}
-    ${label(272, 174, spec.distancias[0], "start")}${label(279, 105, spec.distancias[1], "start")}${close}`;
+    ${label(272, 174, spec.distancias[0], "start")}${label(270, 135, spec.distancias[1], "start")}${close}`;
 
   if (spec.tipo === "circuncentro-raios") return `${open("Circuncentro equidistante dos três vértices")}
     <circle cx="240" cy="125" r="100" fill="#f7f4ff" stroke="#7157d9" stroke-width="4"/>
     <path d="M240 25 145 157 335 157Z" fill="#e7f2ff" stroke="#3278c8" stroke-width="5"/>
     <circle cx="240" cy="125" r="7" fill="#df7a30"/><text x="251" y="121">O</text>
     <path d="M240 125 240 25M240 125 145 157M240 125 335 157" stroke="#df7a30" stroke-width="4"/>
-    ${label(248, 72, spec.raios[0], "start")}${label(184, 151, spec.raios[1])}${label(240, 18, "A")}${label(132, 170, "B")}${label(348, 170, "C")}${close}`;
+    ${label(20, 34, spec.raios[0], "start")}${label(20, 60, spec.raios[1], "start")}${label(240, 18, "A")}${label(132, 170, "B")}${label(348, 170, "C")}${close}`;
 
   if (spec.tipo === "equilatero-circunferencias") return `${open("Triângulo equilátero com circunferências inscrita e circunscrita")}
     <circle cx="240" cy="125" r="104" fill="#f7f4ff" stroke="#7157d9" stroke-width="4"/>
@@ -1872,16 +1901,16 @@ function createGeometryQuestionDiagram(spec) {
   if (spec.tipo === "baricentro") return `${open("Mediana dividida pelo baricentro na razão dois para um")}
     <path d="M70 190 240 30 410 190Z" fill="#f7f4ff" stroke="#7157d9" stroke-width="5"/><path d="M240 30V190" stroke="#3278c8" stroke-width="5"/>
     <circle cx="240" cy="136.667" r="9" fill="#df7a30"/>
-    ${label(270, 88, spec.vg, "start")}${label(270, 170, spec.gm, "start")}${spec.total ? label(70, 25, `mediana = ${spec.total}`, "start") : ""}${label(240, 220, "M · ponto médio")}${close}`;
+    ${label(250, 114, spec.vg, "start")}${label(250, 172, spec.gm, "start")}${spec.total ? label(70, 25, `mediana = ${spec.total}`, "start") : ""}${label(240, 220, "M · ponto médio")}${close}`;
 
   if (spec.tipo === "mediatriz") return `${open("Ponto sobre a mediatriz de um segmento")}
     <path d="M70 180h340" stroke="#7157d9" stroke-width="6"/><path d="M240 30v190" stroke="#2b9b74" stroke-width="5" stroke-dasharray="8 6"/>${geometryRightAngleMarker({ x: 240, y: 180 }, { x: 240, y: 30 }, { x: 410, y: 180 }, 20)}
     <path d="M240 45 70 180M240 45 410 180" stroke="#3278c8" stroke-width="4"/><circle cx="240" cy="45" r="7" fill="#df7a30"/>
-    ${label(142, 105, spec.distancias[0])}${label(338, 105, spec.distancias[1])}${label(62, 205, spec.extremos?.[0] || "A")}${label(418, 205, spec.extremos?.[1] || "B")}${spec.partes ? `<path d="M155 172v16M325 172v16" stroke="#df7a30" stroke-width="4" stroke-linecap="round"/>${label(155, 205, spec.partes[0])}${label(325, 205, spec.partes[1])}` : ""}${close}`;
+    ${label(120, 92, spec.distancias[0])}${label(360, 92, spec.distancias[1])}${label(62, 205, spec.extremos?.[0] || "A")}${label(418, 205, spec.extremos?.[1] || "B")}${spec.partes ? `<path d="M155 172v16M325 172v16" stroke="#df7a30" stroke-width="4" stroke-linecap="round"/>${label(155, 205, spec.partes[0])}${label(325, 205, spec.partes[1])}` : ""}${close}`;
 
   if (spec.tipo === "retangulo") return `${open("Retângulo com medidas indicadas")}
     <path d="M85 45h310v145H85Z" fill="#e8f8f1" stroke="#2b9b74" stroke-width="5"/>${geometryRightAngleMarker({ x: 85, y: 190 }, { x: 85, y: 45 }, { x: 395, y: 190 }, 20)}${geometryRightAngleMarker({ x: 395, y: 190 }, { x: 395, y: 45 }, { x: 85, y: 190 }, 20)}
-    ${label(240, 220, spec.base)}${label(65, 122, spec.altura)}${spec.interno ? label(240, 125, spec.interno) : ""}${close}`;
+    ${label(240, 220, spec.base)}${label(97, 100, spec.altura, "start")}${spec.interno ? label(240, 125, spec.interno) : ""}${close}`;
 
   if (spec.tipo === "equilatero-eixo") {
     const side = 200;
@@ -1901,7 +1930,7 @@ function createGeometryQuestionDiagram(spec) {
     <path d="M110 195H390L110 40Z" fill="#e8f8f1" stroke="#2b9b74" stroke-width="5"/>
     <path d="M110 195V40M110 195H390" stroke="#7157d9" stroke-width="6"/>${geometryRightAngleMarker({ x: 110, y: 195 }, { x: 110, y: 40 }, { x: 390, y: 195 }, 20)}
     <circle cx="110" cy="195" r="8" fill="#df7a30"/>
-    ${label(92, 120, "altura", "end")}${label(250, 222, "altura")}${label(128, 178, "ortocentro", "start")}${close}`;
+    ${label(92, 120, "altura", "end")}${label(250, 222, "altura")}${label(104, 218, "ortocentro", "end")}${close}`;
 
   if (spec.tipo === "construcao-mediatriz") {
     const a = { x: 130, y: 150 };
@@ -1949,7 +1978,7 @@ function createGeometryQuestionDiagram(spec) {
 
   if (spec.tipo === "quadrado") return `${open("Quadrado com quatro lados iguais e medida indicada")}
     <path d="M145 25h190v190H145Z" fill="#eee9ff" stroke="#7157d9" stroke-width="5"/>${geometryRightAngleMarker({ x: 145, y: 215 }, { x: 145, y: 25 }, { x: 335, y: 215 }, 20)}
-    ${label(240, 235, spec.lado)}${label(115, 120, spec.lado)}${spec.interno ? label(240, 125, spec.interno) : ""}${close}`;
+    ${label(240, 235, spec.lado)}${label(136, 125, spec.lado, "end")}${spec.interno ? label(240, 125, spec.interno) : ""}${close}`;
 
   if (spec.tipo === "trapezio-calculo") return `${open("Trapézio com bases e altura indicadas")}
     <path d="M55 190 135 45h210l80 145Z" fill="#fff5d7" stroke="#d49a18" stroke-width="5"/><path d="M135 45v145" stroke="#2b9b74" stroke-width="5" stroke-dasharray="8 6"/>${geometryRightAngleMarker({ x: 135, y: 190 }, { x: 135, y: 45 }, { x: 425, y: 190 }, 20)}
@@ -1957,7 +1986,7 @@ function createGeometryQuestionDiagram(spec) {
 
   if (spec.tipo === "losango-calculo") return `${open("Losango com diagonais indicadas")}
     <path d="M240 25 425 120 240 215 55 120Z" fill="#eee9ff" stroke="#7157d9" stroke-width="5"/><path d="M55 120h370M240 25v190" stroke="#2b9b74" stroke-width="5" stroke-dasharray="8 6"/>${geometryRightAngleMarker({ x: 240, y: 120 }, { x: 425, y: 120 }, { x: 240, y: 215 }, 18)}
-    ${label(335, 109, spec.diagonalMaior)}${label(258, 70, spec.diagonalMenor, "start")}${close}`;
+    ${label(335, 109, spec.diagonalMaior)}${label(250, 160, spec.diagonalMenor, "start")}${close}`;
 
   if (spec.tipo === "quadrilatero-angulos-calculo") {
     const specifiedShape = Number(spec.forma);
@@ -1970,7 +1999,16 @@ function createGeometryQuestionDiagram(spec) {
     const rightTopX = 410 + offsetX;
     return `${open("Paralelogramo exato com ângulos opostos iguais e consecutivos suplementares")}
       <path d="M70 190 ${geometryPoint({ x: leftTopX, y: topY })} ${geometryPoint({ x: rightTopX, y: topY })} 410 190Z" fill="#e7f2ff" stroke="#3278c8" stroke-width="5"/>
-      ${label(105, 173, spec.angulos[0])}${label(leftTopX + 20, topY + 31, spec.angulos[1])}${label(rightTopX - 28, topY + 31, spec.angulos[2])}${label(385, 173, spec.angulos[3])}${close}`;
+      ${(() => {
+        // Rótulo junto ao seu canto: alinhado ao lado inclinado, logo acima da base ou abaixo do topo.
+        const sideX = (bottomX, topX, y) => topX + (bottomX - topX) * ((y - topY) / (190 - topY));
+        const bottomY = 176;
+        const upperY = geometryRound(topY + 26);
+        return label(geometryRound(Math.max(70, sideX(70, leftTopX, bottomY - 6)) + 14), bottomY, spec.angulos[0], "start")
+          + label(geometryRound(Math.max(leftTopX, sideX(70, leftTopX, upperY - 6)) + 14), upperY, spec.angulos[1], "start")
+          + label(geometryRound(Math.min(rightTopX, sideX(410, rightTopX, upperY - 6)) - 14), upperY, spec.angulos[2], "end")
+          + label(geometryRound(Math.min(410, sideX(410, rightTopX, bottomY - 6)) - 14), bottomY, spec.angulos[3], "end");
+      })()}${close}`;
   }
 
   if (spec.tipo === "quadrilatero-quatro-angulos") {
@@ -2067,7 +2105,7 @@ function createGeometryQuestionDiagram(spec) {
       <path d="M${geometryPoint(bottomLeft)} ${geometryPoint(topLeft)} ${geometryPoint(topRight)} ${geometryPoint(bottomRight)}Z" fill="#fff5d7" stroke="#d49a18" stroke-width="5"/>
       <path d="${geometryAngleArc(bottomLeft, topLeft, bottomRight, 31)} ${geometryAngleArc(topLeft, bottomLeft, topRight, 31)}" fill="none" stroke="#3278c8" stroke-width="4"/>
       ${spec.isosceles ? `${geometrySideTicks(bottomLeft, topLeft, 1)}${geometrySideTicks(topRight, bottomRight, 1)}` : ""}
-      ${label(bottomLeft.x + 43, 180, spec.angulos[0])}${label(topLeft.x + 43, 86, spec.angulos[1])}${label(240, 38, "bases paralelas")}${close}`;
+      ${label(geometryAngleLabelPoint(bottomLeft, topLeft, bottomRight, 58).x, geometryAngleLabelPoint(bottomLeft, topLeft, bottomRight, 58).y, spec.angulos[0])}${label(geometryAngleLabelPoint(topLeft, bottomLeft, topRight, 58).x, geometryAngleLabelPoint(topLeft, bottomLeft, topRight, 58).y, spec.angulos[1])}${label(240, 38, "bases paralelas")}${close}`;
   }
 
   if (spec.tipo === "paralelogramo") return `${open("Paralelogramo com base e altura indicadas")}
@@ -2078,7 +2116,7 @@ function createGeometryQuestionDiagram(spec) {
     if (spec.ocultarLados) return `${open("Polígono com quantidade desconhecida de lados")}
       <path d="M95 178 62 120 95 62 174 34M306 34 385 62 418 120 385 178 306 206" fill="none" stroke="#7157d9" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
       <circle cx="220" cy="34" r="5" fill="#7157d9"/><circle cx="240" cy="34" r="5" fill="#7157d9"/><circle cx="260" cy="34" r="5" fill="#7157d9"/>
-      ${label(240, 112, spec.centro || "n lados")}${label(240, 140, spec.detalhe)}${label(240, 181, "descubra n sem contar o desenho")}${close}`;
+      ${label(240, 112, spec.centro || "n lados")}${label(240, 140, spec.detalhe)}${label(240, 228, "descubra n sem contar o desenho")}${close}`;
     if (spec.diagonais) {
       const vertices = regularPolygonPoints(150, 122, 96, spec.n);
       const pairs = [];
@@ -2109,9 +2147,13 @@ function createGeometryQuestionDiagram(spec) {
       <path d="M240 120 ${geometryPoint(vertex)}M240 120 ${geometryPoint(next)}" stroke="#3278c8" stroke-width="4"/>
       <path d="${geometryAngleArc({ x: 240, y: 120 }, vertex, next, 24)} ${geometryAngleArc(vertex, previous, next, 27)}" fill="none" stroke="#df7a30" stroke-width="4"/>
       ${(() => {
-        const centralLabel = geometryAngleLabelPoint({ x: 240, y: 120 }, vertex, next, 44);
+        const center = { x: 240, y: 120 };
+        const bisector = { x: (vertex.x + next.x) / 2 - center.x, y: (vertex.y + next.y) / 2 - center.y };
+        const size = Math.hypot(bisector.x, bisector.y) || 1;
+        const arcMiddle = { x: geometryRound(center.x + bisector.x / size * 24), y: geometryRound(center.y + bisector.y / size * 24) };
         const interiorLabel = geometryAngleLabelPoint(vertex, previous, next, 52);
-        return label(centralLabel.x, centralLabel.y, spec.central) + label(interiorLabel.x - 20, interiorLabel.y, spec.interno);
+        return `<path d="M${arcMiddle.x} ${arcMiddle.y} L286 132" stroke="#df7a30" stroke-width="2"/>`
+          + label(290, 140, spec.central, "start") + label(interiorLabel.x - 20, interiorLabel.y, spec.interno);
       })()}${close}`;
   }
 
@@ -2131,7 +2173,7 @@ function createGeometryQuestionDiagram(spec) {
     <path d="M${geometryPoint(firstPoint)} A${radius} ${radius} 0 0 0 ${geometryPoint(firstArcEnd)}M${geometryPoint(secondArcStart)} A${radius} ${radius} 0 0 0 ${geometryPoint(secondArcEnd)}" fill="none" stroke="#3278c8" stroke-width="4" stroke-dasharray="8 6"/>
     <circle cx="${geometryRound(firstPoint.x)}" cy="${geometryRound(firstPoint.y)}" r="7" fill="#df7a30"/><circle cx="${geometryRound(secondPoint.x)}" cy="${geometryRound(secondPoint.y)}" r="7" fill="#df7a30"/>
     <path d="${geometryAngleArc(vertex, firstPoint, secondPoint, 30)}" fill="none" stroke="#df7a30" stroke-width="4"/>
-    ${label(angleLabel.x, angleLabel.y, "60°")}${label(geometryRound(firstPoint.x), 218, "1ª interseção")}${label(geometryRound(secondPoint.x - 16), geometryRound(secondPoint.y - 10), "2ª interseção", "end")}${label(320, 120, "arcos de mesma abertura")}${close}`;
+    ${label(angleLabel.x, angleLabel.y, "60°")}${label(geometryRound(firstPoint.x), 218, "1ª interseção")}${label(geometryRound(secondPoint.x + 40), geometryRound(secondPoint.y - 45), "2ª interseção", "start")}${label(320, 120, "arcos de mesma abertura")}${close}`;
   }
 
   if (spec.tipo === "construcao-angulo") {
@@ -2152,7 +2194,7 @@ function createGeometryQuestionDiagram(spec) {
 
   if (spec.tipo === "bloco") return `${open("Bloco retangular com três dimensões")}
     <path d="M75 80h230v115H75ZM75 80l65-42h230v115l-65 42M305 80l65-42M305 195l65-42" fill="#e7f2ff" fill-opacity=".75" stroke="#3278c8" stroke-width="5"/>
-    ${label(190, 224, spec.comprimento)}${label(337, 193, spec.largura)}${label(55, 142, spec.altura)}${spec.preenchimento ? label(210, 140, spec.preenchimento) : ""}${close}`;
+    ${label(190, 224, spec.comprimento)}${label(352, 194, spec.largura, "start")}${label(66, 142, spec.altura, "end")}${spec.preenchimento ? label(210, 140, spec.preenchimento) : ""}${close}`;
 
   if (spec.tipo === "retangulo-triangulo") return `${open("Figura composta por retângulo e triângulo sem sobreposição")}
     <path d="M50 75H250V195H50Z" fill="#e8f8f1" stroke="#2b9b74" stroke-width="5"/>
@@ -2167,7 +2209,7 @@ function createGeometryQuestionDiagram(spec) {
 
   if (spec.tipo === "cubo") return `${open("Cubo com aresta indicada")}
     <path d="M115 65h190v140H115ZM115 65l55-35h190v140l-55 35M305 65l55-35M305 205l55-35" fill="#eee9ff" fill-opacity=".8" stroke="#7157d9" stroke-width="5"/>
-    ${label(210, 230, spec.aresta)}${label(332, 196, spec.aresta)}${close}`;
+    ${label(210, 230, spec.aresta)}${label(346, 202, spec.aresta, "start")}${spec.interno ? label(210, 140, spec.interno) : ""}${close}`;
 
   if (spec.tipo === "circulo-calculo") return `${open("Círculo com raio ou diâmetro indicado")}
     <circle cx="240" cy="120" r="92" fill="#fff5d7" stroke="#d49a18" stroke-width="5"/><circle cx="240" cy="120" r="7" fill="#7157d9"/>
