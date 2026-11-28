@@ -82,6 +82,8 @@
     if (isFormula) return "Escreva a fórmula:";
     if (!hasNumber) return "Escreva a relação:";
     if (/^[A-Z]\s=/.test(partial)) return "Substitua na fórmula:";
+    // Igualdade sem operação ("1 L = 1.000 cm³", "75% = 0,75") é uma equivalência a lembrar.
+    if (!/[+−×÷]|\s\/\s/.test(partial)) return "Lembre que:";
     return "Calcule:";
   }
 
@@ -105,10 +107,59 @@
       unknown: true,
     }];
     const lines = [];
+    const solved = {};
+    const context = { last: NaN, values: [], deg: false };
+    const engine = window.decolaCalculo;
+    // Frase que continua a conta em palavras ("Dividindo por 1.000, obtemos 30 L") vira passo de cálculo.
+    const tryFollowUp = (text, intro) => {
+      const next = engine ? engine.followUp(text, context) : null;
+      if (!next) return false;
+      const group = [];
+      next.steps.forEach((step, index) => {
+        group.push(step.expr);
+        built.push({ title: "Calcule", narrative: index === 0 && intro ? `${intro} ${step.narrative}` : step.narrative, lines: [...lines, ...group], focus: step.expr, newLine: true });
+      });
+      lines.push(group[group.length - 1]);
+      context.last = next.value;
+      context.values.push(next.value);
+      return true;
+    };
     splitSentences(question.explicacao).forEach((sentence) => {
       const { narrative, expression } = splitNarrativeAndMath(sentence);
       if (!expression) {
+        if (tryFollowUp(sentence, null)) return;
         built.push({ title: "A ideia que resolve", narrative: sentence, lines: [...lines], focus: sentence });
+        return;
+      }
+      // Conta mostrada operação por operação (equações e contas numéricas).
+      const expanded = engine ? engine.expandMath(expression, solved, narrative) : null;
+      if (expanded && expanded.skip) return;
+      if (!(expanded && expanded.steps && expanded.steps.length) && tryFollowUp(expression, narrative ? `${narrative.replace(/[:.,]$/, "")}:` : null)) return;
+      if (expanded && expanded.steps && expanded.steps.length) {
+        if (expanded.solved) solved[expanded.solved.v] = expanded.solved.value;
+        if (Number.isFinite(expanded.value)) {
+          context.last = expanded.value;
+          context.values.push(expanded.value);
+          context.deg = Boolean(expanded.deg);
+        }
+        const title = expanded.solved && !expanded.arithmetic ? "Resolva a equação" : built.length === 1 ? "Monte o cálculo" : "Calcule";
+        const group = [];
+        const intro = narrative && narrative !== "Raciocine:" ? `${narrative.replace(/[:.,]$/, "")}:` : null;
+        if (expanded.start) {
+          group.push(expanded.start);
+          built.push({ title, narrative: intro || (expanded.arithmetic ? "Calcule:" : expanded.solved ? "Monte a equação:" : defaultNarrative(expanded.start)), lines: [...lines, ...group], focus: expanded.start, newLine: true });
+        }
+        expanded.steps.forEach((step, index) => {
+          group.push(step.expr);
+          built.push({
+            title,
+            narrative: index === 0 && !expanded.start && intro ? `${intro} ${step.narrative}` : step.narrative,
+            lines: [...lines, ...group],
+            focus: step.expr,
+            newLine: true,
+          });
+        });
+        lines.push(group[group.length - 1]);
         return;
       }
       progressiveParts(expression).forEach((partial, index, all) => {
