@@ -181,7 +181,64 @@
   const year = document.querySelector("#footer-year");
   if (year) year.textContent = String(new Date().getFullYear());
 
+  /* ---------- Zerar dados (Meu desempenho) ---------- */
+  // Só apaga as chaves deste site: o domínio petcau.github.io é compartilhado com outros projetos.
+  const STORAGE_PREFIX = "estuda-plus-";
+  function clearSiteData() {
+    try {
+      Object.keys(localStorage)
+        .filter((key) => key.startsWith(STORAGE_PREFIX))
+        .forEach((key) => localStorage.removeItem(key));
+    } catch {
+      // Armazenamento indisponível: não há o que apagar.
+    }
+    if (typeof quizQuestions !== "undefined") {
+      quizQuestions = [];
+      currentQuestion = 0;
+      selectedAnswer = null;
+      score = 0;
+      wrongAnswers = 0;
+      answerConfirmed = false;
+    }
+    if (typeof renderPerformance === "function") renderPerformance();
+  }
+
+  function showResetNotice(anchor) {
+    const notice = document.createElement("p");
+    notice.className = "reset-notice";
+    notice.setAttribute("role", "status");
+    notice.textContent = "Pronto! Seus dados foram zerados.";
+    anchor.insertAdjacentElement("afterend", notice);
+    setTimeout(() => notice.remove(), 4000);
+  }
+
+  function setupResetData() {
+    const button = document.querySelector("#reset-data-button");
+    if (!button) return;
+    button.addEventListener("click", () => {
+      const dialog = document.querySelector("#reset-dialog");
+      if (!dialog?.showModal) {
+        // Navegador sem <dialog>: usa a confirmação nativa.
+        if (window.confirm("Zerar todos os dados? Isso apaga o histórico de acertos e erros e não dá para desfazer.")) {
+          clearSiteData();
+          showResetNotice(button);
+        }
+        return;
+      }
+      dialog.returnValue = "";
+      dialog.showModal();
+      dialog.addEventListener("close", () => {
+        if (dialog.returnValue !== "confirm") return;
+        clearSiteData();
+        showResetNotice(button);
+      }, { once: true });
+    });
+  }
+
   renderSubjects();
-  if (isPortal) setupPortal();
+  if (isPortal) {
+    setupPortal();
+    setupResetData();
+  }
   onScroll();
 })();

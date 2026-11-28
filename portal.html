@@ -21,7 +21,7 @@
       rel="stylesheet"
     />
     <link rel="stylesheet" href="style.css?v=20261127-7" />
-    <link rel="stylesheet" href="decola.css?v=20261128-7" />
+    <link rel="stylesheet" href="decola.css?v=20261128-8" />
   </head>
   <body class="page-portal">
     <div class="page-shell">
@@ -96,7 +96,7 @@
             <button class="text-button" data-go-home type="button">← Voltar ao portal</button>
             <span class="eyebrow">MONTE SEU QUIZ</span>
             <h2 id="setup-title">O que você quer estudar?</h2>
-            <p>Escolha a matéria, o capítulo e o conteúdo. Você também pode misturar tudo.</p>
+            <p>Escolha a matéria, os capítulos e os conteúdos. Você também pode misturar tudo.</p>
           </div>
 
           <div class="study-path" aria-label="Organização do material">
@@ -109,40 +109,25 @@
               <div id="subject-options" class="subject-options" role="radiogroup" aria-label="Escolha a matéria"></div>
             </div>
 
-            <div class="filter-field">
+            <div class="filter-field chapter-field">
               <span class="filter-number">2</span>
               <span class="filter-copy">
-                <strong>Capítulo</strong>
-                <small>Unidade do livro</small>
+                <strong>Capítulos e conteúdos</strong>
+                <small>Abra um capítulo para escolher os conteúdos</small>
               </span>
-              <div id="chapter-options" class="chapter-options" role="group" aria-label="Escolha um ou mais capítulos"></div>
-            </div>
-
-            <label class="filter-field">
-              <span class="filter-number">3</span>
-              <span class="filter-copy">
-                <strong>Conteúdo</strong>
-                <small>Tema para praticar</small>
-              </span>
-              <select id="content-select" aria-label="Escolha o conteúdo"></select>
-            </label>
-
-            <div id="difficulty-field" class="filter-field" hidden>
-              <span class="filter-number">4</span>
-              <span class="filter-copy">
-                <strong>Dificuldade</strong>
-                <small>Nível das questões</small>
-              </span>
-              <div id="difficulty-options" class="difficulty-options" role="radiogroup" aria-label="Escolha a dificuldade">
-                <button type="button" data-difficulty="__all" role="radio" aria-checked="true" class="is-selected">Todas</button>
-                <button type="button" data-difficulty="Fácil" role="radio" aria-checked="false">Fácil</button>
-                <button type="button" data-difficulty="Médio" role="radio" aria-checked="false">Médio</button>
-                <button type="button" data-difficulty="Difícil" role="radio" aria-checked="false">Difícil</button>
+              <div id="difficulty-field" class="difficulty-inline" hidden>
+                <div id="difficulty-options" class="difficulty-options" role="radiogroup" aria-label="Escolha a dificuldade">
+                  <button type="button" data-difficulty="__all" role="radio" aria-checked="true" class="is-selected">Todas</button>
+                  <button type="button" data-difficulty="Fácil" role="radio" aria-checked="false">Fácil</button>
+                  <button type="button" data-difficulty="Médio" role="radio" aria-checked="false">Médio</button>
+                  <button type="button" data-difficulty="Difícil" role="radio" aria-checked="false">Difícil</button>
+                </div>
               </div>
+              <div id="chapter-options" class="chapter-options" role="group" aria-label="Escolha capítulos e conteúdos"></div>
             </div>
 
             <div id="type-field" class="filter-field" hidden>
-              <span class="filter-number">5</span>
+              <span class="filter-number">3</span>
               <span class="filter-copy">
                 <strong>Tipo</strong>
                 <small>Conceitos ou cálculos</small>
@@ -253,7 +238,6 @@
               </div>
               <p id="learn-intro" class="learn-intro"></p>
               <div id="learn-illustration" class="learn-illustration" aria-hidden="true"></div>
-              <div id="learn-diagram" class="learn-diagram" aria-label="Esquema do conteúdo"></div>
               <div id="learn-sections" class="learn-sections"></div>
             </aside>
             <div class="question-footer">
@@ -303,6 +287,7 @@
             <span class="eyebrow">ACOMPANHAMENTO</span>
             <h2 id="performance-title">Meu desempenho</h2>
             <p>Veja o histórico de cada questão e descubra quais conteúdos precisam de mais revisão.</p>
+            <button id="reset-data-button" class="reset-data-button" type="button">Zerar dados</button>
           </div>
 
           <div id="performance-subjects" class="performance-subjects" role="radiogroup" aria-label="Escolha a matéria"></div>
@@ -401,8 +386,20 @@
     <script src="geometry-questions.js?v=20261128-6"></script>
     <script src="geometry-calculation-questions.js?v=20261128-4"></script>
     <script src="learning-guides.js?v=20261128-7"></script>
-    <script src="script.js?v=20261128-10"></script>
-    <script src="decola.js?v=20261128-2"></script>
+    <script src="script.js?v=20261128-12"></script>
+    <script src="decola.js?v=20261128-3"></script>
+
+    <dialog id="reset-dialog" class="reset-dialog" aria-labelledby="reset-dialog-title" aria-describedby="reset-dialog-text">
+      <form method="dialog">
+        <span class="reset-dialog-icon" aria-hidden="true">!</span>
+        <h3 id="reset-dialog-title">Zerar todos os dados?</h3>
+        <p id="reset-dialog-text">Isso apaga o histórico de acertos e erros de todas as matérias e o quiz em andamento neste navegador. Não dá para desfazer.</p>
+        <div class="reset-dialog-actions">
+          <button class="reset-dialog-cancel" value="cancel" type="submit" autofocus>Cancelar</button>
+          <button id="reset-dialog-confirm" class="reset-dialog-confirm" value="confirm" type="submit">Sim, zerar dados</button>
+        </div>
+      </form>
+    </dialog>
 
     <div id="solution-dialog" class="solution-overlay" role="dialog" aria-modal="true" aria-labelledby="solution-title" hidden>
       <div class="solution-window">

@@ -10,7 +10,6 @@ const beginQuizButton = document.querySelector("#begin-quiz-button");
 const materialStatus = document.querySelector("#material-status");
 const subjectOptions = document.querySelector("#subject-options");
 const chapterOptions = document.querySelector("#chapter-options");
-const contentSelect = document.querySelector("#content-select");
 const difficultyField = document.querySelector("#difficulty-field");
 const difficultyButtons = document.querySelectorAll("[data-difficulty]");
 const typeField = document.querySelector("#type-field");
@@ -41,7 +40,6 @@ const learnKicker = document.querySelector("#learn-kicker");
 const learnTitle = document.querySelector("#learn-title");
 const learnIntro = document.querySelector("#learn-intro");
 const learnIllustration = document.querySelector("#learn-illustration");
-const learnDiagram = document.querySelector("#learn-diagram");
 const learnSections = document.querySelector("#learn-sections");
 const scoreValue = document.querySelector("#score-value");
 const wrongScoreValue = document.querySelector("#wrong-score-value");
@@ -69,6 +67,7 @@ const STORAGE_KEY = "estuda-plus-quiz-progress-v1";
 const PERFORMANCE_STORAGE_KEY = "estuda-plus-question-performance-v1";
 let selectedSubject = ALL;
 let selectedChapters = new Set();
+let selectedContentKeys = new Set();
 let selectedDifficulty = ALL;
 let selectedQuestionType = ALL;
 let selectedAmount = "all";
@@ -367,16 +366,19 @@ function populateChapters() {
 
   updateSubjectExtras(matchingQuestions);
 
-  selectedChapters = new Set(chapters);
+  selectedContentKeys = new Set(matchingQuestions.map((question) => getContentKey(question)));
   chapterOptions.replaceChildren();
+  chapterOptions.appendChild(createChapterChoice(ALL, "Todos os capítulos e conteúdos", true, true));
 
-  const allChoice = createChapterChoice(ALL, "Todos os capítulos", true, true);
-  chapterOptions.appendChild(allChoice);
-  chapters.forEach((chapter) => {
-    chapterOptions.appendChild(createChapterChoice(chapter, chapter, true));
+  const list = document.createElement("div");
+  list.className = "chapter-list";
+  chapters.forEach((chapter, index) => {
+    const chapterQuestions = matchingQuestions.filter((question) => question.capitulo === chapter);
+    list.appendChild(createChapterGroup(chapter, chapterQuestions, index));
   });
+  chapterOptions.appendChild(list);
 
-  populateContents(true);
+  syncSelectedChapters();
 }
 
 function updateSubjectExtras(matchingQuestions) {
@@ -407,6 +409,14 @@ function updateSubjectExtras(matchingQuestions) {
   }
 }
 
+function getContentKey(question) {
+  return `${question.capitulo}|||${question.conteudo}`;
+}
+
+function formatQuestionCount(count) {
+  return `${count} ${count === 1 ? "questão" : "questões"}`;
+}
+
 function createChapterChoice(value, label, checked, isAll = false) {
   const choice = document.createElement("label");
   const checkbox = document.createElement("input");
@@ -422,56 +432,98 @@ function createChapterChoice(value, label, checked, isAll = false) {
   choice.append(checkbox, text);
 
   checkbox.addEventListener("change", () => {
-    if (value === ALL) {
-      chapterOptions.querySelectorAll('input[data-chapter]:not([data-chapter="__all"])').forEach((item) => {
-        item.checked = checkbox.checked;
-      });
-    }
-
+    const scope = isAll ? chapterOptions : checkbox.closest(".chapter-group");
+    scope.querySelectorAll("input[data-content-key]").forEach((item) => {
+      item.checked = checkbox.checked;
+    });
     syncSelectedChapters();
-    populateContents(true);
   });
 
   return choice;
 }
 
-function syncSelectedChapters() {
-  const chapterCheckboxes = [...chapterOptions.querySelectorAll('input[data-chapter]:not([data-chapter="__all"])')];
-  selectedChapters = new Set(
-    chapterCheckboxes.filter((checkbox) => checkbox.checked).map((checkbox) => checkbox.value),
-  );
+// Capítulo com seus conteúdos: a seta expande e retrai a lista de conteúdos.
+function createChapterGroup(chapter, chapterQuestions, index) {
+  const group = document.createElement("div");
+  group.className = "chapter-group";
+  const row = document.createElement("div");
+  row.className = "chapter-row";
+  const listId = `chapter-contents-${index}`;
 
-  const allCheckbox = chapterOptions.querySelector('input[data-chapter="__all"]');
-  if (allCheckbox) {
-    allCheckbox.checked = chapterCheckboxes.length > 0 && chapterCheckboxes.every((checkbox) => checkbox.checked);
-    allCheckbox.indeterminate = selectedChapters.size > 0 && selectedChapters.size < chapterCheckboxes.length;
-  }
+  const toggle = document.createElement("button");
+  toggle.type = "button";
+  toggle.className = "chapter-toggle";
+  toggle.setAttribute("aria-expanded", "false");
+  toggle.setAttribute("aria-controls", listId);
+  toggle.setAttribute("aria-label", `Mostrar conteúdos de ${chapter}`);
+  toggle.innerHTML = `<span class="chapter-count"></span><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 7.5 10 12.5 15 7.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
+  toggle.querySelector(".chapter-count").textContent = formatQuestionCount(chapterQuestions.length);
+
+  row.append(createChapterChoice(chapter, chapter, true), toggle);
+
+  const contents = document.createElement("div");
+  contents.className = "chapter-contents";
+  contents.id = listId;
+  contents.hidden = true;
+  unique(chapterQuestions.map((question) => question.conteudo)).forEach((content) => {
+    const total = chapterQuestions.filter((question) => question.conteudo === content).length;
+    const choice = document.createElement("label");
+    const checkbox = document.createElement("input");
+    const text = document.createElement("span");
+    const count = document.createElement("small");
+    choice.className = "content-choice";
+    checkbox.type = "checkbox";
+    checkbox.checked = true;
+    checkbox.dataset.contentKey = `${chapter}|||${content}`;
+    text.textContent = content;
+    count.textContent = formatQuestionCount(total);
+    choice.append(checkbox, text, count);
+    checkbox.addEventListener("change", syncSelectedChapters);
+    contents.appendChild(choice);
+  });
+
+  toggle.addEventListener("click", () => {
+    const open = contents.hidden;
+    contents.hidden = !open;
+    group.classList.toggle("is-open", open);
+    toggle.setAttribute("aria-expanded", String(open));
+    toggle.setAttribute("aria-label", `${open ? "Ocultar" : "Mostrar"} conteúdos de ${chapter}`);
+  });
+
+  group.append(row, contents);
+  return group;
 }
 
-function populateContents(resetSelection = false) {
-  const matchingQuestions = perguntas.filter((question) => {
-    const subjectMatches = selectedSubject === ALL || question.materia === selectedSubject;
-    const chapterMatches = selectedChapters.has(question.capitulo);
-    return subjectMatches && chapterMatches;
-  });
+// Atualiza a seleção a partir dos conteúdos marcados e ajusta as caixas de capítulo ("todos", "alguns", "nenhum").
+function syncSelectedChapters() {
+  const contentBoxes = [...chapterOptions.querySelectorAll("input[data-content-key]")];
+  selectedContentKeys = new Set(contentBoxes.filter((box) => box.checked).map((box) => box.dataset.contentKey));
 
-  contentSelect.replaceChildren();
-  addOption(contentSelect, ALL, "Todos os conteúdos");
-  unique(matchingQuestions.map((question) => question.conteudo)).forEach((content) => {
-    addOption(contentSelect, content, content);
+  const setState = (checkbox, boxes) => {
+    if (!checkbox) return;
+    const marked = boxes.filter((box) => box.checked).length;
+    checkbox.checked = boxes.length > 0 && marked === boxes.length;
+    checkbox.indeterminate = marked > 0 && marked < boxes.length;
+  };
+
+  selectedChapters = new Set();
+  chapterOptions.querySelectorAll(".chapter-group").forEach((group) => {
+    const boxes = [...group.querySelectorAll("input[data-content-key]")];
+    const chapterBox = group.querySelector("input[data-chapter]");
+    setState(chapterBox, boxes);
+    if (boxes.some((box) => box.checked)) selectedChapters.add(chapterBox.value);
   });
-  if (resetSelection) contentSelect.value = ALL;
+  setState(chapterOptions.querySelector(`input[data-chapter="${ALL}"]`), contentBoxes);
   updateAvailableCount();
 }
 
 function getFilteredQuestions() {
   return perguntas.filter((question) => {
     const subjectMatches = selectedSubject === ALL || question.materia === selectedSubject;
-    const chapterMatches = selectedChapters.has(question.capitulo);
-    const contentMatches = contentSelect.value === ALL || question.conteudo === contentSelect.value;
+    const contentMatches = selectedContentKeys.has(getContentKey(question));
     const difficultyMatches = selectedDifficulty === ALL || question.dificuldade === selectedDifficulty;
     const typeMatches = selectedQuestionType === ALL || question.tipo === selectedQuestionType;
-    return subjectMatches && chapterMatches && contentMatches && difficultyMatches && typeMatches;
+    return subjectMatches && contentMatches && difficultyMatches && typeMatches;
   });
 }
 
@@ -1479,20 +1531,45 @@ function createGeometryCardDiagram(visual, index, title) {
   return createGeometryWorkedDiagram(visual, index);
 }
 
+function geometryQuestionFigureMarkup(question) {
+  if (question?.diagrama) return createGeometryQuestionDiagram(question.diagrama);
+  if (question?.visualGeometria) return createGeometryWorkedDiagram(question.visualGeometria, 0, question, true);
+  return "";
+}
+
+// Figura de abertura do APRENDER: um exemplo do assunto que não repete a figura da questão,
+// nem os desenhos dos cartões e do "Exemplo parecido" que aparecem logo abaixo.
+function pickGeometryLessonFigure(guide, question) {
+  const safe = (build) => { try { return build(); } catch { return ""; } };
+  const normalize = (markup) => String(markup).replace(/s+/g, " ").trim();
+  const taken = new Set([normalize(geometryQuestionFigureMarkup(question))]);
+  (guide.quadro || []).forEach((item, index) => taken.add(normalize(safe(() => createGeometryWorkedDiagram(guide.visual, index)))));
+  (guide.secoes || []).forEach((section) => {
+    if (!section.figura) return;
+    taken.add(normalize(safe(() => (section.figura.guia
+      ? createGeometryWorkedDiagram(section.figura.guia, section.figura.indice || 0)
+      : createGeometryQuestionDiagram(section.figura)))));
+  });
+  const candidates = [safe(() => createGeometryWorkedDiagram(guide.visual, 0, null, true))];
+  for (let index = 0; index < 4; index += 1) candidates.push(safe(() => createGeometryWorkedDiagram(guide.visual, index)));
+  return candidates.find((markup) => markup.includes("<svg") && !taken.has(normalize(markup))) || "";
+}
+
 function renderGeometryVisualLesson(guide, question) {
-  const figure = document.createElement("div");
-  figure.className = "geometry-main-figure";
-  const figureTitle = document.createElement("strong");
-  const figureHint = document.createElement("span");
-  const figureDiagram = document.createElement("div");
-  figureTitle.textContent = "Exemplo visual com valores";
-  figureHint.textContent = question?.diagrama
-    ? "Use as medidas da questão para acompanhar o raciocínio."
-    : "Observe as medidas no desenho antes de aplicar a regra.";
-  figureDiagram.className = "geometry-main-worked-diagram";
-  figureDiagram.innerHTML = createGeometryWorkedDiagram(guide.visual, 0, question, true);
-  figure.append(figureTitle, figureHint, figureDiagram);
-  learnIllustration.appendChild(figure);
+  const lessonFigure = pickGeometryLessonFigure(guide, question);
+  if (lessonFigure) {
+    const figure = document.createElement("div");
+    figure.className = "geometry-main-figure";
+    const figureTitle = document.createElement("strong");
+    const figureHint = document.createElement("span");
+    const figureDiagram = document.createElement("div");
+    figureTitle.textContent = "Exemplo visual com valores";
+    figureHint.textContent = "Observe as medidas no desenho antes de aplicar a regra.";
+    figureDiagram.className = "geometry-main-worked-diagram";
+    figureDiagram.innerHTML = lessonFigure;
+    figure.append(figureTitle, figureHint, figureDiagram);
+    learnIllustration.appendChild(figure);
+  }
 
   if (!guide.quadro?.length) return;
 
@@ -1540,18 +1617,6 @@ function renderLearnGuide() {
   if (isPortuguese) renderPortugueseConceptMap(guide);
   else if (isGeometry) renderGeometryVisualLesson(guide, question);
   else learnIllustration.innerHTML = createLearnIllustration(question.materia, guide.visual);
-  learnDiagram.replaceChildren();
-  guide.diagrama.forEach((step, index) => {
-    const node = document.createElement("span");
-    node.textContent = step;
-    learnDiagram.appendChild(node);
-    if (index < guide.diagrama.length - 1) {
-      const connector = document.createElement("b");
-      connector.textContent = "›";
-      connector.setAttribute("aria-hidden", "true");
-      learnDiagram.appendChild(connector);
-    }
-  });
 
   learnSections.replaceChildren();
   guide.secoes.forEach((section, sectionIndex) => {
@@ -2410,7 +2475,6 @@ startButton.addEventListener("click", openSetup);
 beginQuizButton.addEventListener("click", buildQuiz);
 nextButton.addEventListener("click", confirmOrAdvance);
 restartButton.addEventListener("click", buildQuiz);
-contentSelect.addEventListener("change", updateAvailableCount);
 learnButton.addEventListener("click", toggleLearnGuide);
 closeLearnButton.addEventListener("click", closeLearnGuide);
 performanceContentFilter.addEventListener("change", renderPerformance);
