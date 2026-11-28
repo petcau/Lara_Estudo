@@ -1889,6 +1889,10 @@ function createGeometryQuestionDiagram(spec) {
     ${labels}${close}`;
   }
 
+  if (spec.tipo === "paralelogramo-simples") return `${open("Paralelogramo ABCD com lados opostos paralelos")}
+    <path d="M95 185 155 55H385L325 185Z" fill="#e7f2ff" stroke="#3278c8" stroke-width="5"/>
+    ${label(82, 208, "A")}${label(338, 208, "B")}${label(398, 50, "C")}${label(142, 50, "D")}${close}`;
+
   if (spec.tipo === "paralelogramo-lados-calculo") return `${open("Paralelogramo com os lados opostos destacados e suas medidas")}
     <path d="M70 190 135 50H410L345 190Z" fill="#e7f2ff" stroke="#3278c8" stroke-width="5"/>
     <path d="M266 42v16M202 182v16" stroke="#df7a30" stroke-width="5" stroke-linecap="round"/>
