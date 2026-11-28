@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta
       name="description"
-      content="Portal Educacional do Decola ENEM: escolha a matéria, monte seu quiz e acompanhe seu desempenho."
+      content="Portal Educacional do Decola ENEM: escolha a matéria, monte sua prova e acompanhe seu desempenho."
     />
     <meta name="theme-color" content="#0a2540" />
     <title>Portal Educacional — Decola ENEM</title>
@@ -21,7 +21,7 @@
       rel="stylesheet"
     />
     <link rel="stylesheet" href="style.css?v=20261127-7" />
-    <link rel="stylesheet" href="decola.css?v=20261128-11" />
+    <link rel="stylesheet" href="decola.css?v=20261128-14" />
   </head>
   <body class="page-portal">
     <div class="page-shell">
@@ -53,7 +53,7 @@
             <span class="portal-bar-title">Portal Educacional</span>
             <div class="portal-tabs" role="tablist" aria-label="Seções do portal">
               <button type="button" class="portal-tab" data-portal-tab="hub" data-go-home>Matérias</button>
-              <button type="button" class="portal-tab" data-portal-tab="setup" data-open-setup>Montar quiz</button>
+              <button type="button" class="portal-tab" data-portal-tab="setup" data-open-setup>Montar prova</button>
               <button type="button" class="portal-tab" data-portal-tab="performance" data-open-performance>Meu desempenho</button>
             </div>
           </div>
@@ -65,19 +65,19 @@
             <div>
               <span class="eyebrow">Portal Educacional</span>
               <h1 id="welcome-title">Para onde vamos hoje?</h1>
-              <p>Toque em uma matéria para montar seu quiz ou misture tudo em um simulado.</p>
+              <p>Toque em uma matéria para montar sua prova ou misture tudo em um simulado.</p>
               <span id="material-status" class="material-status">Material disponível</span>
             </div>
             <div class="hub-actions">
               <button id="resume-quiz-button" class="resume-quiz-button" type="button" hidden>
                 <span class="resume-quiz-text">
-                  <span class="resume-quiz-label">Voltar ao quiz</span>
+                  <span class="resume-quiz-label">Voltar à prova</span>
                   <small class="resume-quiz-detail"></small>
                 </span>
                 <span aria-hidden="true">→</span>
               </button>
               <button id="start-button" class="primary-button" type="button">
-                Montar quiz personalizado
+                Montar prova personalizada
                 <span aria-hidden="true">→</span>
               </button>
               <button class="secondary-button" data-open-performance type="button">Meu desempenho</button>
@@ -101,7 +101,7 @@
         <section id="setup-screen" class="screen setup-screen" aria-labelledby="setup-title">
           <div class="setup-heading">
             <button class="text-button" data-go-home type="button">← Voltar ao portal</button>
-            <span class="eyebrow">MONTE SEU QUIZ</span>
+            <span class="eyebrow">MONTE SUA PROVA</span>
             <h2 id="setup-title">O que você quer estudar?</h2>
             <p>Escolha a matéria, os capítulos e os conteúdos. Você também pode misturar tudo.</p>
           </div>
@@ -122,28 +122,30 @@
                 <strong>Capítulos e conteúdos</strong>
                 <small>Abra um capítulo para escolher os conteúdos</small>
               </span>
-              <div id="difficulty-field" class="difficulty-inline" hidden>
-                <div id="difficulty-options" class="difficulty-options" role="radiogroup" aria-label="Escolha a dificuldade">
-                  <button type="button" data-difficulty="__all" role="radio" aria-checked="true" class="is-selected">Todas</button>
-                  <button type="button" data-difficulty="Fácil" role="radio" aria-checked="false">Fácil</button>
-                  <button type="button" data-difficulty="Médio" role="radio" aria-checked="false">Médio</button>
-                  <button type="button" data-difficulty="Difícil" role="radio" aria-checked="false">Difícil</button>
+              <div class="chapter-filters">
+                <div id="difficulty-field" class="filter-inline" hidden>
+                  <span class="filter-inline-label">Dificuldade</span>
+                  <div id="difficulty-options" class="difficulty-options" role="radiogroup" aria-label="Escolha a dificuldade">
+                    <button type="button" data-difficulty="__all" role="radio" aria-checked="true" class="is-selected">Todas</button>
+                    <button type="button" data-difficulty="Fácil" role="radio" aria-checked="false">Fácil</button>
+                    <button type="button" data-difficulty="Médio" role="radio" aria-checked="false">Médio</button>
+                    <button type="button" data-difficulty="Difícil" role="radio" aria-checked="false">Difícil</button>
+                  </div>
+                </div>
+                <div id="type-field" class="filter-inline" hidden>
+                  <span class="filter-inline-label">Tipo</span>
+                  <div id="type-options" class="difficulty-options type-options" role="radiogroup" aria-label="Escolha o tipo de questão">
+                    <button type="button" data-question-type="__all" role="radio" aria-checked="true" class="is-selected">Todos</button>
+                    <button type="button" data-question-type="Conceitos" role="radio" aria-checked="false">Conceitos</button>
+                    <button type="button" data-question-type="Cálculos" role="radio" aria-checked="false">Cálculos</button>
+                    <button type="button" data-question-type="Problemas" role="radio" aria-checked="false">Problemas</button>
+                    <button type="button" data-question-type="Formato ENEM" role="radio" aria-checked="false">Formato ENEM</button>
+                  </div>
                 </div>
               </div>
               <div id="chapter-options" class="chapter-options" role="group" aria-label="Escolha capítulos e conteúdos"></div>
             </div>
 
-            <div id="type-field" class="filter-field" hidden>
-              <span class="filter-number">3</span>
-              <span class="filter-copy">
-                <strong>Tipo</strong>
-                <small>Conceitos ou cálculos</small>
-              </span>
-              <div id="type-options" class="difficulty-options type-options" role="radiogroup" aria-label="Escolha o tipo de questão">
-                <button type="button" data-question-type="__all" role="radio" aria-checked="true" class="is-selected">Todos</button>
-                <button type="button" data-question-type="Conceitos" role="radio" aria-checked="false">Conceitos</button>
-                <button type="button" data-question-type="Cálculos" role="radio" aria-checked="false">Cálculos</button>
-              </div>
             </div>
           </div>
 
@@ -197,24 +199,24 @@
         <section id="empty-screen" class="screen empty-screen" aria-labelledby="empty-title">
           <div class="empty-icon" aria-hidden="true">⌁</div>
           <span class="eyebrow">QUASE LÁ</span>
-          <h2 id="empty-title">O quiz ainda está vazio</h2>
+          <h2 id="empty-title">A prova ainda está vazia</h2>
           <p>Assim que o material for adicionado, as perguntas aparecerão aqui.</p>
           <button class="secondary-button" data-go-home type="button">Voltar ao portal</button>
         </section>
 
         <section id="quiz-screen" class="screen quiz-screen" aria-labelledby="question-text">
           <div class="quiz-topbar">
-            <button class="text-button" data-go-home type="button">← Sair do quiz</button>
+            <button class="text-button" data-go-home type="button">← Sair da prova</button>
             <div class="quiz-progress-summary">
               <span id="question-counter">Pergunta 1 de 1</span>
-              <div class="answer-totals" aria-label="Placar do quiz" aria-live="polite">
+              <div class="answer-totals" aria-label="Placar da prova" aria-live="polite">
                 <span class="answer-total answer-total--correct"><strong id="correct-count">0</strong> acertos</span>
                 <span class="answer-total answer-total--wrong"><strong id="wrong-count">0</strong> erros</span>
               </div>
             </div>
           </div>
 
-          <div class="progress-track" aria-label="Progresso do quiz">
+          <div class="progress-track" aria-label="Progresso da prova">
             <div id="progress-bar" class="progress-bar"></div>
           </div>
 
@@ -268,7 +270,7 @@
 
         <section id="result-screen" class="screen result-screen" aria-labelledby="result-title">
           <div class="result-badge" aria-hidden="true">★</div>
-          <span class="eyebrow">QUIZ CONCLUÍDO</span>
+          <span class="eyebrow">PROVA CONCLUÍDA</span>
           <h2 id="result-title">Muito bem!</h2>
           <p id="result-message"></p>
           <div class="result-stats">
@@ -393,15 +395,15 @@
     <script src="geometry-questions.js?v=20261128-6"></script>
     <script src="geometry-calculation-questions.js?v=20261128-4"></script>
     <script src="learning-guides.js?v=20261128-7"></script>
-    <script src="geometria-enem.js?v=20261128-2"></script>
-    <script src="script.js?v=20261128-16"></script>
+    <script src="geometria-enem.js?v=20261128-3"></script>
+    <script src="script.js?v=20261128-18"></script>
     <script src="decola.js?v=20261128-3"></script>
 
     <dialog id="reset-dialog" class="reset-dialog" aria-labelledby="reset-dialog-title" aria-describedby="reset-dialog-text">
       <form method="dialog">
         <span class="reset-dialog-icon" aria-hidden="true">!</span>
         <h3 id="reset-dialog-title">Zerar todos os dados?</h3>
-        <p id="reset-dialog-text">Isso apaga o histórico de acertos e erros de todas as matérias e o quiz em andamento neste navegador. Não dá para desfazer.</p>
+        <p id="reset-dialog-text">Isso apaga o histórico de acertos e erros de todas as matérias e a prova em andamento neste navegador. Não dá para desfazer.</p>
         <div class="reset-dialog-actions">
           <button class="reset-dialog-cancel" value="cancel" type="submit" autofocus>Cancelar</button>
           <button id="reset-dialog-confirm" class="reset-dialog-confirm" value="confirm" type="submit">Sim, zerar dados</button>

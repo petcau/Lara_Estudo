@@ -1635,3 +1635,29 @@ body.solution-open { overflow: hidden; }
 .content-choice.is-pending small { color: var(--orange-ink, #b84400); font-weight: 700; }
 .chapter-group.is-pending .chapter-toggle .chapter-soon { margin-right: 0; }
 .chapter-group.is-pending .chapter-toggle .chapter-count { display: none; }
+
+/* Filtros de dificuldade e tipo ao lado do título */
+.chapter-field .chapter-filters { grid-column: 3; grid-row: 1; display: flex; flex-direction: column; gap: 8px; align-items: flex-end; }
+.chapter-field .filter-inline { display: flex; align-items: center; gap: 10px; }
+.chapter-field .filter-inline[hidden] { display: none; }
+.filter-inline-label { color: var(--muted); font-size: 0.72rem; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; }
+.chapter-field .type-options button.is-soon,
+.chapter-field .type-options button:disabled { color: #9aa6b5; background: #f7f9fb; border-style: dashed; cursor: not-allowed; }
+.chapter-field .type-options button.is-soon::after { content: " · em breve"; font-size: 0.7rem; font-weight: 600; color: var(--orange-ink, #b84400); }
+@media (max-width: 980px) {
+  .chapter-field { grid-template-columns: 36px 1fr; }
+  .chapter-field .chapter-filters { grid-column: 1 / -1; grid-row: auto; align-items: stretch; }
+  .chapter-field .filter-inline { flex-direction: column; align-items: flex-start; gap: 6px; }
+  .chapter-field .difficulty-options { justify-content: flex-start; width: 100%; }
+}
+@media (max-width: 720px) {
+  .chapter-field .type-options { display: grid; grid-template-columns: 1fr 1fr; }
+  .chapter-field .type-options button[data-question-type="__all"] { grid-column: 1 / -1; }
+}
+.chapter-field .filter-copy strong { white-space: nowrap; }
+@media (min-width: 981px) {
+  .chapter-field .chapter-filters .difficulty-options { flex-wrap: nowrap; gap: 5px; }
+  .chapter-field .chapter-filters .difficulty-options button { min-height: 34px; padding: 6px 11px; font-size: 0.8rem; white-space: nowrap; }
+  .chapter-field .filter-inline-label { min-width: 78px; text-align: right; }
+  .chapter-field .type-options button.is-soon::after { content: " · breve"; }
+}

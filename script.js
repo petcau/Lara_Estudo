@@ -408,6 +408,7 @@ function updateSubjectExtras(matchingQuestions) {
   const hasQuestionType = selectedSubject !== ALL
     && matchingQuestions.some((question) => Boolean(question.tipo));
   if (typeField) typeField.hidden = !hasQuestionType;
+  if (hasQuestionType) updateTypeAvailability();
   if (!hasQuestionType) {
     selectedQuestionType = ALL;
     typeButtons.forEach((button) => {
@@ -591,12 +592,29 @@ function syncSelectedChapters() {
   updateAvailableCount();
 }
 
+// Uma questão pode ter mais de um tipo (ex.: Cálculos e Problemas).
+function getQuestionTypes(question) {
+  return question.tipos || (question.tipo ? [question.tipo] : []);
+}
+
+// Tipos sem questões na matéria ficam desativados, com a etiqueta "em breve".
+function updateTypeAvailability() {
+  const pool = perguntas.filter((question) => selectedSubject === ALL || question.materia === selectedSubject);
+  typeButtons.forEach((button) => {
+    const type = button.dataset.questionType;
+    const empty = type !== ALL && !pool.some((question) => getQuestionTypes(question).includes(type));
+    button.disabled = empty;
+    button.classList.toggle("is-soon", empty);
+    button.title = empty ? "Em breve" : "";
+  });
+}
+
 function getFilteredQuestions() {
   return perguntas.filter((question) => {
     const subjectMatches = selectedSubject === ALL || question.materia === selectedSubject;
     const contentMatches = selectedContentKeys.has(getContentKey(question));
     const difficultyMatches = selectedDifficulty === ALL || question.dificuldade === selectedDifficulty;
-    const typeMatches = selectedQuestionType === ALL || question.tipo === selectedQuestionType;
+    const typeMatches = selectedQuestionType === ALL || getQuestionTypes(question).includes(selectedQuestionType);
     return subjectMatches && contentMatches && difficultyMatches && typeMatches;
   });
 }
@@ -718,7 +736,7 @@ function readSavedQuiz() {
   return { state, restoredQuestions };
 }
 
-// O portal não reabre o quiz sozinho: mostra o botão "Voltar ao quiz" quando há um quiz salvo.
+// O portal não reabre a prova sozinho: mostra o botão "Voltar à prova" quando há uma prova salva.
 function updateResumeQuizButton() {
   if (!resumeQuizButton) return;
   const saved = readSavedQuiz();
@@ -726,8 +744,8 @@ function updateResumeQuizButton() {
   if (!saved) return;
   const { state, restoredQuestions } = saved;
   resumeQuizButton.querySelector(".resume-quiz-label").textContent = state.status === "result"
-    ? "Ver resultado do quiz"
-    : "Voltar ao quiz";
+    ? "Ver resultado da prova"
+    : "Voltar à prova";
   resumeQuizButton.querySelector(".resume-quiz-detail").textContent = state.status === "result"
     ? `${restoredQuestions.length} perguntas respondidas`
     : `Pergunta ${state.currentQuestion + 1} de ${restoredQuestions.length}`;
@@ -2439,8 +2457,9 @@ function renderQuestion() {
   questionDifficulty.textContent = question.dificuldade || "";
   questionDifficulty.dataset.level = question.dificuldade || "";
   if (questionType) {
+    const singular = { Cálculos: "Cálculo", Conceitos: "Conceito", Problemas: "Problema", "Formato ENEM": "Formato ENEM" };
     questionType.hidden = !question.tipo;
-    questionType.textContent = question.tipo === "Cálculos" ? "Cálculo" : question.tipo === "Conceitos" ? "Conceito" : "";
+    questionType.textContent = getQuestionTypes(question).map((type) => singular[type] || type).join(" · ");
     questionType.dataset.type = question.tipo || "";
   }
   questionChapter.textContent = question.capitulo;

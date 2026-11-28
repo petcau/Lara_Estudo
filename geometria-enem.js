@@ -162,6 +162,20 @@
     questao.conteudo = local.conteudo;
   });
 
+  // Problemas: situações do cotidiano (terreno, sala, caixa, reservatório, piscina, parede…).
+  // Uma questão pode ser Cálculos ou Conceitos e, ao mesmo tempo, Problemas.
+  const problemas = new Set([
+    "geo-18", "geo-81", "geo-82", "geo-88", "geo-89", "geo-90", "geo-91", "geo-93", "geo-94",
+    "geo-95", "geo-97", "geo-98", "geo-99",
+    "geometry-calculation-89", "geometry-calculation-90", "geometry-calculation-91", "geometry-calculation-92",
+    "geometry-calculation-97", "geometry-calculation-98", "geometry-calculation-99", "geometry-calculation-100",
+  ]);
+  perguntas.forEach((questao) => {
+    if (questao.materia !== MATERIA || !questao.tipo || questao.tipos) return;
+    questao.tipos = [questao.tipo];
+    if (problemas.has(questao.id || questao.aprenderId)) questao.tipos.push("Problemas");
+  });
+
   window.estruturaGeometriaEnem = estrutura;
 
   // O APRENDER foi escrito para a classificação do livro: continua recebendo ela.
