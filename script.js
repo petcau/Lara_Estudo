@@ -1194,7 +1194,7 @@ function getGeometryWorkedSpecs(visual) {
     ],
     "quadrilatero-angulos": [
       { tipo: "quadrilatero-angulos-calculo", angulos: ["90°", "90°", "90°", "90°"] },
-      { tipo: "quadrilatero-quatro-angulos", angulos: ["80°", "100°", "110°", "70°"] },
+      { tipo: "quadrilatero-quatro-angulos", angulos: ["80°", "100°", "110°", "?"], forma: [80, 100, 110, 70] },
     ],
     "quadrilatero-area": [
       { tipo: "retangulo", base: "8 cm", altura: "5 cm", interno: "A = 40 cm²" },

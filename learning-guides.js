@@ -484,7 +484,7 @@ const quadrosVisuaisGeometria = {
   ],
   "quadrilatero-angulos": [
     quadroGeometria("Soma interna", "Os quatro ângulos internos de qualquer quadrilátero somam 360°.", "90° + 90° + 90° + 90° = 360°", "roxo"),
-    quadroGeometria("Encontrar o quarto", "Some três ângulos e retire o resultado de 360°.", "80° + 100° + 110° = 290°; falta 70°", "verde"),
+    quadroGeometria("Encontrar o quarto", "Some três ângulos e retire o resultado de 360°.", "80° + 100° + 110° = 290° → ? = 360° − 290° = 70°", "verde"),
   ],
   "quadrilatero-area": [
     quadroGeometria("Retângulo", "Área = base × altura.", "8 × 5 → 40 cm²", "roxo"),
