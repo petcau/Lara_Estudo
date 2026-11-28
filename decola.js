@@ -39,7 +39,8 @@
 
   function splitName(subject) {
     const [name, detail] = subject.split(/\s+—\s+/);
-    return { name, detail: detail || "" };
+    // A série ("8º ano") não aparece nos cartões.
+    return { name, detail: /^\d+º\s*ano$/i.test(detail || "") ? "" : detail || "" };
   }
 
   /* ---------- Cartões de matéria ---------- */

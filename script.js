@@ -91,6 +91,11 @@ function showScreen(screen) {
   window.scrollTo({ top: 0, behavior: "smooth" });
 }
 
+// Nome da matéria na tela, sem a série ("Geometria — 8º ano" → "Geometria").
+function displaySubject(subject) {
+  return String(subject).replace(/\s*—\s*\d+º\s*ano$/i, "");
+}
+
 function unique(values) {
   return [...new Set(values)];
 }
@@ -190,7 +195,7 @@ function createPerformanceSubjectButtons() {
     const button = document.createElement("button");
     const isSelected = subject === selectedPerformanceSubject;
     button.type = "button";
-    button.textContent = subject;
+    button.textContent = displaySubject(subject);
     button.dataset.performanceSubject = subject;
     button.classList.toggle("is-selected", isSelected);
     button.setAttribute("role", "radio");
@@ -309,7 +314,7 @@ function renderPerformance() {
   performanceWrong.textContent = wrong;
   performanceRate.textContent = `${rate}%`;
   performanceAttempts.textContent = `${attempts} ${attempts === 1 ? "tentativa" : "tentativas"}`;
-  performanceListTitle.textContent = selectedPerformanceSubject;
+  performanceListTitle.textContent = displaySubject(selectedPerformanceSubject);
 
   const normalizedSearch = performanceSearch.value.trim().toLocaleLowerCase("pt-BR");
   const filtered = subjectQuestions.filter((question) => {
@@ -342,7 +347,7 @@ function populateSubjects() {
     { value: ALL, label: "Todas" },
     ...unique(perguntas.map((question) => question.materia)).map((subject) => ({
       value: subject,
-      label: subject,
+      label: displaySubject(subject),
     })),
   ];
 
@@ -731,7 +736,7 @@ function questionsFromIds(ids) {
 
 // Resumo dos filtros usados para montar a prova (aparece no histórico).
 function describeCurrentSelection() {
-  const parts = [selectedSubject === ALL ? "Todas as matérias" : selectedSubject];
+  const parts = [selectedSubject === ALL ? "Todas as matérias" : displaySubject(selectedSubject)];
   const chapterCount = selectedChapters.size;
   if (chapterCount) parts.push(`${chapterCount} ${chapterCount === 1 ? "capítulo" : "capítulos"}`);
   if (selectedDifficulty !== ALL) parts.push(selectedDifficulty);
@@ -2610,7 +2615,7 @@ function renderQuestion() {
 
   questionCounter.textContent = `Pergunta ${currentQuestion + 1} de ${quizQuestions.length}`;
   progressBar.style.width = `${((currentQuestion + 1) / quizQuestions.length) * 100}%`;
-  questionSubject.textContent = question.materia;
+  questionSubject.textContent = displaySubject(question.materia);
   questionDifficulty.hidden = !question.dificuldade;
   questionDifficulty.textContent = question.dificuldade || "";
   questionDifficulty.dataset.level = question.dificuldade || "";
