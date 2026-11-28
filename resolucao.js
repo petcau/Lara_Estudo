@@ -40,14 +40,15 @@
     if (colon > 0 && colon < sentence.indexOf("=")) {
       return { narrative: sentence.slice(0, colon).trim(), expression: sentence.slice(colon + 1).trim() };
     }
-    const words = sentence.split(/\s+/);
-    const start = words.findIndex((word, index) => {
+    // Onde começa a conta: número, parêntese, função como n(n…) ou variável seguida de operador.
+    const mathStart = (words) => words.findIndex((word, index) => {
       const clean = word.replace(/[,;]$/, "");
       if (/^[(\d]/.test(clean)) return true;
       if (/^[A-Za-z]{1,3}\(/.test(clean)) return true;
-      // Variável seguida de operador ("x + …", "A = …", "n × …") também inicia a conta.
       return /^[A-Za-z]{1,3}$/.test(clean) && /^[=+−×÷·\-]$/.test(words[index + 1] || "");
     });
+    const words = sentence.split(/\s+/);
+    const start = mathStart(words);
     // "Volume = 50 × 30 × 20 …" → texto "Volume" e conta "50 × 30 × 20 …"
     let narrative = start <= 0 ? "" : words.slice(0, start).join(" ").replace(/[,]$/, "").replace(/\s*=$/, "");
     let expression = start <= 0 ? sentence : words.slice(start).join(" ");
@@ -57,12 +58,36 @@
       narrative = `${narrative} ${substitution[1]}`.trim();
       expression = substitution[2];
     }
+    // "Como o total é 360°, falta 360° − 270° = 90°" → texto "Como o total é 360°, falta" e conta "360° − 270° = 90°".
+    const leading = expression.match(/^([^=,]+),\s+(.+=.+)$/);
+    if (leading) {
+      const rest = leading[2].split(/\s+/);
+      const restStart = Math.max(mathStart(rest), 0);
+      narrative = `${narrative} ${leading[1]}, ${rest.slice(0, restStart).join(" ")}`.trim();
+      expression = rest.slice(restStart).join(" ");
+    }
+    // Conectivo sozinho ("Se", "Como") volta para dentro da conta: "Como 1 dm³ = 1 L, então …".
+    if (/^(se|como)$/i.test(narrative)) {
+      expression = `${narrative} ${expression}`;
+      narrative = "Raciocine:";
+    }
     return { narrative, expression };
+  }
+
+  // Texto padrão do primeiro passo de uma conta, conforme o tipo de linha.
+  function defaultNarrative(partial) {
+    const hasNumber = /\d/.test(partial.replace(/\/2|÷ 2|²|³/g, ""));
+    const isFormula = /base|altura|lado|aresta|π|Dd|D × d|\(B \+ b\)|\(n − [23]\)|n\(n/.test(partial);
+    if (/(^|[^a-z])\d*x\b/i.test(partial) && /\d/.test(partial)) return "Monte a equação:";
+    if (isFormula) return "Escreva a fórmula:";
+    if (!hasNumber) return "Escreva a relação:";
+    if (/^[A-Z]\s=/.test(partial)) return "Substitua na fórmula:";
+    return "Calcule:";
   }
 
   // Uma igualdade encadeada vira vários passos: cada "=" aparece em um passo.
   function progressiveParts(expression) {
-    if (/\s(e|ou)\s|,/.test(expression)) return [expression];
+    if (/\s(e|ou)\s|,\s|;/.test(expression)) return [expression];
     const parts = expression.split(/\s=\s/);
     if (parts.length < 3) return [expression];
     const result = [];
@@ -91,10 +116,7 @@
         built.push({
           title: built.length === 1 ? "Monte o cálculo" : "Calcule",
           narrative: index === 0
-            ? (narrative
-              ? `${narrative.replace(/[:.]$/, "")}:`
-              : /(^|[^a-z])\d*x\b/i.test(partial) && /\d/.test(partial) ? "Monte a equação:"
-                : /\d/.test(partial) ? "Substitua os valores:" : "Escreva a fórmula:")
+            ? (narrative ? `${narrative.replace(/[:.,]$/, "")}:` : defaultNarrative(partial))
             : "Continue a conta:",
           lines: current,
           focus: partial,
