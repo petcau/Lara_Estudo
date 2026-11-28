@@ -5,29 +5,37 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta
       name="description"
-      content="Espaço pessoal de estudos e quizzes."
+      content="Decola ENEM — cada questão te leva mais alto. Quizzes, guias de aprendizagem e acompanhamento de desempenho."
     />
-    <title>Estuda+</title>
+    <meta name="theme-color" content="#1f5fd1" />
+    <title>Decola ENEM — Cada questão te leva mais alto</title>
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%231f5fd1'/%3E%3Cpath d='M18 44 46 18M46 18H30M46 18v16' fill='none' stroke='white' stroke-width='6' stroke-linecap='round' stroke-linejoin='round'/%3E%3Ccircle cx='18' cy='44' r='4' fill='%23ff7a1a'/%3E%3C/svg%3E"
+    />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Nunito:wght@700;800;900&display=swap"
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Nunito:wght@700;800;900&family=Inter:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
       rel="stylesheet"
     />
     <link rel="stylesheet" href="style.css?v=20261127-7" />
+    <link rel="stylesheet" href="decola.css?v=20261128-1" />
   </head>
   <body>
     <div class="page-shell">
       <header class="site-header">
-        <a class="brand" href="#" aria-label="Página inicial do Estuda+">
-          <span class="brand-mark" aria-hidden="true">E</span>
-          <span>Estuda+</span>
+        <a class="brand" href="#" aria-label="Página inicial do Decola ENEM">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6 18 18 6M18 6h-8M18 6v8"/></svg>
+          </span>
+          <span class="brand-name">Decola <strong>ENEM</strong></span>
         </a>
 
         <div class="header-actions">
-          <div class="header-chip" aria-label="Modo de estudo">
+          <div class="header-chip">
             <span class="status-dot" aria-hidden="true"></span>
-            Meu espaço de estudos
+            Cada questão te leva mais alto
           </div>
           <button class="header-performance-button" data-open-performance type="button">Desempenho</button>
         </div>
@@ -36,11 +44,11 @@
       <main>
         <section id="welcome-screen" class="screen welcome-screen is-active" aria-labelledby="welcome-title">
           <div class="welcome-copy">
-            <span class="eyebrow">QUIZ DE ESTUDOS</span>
-            <h1 id="welcome-title">Aprender fica mais leve quando é <em>do seu jeito.</em></h1>
+            <span class="eyebrow eyebrow-pill">DECOLA ENEM</span>
+            <h1 id="welcome-title">Cada questão te leva <em>mais alto.</em></h1>
             <p>
-              Este é o seu cantinho para revisar conteúdos, testar seus conhecimentos
-              e acompanhar cada conquista.
+              Escolha o conteúdo, responda no seu ritmo, consulte o guia quando precisar
+              e acompanhe sua evolução questão por questão.
             </p>
 
             <div class="action-row">
@@ -65,10 +73,13 @@
           </div>
 
           <div class="study-visual" aria-hidden="true">
-            <div class="sparkle sparkle--one">✦</div>
-            <div class="sparkle sparkle--two">✦</div>
-            <div class="visual-card visual-card--back">
-              <span>abc</span>
+            <svg class="flight-path" viewBox="0 0 420 420" fill="none">
+              <path d="M40 360C120 330 160 250 230 200S350 90 390 40" stroke="#1f5fd1" stroke-width="3" stroke-dasharray="2 10" stroke-linecap="round" opacity=".45"/>
+              <circle cx="390" cy="40" r="9" fill="#ff7a1a"/>
+            </svg>
+            <div class="visual-badge">
+              <b>↗</b>
+              <span>Próxima parada<strong>Aprovação</strong></span>
             </div>
             <div class="visual-card visual-card--front">
               <div class="card-topline">
@@ -80,8 +91,8 @@
               <div class="fake-option"><span>A</span></div>
               <div class="fake-option is-selected"><span>B</span><b>✓</b></div>
               <div class="fake-option"><span>C</span></div>
+              <div class="visual-progress"><span></span></div>
             </div>
-            <div class="pencil"></div>
           </div>
         </section>
 
@@ -344,8 +355,9 @@
       </main>
 
       <footer>
-        <span>Feito com carinho para aprender</span>
-        <span aria-hidden="true">✦</span>
+        <strong>Decola ENEM</strong>
+        <span class="footer-dot" aria-hidden="true">•</span>
+        <span>Cada questão te leva mais alto</span>
       </footer>
     </div>
 
