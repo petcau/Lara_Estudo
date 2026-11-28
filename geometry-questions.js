@@ -64,13 +64,13 @@ function inferirDiagramaGeometria(pergunta) {
   if (contem("perímetro de 32 cm e base de 10 cm")) return { tipo: "triangulo-isosceles", esquerda: "x", direita: "x", base: "10 cm", medidasLados: true, perimetro: "P = 32 cm" };
   if (contem("mediana chega a um lado de 14 cm")) return { tipo: "mediana", partes: ["x", "x"], total: "14 cm" };
   if (contem("bissetriz divide um ângulo de 80°")) return { tipo: "bissetriz", partes: ["x", "x"], total: "80°" };
-  if (contem("Do vértice ao baricentro, uma mediana mede 10 cm")) return { tipo: "baricentro", vg: "10 cm", gm: "x" };
+  if (contem("Do vértice ao baricentro, uma mediana mede 10 cm")) return { tipo: "baricentro", vg: "10 cm", gm: "1 parte", total: "?" };
   if (contem("Uma mediana mede 18 cm")) return { tipo: "baricentro", vg: "2 partes", gm: "x", total: "18 cm" };
   if (contem("retângulo mede 8 cm por 5 cm")) return { tipo: "retangulo", base: "8 cm", altura: "5 cm" };
   if (contem("quadrado possui lado de 7 cm")) return { tipo: "quadrado", lado: "7 cm" };
   if (contem("losango tem diagonais de 10 cm e 6 cm")) return { tipo: "losango-calculo", diagonalMaior: "10 cm", diagonalMenor: "6 cm" };
   if (contem("trapézio tem bases 10 cm e 6 cm e altura 4 cm")) return { tipo: "trapezio-calculo", baseMaior: "10 cm", baseMenor: "6 cm", altura: "4 cm" };
-  if (contem("80°, 90° e 100°")) return { tipo: "quadrilatero-quatro-angulos", angulos: ["80°", "90°", "100°", "x"] };
+  if (contem("80°, 90° e 100°")) return { tipo: "quadrilatero-quatro-angulos", angulos: ["80°", "90°", "100°", "x"], forma: [80, 90, 100, 90] };
   if (contem("área de 72 cm², bases de 10 cm e 14 cm")) return { tipo: "trapezio-calculo", baseMaior: "14 cm", baseMenor: "10 cm", altura: "h = ?", area: "A = 72 cm²" };
   if (contem("retângulo tem área de 96 cm² e base de 12 cm")) return { tipo: "retangulo", base: "12 cm", altura: "h = ?", interno: "A = 96 cm²" };
   if (contem("diagonais de um losango medem 16 cm e 12 cm")) return { tipo: "losango-calculo", diagonalMaior: "16 cm", diagonalMenor: "12 cm" };
@@ -78,7 +78,7 @@ function inferirDiagramaGeometria(pergunta) {
   if (contem("soma dos ângulos internos de um polígono é 1260°")) return { tipo: "poligono-calculo", n: 9, ocultarLados: true, centro: "n lados", detalhe: "S = 1260°" };
   if (contem("ângulo externo de um polígono regular mede 30°")) return { tipo: "poligono-calculo", n: 12, ocultarLados: true, centro: "n lados", detalhe: "externo = 30°" };
   if (contem("polígono possui 20 diagonais")) return { tipo: "poligono-calculo", n: 8, ocultarLados: true, centro: "n lados", detalhe: "D = 20" };
-  if (contem("ângulo interno de um polígono regular mede 150°")) return { tipo: "poligono-central-interno", n: 12, central: "30°", interno: "150°" };
+  if (contem("ângulo interno de um polígono regular mede 150°")) return { tipo: "poligono-calculo", n: 12, ocultarLados: true, centro: "n lados", detalhe: "interno = 150°" };
   if (contem("construir um ângulo de 90°")) return { tipo: "construcao-angulo", angulo: "90°", etapa: "reta perpendicular" };
   if (contem("ângulo de 45° a partir de um ângulo reto")) return { tipo: "construcao-angulo", angulo: "45°", etapa: "bissetriz de 90°" };
   if (contem("ângulo de 30° depois de construir um de 60°")) return { tipo: "construcao-angulo", angulo: "30°", etapa: "bissetriz de 60°" };
@@ -359,7 +359,7 @@ perguntas.push(
   addMaterialQuestion(P, "Difícil", "No polígono regular, qual relação existe entre o ângulo central e o ângulo externo?", ["O central é o dobro", "O externo é o dobro", "Eles têm a mesma medida", "Somam 360°"], 2, "Ambos medem 360° ÷ n.", "anguloCentralPoligonos", { visual: "poligono-angulos" });
 
   // Propriedades dos quadriláteros, polígonos e construções — 20 de cálculo e interpretação.
-  addMaterialQuestion(P, "Fácil", "Dois ângulos consecutivos de um paralelogramo medem 3x + 10° e 2x + 20°. Quanto vale x?", ["20", "25", "30", "35"], 2, "Eles são suplementares: 3x + 10 + 2x + 20 = 180. Logo, 5x = 150 e x = 30.", "paralelogramosPropriedades", { calculation: true, visual: "quadrilatero-angulos", diagram: { tipo: "quadrilatero-angulos-calculo", angulos: ["100°", "80°", "100°", "80°"] } });
+  addMaterialQuestion(P, "Fácil", "Dois ângulos consecutivos de um paralelogramo medem 3x + 10° e 2x + 20°. Quanto vale x?", ["20", "25", "30", "35"], 2, "Eles são suplementares: 3x + 10 + 2x + 20 = 180. Logo, 5x = 150 e x = 30.", "paralelogramosPropriedades", { calculation: true, visual: "quadrilatero-angulos", diagram: { tipo: "quadrilatero-angulos-calculo", angulos: ["3x + 10°", "2x + 20°", "", ""], forma: 100 } });
   addMaterialQuestion(P, "Fácil", "Ângulos opostos de um paralelogramo medem 5x − 10° e 3x + 30°. Quanto vale x?", ["15", "20", "25", "30"], 1, "Ângulos opostos são congruentes: 5x − 10 = 3x + 30. Assim, 2x = 40 e x = 20.", "paralelogramosPropriedades", { calculation: true, visual: "quadrilatero-angulos", diagram: { tipo: "quadrilatero-angulos-calculo", forma: 70, angulos: ["5x − 10°", "", "3x + 30°", ""] } });
   addMaterialQuestion(P, "Fácil", "Lados opostos de um paralelogramo medem 3x + 2 cm e 20 cm. Quanto vale x?", ["5", "6", "7", "9"], 1, "Lados opostos são congruentes: 3x + 2 = 20, então x = 6.", "paralelogramosPropriedades", { calculation: true, visual: "quadrilateros-tipos", diagram: { tipo: "paralelogramo-lados-calculo", lados: ["3x + 2 cm", "20 cm"] } });
   addMaterialQuestion(P, "Fácil", "Uma diagonal de um paralelogramo é dividida em segmentos 2x − 1 e x + 5. Quanto vale x?", ["4", "5", "6", "7"], 2, "As diagonais se cortam ao meio: 2x − 1 = x + 5, portanto x = 6.", "paralelogramosPropriedades", { calculation: true, visual: "quadrilatero-area", diagram: { tipo: "paralelogramo-diagonais-calculo", segmentos: ["2x − 1", "x + 5"] } });
@@ -370,7 +370,7 @@ perguntas.push(
 
   addMaterialQuestion(P, "Médio", "Dois ângulos do mesmo lado de um trapézio medem x e x + 20°. Quanto vale x?", ["70°", "80°", "90°", "100°"], 1, "x + x + 20 = 180, então 2x = 160 e x = 80°.", "trapezios", { calculation: true, visual: "trapezio", diagram: { tipo: "trapezio-angulos", angulos: ["x", "x + 20°"], forma: 80 } });
   addMaterialQuestion(P, "Médio", "Em um trapézio isósceles, um ângulo da base maior mede 70°. Quanto mede o ângulo adjacente da base menor?", ["70°", "90°", "100°", "110°"], 3, "Ângulos no mesmo lado não base são suplementares: 180° − 70° = 110°.", "trapezios", { calculation: true, visual: "trapezio", diagram: { tipo: "trapezio-angulos", angulos: ["70°", "x"], forma: 70, isosceles: true } });
-  addMaterialQuestion(P, "Médio", "Os ângulos de um quadrilátero medem x, x + 20°, 100° e 120°. Quanto vale x?", ["50°", "60°", "70°", "80°"], 1, "x + x + 20 + 100 + 120 = 360. Assim, 2x = 120 e x = 60°.", "paralelogramosPropriedades", { calculation: true, visual: "quadrilatero-angulos", diagram: { tipo: "quadrilatero-quatro-angulos", angulos: ["x", "x + 20°", "100°", "120°"] } });
+  addMaterialQuestion(P, "Médio", "Os ângulos de um quadrilátero medem x, x + 20°, 100° e 120°. Quanto vale x?", ["50°", "60°", "70°", "80°"], 1, "x + x + 20 + 100 + 120 = 360. Assim, 2x = 120 e x = 60°.", "paralelogramosPropriedades", { calculation: true, visual: "quadrilatero-angulos", diagram: { tipo: "quadrilatero-quatro-angulos", angulos: ["x", "x + 20°", "100°", "120°"], forma: [60, 80, 100, 120] } });
   addMaterialQuestion(P, "Médio", "Um polígono regular tem 12 lados. Quanto mede seu ângulo central?", ["24°", "30°", "36°", "45°"], 1, "Ângulo central = 360° ÷ 12 = 30°.", "anguloCentralPoligonos", { calculation: true, visual: "poligono-regular", diagram: { tipo: "poligono-calculo", n: 12, centro: "12 lados", detalhe: "central = x" } });
   addMaterialQuestion(P, "Médio", "O ângulo central de um pentadecágono regular mede:", ["20°", "24°", "30°", "36°"], 1, "Pentadecágono tem 15 lados: 360° ÷ 15 = 24°.", "anguloCentralPoligonos", { calculation: true, visual: "poligono-regular", diagram: { tipo: "poligono-calculo", n: 15, centro: "15 lados", detalhe: "central = x" } });
   addMaterialQuestion(P, "Médio", "O ângulo central de um polígono regular mede 20°. Quantos lados ele possui?", ["15", "16", "18", "20"], 2, "n = 360° ÷ 20° = 18 lados.", "anguloCentralPoligonos", { calculation: true, visual: "poligono-angulos", diagram: { tipo: "poligono-calculo", n: 18, ocultarLados: true, centro: "n lados", detalhe: "central = 20°" } });

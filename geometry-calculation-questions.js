@@ -17,7 +17,7 @@
   let calculationSequence = 0;
 
   function valueLabel(value, unit = "") {
-    return `${String(value).replace(".", ",")}${unit}`;
+    return `${String(Number(Number(value).toFixed(2))).replace(".", ",")}${unit}`;
   }
 
   function addCalculationQuestion({ chapter, content, difficulty, prompt, answer, distractors, unit = "", explanation, diagram }) {
@@ -113,10 +113,10 @@
     explanation: index % 2 === 0 ? `Do baricentro ao ponto médio há 1/3 da mediana: ${total} ÷ 3 = ${gm} cm.` : `Do vértice ao baricentro há 2/3 da mediana: ${total} × 2 ÷ 3 = ${vg} cm.`,
     diagram: { tipo: "baricentro", vg: index % 2 === 0 ? "2 partes" : "x", gm: index % 2 === 0 ? "x" : "1 parte", total: `${total} cm` },
   }));
-  [[8, 12], [10, 15], [14, 21], [16, 24]].forEach(([gm, total]) => addCalculationQuestion({
+  [[8, 24], [10, 30], [14, 42], [16, 48]].forEach(([gm, total]) => addCalculationQuestion({
     chapter: chapters.segments, content: contents.segments, difficulty: "Médio", prompt: `O trecho do baricentro ao ponto médio mede ${gm} cm. Qual é a mediana inteira?`,
     answer: total, distractors: [gm * 2, gm + 2, gm * 4], unit: " cm", explanation: `Esse trecho é 1/3 da mediana. Portanto, a mediana mede ${gm} × 3 = ${total} cm.`,
-    diagram: { tipo: "baricentro", vg: "2x", gm: `${gm} cm` },
+    diagram: { tipo: "baricentro", vg: "2 partes", gm: `${gm} cm`, total: "?" },
   }));
   [
     ["2x + 3", "x + 10", 7], ["3x − 2", "x + 12", 7], ["4x − 5", "2x + 9", 7], ["5x − 8", "3x + 10", 9],

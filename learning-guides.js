@@ -479,7 +479,7 @@ const quadrosVisuaisGeometria = {
   "quadrilateros-tipos": [
     quadroGeometria("Quadrado", "Quatro lados iguais, quatro ângulos de 90° e dois pares de lados paralelos.", "lado 5 cm e quatro ângulos de 90°", "roxo"),
     quadroGeometria("Retângulo", "Quatro ângulos de 90° e lados opostos iguais e paralelos.", "base 8 cm, altura 5 cm e ângulos de 90°", "verde"),
-    quadroGeometria("Losango", "Quatro lados iguais; ângulos opostos iguais. Não precisa ter ângulos retos.", "lado 5 cm; diagonais 12 cm e 8 cm", "azul"),
+    quadroGeometria("Losango", "Quatro lados iguais; ângulos opostos iguais. Não precisa ter ângulos retos.", "lado 5 cm; diagonais 8 cm e 6 cm", "azul"),
     quadroGeometria("Trapézio", "Possui um par de lados paralelos, chamados base maior e base menor.", "bases 10 cm e 6 cm; altura 4 cm", "laranja"),
   ],
   "quadrilatero-angulos": [
@@ -497,8 +497,8 @@ const quadrosVisuaisGeometria = {
   ],
   losango: [
     quadroGeometria("Lados", "Os quatro lados possuem a mesma medida.", "quatro lados de 5 cm", "roxo"),
-    quadroGeometria("Diagonais", "São perpendiculares, cortam-se ao meio e bissetam os ângulos do losango.", "D = 12 cm e d = 8 cm; cruzamento de 90°", "verde"),
-    quadroGeometria("Área", "Multiplique a diagonal maior pela menor e divida por 2.", "D = 12 e d = 8 → área 48", "azul"),
+    quadroGeometria("Diagonais", "São perpendiculares, cortam-se ao meio e bissetam os ângulos do losango.", "D = 8 cm e d = 6 cm; cruzamento de 90°", "verde"),
+    quadroGeometria("Área", "Multiplique a diagonal maior pela menor e divida por 2.", "D = 8 e d = 6 → área 24", "azul"),
   ],
   trapezio: [
     quadroGeometria("Bases", "São os dois lados paralelos: base maior B e base menor b.", "B = 10 cm e b = 6 cm", "roxo"),
