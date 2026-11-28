@@ -1,5 +1,6 @@
 const screens = document.querySelectorAll(".screen");
 const welcomeScreen = document.querySelector("#welcome-screen");
+const resumeQuizButton = document.querySelector("#resume-quiz-button");
 const setupScreen = document.querySelector("#setup-screen");
 const emptyScreen = document.querySelector("#empty-screen");
 const quizScreen = document.querySelector("#quiz-screen");
@@ -83,6 +84,7 @@ let performanceData = loadPerformanceData();
 function showScreen(screen) {
   screens.forEach((item) => item.classList.remove("is-active"));
   screen.classList.add("is-active");
+  if (screen === welcomeScreen) updateResumeQuizButton();
   window.scrollTo({ top: 0, behavior: "smooth" });
 }
 
@@ -612,17 +614,18 @@ function clearSavedProgress() {
   }
 }
 
-function restoreProgress() {
+// Lê o quiz salvo e confere se ainda é válido; devolve null quando não há o que retomar.
+function readSavedQuiz() {
   let state;
   try {
     state = JSON.parse(localStorage.getItem(STORAGE_KEY));
   } catch {
     clearSavedProgress();
-    return false;
+    return null;
   }
 
   if (!state || state.version !== 1 || !Array.isArray(state.questionIds) || !state.questionIds.length) {
-    return false;
+    return null;
   }
 
   const questionsById = new Map();
@@ -637,8 +640,31 @@ function restoreProgress() {
 
   if (!validIndex || restoredQuestions.some((question) => !question)) {
     clearSavedProgress();
-    return false;
+    return null;
   }
+
+  return { state, restoredQuestions };
+}
+
+// O portal não reabre o quiz sozinho: mostra o botão "Voltar ao quiz" quando há um quiz salvo.
+function updateResumeQuizButton() {
+  if (!resumeQuizButton) return;
+  const saved = readSavedQuiz();
+  resumeQuizButton.hidden = !saved;
+  if (!saved) return;
+  const { state, restoredQuestions } = saved;
+  resumeQuizButton.querySelector(".resume-quiz-label").textContent = state.status === "result"
+    ? "Ver resultado do quiz"
+    : "Voltar ao quiz";
+  resumeQuizButton.querySelector(".resume-quiz-detail").textContent = state.status === "result"
+    ? `${restoredQuestions.length} perguntas respondidas`
+    : `Pergunta ${state.currentQuestion + 1} de ${restoredQuestions.length}`;
+}
+
+function restoreProgress() {
+  const saved = readSavedQuiz();
+  if (!saved) return false;
+  const { state, restoredQuestions } = saved;
 
   quizQuestions = restoredQuestions;
   currentQuestion = state.currentQuestion;
@@ -2529,6 +2555,8 @@ document.querySelector(".brand").addEventListener("click", (event) => {
   showScreen(welcomeScreen);
 });
 
+resumeQuizButton?.addEventListener("click", restoreProgress);
+
 populateSubjects();
 updateHomeState();
-restoreProgress();
+updateResumeQuizButton();

@@ -1589,3 +1589,29 @@ body.solution-open { overflow: hidden; }
   .chapter-toggle .chapter-count { display: none; }
   .chapter-contents { padding-left: 14px; }
 }
+
+/* ---------- Voltar ao quiz (portal) ---------- */
+.resume-quiz-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  min-height: 52px;
+  padding: 8px 20px;
+  color: #fff;
+  background: var(--orange);
+  border: 1px solid var(--orange);
+  border-radius: var(--radius-sm);
+  box-shadow: 0 6px 16px rgba(255, 95, 0, .28);
+  font-family: var(--font);
+  font-weight: 700;
+  font-size: .95rem;
+  text-align: left;
+  cursor: pointer;
+  transition: transform .15s, background .15s;
+}
+.resume-quiz-button[hidden] { display: none; }
+.resume-quiz-button:hover { background: #e65500; transform: translateY(-1px); }
+.resume-quiz-button:focus-visible { outline: 3px solid var(--navy); outline-offset: 2px; }
+.resume-quiz-text { display: flex; flex-direction: column; line-height: 1.2; }
+.resume-quiz-detail { font-size: .75rem; font-weight: 600; opacity: .9; }
