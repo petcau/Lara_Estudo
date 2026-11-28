@@ -1670,7 +1670,8 @@ function createGeometryQuestionDiagram(spec) {
     ${label(335, 109, spec.diagonalMaior)}${label(258, 70, spec.diagonalMenor, "start")}${close}`;
 
   if (spec.tipo === "quadrilatero-angulos-calculo") {
-    const angle = Number.parseFloat(spec.angulos[0]);
+    const specifiedShape = Number(spec.forma);
+    const angle = Number.isFinite(specifiedShape) ? specifiedShape : Number.parseFloat(spec.angulos[0]);
     const side = 140;
     const offsetX = side * Math.cos(angle * Math.PI / 180);
     const offsetY = side * Math.sin(angle * Math.PI / 180);
@@ -1681,6 +1682,18 @@ function createGeometryQuestionDiagram(spec) {
       <path d="M70 190 ${geometryPoint({ x: leftTopX, y: topY })} ${geometryPoint({ x: rightTopX, y: topY })} 410 190Z" fill="#e7f2ff" stroke="#3278c8" stroke-width="5"/>
       ${label(105, 173, spec.angulos[0])}${label(leftTopX + 20, topY + 31, spec.angulos[1])}${label(rightTopX - 28, topY + 31, spec.angulos[2])}${label(385, 173, spec.angulos[3])}${close}`;
   }
+
+  if (spec.tipo === "paralelogramo-lados-calculo") return `${open("Paralelogramo com os lados opostos destacados e suas medidas")}
+    <path d="M70 190 135 50H410L345 190Z" fill="#e7f2ff" stroke="#3278c8" stroke-width="5"/>
+    <path d="M266 42v16M202 182v16" stroke="#df7a30" stroke-width="5" stroke-linecap="round"/>
+    ${label(272, 35, spec.lados[0])}${label(207, 222, spec.lados[1])}${close}`;
+
+  if (spec.tipo === "paralelogramo-diagonais-calculo") return `${open("Paralelogramo com uma diagonal dividida em duas partes congruentes")}
+    <path d="M70 190 135 50H410L345 190Z" fill="#f7f4ff" stroke="#7157d9" stroke-width="5"/>
+    <path d="M70 190 410 50M135 50 345 190" stroke="#3278c8" stroke-width="5"/>
+    <circle cx="240" cy="120" r="8" fill="#df7a30"/>
+    <path d="M211 122l8 15M261 103l8 15" stroke="#df7a30" stroke-width="4" stroke-linecap="round"/>
+    ${label(145, 112, spec.segmentos[0])}${label(335, 145, spec.segmentos[1])}${label(240, 146, "M")}${close}`;
 
   if (spec.tipo === "paralelogramo") return `${open("Paralelogramo com base e altura indicadas")}
     <path d="M55 190 125 45h280l-70 145Z" fill="#e8f8f1" stroke="#2b9b74" stroke-width="5"/><path d="M125 45v145" stroke="#7157d9" stroke-width="5" stroke-dasharray="8 6"/><path d="M125 170h20v20" fill="none" stroke="#df7a30" stroke-width="4"/>
