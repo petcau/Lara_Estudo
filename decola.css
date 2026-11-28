@@ -1229,3 +1229,12 @@ summary:focus-visible {
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
 }
+
+/* ---------- Logo oficial (assets/web/logo.png) ---------- */
+.brand-logo { display: block; width: auto; height: 52px; }
+.brand-logo--white { height: 64px; filter: brightness(0) invert(1); } /* versão monocromática branca do manual */
+
+@media (max-width: 600px) {
+  .brand-logo { height: 40px; }
+  .brand-logo--white { height: 56px; }
+}
