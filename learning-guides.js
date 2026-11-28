@@ -417,7 +417,7 @@ const quadrosVisuaisGeometria = {
   ],
   "triangulo-soma": [
     quadroGeometria("Regra fixa", "A soma dos três ângulos internos de qualquer triângulo é 180°.", "45° + 55° + 80° → 180°", "roxo"),
-    quadroGeometria("Ângulo desconhecido", "Some os conhecidos e retire o resultado de 180°.", "35° + 65° = 100°; falta 80°", "verde"),
+    quadroGeometria("Ângulo desconhecido", "Some os conhecidos e retire o resultado de 180°.", "35° + 65° = 100° → ? = 180° − 100° = 80°", "verde"),
   ],
   "triangulo-area": [
     quadroGeometria("Base", "Pode ser qualquer lado escolhido como apoio. A altura usada precisa corresponder a essa base.", "base = 8 cm", "roxo"),
@@ -444,15 +444,15 @@ const quadrosVisuaisGeometria = {
   "triangulo-isosceles": [
     quadroGeometria("Lados congruentes", "Os dois lados iguais encontram-se no ângulo do vértice.", "lado 7 cm = lado 7 cm", "roxo"),
     quadroGeometria("Ângulos da base", "Ficam opostos aos lados iguais e, por isso, também possuem a mesma medida.", "65° e 65° na base", "verde"),
-    quadroGeometria("Como calcular", "Retire o ângulo do vértice de 180° e divida o restante por dois.", "vértice 40° → base: 70° e 70°", "azul"),
+    quadroGeometria("Como calcular", "Retire o ângulo do vértice de 180° e divida o restante por dois.", "x = (180° − 40°) ÷ 2 = 70°", "azul"),
   ],
   "triangulo-externo": [
-    quadroGeometria("Par suplementar", "O externo e o interno vizinho formam uma linha reta e somam 180°.", "interno 70° → externo 110°", "roxo"),
-    quadroGeometria("Teorema do externo", "O ângulo externo equivale à soma dos dois internos não adjacentes.", "45° + 65° → externo 110°", "verde"),
+    quadroGeometria("Par suplementar", "O externo e o interno vizinho formam uma linha reta e somam 180°.", "? = 180° − 70° = 110°", "roxo"),
+    quadroGeometria("Teorema do externo", "O ângulo externo equivale à soma dos dois internos não adjacentes.", "? = 45° + 65° = 110°", "verde"),
   ],
   "triangulo-perimetro": [
-    quadroGeometria("Perímetro", "É a soma dos três lados. No isósceles, pode ser escrito como base + 2 × lado congruente.", "b + x + x = b + 2x", "roxo"),
-    quadroGeometria("Descobrir os lados iguais", "Retire a base do perímetro e divida o restante por dois.", "P = 30 e b = 8 → cada lado igual mede 11", "verde"),
+    quadroGeometria("Perímetro", "É a soma dos três lados. No isósceles, pode ser escrito como base + 2 × lado congruente.", "P = b + x + x = b + 2x", "roxo"),
+    quadroGeometria("Descobrir os lados iguais", "Retire a base do perímetro e divida o restante por dois.", "x = (30 − 8) ÷ 2 = 11 cm", "verde"),
   ],
   "triangulo-segmentos": [
     quadroGeometria("Mediana", "Parte de um vértice e chega ao ponto médio do lado oposto.", "lado 12 cm → 6 cm + 6 cm", "roxo"),
@@ -462,14 +462,14 @@ const quadrosVisuaisGeometria = {
   ],
   "triangulo-centros": [
     quadroGeometria("Baricentro", "Encontro das medianas. É o centro de equilíbrio e divide cada mediana na razão 2:1.", "mediana 18 cm → 12 cm + 6 cm", "roxo"),
-    quadroGeometria("Ortocentro", "Encontro das alturas ou de seus prolongamentos.", "altura 8 cm e encontro a 90°", "verde"),
+    quadroGeometria("Ortocentro", "Encontro das alturas ou de seus prolongamentos.", "cada altura forma 90° com o lado oposto; as três se cruzam no ortocentro", "verde"),
     quadroGeometria("Incentro", "Encontro das bissetrizes. Fica à mesma distância dos lados e centra a circunferência inscrita.", "ângulo 70° → 35° + 35°", "azul"),
     quadroGeometria("Circuncentro", "Encontro das mediatrizes. Fica à mesma distância dos vértices e centra a circunferência circunscrita.", "raio 5 cm → 5 cm até cada vértice", "laranja"),
   ],
   "triangulo-baricentro": [
     quadroGeometria("Razão 2:1", "O trecho entre o vértice e o baricentro é duas vezes o trecho entre o baricentro e o lado.", "10 cm e 5 cm → razão 2:1", "roxo"),
-    quadroGeometria("Do vértice ao centro", "Corresponde a 2/3 do comprimento total da mediana.", "mediana 18 cm → trecho 12 cm", "verde"),
-    quadroGeometria("Do centro ao lado", "Corresponde a 1/3 do comprimento total da mediana.", "mediana 18 cm → trecho 6 cm", "azul"),
+    quadroGeometria("Do vértice ao centro", "Corresponde a 2/3 do comprimento total da mediana.", "? = 18 × 2 ÷ 3 = 12 cm", "verde"),
+    quadroGeometria("Do centro ao lado", "Corresponde a 1/3 do comprimento total da mediana.", "? = 18 ÷ 3 = 6 cm", "azul"),
   ],
   mediatriz: [
     quadroGeometria("Ponto médio", "A mediatriz passa exatamente no meio do segmento.", "AB = 12 cm → 6 cm de cada lado", "roxo"),
