@@ -392,7 +392,7 @@ function populateChapters() {
       : [];
     list.appendChild(chapterQuestions.length
       ? createChapterGroup(chapter, chapterQuestions, index, pending)
-      : createPendingChapter(chapter, pending));
+      : createPendingChapter(chapter, pending, index));
   });
   chapterOptions.appendChild(list);
 
@@ -462,7 +462,7 @@ function createChapterChoice(value, label, checked, isAll = false) {
 
 // Capítulo com seus conteúdos: a seta expande e retrai a lista de conteúdos.
 // Capítulo da estrutura que ainda não tem questões: aparece como "Em breve".
-function createPendingChapter(chapter, subjects) {
+function createPendingChapter(chapter, subjects, index) {
   const group = document.createElement("div");
   group.className = "chapter-group is-pending";
   const row = document.createElement("div");
@@ -470,12 +470,34 @@ function createPendingChapter(chapter, subjects) {
   const name = document.createElement("span");
   name.className = "chapter-choice";
   name.textContent = chapter;
-  const badge = document.createElement("span");
-  badge.className = "chapter-soon";
-  badge.textContent = "Em breve";
-  row.append(name, badge);
-  if (subjects.length) row.title = subjects.join(" · ");
-  group.appendChild(row);
+  const listId = `chapter-contents-${index}`;
+  const toggle = document.createElement("button");
+  toggle.type = "button";
+  toggle.className = "chapter-toggle";
+  toggle.setAttribute("aria-expanded", "false");
+  toggle.setAttribute("aria-controls", listId);
+  toggle.setAttribute("aria-label", `Mostrar assuntos de ${chapter}`);
+  toggle.innerHTML = `<span class="chapter-soon">Em breve</span><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 7.5 10 12.5 15 7.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
+  row.append(name, toggle);
+
+  const contents = document.createElement("div");
+  contents.className = "chapter-contents";
+  contents.id = listId;
+  contents.hidden = true;
+  subjects.forEach((subject) => {
+    const item = document.createElement("div");
+    item.className = "content-choice is-pending";
+    item.innerHTML = "<span></span><small>Em breve</small>";
+    item.querySelector("span").textContent = subject;
+    contents.appendChild(item);
+  });
+  toggle.addEventListener("click", () => {
+    const open = contents.hidden;
+    contents.hidden = !open;
+    group.classList.toggle("is-open", open);
+    toggle.setAttribute("aria-expanded", String(open));
+  });
+  group.append(row, contents);
   return group;
 }
 
@@ -528,6 +550,11 @@ function createChapterGroup(chapter, chapterQuestions, index, pendingSubjects = 
     item.querySelector("span").textContent = subject;
     contents.appendChild(item);
   });
+
+  // Assuntos com e sem questões ficam na ordem da estrutura.
+  [...contents.children]
+    .sort((first, second) => rank(first.querySelector("span").textContent) - rank(second.querySelector("span").textContent))
+    .forEach((item) => contents.appendChild(item));
 
   toggle.addEventListener("click", () => {
     const open = contents.hidden;

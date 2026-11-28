@@ -1633,3 +1633,5 @@ body.solution-open { overflow: hidden; }
 .content-choice.is-pending { color: var(--muted); cursor: default; padding-left: 37px; }
 .content-choice.is-pending:hover { background: transparent; }
 .content-choice.is-pending small { color: var(--orange-ink, #b84400); font-weight: 700; }
+.chapter-group.is-pending .chapter-toggle .chapter-soon { margin-right: 0; }
+.chapter-group.is-pending .chapter-toggle .chapter-count { display: none; }

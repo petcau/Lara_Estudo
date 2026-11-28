@@ -5,118 +5,125 @@
   const MATERIA = "Geometria — 8º ano";
 
   const estrutura = [
-    { nome: "Capítulo 1 — Ângulos, retas e construções", assuntos: [
-      { chave: "angulos-retas", nome: "Ângulos e retas paralelas cortadas por transversal" },
-      { chave: "construcoes", nome: "Construções com régua e compasso" },
+    { nome: "Capítulo 1 — Fundamentos da geometria plana", assuntos: [
+      { chave: "f-retas", nome: "Ponto, reta, plano; posições relativas entre retas (paralelas, perpendiculares, concorrentes)" },
+      { chave: "f-angulos", nome: "Ângulos: classificação, complementares e suplementares, opostos pelo vértice" },
+      { chave: "f-paralelas", nome: "Retas paralelas cortadas por uma transversal (alternos, correspondentes, colaterais)" },
+      { chave: "f-simetria", nome: "Simetria: reflexão, rotação e translação" },
     ] },
     { nome: "Capítulo 2 — Triângulos", assuntos: [
-      { chave: "tri-classificacao", nome: "Classificação e condição de existência" },
-      { chave: "tri-angulos", nome: "Soma dos ângulos e ângulo externo" },
-      { chave: "tri-isosceles", nome: "Triângulos isósceles e equiláteros" },
-      { chave: "tri-congruencia", nome: "Congruência de triângulos" },
-      { chave: "tri-pontos", nome: "Mediana, bissetriz, altura, mediatriz e pontos notáveis" },
+      { chave: "t-classificacao", nome: "Classificação, condição de existência, soma dos ângulos internos, ângulo externo" },
+      { chave: "t-congruencia", nome: "Congruência de triângulos (LLL, LAL, ALA, LAAo)" },
+      { chave: "t-cevianas", nome: "Mediana, bissetriz, altura, mediatriz; baricentro, incentro, circuncentro e ortocentro" },
     ] },
     { nome: "Capítulo 3 — Semelhança e Teorema de Tales", assuntos: [
-      { chave: "tales", nome: "Teorema de Tales" },
-      { chave: "semelhanca", nome: "Semelhança de triângulos" },
-      { chave: "escalas", nome: "Escalas: mapas, plantas e maquetes" },
+      { chave: "s-tales", nome: "Teorema de Tales (feixe de paralelas)" },
+      { chave: "s-semelhanca", nome: "Semelhança de triângulos e razão de semelhança" },
+      { chave: "s-escalas", nome: "Escalas: mapas, plantas e maquetes" },
+      { chave: "s-razao", nome: "Razão entre áreas (k²) e entre volumes (k³)" },
     ] },
     { nome: "Capítulo 4 — Triângulo retângulo e trigonometria", assuntos: [
-      { chave: "pitagoras", nome: "Teorema de Pitágoras" },
-      { chave: "trigonometria", nome: "Seno, cosseno e tangente" },
+      { chave: "r-pitagoras", nome: "Teorema de Pitágoras e suas aplicações (rampas, escadas, diagonais)" },
+      { chave: "r-metricas", nome: "Relações métricas no triângulo retângulo" },
+      { chave: "r-trigonometria", nome: "Seno, cosseno e tangente; ângulos notáveis (30°, 45°, 60°)" },
+      { chave: "r-leis", nome: "Leis dos senos e dos cossenos" },
     ] },
     { nome: "Capítulo 5 — Quadriláteros e polígonos", assuntos: [
-      { chave: "quadrilateros", nome: "Quadriláteros: propriedades e ângulos" },
-      { chave: "poligonos-classificacao", nome: "Polígonos: nomes e classificação" },
-      { chave: "poligonos-angulos", nome: "Polígonos: ângulos e diagonais" },
+      { chave: "q-quadrilateros", nome: "Paralelogramo, retângulo, losango, quadrado, trapézio" },
+      { chave: "q-regulares", nome: "Polígonos regulares: ângulos internos e externos, diagonais" },
+      { chave: "q-inscritos", nome: "Polígonos inscritos e circunscritos; ladrilhamento (pisos)" },
     ] },
     { nome: "Capítulo 6 — Circunferência e círculo", assuntos: [
-      { chave: "circulo", nome: "Área do círculo e comprimento da circunferência" },
-      { chave: "circunferencia-angulos", nome: "Ângulo central e ângulo inscrito" },
+      { chave: "c-elementos", nome: "Elementos: raio, diâmetro, corda, arco, tangente" },
+      { chave: "c-angulos", nome: "Ângulo central e ângulo inscrito" },
+      { chave: "c-medidas", nome: "Comprimento da circunferência; área do círculo, do setor e da coroa" },
     ] },
     { nome: "Capítulo 7 — Áreas e perímetros", assuntos: [
-      { chave: "area-triangulos", nome: "Área de triângulos" },
-      { chave: "area-quadrilateros", nome: "Área e perímetro de quadriláteros" },
-      { chave: "area-composta", nome: "Figuras compostas e comparação de áreas" },
+      { chave: "a-areas", nome: "Áreas de triângulos, quadriláteros e círculo" },
+      { chave: "a-compostas", nome: "Figuras compostas e regiões sombreadas" },
+      { chave: "a-cotidiano", nome: "Problemas do cotidiano: pisos, terrenos, pintura, custo por m²" },
     ] },
     { nome: "Capítulo 8 — Grandezas e medidas", assuntos: [
-      { chave: "unidades", nome: "Unidades, conversões e capacidade" },
+      { chave: "g-unidades", nome: "Unidades de comprimento, área, volume e capacidade; conversões" },
+      { chave: "g-litro", nome: "Litro e dm³; massa, tempo e velocidade" },
+      { chave: "g-precisao", nome: "Precisão de medidas e arredondamento" },
     ] },
     { nome: "Capítulo 9 — Geometria espacial", assuntos: [
-      { chave: "volume-prismas", nome: "Volume de prismas e cubos" },
-      { chave: "solidos", nome: "Pirâmide, cilindro, cone e esfera" },
-      { chave: "planificacoes", nome: "Planificações, vistas e projeções" },
+      { chave: "e-poliedros", nome: "Poliedros: elementos, relação de Euler, planificações" },
+      { chave: "e-prismas", nome: "Prismas e cubo: área total e volume" },
+      { chave: "e-corpos", nome: "Pirâmides; cilindro; cone; esfera" },
+      { chave: "e-troncos", nome: "Troncos e sólidos compostos; semelhança de sólidos" },
+      { chave: "e-vistas", nome: "Vistas e projeções ortogonais" },
     ] },
     { nome: "Capítulo 10 — Localização e geometria analítica", assuntos: [
-      { chave: "plano-cartesiano", nome: "Plano cartesiano e localização" },
-      { chave: "reta", nome: "Distância entre pontos e equação da reta" },
+      { chave: "l-plano", nome: "Plano cartesiano, coordenadas, mapas e malhas; localização e deslocamento" },
+      { chave: "l-distancia", nome: "Distância entre pontos; ponto médio" },
+      { chave: "l-reta", nome: "Equação da reta, coeficiente angular, retas paralelas e perpendiculares" },
+      { chave: "l-circunferencia", nome: "Equação da circunferência" },
     ] },
   ];
 
   // Assunto de cada questão (por id), definido pelo tema que a questão ensina.
   const classificacao = {
-    "construcoes": {
-      "geo-": [36, 67, 70, 75, 76],
-      "geometry-material-": [79, 80],
+    "f-angulos": {
+      "geo-": [67, 70, 75, 76],
+      "geometry-material-": [80],
     },
-    "tri-classificacao": {
-      "geo-": [1, 2, 3, 4, 7, 11, 12],
-      "geometry-material-": [1, 2, 3, 4, 5, 21, 22, 23, 24, 25],
+    "t-classificacao": {
+      "geo-": [1, 2, 3, 4, 5, 7, 9, 11, 12, 14, 16, 17, 20, 33],
+      "geometry-material-": [1, 2, 3, 4, 5, 6, 7, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 33, 34, 40],
+      "geometry-calculation-": [1, 2, 3, 4, 5, 6, 9, 10, 15, 16, 17, 18, 19, 20],
     },
-    "tri-angulos": {
-      "geo-": [5, 9, 16, 17],
-      "geometry-material-": [6, 7, 26, 27, 28],
-      "geometry-calculation-": [1, 2, 3, 4, 5, 6, 9, 10, 17, 18, 19],
-    },
-    "tri-isosceles": {
-      "geo-": [14, 20, 33],
-      "geometry-material-": [19, 20, 33, 34, 40],
-      "geometry-calculation-": [15, 16, 20],
-    },
-    "tri-congruencia": {
+    "t-congruencia": {
       "geo-": [8, 13, 19],
       "geometry-material-": [8, 9, 10, 11, 12, 13, 14, 29, 30, 31, 32],
     },
-    "tri-pontos": {
-      "geo-": [21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 34, 35, 37, 38, 39, 40],
+    "t-cevianas": {
+      "geo-": [21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 34, 35, 36, 37, 38, 39, 40],
       "geometry-material-": [15, 16, 17, 18, 35, 36, 37, 38, 39],
       "geometry-calculation-": [21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40],
     },
-    "quadrilateros": {
+    "s-razao": {
+      "geo-": [59],
+    },
+    "q-quadrilateros": {
       "geo-": [41, 42, 43, 44, 45, 48, 53, 54, 55, 56],
       "geometry-material-": [41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71],
       "geometry-calculation-": [47, 48],
     },
-    "poligonos-classificacao": {
-      "geo-": [61, 62, 63, 73],
-      "geometry-material-": [54, 55, 56],
-    },
-    "poligonos-angulos": {
-      "geo-": [64, 65, 66, 68, 69, 71, 72, 74, 77, 78, 79, 80],
-      "geometry-material-": [57, 58, 59, 60, 72, 73, 74, 75, 76, 77, 78],
+    "q-regulares": {
+      "geo-": [61, 62, 63, 64, 65, 66, 69, 71, 72, 73, 74, 77, 78, 79, 80],
+      "geometry-material-": [54, 55, 56, 57, 58, 59, 60, 72, 73, 74, 75, 76, 77, 78],
       "geometry-calculation-": [61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80],
     },
-    "circulo": {
+    "q-inscritos": {
+      "geo-": [68],
+      "geometry-material-": [79],
+    },
+    "c-medidas": {
       "geo-": [86, 92],
       "geometry-calculation-": [87, 88, 93, 94, 95, 96],
     },
-    "area-triangulos": {
-      "geo-": [6, 10, 15, 18],
-      "geometry-calculation-": [7, 8, 11, 12, 13, 14],
+    "a-areas": {
+      "geo-": [6, 10, 15, 46, 47, 49, 50, 51, 52, 57, 58, 60, 100],
+      "geometry-calculation-": [7, 8, 11, 12, 13, 14, 41, 42, 43, 44, 45, 46, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60],
     },
-    "area-quadrilateros": {
-      "geo-": [46, 47, 49, 50, 51, 52, 57, 58, 59, 60, 93],
-      "geometry-calculation-": [41, 42, 43, 44, 45, 46, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60],
+    "a-compostas": {
+      "geo-": [98],
+      "geometry-calculation-": [97],
     },
-    "area-composta": {
-      "geo-": [94, 98, 100],
-      "geometry-calculation-": [97, 98],
+    "a-cotidiano": {
+      "geo-": [18, 93, 94],
+      "geometry-calculation-": [98],
     },
-    "unidades": {
-      "geo-": [81, 82, 83, 84, 88, 90, 91, 96, 99],
+    "g-unidades": {
+      "geo-": [81, 82, 84, 90, 96],
+    },
+    "g-litro": {
+      "geo-": [83, 88, 91, 99],
       "geometry-calculation-": [99, 100],
     },
-    "volume-prismas": {
+    "e-prismas": {
       "geo-": [85, 87, 89, 95, 97],
       "geometry-calculation-": [81, 82, 83, 84, 85, 86, 89, 90, 91, 92],
     },
@@ -124,13 +131,13 @@
 
   // Questões novas sem classificação seguem o capítulo do livro.
   const porCapituloLivro = {
-    "Capítulo 8 — Triângulos": "tri-angulos",
-    "Capítulo 9 — Segmentos e pontos notáveis nos triângulos": "tri-pontos",
-    "Capítulo 10 — Quadriláteros": "quadrilateros",
-    "Capítulo 12 — Polígonos": "poligonos-angulos",
-    "Revisão complementar — Áreas, capacidade e volume": "unidades",
-    "Aprofundamento — Relações e propriedades dos triângulos": "tri-pontos",
-    "Aprofundamento — Quadriláteros e polígonos": "quadrilateros",
+    "Capítulo 8 — Triângulos": "t-classificacao",
+    "Capítulo 9 — Segmentos e pontos notáveis nos triângulos": "t-cevianas",
+    "Capítulo 10 — Quadriláteros": "q-quadrilateros",
+    "Capítulo 12 — Polígonos": "q-regulares",
+    "Revisão complementar — Áreas, capacidade e volume": "a-areas",
+    "Aprofundamento — Relações e propriedades dos triângulos": "t-cevianas",
+    "Aprofundamento — Quadriláteros e polígonos": "q-quadrilateros",
   };
 
   const assuntoPorId = {};
