@@ -21,7 +21,7 @@
       rel="stylesheet"
     />
     <link rel="stylesheet" href="style.css?v=20261127-7" />
-    <link rel="stylesheet" href="decola.css?v=20261128-23" />
+    <link rel="stylesheet" href="decola.css?v=20261128-26" />
   </head>
   <body class="page-portal">
     <div class="page-shell">
@@ -52,8 +52,8 @@
           <div class="container portal-bar-inner">
             <span class="portal-bar-title">Portal Educacional</span>
             <div class="portal-tabs" role="tablist" aria-label="Seções do portal">
-              <button type="button" class="portal-tab" data-portal-tab="hub" data-go-home>Matérias</button>
-              <button type="button" class="portal-tab" data-portal-tab="setup" data-open-setup>Montar prova</button>
+              <button type="button" class="portal-tab" data-portal-tab="setup" data-open-setup>Nova prova</button>
+              <button type="button" class="portal-tab" data-portal-tab="provas" data-open-provas>Minhas provas</button>
               <button type="button" class="portal-tab" data-portal-tab="performance" data-open-performance>Meu desempenho</button>
             </div>
           </div>
@@ -77,20 +77,12 @@
                 <span aria-hidden="true">→</span>
               </button>
               <button id="start-button" class="primary-button" type="button">
-                Montar prova personalizada
+                Nova prova
                 <span aria-hidden="true">→</span>
               </button>
               <button class="secondary-button" data-open-performance type="button">Meu desempenho</button>
             </div>
           </div>
-
-          <section id="saved-provas" class="saved-provas" aria-labelledby="saved-provas-title" hidden>
-            <div class="saved-provas-heading">
-              <h2 id="saved-provas-title">Minhas provas</h2>
-              <span>Provas que você salvou com nome, com o progresso de cada uma.</span>
-            </div>
-            <div id="saved-provas-list" class="saved-provas-list"></div>
-          </section>
 
           <div id="portal-subjects" class="subject-grid" aria-label="Matérias disponíveis"></div>
 
@@ -124,7 +116,7 @@
               <div id="subject-options" class="subject-options" role="radiogroup" aria-label="Escolha a matéria"></div>
             </div>
 
-            <div class="filter-field chapter-field">
+            <div id="chapter-field" class="filter-field chapter-field">
               <span class="filter-number">2</span>
               <span class="filter-copy">
                 <strong>Capítulos e conteúdos</strong>
@@ -305,6 +297,23 @@
           </div>
         </section>
 
+        <section id="provas-screen" class="screen provas-screen" aria-labelledby="provas-title">
+          <div class="performance-heading">
+            <button class="text-button" data-go-home type="button">← Voltar ao portal</button>
+            <span class="eyebrow">HISTÓRICO</span>
+            <h2 id="provas-title">Minhas provas</h2>
+            <p>Provas que você salvou com nome, com o progresso de cada uma.</p>
+          </div>
+          <section id="saved-provas" class="saved-provas" aria-label="Provas salvas">
+            <div id="saved-provas-list" class="saved-provas-list"></div>
+            <div id="saved-provas-empty" class="saved-provas-empty" hidden>
+              <strong>Nenhuma prova salva ainda</strong>
+              <p>Em Nova prova, dê um nome e clique em Salvar prova: ela aparece aqui com o progresso.</p>
+              <button class="primary-button" data-open-setup type="button">Nova prova <span aria-hidden="true">→</span></button>
+            </div>
+          </section>
+        </section>
+
         <section id="performance-screen" class="screen performance-screen" aria-labelledby="performance-title">
           <div class="performance-heading">
             <button class="text-button" data-go-home type="button">← Voltar ao portal</button>
@@ -412,8 +421,8 @@
     <script src="learning-guides.js?v=20261128-7"></script>
     <script src="geometria-enem.js?v=20261128-3"></script>
     <script src="areas-enem.js?v=20261128-1"></script>
-    <script src="script.js?v=20261128-27"></script>
-    <script src="decola.js?v=20261128-9"></script>
+    <script src="script.js?v=20261128-29"></script>
+    <script src="decola.js?v=20261128-10"></script>
 
     <dialog id="reset-dialog" class="reset-dialog" aria-labelledby="reset-dialog-title" aria-describedby="reset-dialog-text">
       <form method="dialog">

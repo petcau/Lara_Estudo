@@ -185,7 +185,7 @@
 
   /* ---------- Portal: integração com o quiz ---------- */
   function openSubject(subject) {
-    document.querySelector(`.subject-button[data-subject="${CSS.escape(subject)}"]`)?.click();
+    if (typeof selectOnlySubject === "function") selectOnlySubject(subject);
     document.querySelector("#start-button")?.click();
   }
 
@@ -200,7 +200,7 @@
     });
 
     const screens = [...document.querySelectorAll(".screen")];
-    const tabFor = { "welcome-screen": "hub", "setup-screen": "setup", "performance-screen": "performance" };
+    const tabFor = { "setup-screen": "setup", "provas-screen": "provas", "performance-screen": "performance" };
     const tabs = [...document.querySelectorAll("[data-portal-tab]")];
     const syncTabs = () => {
       const active = screens.find((screen) => screen.classList.contains("is-active"));

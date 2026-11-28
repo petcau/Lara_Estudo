@@ -6,6 +6,7 @@ const emptyScreen = document.querySelector("#empty-screen");
 const quizScreen = document.querySelector("#quiz-screen");
 const resultScreen = document.querySelector("#result-screen");
 const performanceScreen = document.querySelector("#performance-screen");
+const provasScreen = document.querySelector("#provas-screen");
 const startButton = document.querySelector("#start-button");
 const beginQuizButton = document.querySelector("#begin-quiz-button");
 const provaNameInput = document.querySelector("#prova-name");
@@ -70,6 +71,8 @@ const GEOMETRY_SUBJECT = "Geometria — 8º ano";
 const STORAGE_KEY = "estuda-plus-quiz-progress-v1";
 const PERFORMANCE_STORAGE_KEY = "estuda-plus-question-performance-v1";
 let selectedSubject = ALL;
+// Matérias marcadas (pode ser mais de uma). selectedSubject guarda a matéria quando só uma está marcada.
+let selectedSubjects = new Set(unique(perguntas.map((question) => question.materia)));
 let selectedChapters = new Set();
 let selectedContentKeys = new Set();
 let selectedDifficulty = ALL;
@@ -342,42 +345,43 @@ function openPerformance() {
   showScreen(performanceScreen);
 }
 
-// Botões de matéria por área do ENEM. Matérias ainda sem questões aparecem desativadas.
+// Matérias por área do ENEM, com caixas de seleção (dá para marcar mais de uma).
+// Matérias ainda sem questões aparecem desativadas.
 function populateSubjects() {
   const subjects = unique(perguntas.map((question) => question.materia));
   const normalizeName = (text) => String(text).normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
   const findSubject = (name) => subjects.find((subject) => normalizeName(displaySubject(subject)) === normalizeName(name));
   const used = new Set();
 
-  const createButton = (value, label, available = true) => {
-    const button = document.createElement("button");
-    const isSelected = value === selectedSubject;
-    button.type = "button";
-    button.className = "subject-button";
-    button.textContent = label;
+  const createChoice = (value, label, available = true) => {
+    const choice = document.createElement("label");
+    const checkbox = document.createElement("input");
+    const text = document.createElement("span");
+    choice.className = "subject-button subject-choice";
+    checkbox.type = "checkbox";
+    text.textContent = label;
+    choice.append(checkbox, text);
     if (!available) {
-      button.disabled = true;
-      button.classList.add("is-unavailable");
-      button.title = "Ainda sem questões";
-      return button;
+      checkbox.disabled = true;
+      choice.classList.add("is-unavailable");
+      choice.title = "Ainda sem questões";
+      return choice;
     }
-    button.dataset.subject = value;
-    button.setAttribute("role", "radio");
-    button.setAttribute("aria-checked", String(isSelected));
-    button.classList.toggle("is-selected", isSelected);
-    button.addEventListener("click", () => {
-      selectedSubject = value;
-      subjectOptions.querySelectorAll(".subject-button[data-subject]").forEach((item) => {
-        const itemIsSelected = item === button;
-        item.classList.toggle("is-selected", itemIsSelected);
-        item.setAttribute("aria-checked", String(itemIsSelected));
-      });
-      populateChapters();
+    checkbox.dataset.subject = value;
+    checkbox.addEventListener("change", () => {
+      if (value === ALL) {
+        selectedSubjects = new Set(checkbox.checked ? subjects : []);
+      } else if (checkbox.checked) {
+        selectedSubjects.add(value);
+      } else {
+        selectedSubjects.delete(value);
+      }
+      applySubjectSelection();
     });
-    return button;
+    return choice;
   };
 
-  const createGroup = (title, buttons) => {
+  const createGroup = (title, choices) => {
     const group = document.createElement("div");
     group.className = "subject-area";
     if (title) {
@@ -388,34 +392,59 @@ function populateSubjects() {
     }
     const row = document.createElement("div");
     row.className = "subject-area-options";
-    row.append(...buttons);
+    row.append(...choices);
     group.appendChild(row);
     return group;
   };
 
   subjectOptions.replaceChildren();
   subjectOptions.classList.add("is-areas");
-  subjectOptions.appendChild(createGroup("", [createButton(ALL, "Todas as matérias")]));
+  subjectOptions.setAttribute("role", "group");
+  subjectOptions.appendChild(createGroup("", [createChoice(ALL, "Todas as matérias")]));
   (window.AREAS_ENEM || []).forEach((area) => {
-    const buttons = area.materias.map(([name]) => {
+    const choices = area.materias.map(([name]) => {
       const subject = findSubject(name);
-      if (!subject) return createButton(null, name, false);
+      if (!subject) return createChoice(null, name, false);
       used.add(subject);
-      return createButton(subject, displaySubject(subject));
+      return createChoice(subject, displaySubject(subject));
     });
-    subjectOptions.appendChild(createGroup(area.nome, buttons));
+    subjectOptions.appendChild(createGroup(area.nome, choices));
   });
   const others = subjects.filter((subject) => !used.has(subject));
   if (others.length) {
-    subjectOptions.appendChild(createGroup("Outras matérias", others.map((subject) => createButton(subject, displaySubject(subject)))));
+    subjectOptions.appendChild(createGroup("Outras matérias", others.map((subject) => createChoice(subject, displaySubject(subject)))));
   }
+  applySubjectSelection();
+}
+
+// Atualiza caixas, "Todas as matérias" (marcada, parcial ou vazia) e a matéria única.
+function applySubjectSelection() {
+  const subjects = unique(perguntas.map((question) => question.materia));
+  selectedSubject = selectedSubjects.size === 1 ? [...selectedSubjects][0] : ALL;
+  subjectOptions.querySelectorAll("input[data-subject]").forEach((checkbox) => {
+    const value = checkbox.dataset.subject;
+    if (value === ALL) {
+      checkbox.checked = selectedSubjects.size === subjects.length;
+      checkbox.indeterminate = selectedSubjects.size > 0 && selectedSubjects.size < subjects.length;
+    } else {
+      checkbox.checked = selectedSubjects.has(value);
+    }
+    checkbox.closest(".subject-choice").classList.toggle("is-selected", checkbox.checked);
+  });
   populateChapters();
 }
 
+// Usado pelos cartões do portal: abre a montagem com só essa matéria marcada.
+function selectOnlySubject(subject) {
+  selectedSubjects = new Set(subject === ALL ? unique(perguntas.map((question) => question.materia)) : [subject]);
+  applySubjectSelection();
+}
+
 function populateChapters() {
-  const matchingQuestions = selectedSubject === ALL
-    ? perguntas
-    : perguntas.filter((question) => question.materia === selectedSubject);
+  // Capítulos só aparecem quando uma única matéria está escolhida.
+  const chapterField = document.querySelector("#chapter-field");
+  if (chapterField) chapterField.hidden = selectedSubject === ALL;
+  const matchingQuestions = perguntas.filter((question) => selectedSubjects.has(question.materia));
   // Geometria segue a estrutura ENEM, inclusive os capítulos que ainda não têm questões.
   const structure = selectedSubject === GEOMETRY_SUBJECT ? window.estruturaGeometriaEnem : null;
   const chapters = structure
@@ -644,7 +673,7 @@ function getQuestionTypes(question) {
 
 function getFilteredQuestions() {
   return perguntas.filter((question) => {
-    const subjectMatches = selectedSubject === ALL || question.materia === selectedSubject;
+    const subjectMatches = selectedSubjects.has(question.materia);
     const contentMatches = selectedContentKeys.has(getContentKey(question));
     const difficultyMatches = selectedDifficulty === ALL || question.dificuldade === selectedDifficulty;
     const typeMatches = selectedQuestionType === ALL || getQuestionTypes(question).includes(selectedQuestionType);
@@ -656,7 +685,7 @@ function getFilteredQuestions() {
 function refreshChapterCounts() {
   const counts = new Map();
   perguntas.forEach((question) => {
-    const subjectMatches = selectedSubject === ALL || question.materia === selectedSubject;
+    const subjectMatches = selectedSubjects.has(question.materia);
     const difficultyMatches = selectedDifficulty === ALL || question.dificuldade === selectedDifficulty;
     const typeMatches = selectedQuestionType === ALL || getQuestionTypes(question).includes(selectedQuestionType);
     if (!subjectMatches || !difficultyMatches || !typeMatches) return;
@@ -772,7 +801,10 @@ function questionsFromIds(ids) {
 
 // Resumo dos filtros usados para montar a prova (aparece no histórico).
 function describeCurrentSelection() {
-  const parts = [selectedSubject === ALL ? "Todas as matérias" : displaySubject(selectedSubject)];
+  const allSubjects = unique(perguntas.map((question) => question.materia));
+  const parts = [selectedSubjects.size === allSubjects.length
+    ? "Todas as matérias"
+    : [...selectedSubjects].map(displaySubject).join(", ")];
   const chapterCount = selectedChapters.size;
   if (chapterCount) parts.push(`${chapterCount} ${chapterCount === 1 ? "capítulo" : "capítulos"}`);
   if (selectedDifficulty !== ALL) parts.push(selectedDifficulty);
@@ -899,11 +931,12 @@ function formatProvaDate(iso) {
 
 // Histórico "Minhas provas" no portal.
 function renderSavedProvas() {
-  const section = document.querySelector("#saved-provas");
   const list = document.querySelector("#saved-provas-list");
-  if (!section || !list) return;
+  const empty = document.querySelector("#saved-provas-empty");
+  if (!list) return;
   const provas = loadProvas().sort((a, b) => String(b.atualizadaEm).localeCompare(String(a.atualizadaEm)));
-  section.hidden = !provas.length;
+  list.hidden = !provas.length;
+  if (empty) empty.hidden = Boolean(provas.length);
   list.replaceChildren();
   provas.forEach((prova) => {
     const total = prova.questionIds.length;
@@ -952,6 +985,12 @@ function renderSavedProvas() {
     });
     list.appendChild(card);
   });
+}
+
+// Aba "Minhas provas": histórico das provas salvas.
+function openProvas() {
+  renderSavedProvas();
+  showScreen(provasScreen);
 }
 
 function openSetup() {
@@ -2806,6 +2845,10 @@ closeLearnButton.addEventListener("click", closeLearnGuide);
 performanceContentFilter.addEventListener("change", renderPerformance);
 performanceStatusFilter.addEventListener("change", renderPerformance);
 performanceSearch.addEventListener("input", renderPerformance);
+
+document.querySelectorAll("[data-open-provas]").forEach((button) => {
+  button.addEventListener("click", openProvas);
+});
 
 document.querySelectorAll("[data-open-performance]").forEach((button) => {
   button.addEventListener("click", openPerformance);
