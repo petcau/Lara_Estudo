@@ -728,7 +728,9 @@ function geometryAngleLabelPoint(vertex, pointA, pointB, minDistance = 34) {
 function geometryAngleArc(vertex, pointA, pointB, radius = 28) {
   const start = geometryPointAtDistance(vertex, pointA, radius);
   const end = geometryPointAtDistance(vertex, pointB, radius);
-  return `M${geometryPoint(start)} Q${geometryPoint(vertex)} ${geometryPoint(end)}`;
+  const cross = (start.x - vertex.x) * (end.y - vertex.y) - (start.y - vertex.y) * (end.x - vertex.x);
+  const sweep = cross > 0 ? 1 : 0;
+  return `M${geometryPoint(start)} A${radius} ${radius} 0 0 ${sweep} ${geometryPoint(end)}`;
 }
 
 function geometrySideTicks(pointA, pointB, count, color = "#df7a30") {
@@ -1772,10 +1774,21 @@ function createGeometryQuestionDiagram(spec) {
       ${label(left.x - 42, left.y - 31, spec.externos[0])}${label(right.x + 48, right.y - 31, spec.externos[1])}${label(apex.x - 20, apex.y - 39, spec.externos[2])}${close}`;
   }
 
-  if (spec.tipo === "angulo-interno-externo") return `${open("Ângulos interno e externo adjacentes e suplementares")}
-    <path d="M35 190H445M220 190 335 55" fill="none" stroke="#7157d9" stroke-width="6" stroke-linecap="round"/>
-    <path d="M175 190A45 45 0 0 1 191 156M265 190A45 45 0 0 0 249 156" fill="none" stroke="#df7a30" stroke-width="4"/>
-    ${label(165, 145, spec.externo)}${label(277, 145, spec.interno)}${label(220, 218, "vértice comum")}${close}`;
+  if (spec.tipo === "angulo-interno-externo") {
+    const interior = Number.parseFloat(spec.interno);
+    const angle = Number.isFinite(interior) ? interior : (Number(spec.forma) || 68);
+    const vertex = { x: 220, y: 190 };
+    const radians = angle * Math.PI / 180;
+    const tip = { x: vertex.x + 160 * Math.cos(radians), y: vertex.y - 160 * Math.sin(radians) };
+    const right = { x: 445, y: 190 };
+    const left = { x: 35, y: 190 };
+    const interiorLabel = geometryAngleLabelPoint(vertex, right, tip, 58);
+    const exteriorLabel = geometryAngleLabelPoint(vertex, tip, left, 58);
+    return `${open("Ângulos interno e externo adjacentes e suplementares")}
+    <path d="M35 190H445M${geometryPoint(vertex)} L${geometryPoint(tip)}" fill="none" stroke="#7157d9" stroke-width="6" stroke-linecap="round"/>
+    <path d="${geometryAngleArc(vertex, right, tip, 40)} ${geometryAngleArc(vertex, tip, left, 34)}" fill="none" stroke="#df7a30" stroke-width="4"/>
+    ${label(exteriorLabel.x, exteriorLabel.y, spec.externo)}${label(interiorLabel.x, interiorLabel.y, spec.interno)}${label(220, 218, "vértice comum")}${close}`;
+  }
 
   if (spec.tipo === "triangulos-congruentes") return `${open("Dois triângulos congruentes com correspondência de vértices e lados")}
     <path d="M35 190 120 45 205 190Z M275 190 360 45 445 190Z" fill="#e7f2ff" stroke="#3278c8" stroke-width="5"/>
@@ -1979,7 +1992,7 @@ function createGeometryQuestionDiagram(spec) {
     return `${open("Trapézio com bases paralelas e ângulos suplementares no mesmo lado")}
       <path d="M${geometryPoint(bottomLeft)} ${geometryPoint(topLeft)} ${geometryPoint(topRight)} ${geometryPoint(bottomRight)}Z" fill="#fff5d7" stroke="#d49a18" stroke-width="5"/>
       <path d="${geometryAngleArc(bottomLeft, topLeft, bottomRight, 31)} ${geometryAngleArc(topLeft, bottomLeft, topRight, 31)}" fill="none" stroke="#3278c8" stroke-width="4"/>
-      ${spec.isosceles ? `<path d="M${topLeft.x - 7} 126l14 8M${topRight.x + 7} 126l-14 8" stroke="#df7a30" stroke-width="4"/>` : ""}
+      ${spec.isosceles ? `${geometrySideTicks(bottomLeft, topLeft, 1)}${geometrySideTicks(topRight, bottomRight, 1)}` : ""}
       ${label(bottomLeft.x + 43, 180, spec.angulos[0])}${label(topLeft.x + 43, 86, spec.angulos[1])}${label(240, 38, "bases paralelas")}${close}`;
   }
 
@@ -2021,24 +2034,41 @@ function createGeometryQuestionDiagram(spec) {
       <path d="${polygonPath(points)}" fill="#eee9ff" stroke="#7157d9" stroke-width="5"/>
       <path d="M240 120 ${geometryPoint(vertex)}M240 120 ${geometryPoint(next)}" stroke="#3278c8" stroke-width="4"/>
       <path d="${geometryAngleArc({ x: 240, y: 120 }, vertex, next, 24)} ${geometryAngleArc(vertex, previous, next, 27)}" fill="none" stroke="#df7a30" stroke-width="4"/>
-      ${label(272, 105, spec.central)}${label(vertex.x - 27, vertex.y + 12, spec.interno)}${close}`;
+      ${(() => {
+        const centralLabel = geometryAngleLabelPoint({ x: 240, y: 120 }, vertex, next, 44);
+        const interiorLabel = geometryAngleLabelPoint(vertex, previous, next, 52);
+        return label(centralLabel.x, centralLabel.y, spec.central) + label(interiorLabel.x - 20, interiorLabel.y, spec.interno);
+      })()}${close}`;
   }
 
-  if (spec.tipo === "construcao-angulo-60") return `${open("Construção de sessenta graus mantendo a abertura do compasso")}
-    <path d="M55 190H430M55 190 245 55" fill="none" stroke="#7157d9" stroke-width="5" stroke-linecap="round"/>
-    <path d="M165 190A110 110 0 0 0 110 95M300 190A110 110 0 0 0 245 95" fill="none" stroke="#3278c8" stroke-width="4" stroke-dasharray="8 6"/>
-    <circle cx="165" cy="190" r="7" fill="#df7a30"/><circle cx="245" cy="95" r="7" fill="#df7a30"/>
-    <path d="M88 190A33 33 0 0 0 82 171" fill="none" stroke="#df7a30" stroke-width="4"/>
-    ${label(120, 163, "60°")}${label(165, 218, "1ª interseção")}${label(270, 87, "2º arco, mesma abertura", "start")}${close}`;
+  if (spec.tipo === "construcao-angulo-60") {
+    const vertex = { x: 80, y: 190 };
+    const radius = 110;
+    const firstPoint = { x: vertex.x + radius, y: vertex.y };
+    const secondPoint = { x: vertex.x + radius * Math.cos(Math.PI / 3), y: vertex.y - radius * Math.sin(Math.PI / 3) };
+    const rayEnd = { x: vertex.x + 175 * Math.cos(Math.PI / 3), y: vertex.y - 175 * Math.sin(Math.PI / 3) };
+    const polar = (center, degrees) => ({ x: center.x + radius * Math.cos(degrees * Math.PI / 180), y: center.y - radius * Math.sin(degrees * Math.PI / 180) });
+    const firstArcEnd = polar(vertex, 78);
+    const secondArcStart = polar(firstPoint, 100);
+    const secondArcEnd = polar(firstPoint, 140);
+    const angleLabel = geometryAngleLabelPoint(vertex, firstPoint, secondPoint, 46);
+    return `${open("Construção de sessenta graus mantendo a abertura do compasso")}
+    <path d="M${geometryPoint(vertex)} L430 ${vertex.y}M${geometryPoint(vertex)} L${geometryPoint(rayEnd)}" fill="none" stroke="#7157d9" stroke-width="5" stroke-linecap="round"/>
+    <path d="M${geometryPoint(firstPoint)} A${radius} ${radius} 0 0 0 ${geometryPoint(firstArcEnd)}M${geometryPoint(secondArcStart)} A${radius} ${radius} 0 0 0 ${geometryPoint(secondArcEnd)}" fill="none" stroke="#3278c8" stroke-width="4" stroke-dasharray="8 6"/>
+    <circle cx="${geometryRound(firstPoint.x)}" cy="${geometryRound(firstPoint.y)}" r="7" fill="#df7a30"/><circle cx="${geometryRound(secondPoint.x)}" cy="${geometryRound(secondPoint.y)}" r="7" fill="#df7a30"/>
+    <path d="${geometryAngleArc(vertex, firstPoint, secondPoint, 30)}" fill="none" stroke="#df7a30" stroke-width="4"/>
+    ${label(angleLabel.x, angleLabel.y, "60°")}${label(geometryRound(firstPoint.x), 218, "1ª interseção")}${label(geometryRound(secondPoint.x - 16), geometryRound(secondPoint.y - 10), "2ª interseção", "end")}${label(320, 120, "arcos de mesma abertura")}${close}`;
+  }
 
   if (spec.tipo === "construcao-angulo") {
     const isRight = spec.angulo === "90°";
-    const ray = isRight ? "M90 195V35" : spec.angulo === "45°" ? "M90 195 250 35" : "M90 195 365 36";
+    const rayEnd = isRight ? { x: 90, y: 35 } : spec.angulo === "45°" ? { x: 250, y: 35 } : { x: 90 + 160 * Math.sqrt(3), y: 35 };
+    const ray = `M90 195 ${geometryPoint(rayEnd)}`;
     const guide = isRight ? "" : spec.angulo === "45°" ? '<path d="M90 195V35" stroke="#a8b7c8" stroke-width="4" stroke-dasharray="8 6"/>' : '<path d="M90 195 172 53" stroke="#a8b7c8" stroke-width="4" stroke-dasharray="8 6"/>';
     return `${open(`Construção geométrica de ${spec.angulo}`)}
       <path d="M35 195H445 ${ray}" fill="none" stroke="#7157d9" stroke-width="5" stroke-linecap="round"/>${guide}
-      <path d="M135 195A45 45 0 0 0 122 163" fill="none" stroke="#df7a30" stroke-width="4"/>
-      ${label(145, 158, spec.angulo)}${label(255, 220, spec.etapa || "construção", "middle")}${close}`;
+      <path d="${geometryAngleArc({ x: 90, y: 195 }, { x: 445, y: 195 }, rayEnd, 45)}" fill="none" stroke="#df7a30" stroke-width="4"/>
+      ${label(geometryAngleLabelPoint({ x: 90, y: 195 }, { x: 445, y: 195 }, rayEnd, 66).x, geometryAngleLabelPoint({ x: 90, y: 195 }, { x: 445, y: 195 }, rayEnd, 66).y, spec.angulo)}${label(255, 220, spec.etapa || "construção", "middle")}${close}`;
   }
 
   if (spec.tipo === "recipiente-capacidade") return `${open("Recipiente relacionando volume e capacidade")}
