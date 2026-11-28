@@ -342,37 +342,73 @@ function openPerformance() {
   showScreen(performanceScreen);
 }
 
+// Botões de matéria por área do ENEM. Matérias ainda sem questões aparecem desativadas.
 function populateSubjects() {
-  const subjects = [
-    { value: ALL, label: "Todas" },
-    ...unique(perguntas.map((question) => question.materia)).map((subject) => ({
-      value: subject,
-      label: displaySubject(subject),
-    })),
-  ];
+  const subjects = unique(perguntas.map((question) => question.materia));
+  const normalizeName = (text) => String(text).normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
+  const findSubject = (name) => subjects.find((subject) => normalizeName(displaySubject(subject)) === normalizeName(name));
+  const used = new Set();
 
-  subjectOptions.replaceChildren();
-  subjects.forEach(({ value, label }) => {
+  const createButton = (value, label, available = true) => {
     const button = document.createElement("button");
     const isSelected = value === selectedSubject;
     button.type = "button";
     button.className = "subject-button";
+    button.textContent = label;
+    if (!available) {
+      button.disabled = true;
+      button.classList.add("is-unavailable");
+      button.title = "Ainda sem questões";
+      return button;
+    }
     button.dataset.subject = value;
     button.setAttribute("role", "radio");
     button.setAttribute("aria-checked", String(isSelected));
     button.classList.toggle("is-selected", isSelected);
-    button.textContent = label;
     button.addEventListener("click", () => {
       selectedSubject = value;
-      subjectOptions.querySelectorAll(".subject-button").forEach((item) => {
+      subjectOptions.querySelectorAll(".subject-button[data-subject]").forEach((item) => {
         const itemIsSelected = item === button;
         item.classList.toggle("is-selected", itemIsSelected);
         item.setAttribute("aria-checked", String(itemIsSelected));
       });
       populateChapters();
     });
-    subjectOptions.appendChild(button);
+    return button;
+  };
+
+  const createGroup = (title, buttons) => {
+    const group = document.createElement("div");
+    group.className = "subject-area";
+    if (title) {
+      const heading = document.createElement("span");
+      heading.className = "subject-area-title";
+      heading.textContent = title;
+      group.appendChild(heading);
+    }
+    const row = document.createElement("div");
+    row.className = "subject-area-options";
+    row.append(...buttons);
+    group.appendChild(row);
+    return group;
+  };
+
+  subjectOptions.replaceChildren();
+  subjectOptions.classList.add("is-areas");
+  subjectOptions.appendChild(createGroup("", [createButton(ALL, "Todas as matérias")]));
+  (window.AREAS_ENEM || []).forEach((area) => {
+    const buttons = area.materias.map(([name]) => {
+      const subject = findSubject(name);
+      if (!subject) return createButton(null, name, false);
+      used.add(subject);
+      return createButton(subject, displaySubject(subject));
+    });
+    subjectOptions.appendChild(createGroup(area.nome, buttons));
   });
+  const others = subjects.filter((subject) => !used.has(subject));
+  if (others.length) {
+    subjectOptions.appendChild(createGroup("Outras matérias", others.map((subject) => createButton(subject, displaySubject(subject)))));
+  }
   populateChapters();
 }
 

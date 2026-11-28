@@ -1808,3 +1808,22 @@ body.solution-open { overflow: hidden; }
 .area-soon-grid .subject-card.subject-card--soon .subject-icon { grid-row: auto; }
 .area-soon-grid .subject-card.subject-card--soon { align-items: center; }
 .content-choice.is-pending small { color: #b3bdc9; font-weight: 600; }
+
+/* ---------- Montar prova: matérias por área do ENEM ---------- */
+.subject-options.is-areas { display: flex; flex-direction: column; gap: 14px; }
+.subject-area { display: flex; flex-direction: column; gap: 8px; }
+.subject-area-title { color: var(--muted); font-size: 0.72rem; font-weight: 700; letter-spacing: .05em; text-transform: uppercase; }
+.subject-area-options { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 8px; }
+.subject-area-options .subject-button { min-height: 44px; padding: 8px 12px; font-size: 0.86rem; line-height: 1.25; }
+.subject-button.is-unavailable,
+.subject-button.is-unavailable:hover {
+  color: #9aa6b5;
+  background: #fbfcfd;
+  border-style: dashed;
+  border-color: var(--line);
+  cursor: not-allowed;
+  transform: none;
+}
+@media (max-width: 560px) {
+  .subject-area-options { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
