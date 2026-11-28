@@ -1,5 +1,105 @@
 let proximoGuiaGeometria = 1;
 
+function inferirVisualGeometria(capitulo, pergunta) {
+  const texto = `${pergunta}`.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
+
+  if (capitulo.includes("Capítulo 8")) {
+    if (texto.includes("area") || texto.includes("altura") || texto.includes("terreno")) return "triangulo-area";
+    if (texto.includes("perimetro")) return "triangulo-perimetro";
+    if (texto.includes("congru") || texto.includes("lll") || texto.includes("lal") || texto.includes("ala")) return "triangulo-congruencia";
+    if (texto.includes("externo")) return "triangulo-externo";
+    if (texto.includes("formar um triangulo") || texto.includes("quais medidas")) return "triangulo-existencia";
+    if (texto.includes("isosceles")) return "triangulo-isosceles";
+    if (texto.includes("angulo") || texto.includes("90°")) return "triangulo-angulos";
+    return "triangulo-classificacao";
+  }
+
+  if (capitulo.includes("Capítulo 9")) {
+    if (texto.includes("baricentro")) return "triangulo-baricentro";
+    if (texto.includes("mediatriz") || texto.includes("circuncentro")) return "mediatriz";
+    if (texto.includes("incentro") || texto.includes("ortocentro")) return "triangulo-centros";
+    return "triangulo-segmentos";
+  }
+
+  if (capitulo.includes("Capítulo 10")) {
+    if (texto.includes("trapezio")) return "trapezio";
+    if (texto.includes("losango")) return "losango";
+    if (texto.includes("angulo")) return "quadrilatero-angulos";
+    if (texto.includes("area") || texto.includes("diagonal") || texto.includes("perimetro")) return "quadrilatero-area";
+    if (texto.includes("quadrado")) return "quadrado-area";
+    return "quadrilateros-tipos";
+  }
+
+  if (capitulo.includes("Capítulo 12")) {
+    if (texto.includes("diagonal")) return "poligono-diagonais";
+    if (texto.includes("convex")) return "poligono-convexidade";
+    if (texto.includes("constru") || texto.includes("regua") || texto.includes("compasso")) return "construcao-angulos";
+    if (texto.includes("angulo") || texto.includes("soma")) return "poligono-angulos";
+    if (texto.includes("regular")) return "poligono-regular";
+    return "poligonos-nomes";
+  }
+
+  if (texto.includes("circulo") || texto.includes("circunferencia")) return "circulo-area";
+  if (texto.includes("porta") || texto.includes("parede") || texto.includes("terreno") || texto.includes("figura")) return "area-composta";
+  if (texto.includes("volume") || texto.includes("caixa") || texto.includes("aquario") || texto.includes("piscina") || texto.includes("reservatorio")) return "volume-capacidade";
+  if (texto.includes("quadrado")) return "quadrado-area";
+  if (texto.includes("retangular") || texto.includes("retangulo") || texto.includes("area")) return "quadrilatero-area";
+  return "unidades";
+}
+
+function inferirDiagramaGeometria(pergunta) {
+  const texto = `${pergunta}`;
+  const contem = (trecho) => texto.includes(trecho);
+
+  if (contem("possui um ângulo de 90°")) return { tipo: "triangulo-angulos-calculo", angulos: ["90°", "45°", "45°"], forma: [90, 45, 45] };
+  if (contem("todos os ângulos menores que 90°")) return { tipo: "triangulo-angulos-calculo", angulos: ["60°", "60°", "60°"], forma: [60, 60, 60] };
+  if (contem("parte de um vértice e forma 90°")) return { tipo: "triangulo-altura", rotulo: "90°" };
+  if (contem("50° e 60°")) return { tipo: "triangulo-angulos-calculo", angulos: ["50°", "60°", "x"], forma: [50, 60, 70] };
+  if (contem("base de 12 cm e altura de 5 cm")) return { tipo: "triangulo-area", base: "12 cm", altura: "5 cm" };
+  if (contem("45°, 45° e 90°")) return { tipo: "triangulo-angulos-calculo", angulos: ["45°", "90°", "45°"], forma: [45, 90, 45] };
+  if (contem("ângulo do vértice de 40°")) return { tipo: "triangulo-isosceles", vertice: "40°", esquerda: "x", direita: "x" };
+  if (contem("área de um triângulo é 36 cm²")) return { tipo: "triangulo-area", base: "9 cm", altura: "h = ?", area: "A = 36 cm²" };
+  if (contem("medem x, 2x e 3x")) return { tipo: "triangulo-angulos-calculo", angulos: ["x", "2x", "3x"], forma: [30, 60, 90] };
+  if (contem("área de 84 m² e altura de 12 m")) return { tipo: "triangulo-area", base: "b = ?", altura: "12 m", area: "A = 84 m²" };
+  if (contem("perímetro de 32 cm e base de 10 cm")) return { tipo: "triangulo-isosceles", esquerda: "x", direita: "x", base: "10 cm", medidasLados: true, perimetro: "P = 32 cm" };
+  if (contem("mediana chega a um lado de 14 cm")) return { tipo: "mediana", partes: ["x", "x"], total: "14 cm" };
+  if (contem("bissetriz divide um ângulo de 80°")) return { tipo: "bissetriz", partes: ["x", "x"], total: "80°" };
+  if (contem("Do vértice ao baricentro, uma mediana mede 10 cm")) return { tipo: "baricentro", vg: "10 cm", gm: "x" };
+  if (contem("Uma mediana mede 18 cm")) return { tipo: "baricentro", vg: "2 partes", gm: "x", total: "18 cm" };
+  if (contem("retângulo mede 8 cm por 5 cm")) return { tipo: "retangulo", base: "8 cm", altura: "5 cm" };
+  if (contem("quadrado possui lado de 7 cm")) return { tipo: "quadrado", lado: "7 cm" };
+  if (contem("losango tem diagonais de 10 cm e 6 cm")) return { tipo: "losango-calculo", diagonalMaior: "10 cm", diagonalMenor: "6 cm" };
+  if (contem("trapézio tem bases 10 cm e 6 cm e altura 4 cm")) return { tipo: "trapezio-calculo", baseMaior: "10 cm", baseMenor: "6 cm", altura: "4 cm" };
+  if (contem("80°, 90° e 100°")) return { tipo: "quadrilatero-quatro-angulos", angulos: ["80°", "90°", "100°", "x"] };
+  if (contem("área de 72 cm², bases de 10 cm e 14 cm")) return { tipo: "trapezio-calculo", baseMaior: "14 cm", baseMenor: "10 cm", altura: "h = ?", area: "A = 72 cm²" };
+  if (contem("retângulo tem área de 96 cm² e base de 12 cm")) return { tipo: "retangulo", base: "12 cm", altura: "h = ?", interno: "A = 96 cm²" };
+  if (contem("diagonais de um losango medem 16 cm e 12 cm")) return { tipo: "losango-calculo", diagonalMaior: "16 cm", diagonalMenor: "12 cm" };
+  if (contem("base 9 cm e altura 4 cm")) return { tipo: "paralelogramo", base: "9 cm", altura: "4 cm" };
+  if (contem("soma dos ângulos internos de um polígono é 1260°")) return { tipo: "poligono-calculo", n: 9, ocultarLados: true, centro: "n lados", detalhe: "S = 1260°" };
+  if (contem("ângulo externo de um polígono regular mede 30°")) return { tipo: "poligono-calculo", n: 12, ocultarLados: true, centro: "n lados", detalhe: "externo = 30°" };
+  if (contem("polígono possui 20 diagonais")) return { tipo: "poligono-calculo", n: 8, ocultarLados: true, centro: "n lados", detalhe: "D = 20" };
+  if (contem("ângulo interno de um polígono regular mede 150°")) return { tipo: "poligono-central-interno", n: 12, central: "30°", interno: "150°" };
+  if (contem("construir um ângulo de 90°")) return { tipo: "construcao-angulo", angulo: "90°", etapa: "reta perpendicular" };
+  if (contem("ângulo de 45° a partir de um ângulo reto")) return { tipo: "construcao-angulo", angulo: "45°", etapa: "bissetriz de 90°" };
+  if (contem("ângulo de 30° depois de construir um de 60°")) return { tipo: "construcao-angulo", angulo: "30°", etapa: "bissetriz de 60°" };
+  if (contem("ângulo de 60° com régua e compasso")) return { tipo: "construcao-angulo-60" };
+  if (contem("cubo de aresta 2 cm")) return { tipo: "cubo", aresta: "2 cm" };
+  if (contem("caixa mede 5 cm × 4 cm × 3 cm")) return { tipo: "bloco", comprimento: "5 cm", largura: "4 cm", altura: "3 cm" };
+  if (contem("volume de 5 dm³")) return { tipo: "recipiente-capacidade", volume: "5 dm³", capacidade: "? L" };
+  if (contem("reservatório possui 2 m³")) return { tipo: "recipiente-capacidade", volume: "2 m³", capacidade: "? L" };
+  if (contem("caixa comporta 12 L")) return { tipo: "recipiente-capacidade", volume: "? dm³", capacidade: "12 L" };
+  if (contem("60.000 cm³")) return { tipo: "recipiente-capacidade", volume: "60.000 cm³", capacidade: "? L" };
+  if (contem("círculo de raio 2 cm")) return { tipo: "circulo-calculo", raio: "2 cm" };
+  if (contem("terreno retangular mede 15 m por 8 m")) return { tipo: "retangulo", base: "15 m", altura: "8 m" };
+  if (contem("parede retangular de 6 m por 3 m")) return { tipo: "area-composta-calculo", base: "6 m", altura: "3 m", recorte: "porta = 2 m²" };
+  if (contem("aquário mede 50 cm × 30 cm × 40 cm")) return { tipo: "bloco", comprimento: "50 cm", largura: "30 cm", altura: "40 cm" };
+  if (contem("piscina mede 5 m × 3 m × 1,5 m")) return { tipo: "bloco", comprimento: "5 m", largura: "3 m", altura: "1,5 m" };
+  if (contem("retângulo de 10 m × 6 m e um triângulo")) return { tipo: "retangulo-triangulo", retangulo: ["10 m", "6 m"], triangulo: ["6 m", "4 m"] };
+  if (contem("caixa de 40 cm × 25 cm × 20 cm")) return { tipo: "bloco", comprimento: "40 cm", largura: "25 cm", altura: "20 cm", preenchimento: "75%" };
+  if (contem("círculo de raio 4 m e um quadrado de lado 7 m")) return { tipo: "circulo-quadrado", raio: "4 m", lado: "7 m" };
+  return null;
+}
+
 const criarQuestaoGeometria = (capitulo, conteudo, dificuldade, pergunta, alternativas, correta, explicacao, textoBase = "") => ({
   materia: "Geometria — 8º ano",
   aprenderId: `geo-${proximoGuiaGeometria++}`,
@@ -11,6 +111,8 @@ const criarQuestaoGeometria = (capitulo, conteudo, dificuldade, pergunta, altern
   alternativas,
   correta,
   explicacao,
+  visualGeometria: inferirVisualGeometria(capitulo, pergunta),
+  ...(inferirDiagramaGeometria(pergunta) ? { diagrama: inferirDiagramaGeometria(pergunta) } : {}),
   ...(textoBase ? { textoBase } : {}),
 });
 
@@ -183,9 +285,9 @@ perguntas.push(
   const T = topics.triangles;
 
   // Relações e propriedades dos triângulos — 20 questões conceituais.
-  addMaterialQuestion(T, "Fácil", "Qual condição completa deve ser satisfeita pelas medidas a, b e c dos lados de um triângulo?", ["Cada lado deve ser menor que a soma dos outros dois", "Os três lados devem ser iguais", "O maior lado deve ser o dobro do menor", "A soma dos lados deve ser 180"], 0, "Em todo triângulo, cada lado é estritamente menor que a soma dos outros dois.", "desigualdadeCompleta", { visual: "triangulo-existencia" });
-  addMaterialQuestion(T, "Fácil", "Se dois lados medem b e c, em qual intervalo deve estar o terceiro lado a?", ["a < |b − c|", "|b − c| < a < b + c", "b + c < a", "a = b + c"], 1, "A forma completa da desigualdade triangular é |b − c| < a < b + c.", "desigualdadeCompleta", { visual: "triangulo-existencia" });
-  addMaterialQuestion(T, "Fácil", "Quando o maior segmento mede exatamente a soma dos outros dois, o que acontece?", ["Forma-se um triângulo retângulo", "Forma-se um triângulo equilátero", "Os segmentos ficam alinhados e não formam triângulo", "Sempre se forma um triângulo isósceles"], 2, "A desigualdade precisa ser estrita. Na igualdade, a figura fica degenerada, com os três pontos alinhados.", "desigualdadeCompleta", { visual: "triangulo-existencia" });
+  addMaterialQuestion(T, "Fácil", "Qual condição completa deve ser satisfeita pelas medidas a, b e c dos lados de um triângulo?", ["Cada lado deve ser menor que a soma dos outros dois", "Os três lados devem ser iguais", "O maior lado deve ser o dobro do menor", "A soma dos lados deve ser 180"], 0, "Em todo triângulo, cada lado é estritamente menor que a soma dos outros dois.", "desigualdadeCompleta", { visual: "triangulo-existencia", diagram: { tipo: "triangulo-lados-calculo", lados: ["b", "c", "a"] } });
+  addMaterialQuestion(T, "Fácil", "Se dois lados medem b e c, em qual intervalo deve estar o terceiro lado a?", ["a < |b − c|", "|b − c| < a < b + c", "b + c < a", "a = b + c"], 1, "A forma completa da desigualdade triangular é |b − c| < a < b + c.", "desigualdadeCompleta", { visual: "triangulo-existencia", diagram: { tipo: "triangulo-lados-calculo", lados: ["b", "c", "a"] } });
+  addMaterialQuestion(T, "Fácil", "Quando o maior segmento mede exatamente a soma dos outros dois, o que acontece?", ["Forma-se um triângulo retângulo", "Forma-se um triângulo equilátero", "Os segmentos ficam alinhados e não formam triângulo", "Sempre se forma um triângulo isósceles"], 2, "A desigualdade precisa ser estrita. Na igualdade, a figura fica degenerada, com os três pontos alinhados.", "desigualdadeCompleta", { visual: "triangulo-existencia", diagram: { tipo: "segmentos-degenerados", partes: ["b", "c"], total: "a = b + c" } });
   addMaterialQuestion(T, "Fácil", "Em um triângulo, o maior lado está sempre oposto:", ["Ao menor ângulo", "Ao maior ângulo", "A um ângulo de 90°", "A dois ângulos iguais"], 1, "Lados e ângulos opostos variam na mesma ordem: ao maior lado se opõe o maior ângulo.", "relacaoLadoAngulo", { visual: "triangulo-classificacao" });
   addMaterialQuestion(T, "Fácil", "Se dois ângulos de um triângulo são congruentes, os lados opostos a eles são:", ["Paralelos", "Perpendiculares", "Congruentes", "Sempre hipotenusas"], 2, "Ângulos congruentes em um triângulo ficam opostos a lados congruentes.", "relacaoLadoAngulo", { visual: "triangulo-isosceles" });
   addMaterialQuestion(T, "Fácil", "Considerando um ângulo externo em cada vértice, qual é a soma dos três ângulos externos de um triângulo?", ["90°", "180°", "270°", "360°"], 3, "Os ângulos externos, um por vértice e no mesmo sentido, completam uma volta: 360°.", "externosTriangulo", { visual: "triangulo-externo" });
@@ -212,23 +314,23 @@ perguntas.push(
   addMaterialQuestion(T, "Fácil", "Se dois lados medem 7 cm e 10 cm, qual é o maior valor inteiro possível para o terceiro lado?", ["15 cm", "16 cm", "17 cm", "18 cm"], 1, "O terceiro lado deve satisfazer x < 17. Logo, o maior inteiro possível é 16.", "desigualdadeCompleta", { calculation: true, visual: "triangulo-existencia", diagram: { tipo: "triangulo-lados-calculo", lados: ["7 cm", "10 cm", "x"] } });
   addMaterialQuestion(T, "Fácil", "Os lados de um triângulo medem 5 cm, 7 cm e 9 cm. Qual ângulo é o maior?", ["O oposto ao lado de 5 cm", "O oposto ao lado de 7 cm", "O oposto ao lado de 9 cm", "Não é possível comparar"], 2, "O maior ângulo fica oposto ao maior lado, que mede 9 cm.", "relacaoLadoAngulo", { calculation: true, visual: "triangulo-classificacao", diagram: { tipo: "triangulo-lados-calculo", lados: ["5 cm", "7 cm", "9 cm"] } });
   addMaterialQuestion(T, "Fácil", "Os ângulos de um triângulo medem 40°, 60° e 80°. Qual lado é o maior?", ["O oposto a 40°", "O oposto a 60°", "O oposto a 80°", "Todos são iguais"], 2, "O maior lado fica oposto ao maior ângulo, que é 80°.", "relacaoLadoAngulo", { calculation: true, visual: "triangulo-classificacao", diagram: { tipo: "triangulo-angulos-calculo", angulos: ["40°", "60°", "80°"], forma: [40, 60, 80] } });
-  addMaterialQuestion(T, "Fácil", "Os ângulos externos de um triângulo medem x, x + 20° e x + 40°. Quanto vale x?", ["80°", "90°", "100°", "120°"], 2, "x + (x + 20) + (x + 40) = 360. Assim, 3x = 300 e x = 100°.", "externosTriangulo", { calculation: true, visual: "triangulo-externo" });
+  addMaterialQuestion(T, "Fácil", "Os ângulos externos de um triângulo medem x, x + 20° e x + 40°. Quanto vale x?", ["80°", "90°", "100°", "120°"], 2, "x + (x + 20) + (x + 40) = 360. Assim, 3x = 300 e x = 100°.", "externosTriangulo", { calculation: true, visual: "triangulo-externo", diagram: { tipo: "triangulo-tres-externos", externos: ["x", "x + 20°", "x + 40°"], medidas: [100, 120, 140] } });
   addMaterialQuestion(T, "Fácil", "Dois ângulos internos não adjacentes a um ângulo externo medem 48° e 75°. Quanto mede o externo?", ["113°", "123°", "133°", "143°"], 1, "O externo é a soma dos dois internos não adjacentes: 48° + 75° = 123°.", "externosTriangulo", { calculation: true, visual: "triangulo-externo", diagram: { tipo: "triangulo-externo", internos: ["48°", "75°"], externo: "x" } });
-  addMaterialQuestion(T, "Fácil", "O ângulo interno adjacente a um ângulo externo mede 68°. Quanto mede o externo?", ["102°", "112°", "122°", "132°"], 1, "Ângulo interno e externo adjacentes são suplementares: 180° − 68° = 112°.", "externosTriangulo", { calculation: true, visual: "triangulo-externo" });
+  addMaterialQuestion(T, "Fácil", "O ângulo interno adjacente a um ângulo externo mede 68°. Quanto mede o externo?", ["102°", "112°", "122°", "132°"], 1, "Ângulo interno e externo adjacentes são suplementares: 180° − 68° = 112°.", "externosTriangulo", { calculation: true, visual: "triangulo-externo", diagram: { tipo: "angulo-interno-externo", interno: "68°", externo: "x" } });
 
-  addMaterialQuestion(T, "Médio", "Os triângulos ABC e DEF são congruentes, com A↔D, B↔E e C↔F. Se BC mede 9 cm, quanto mede EF?", ["6 cm", "8 cm", "9 cm", "18 cm"], 2, "BC e EF são lados correspondentes; em triângulos congruentes, eles têm a mesma medida.", "congruenciaCompleta", { calculation: true, visual: "triangulo-congruencia" });
-  addMaterialQuestion(T, "Médio", "Em ΔABC ≅ ΔDEF, AB = 2x + 1 e DE = 13. Quanto vale x?", ["5", "6", "7", "12"], 1, "AB corresponde a DE. Logo, 2x + 1 = 13, então 2x = 12 e x = 6.", "congruenciaCompleta", { calculation: true, visual: "triangulo-congruencia" });
+  addMaterialQuestion(T, "Médio", "Os triângulos ABC e DEF são congruentes, com A↔D, B↔E e C↔F. Se BC mede 9 cm, quanto mede EF?", ["6 cm", "8 cm", "9 cm", "18 cm"], 2, "BC e EF são lados correspondentes; em triângulos congruentes, eles têm a mesma medida.", "congruenciaCompleta", { calculation: true, visual: "triangulo-congruencia", diagram: { tipo: "triangulos-congruentes", primeiro: ["A", "B", "C"], segundo: ["D", "E", "F"], lados: ["BC = 9 cm", "EF = x"] } });
+  addMaterialQuestion(T, "Médio", "Em ΔABC ≅ ΔDEF, AB = 2x + 1 e DE = 13. Quanto vale x?", ["5", "6", "7", "12"], 1, "AB corresponde a DE. Logo, 2x + 1 = 13, então 2x = 12 e x = 6.", "congruenciaCompleta", { calculation: true, visual: "triangulo-congruencia", diagram: { tipo: "triangulos-congruentes", primeiro: ["A", "B", "C"], segundo: ["D", "E", "F"], lados: ["AB = 2x + 1", "DE = 13"] } });
   addMaterialQuestion(T, "Médio", "Dois triângulos são congruentes pelo caso ALA. Se dois ângulos de um deles medem 45° e 70°, quanto mede o terceiro?", ["55°", "60°", "65°", "75°"], 2, "A soma interna é 180°: 180° − 45° − 70° = 65°.", "congruenciaCompleta", { calculation: true, visual: "triangulo-congruencia", diagram: { tipo: "triangulo-angulos-calculo", angulos: ["45°", "70°", "x"], forma: [45, 70, 65] } });
-  addMaterialQuestion(T, "Médio", "Dois triângulos retângulos são congruentes pelo caso A.L.L. Um cateto correspondente mede x + 3 e 11 cm. Quanto vale x?", ["6", "7", "8", "14"], 2, "Catetos correspondentes são congruentes: x + 3 = 11, portanto x = 8.", "congruenciaCompleta", { calculation: true, visual: "triangulo-congruencia" });
+  addMaterialQuestion(T, "Médio", "Dois triângulos retângulos são congruentes pelo caso A.L.L. Um cateto correspondente mede x + 3 e 11 cm. Quanto vale x?", ["6", "7", "8", "14"], 2, "Catetos correspondentes são congruentes: x + 3 = 11, portanto x = 8.", "congruenciaCompleta", { calculation: true, visual: "triangulo-congruencia", diagram: { tipo: "triangulos-retangulos-congruentes", catetos: ["x + 3", "11 cm"] } });
   addMaterialQuestion(T, "Médio", "Um triângulo isósceles tem ângulo do vértice de 46°. Quanto mede cada ângulo da base?", ["57°", "62°", "67°", "72°"], 2, "Restam 180° − 46° = 134°. Dividindo pelos dois ângulos congruentes, obtemos 67°.", "triangulosEspeciais", { calculation: true, visual: "triangulo-isosceles", diagram: { tipo: "triangulo-isosceles", vertice: "46°", esquerda: "x", direita: "x" } });
   addMaterialQuestion(T, "Médio", "Em um triângulo equilátero, uma altura divide o ângulo do vértice em duas partes. Quanto mede cada parte?", ["20°", "30°", "45°", "60°"], 1, "Cada ângulo do equilátero mede 60° e a altura também é bissetriz: 60° ÷ 2 = 30°.", "triangulosEspeciais", { calculation: true, visual: "triangulo-segmentos", diagram: { tipo: "bissetriz", partes: ["x", "x"], total: "60°" } });
   addMaterialQuestion(T, "Médio", "Do vértice ao baricentro, o trecho de uma mediana mede 14 cm. Quanto mede o trecho do baricentro ao ponto médio?", ["5 cm", "7 cm", "14 cm", "28 cm"], 1, "A razão é 2:1. Se a parte maior mede 14 cm, a menor mede 7 cm.", "centrosAplicados", { calculation: true, visual: "triangulo-baricentro", diagram: { tipo: "baricentro", vg: "14 cm", gm: "x" } });
   addMaterialQuestion(T, "Médio", "O trecho do baricentro ao ponto médio mede 6 cm. Qual é o comprimento total da mediana?", ["12 cm", "16 cm", "18 cm", "24 cm"], 2, "Esse trecho corresponde a 1/3 da mediana. Logo, a mediana mede 3 × 6 = 18 cm.", "centrosAplicados", { calculation: true, visual: "triangulo-baricentro", diagram: { tipo: "baricentro", vg: "2 partes", gm: "6 cm" } });
 
   addMaterialQuestion(T, "Difícil", "Uma mediana inteira mede 24 cm. Quanto mede o trecho entre o vértice e o baricentro?", ["8 cm", "12 cm", "16 cm", "18 cm"], 2, "Do vértice ao baricentro há 2/3 da mediana: 24 × 2/3 = 16 cm.", "centrosAplicados", { calculation: true, visual: "triangulo-baricentro", diagram: { tipo: "baricentro", vg: "x", gm: "1 parte", total: "24 cm" } });
-  addMaterialQuestion(T, "Difícil", "O incentro I está a igual distância dos três lados. Se duas dessas distâncias medem x + 2 e 9 cm, quanto vale x?", ["5", "6", "7", "11"], 2, "As distâncias do incentro aos lados são iguais: x + 2 = 9, então x = 7.", "centrosAplicados", { calculation: true, visual: "triangulo-centros" });
-  addMaterialQuestion(T, "Difícil", "O circuncentro O está à mesma distância dos vértices. Se OA = 3x − 1 e OB = 14 cm, quanto vale x?", ["4", "5", "6", "13"], 1, "OA = OB. Assim, 3x − 1 = 14, 3x = 15 e x = 5.", "centrosAplicados", { calculation: true, visual: "triangulo-centros" });
-  addMaterialQuestion(T, "Difícil", "Num triângulo equilátero, o raio da circunferência circunscrita mede 8 cm. Sabendo que R = 2r, quanto mede o raio da inscrita?", ["2 cm", "4 cm", "8 cm", "16 cm"], 1, "Como R = 2r, temos 8 = 2r e r = 4 cm.", "triangulosEspeciais", { calculation: true, visual: "triangulo-centros" });
+  addMaterialQuestion(T, "Difícil", "O incentro I está a igual distância dos três lados. Se duas dessas distâncias medem x + 2 e 9 cm, quanto vale x?", ["5", "6", "7", "11"], 2, "As distâncias do incentro aos lados são iguais: x + 2 = 9, então x = 7.", "centrosAplicados", { calculation: true, visual: "triangulo-centros", diagram: { tipo: "incentro-distancias", distancias: ["x + 2", "9 cm"] } });
+  addMaterialQuestion(T, "Difícil", "O circuncentro O está à mesma distância dos vértices. Se OA = 3x − 1 e OB = 14 cm, quanto vale x?", ["4", "5", "6", "13"], 1, "OA = OB. Assim, 3x − 1 = 14, 3x = 15 e x = 5.", "centrosAplicados", { calculation: true, visual: "triangulo-centros", diagram: { tipo: "circuncentro-raios", raios: ["OA = 3x − 1", "OB = 14 cm"] } });
+  addMaterialQuestion(T, "Difícil", "Num triângulo equilátero, o raio da circunferência circunscrita mede 8 cm. Sabendo que R = 2r, quanto mede o raio da inscrita?", ["2 cm", "4 cm", "8 cm", "16 cm"], 1, "Como R = 2r, temos 8 = 2r e r = 4 cm.", "triangulosEspeciais", { calculation: true, visual: "triangulo-centros", diagram: { tipo: "equilatero-circunferencias", raioExterno: "R = 8 cm", raioInterno: "r = ?" } });
 
   const P = topics.polygons;
 
@@ -261,22 +363,22 @@ perguntas.push(
   addMaterialQuestion(P, "Fácil", "Ângulos opostos de um paralelogramo medem 5x − 10° e 3x + 30°. Quanto vale x?", ["15", "20", "25", "30"], 1, "Ângulos opostos são congruentes: 5x − 10 = 3x + 30. Assim, 2x = 40 e x = 20.", "paralelogramosPropriedades", { calculation: true, visual: "quadrilatero-angulos", diagram: { tipo: "quadrilatero-angulos-calculo", forma: 70, angulos: ["5x − 10°", "", "3x + 30°", ""] } });
   addMaterialQuestion(P, "Fácil", "Lados opostos de um paralelogramo medem 3x + 2 cm e 20 cm. Quanto vale x?", ["5", "6", "7", "9"], 1, "Lados opostos são congruentes: 3x + 2 = 20, então x = 6.", "paralelogramosPropriedades", { calculation: true, visual: "quadrilateros-tipos", diagram: { tipo: "paralelogramo-lados-calculo", lados: ["3x + 2 cm", "20 cm"] } });
   addMaterialQuestion(P, "Fácil", "Uma diagonal de um paralelogramo é dividida em segmentos 2x − 1 e x + 5. Quanto vale x?", ["4", "5", "6", "7"], 2, "As diagonais se cortam ao meio: 2x − 1 = x + 5, portanto x = 6.", "paralelogramosPropriedades", { calculation: true, visual: "quadrilatero-area", diagram: { tipo: "paralelogramo-diagonais-calculo", segmentos: ["2x − 1", "x + 5"] } });
-  addMaterialQuestion(P, "Fácil", "A diagonal de um retângulo mede 18 cm. Quanto mede cada metade determinada pelo encontro das diagonais?", ["6 cm", "9 cm", "12 cm", "18 cm"], 1, "As diagonais do retângulo cortam-se ao meio: 18 ÷ 2 = 9 cm.", "hierarquiaQuadrilateros", { calculation: true, visual: "quadrilatero-area" });
-  addMaterialQuestion(P, "Fácil", "Uma diagonal do quadrado divide um ângulo interno. Quanto mede cada parte?", ["30°", "45°", "60°", "90°"], 1, "O ângulo interno mede 90° e a diagonal é bissetriz: 90° ÷ 2 = 45°.", "hierarquiaQuadrilateros", { calculation: true, visual: "quadrado-area" });
+  addMaterialQuestion(P, "Fácil", "A diagonal de um retângulo mede 18 cm. Quanto mede cada metade determinada pelo encontro das diagonais?", ["6 cm", "9 cm", "12 cm", "18 cm"], 1, "As diagonais do retângulo cortam-se ao meio: 18 ÷ 2 = 9 cm.", "hierarquiaQuadrilateros", { calculation: true, visual: "quadrilatero-area", diagram: { tipo: "retangulo-diagonais", diagonal: "18 cm", metades: ["x", "x"] } });
+  addMaterialQuestion(P, "Fácil", "Uma diagonal do quadrado divide um ângulo interno. Quanto mede cada parte?", ["30°", "45°", "60°", "90°"], 1, "O ângulo interno mede 90° e a diagonal é bissetriz: 90° ÷ 2 = 45°.", "hierarquiaQuadrilateros", { calculation: true, visual: "quadrado-area", diagram: { tipo: "quadrado-diagonal", partes: ["x", "x"], total: "90°" } });
   addMaterialQuestion(P, "Fácil", "Em que medida as diagonais de um losango se cruzam?", ["30°", "45°", "60°", "90°"], 3, "As diagonais de um losango são perpendiculares e formam quatro ângulos de 90°.", "hierarquiaQuadrilateros", { calculation: true, visual: "losango", diagram: { tipo: "losango-calculo", diagonalMaior: "D", diagonalMenor: "d" } });
-  addMaterialQuestion(P, "Fácil", "Em um trapézio, um ângulo junto a um lado não base mede 72°. Quanto mede o outro ângulo desse mesmo lado?", ["98°", "108°", "118°", "288°"], 1, "Os ângulos do mesmo lado são suplementares: 180° − 72° = 108°.", "trapezios", { calculation: true, visual: "trapezio" });
+  addMaterialQuestion(P, "Fácil", "Em um trapézio, um ângulo junto a um lado não base mede 72°. Quanto mede o outro ângulo desse mesmo lado?", ["98°", "108°", "118°", "288°"], 1, "Os ângulos do mesmo lado são suplementares: 180° − 72° = 108°.", "trapezios", { calculation: true, visual: "trapezio", diagram: { tipo: "trapezio-angulos", angulos: ["72°", "x"], forma: 72 } });
 
-  addMaterialQuestion(P, "Médio", "Dois ângulos do mesmo lado de um trapézio medem x e x + 20°. Quanto vale x?", ["70°", "80°", "90°", "100°"], 1, "x + x + 20 = 180, então 2x = 160 e x = 80°.", "trapezios", { calculation: true, visual: "trapezio" });
-  addMaterialQuestion(P, "Médio", "Em um trapézio isósceles, um ângulo da base maior mede 70°. Quanto mede o ângulo adjacente da base menor?", ["70°", "90°", "100°", "110°"], 3, "Ângulos no mesmo lado não base são suplementares: 180° − 70° = 110°.", "trapezios", { calculation: true, visual: "trapezio" });
-  addMaterialQuestion(P, "Médio", "Os ângulos de um quadrilátero medem x, x + 20°, 100° e 120°. Quanto vale x?", ["50°", "60°", "70°", "80°"], 1, "x + x + 20 + 100 + 120 = 360. Assim, 2x = 120 e x = 60°.", "paralelogramosPropriedades", { calculation: true, visual: "quadrilatero-angulos", diagram: { tipo: "quadrilatero-angulos-calculo", angulos: ["60°", "80°", "100°", "120°"] } });
+  addMaterialQuestion(P, "Médio", "Dois ângulos do mesmo lado de um trapézio medem x e x + 20°. Quanto vale x?", ["70°", "80°", "90°", "100°"], 1, "x + x + 20 = 180, então 2x = 160 e x = 80°.", "trapezios", { calculation: true, visual: "trapezio", diagram: { tipo: "trapezio-angulos", angulos: ["x", "x + 20°"], forma: 80 } });
+  addMaterialQuestion(P, "Médio", "Em um trapézio isósceles, um ângulo da base maior mede 70°. Quanto mede o ângulo adjacente da base menor?", ["70°", "90°", "100°", "110°"], 3, "Ângulos no mesmo lado não base são suplementares: 180° − 70° = 110°.", "trapezios", { calculation: true, visual: "trapezio", diagram: { tipo: "trapezio-angulos", angulos: ["70°", "x"], forma: 70, isosceles: true } });
+  addMaterialQuestion(P, "Médio", "Os ângulos de um quadrilátero medem x, x + 20°, 100° e 120°. Quanto vale x?", ["50°", "60°", "70°", "80°"], 1, "x + x + 20 + 100 + 120 = 360. Assim, 2x = 120 e x = 60°.", "paralelogramosPropriedades", { calculation: true, visual: "quadrilatero-angulos", diagram: { tipo: "quadrilatero-quatro-angulos", angulos: ["x", "x + 20°", "100°", "120°"] } });
   addMaterialQuestion(P, "Médio", "Um polígono regular tem 12 lados. Quanto mede seu ângulo central?", ["24°", "30°", "36°", "45°"], 1, "Ângulo central = 360° ÷ 12 = 30°.", "anguloCentralPoligonos", { calculation: true, visual: "poligono-regular", diagram: { tipo: "poligono-calculo", n: 12, centro: "12 lados", detalhe: "central = x" } });
   addMaterialQuestion(P, "Médio", "O ângulo central de um pentadecágono regular mede:", ["20°", "24°", "30°", "36°"], 1, "Pentadecágono tem 15 lados: 360° ÷ 15 = 24°.", "anguloCentralPoligonos", { calculation: true, visual: "poligono-regular", diagram: { tipo: "poligono-calculo", n: 15, centro: "15 lados", detalhe: "central = x" } });
   addMaterialQuestion(P, "Médio", "O ângulo central de um polígono regular mede 20°. Quantos lados ele possui?", ["15", "16", "18", "20"], 2, "n = 360° ÷ 20° = 18 lados.", "anguloCentralPoligonos", { calculation: true, visual: "poligono-angulos", diagram: { tipo: "poligono-calculo", n: 18, ocultarLados: true, centro: "n lados", detalhe: "central = 20°" } });
-  addMaterialQuestion(P, "Médio", "Em um polígono regular, o ângulo central mede 30°. Quanto mede cada ângulo interno?", ["120°", "135°", "150°", "160°"], 2, "O externo também mede 30°. Como interno e externo são suplementares, o interno mede 180° − 30° = 150°.", "anguloCentralPoligonos", { calculation: true, visual: "poligono-angulos" });
+  addMaterialQuestion(P, "Médio", "Em um polígono regular, o ângulo central mede 30°. Quanto mede cada ângulo interno?", ["120°", "135°", "150°", "160°"], 2, "O externo também mede 30°. Como interno e externo são suplementares, o interno mede 180° − 30° = 150°.", "anguloCentralPoligonos", { calculation: true, visual: "poligono-angulos", diagram: { tipo: "poligono-central-interno", n: 12, central: "30°", interno: "x" } });
   addMaterialQuestion(P, "Médio", "Qual é a soma dos ângulos internos de um polígono de 18 lados?", ["2.520°", "2.700°", "2.880°", "3.060°"], 2, "S = (18 − 2) × 180° = 16 × 180° = 2.880°.", "anguloCentralPoligonos", { calculation: true, visual: "poligono-angulos", diagram: { tipo: "poligono-calculo", n: 18, centro: "18 lados", detalhe: "S = ?" } });
 
   addMaterialQuestion(P, "Difícil", "Quantas diagonais possui um dodecágono?", ["44", "48", "54", "60"], 2, "D = 12(12 − 3)/2 = 12 × 9/2 = 54.", "anguloCentralPoligonos", { calculation: true, visual: "poligono-diagonais", diagram: { tipo: "poligono-calculo", n: 12, centro: "12 lados", detalhe: "diagonais = ?" } });
   addMaterialQuestion(P, "Difícil", "Um polígono possui 35 diagonais. Quantos lados ele tem?", ["8", "9", "10", "12"], 2, "Testando n = 10: 10(10 − 3)/2 = 10 × 7/2 = 35.", "anguloCentralPoligonos", { calculation: true, visual: "poligono-diagonais", diagram: { tipo: "poligono-calculo", n: 10, ocultarLados: true, centro: "n lados", detalhe: "D = 35" } });
   addMaterialQuestion(P, "Difícil", "Na construção de um hexágono regular inscrito em uma circunferência de raio 7 cm, quanto mede cada lado?", ["3,5 cm", "7 cm", "14 cm", "21 cm"], 1, "No hexágono regular inscrito, cada lado tem a mesma medida do raio.", "construcoesFluxogramas", { calculation: true, visual: "hexagono-inscrito", diagram: { tipo: "poligono-calculo", n: 6, centro: "hexágono", detalhe: "raio = 7 cm" } });
-  addMaterialQuestion(P, "Difícil", "Para construir um ângulo de 60°, depois de traçar a semirreta e um arco com centro no vértice, qual é o próximo passo essencial?", ["Alterar livremente a abertura do compasso", "Marcar, com a mesma abertura, um segundo arco a partir da primeira interseção", "Traçar imediatamente uma perpendicular", "Dividir a semirreta em seis partes"], 1, "A mesma abertura produz um triângulo equilátero; a nova interseção determina a segunda semirreta do ângulo de 60°.", "construcoesFluxogramas", { calculation: true, visual: "construcao-angulos" });
+  addMaterialQuestion(P, "Difícil", "Para construir um ângulo de 60°, depois de traçar a semirreta e um arco com centro no vértice, qual é o próximo passo essencial?", ["Alterar livremente a abertura do compasso", "Marcar, com a mesma abertura, um segundo arco a partir da primeira interseção", "Traçar imediatamente uma perpendicular", "Dividir a semirreta em seis partes"], 1, "A mesma abertura produz um triângulo equilátero; a nova interseção determina a segunda semirreta do ângulo de 60°.", "construcoesFluxogramas", { calculation: true, visual: "construcao-angulos", diagram: { tipo: "construcao-angulo-60" } });
 })();
