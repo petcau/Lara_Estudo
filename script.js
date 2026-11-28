@@ -1602,6 +1602,14 @@ function renderLearnGuide() {
       });
       article.append(exampleLabel, list);
     }
+    if (section.figura) {
+      const exampleFigure = document.createElement("div");
+      exampleFigure.className = "learn-example-figure";
+      exampleFigure.innerHTML = section.figura.guia
+        ? createGeometryWorkedDiagram(section.figura.guia, section.figura.indice || 0)
+        : createGeometryQuestionDiagram(section.figura);
+      article.appendChild(exampleFigure);
+    }
     learnSections.appendChild(article);
   });
 
@@ -1632,10 +1640,16 @@ function createGeometryQuestionDiagram(spec) {
     return `${open("Triângulo com ângulos indicados")}
       <path d="${trianglePath(triangle)}" fill="#eee9ff" stroke="#7157d9" stroke-width="5"/>
       <path d="${geometryAngleArc(left, apex, right)} ${geometryAngleArc(apex, left, right)} ${geometryAngleArc(right, apex, left)}" fill="none" stroke="#df7a30" stroke-width="4"/>
-      ${[[left, apex, right, spec.angulos[0]], [apex, left, right, spec.angulos[1]], [right, apex, left, spec.angulos[2]]].map(([vertex, pointA, pointB, text]) => {
-        const point = geometryAngleLabelPoint(vertex, pointA, pointB);
-        return label(point.x, point.y, text);
-      }).join("")}${close}`;
+      ${(() => {
+        const spots = [[left, apex, right], [apex, left, right], [right, apex, left]].map(([vertex, pointA, pointB]) => geometryAngleLabelPoint(vertex, pointA, pointB));
+        // Base estreita: os rótulos dos ângulos da base vão para baixo, fora da figura, para não se sobreporem.
+        if (Math.abs(spots[2].x - spots[0].x) < 46) {
+          return label(geometryRound(left.x - 6), geometryRound(left.y + 22), spec.angulos[0], "end")
+            + label(spots[1].x, spots[1].y, spec.angulos[1])
+            + label(geometryRound(right.x + 6), geometryRound(right.y + 22), spec.angulos[2], "start");
+        }
+        return spots.map((spot, index) => label(spot.x, spot.y, spec.angulos[index])).join("");
+      })()}${close}`;
   }
 
   if (spec.tipo === "triangulo-area") return `${open("Triângulo com base e altura indicadas")}
@@ -1863,11 +1877,71 @@ function createGeometryQuestionDiagram(spec) {
   if (spec.tipo === "mediatriz") return `${open("Ponto sobre a mediatriz de um segmento")}
     <path d="M70 180h340" stroke="#7157d9" stroke-width="6"/><path d="M240 30v190" stroke="#2b9b74" stroke-width="5" stroke-dasharray="8 6"/>${geometryRightAngleMarker({ x: 240, y: 180 }, { x: 240, y: 30 }, { x: 410, y: 180 }, 20)}
     <path d="M240 45 70 180M240 45 410 180" stroke="#3278c8" stroke-width="4"/><circle cx="240" cy="45" r="7" fill="#df7a30"/>
-    ${label(142, 105, spec.distancias[0])}${label(338, 105, spec.distancias[1])}${label(62, 205, "A")}${label(418, 205, "B")}${spec.partes ? `<path d="M155 172v16M325 172v16" stroke="#df7a30" stroke-width="4" stroke-linecap="round"/>${label(155, 205, spec.partes[0])}${label(325, 205, spec.partes[1])}` : ""}${close}`;
+    ${label(142, 105, spec.distancias[0])}${label(338, 105, spec.distancias[1])}${label(62, 205, spec.extremos?.[0] || "A")}${label(418, 205, spec.extremos?.[1] || "B")}${spec.partes ? `<path d="M155 172v16M325 172v16" stroke="#df7a30" stroke-width="4" stroke-linecap="round"/>${label(155, 205, spec.partes[0])}${label(325, 205, spec.partes[1])}` : ""}${close}`;
 
   if (spec.tipo === "retangulo") return `${open("Retângulo com medidas indicadas")}
     <path d="M85 45h310v145H85Z" fill="#e8f8f1" stroke="#2b9b74" stroke-width="5"/>${geometryRightAngleMarker({ x: 85, y: 190 }, { x: 85, y: 45 }, { x: 395, y: 190 }, 20)}${geometryRightAngleMarker({ x: 395, y: 190 }, { x: 395, y: 45 }, { x: 85, y: 190 }, 20)}
     ${label(240, 220, spec.base)}${label(65, 122, spec.altura)}${spec.interno ? label(240, 125, spec.interno) : ""}${close}`;
+
+  if (spec.tipo === "equilatero-eixo") {
+    const side = 200;
+    const height = side * Math.sqrt(3) / 2;
+    const left = { x: 240 - side / 2, y: 200 };
+    const right = { x: 240 + side / 2, y: 200 };
+    const apex = { x: 240, y: 200 - height };
+    const foot = { x: 240, y: 200 };
+    return `${open("Triângulo equilátero com eixo de simetria")}
+    <path d="M${geometryPoint(left)} L${geometryPoint(apex)} L${geometryPoint(right)} Z" fill="#e7f2ff" stroke="#3278c8" stroke-width="5"/>
+    <path d="M${geometryPoint(apex)} L${geometryPoint(foot)}" stroke="#7157d9" stroke-width="5" stroke-dasharray="9 6"/>${geometryRightAngleMarker(foot, apex, right, 16)}
+    ${geometrySideTicks(left, apex, 1)}${geometrySideTicks(apex, right, 1)}${geometrySideTicks(left, foot, 2)}${geometrySideTicks(foot, right, 2)}
+    ${label(190, 222, spec.partes?.[0] || "")}${label(290, 222, spec.partes?.[1] || "")}${spec.lado ? label(geometryRound((left.x + apex.x) / 2 - 34), geometryRound((left.y + apex.y) / 2), spec.lado) : ""}${close}`;
+  }
+
+  if (spec.tipo === "retangulo-ortocentro") return `${open("Triângulo retângulo cujos catetos são alturas e se encontram no vértice reto")}
+    <path d="M110 195H390L110 40Z" fill="#e8f8f1" stroke="#2b9b74" stroke-width="5"/>
+    <path d="M110 195V40M110 195H390" stroke="#7157d9" stroke-width="6"/>${geometryRightAngleMarker({ x: 110, y: 195 }, { x: 110, y: 40 }, { x: 390, y: 195 }, 20)}
+    <circle cx="110" cy="195" r="8" fill="#df7a30"/>
+    ${label(92, 120, "altura", "end")}${label(250, 222, "altura")}${label(128, 178, "ortocentro", "start")}${close}`;
+
+  if (spec.tipo === "construcao-mediatriz") {
+    const a = { x: 130, y: 150 };
+    const b = { x: 350, y: 150 };
+    const radius = spec.raio || 150;
+    const half = (b.x - a.x) / 2;
+    const rise = Math.sqrt(Math.max(radius * radius - half * half, 0));
+    const top = { x: 240, y: geometryRound(150 - rise) };
+    const bottom = { x: 240, y: geometryRound(150 + rise) };
+    const arc = (center, from, to) => {
+      const point = (deg) => ({ x: center.x + radius * Math.cos(deg * Math.PI / 180), y: center.y - radius * Math.sin(deg * Math.PI / 180) });
+      return `M${geometryPoint(point(from))} A${radius} ${radius} 0 0 0 ${geometryPoint(point(to))}`;
+    };
+    const angleA = Math.atan2(rise, half) * 180 / Math.PI;
+    return `${open("Construção da mediatriz com dois arcos de mesma abertura")}
+    <path d="M${geometryPoint(a)} L${geometryPoint(b)}" stroke="#7157d9" stroke-width="6" stroke-linecap="round"/>
+    <path d="${arc(a, angleA + 12, angleA - 12)} ${arc(a, -angleA + 12, -angleA - 12)} ${arc(b, 180 - angleA - 12, 180 - angleA + 12)} ${arc(b, 180 + angleA - 12, 180 + angleA + 12)}" fill="none" stroke="#3278c8" stroke-width="4" stroke-dasharray="7 5"/>
+    <path d="M240 ${Math.max(top.y - 12, 12)}V${Math.min(bottom.y + 12, 228)}" stroke="#2b9b74" stroke-width="5" stroke-dasharray="9 6"/>${geometryRightAngleMarker({ x: 240, y: 150 }, top, b, 14)}
+    <circle cx="240" cy="${top.y}" r="6" fill="#df7a30"/><circle cx="240" cy="${bottom.y}" r="6" fill="#df7a30"/>
+    ${label(118, 175, "A")}${label(362, 175, "B")}${label(185, 145, spec.segmento || "")}${label(258, 58, spec.abertura || "", "start")}${close}`;
+  }
+
+  if (spec.tipo === "pentagono-casa") {
+    // Quadrado de lado 90 com triângulo equilátero em cima: cinco lados iguais, ângulos 90°, 90°, 150°, 150° e 60°.
+    const side = 100;
+    const bottomLeft = { x: 240 - side / 2, y: 210 };
+    const bottomRight = { x: 240 + side / 2, y: 210 };
+    const topLeft = { x: bottomLeft.x, y: bottomLeft.y - side };
+    const topRight = { x: bottomRight.x, y: bottomRight.y - side };
+    const apex = { x: 240, y: topLeft.y - side * Math.sqrt(3) / 2 };
+    const points = [bottomLeft, topLeft, apex, topRight, bottomRight];
+    const ticks = points.map((point, index) => geometrySideTicks(point, points[(index + 1) % points.length], 1)).join("");
+    const angleLabels = points.map((vertex, index) => {
+      const spot = geometryAngleLabelPoint(vertex, points[(index + 4) % 5], points[(index + 1) % 5], 24);
+      return label(spot.x, spot.y, ["90°", "150°", "60°", "150°", "90°"][index]);
+    }).join("");
+    return `${open("Pentágono com cinco lados iguais e ângulos diferentes")}
+    <path d="${polygonPath(points)}" fill="#eee9ff" stroke="#7157d9" stroke-width="5"/>${ticks}${angleLabels}
+    ${label(320, 120, "lados iguais", "start")}${label(320, 146, "ângulos diferentes", "start")}${close}`;
+  }
 
   if (spec.tipo === "comprimento") return `${open("Segmento com uma única dimensão")}
     <path d="M80 130H400" stroke="#2b9b74" stroke-width="7" stroke-linecap="round"/><path d="M80 112v36M400 112v36" stroke="#df7a30" stroke-width="5" stroke-linecap="round"/>
