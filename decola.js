@@ -18,6 +18,19 @@
     historia: '<svg viewBox="0 0 24 24"><path d="M4 21h16M5 21V10M19 21V10M9 21V10M15 21V10M3 10l9-6 9 6H3Z"/></svg>',
     geografia: '<svg viewBox="0 0 24 24"><path d="M9 4 3 6v14l6-2 6 2 6-2V4l-6 2-6-2Z"/><path d="M9 4v14M15 6v14"/></svg>',
     todas: '<svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg>',
+    literatura: '<svg viewBox="0 0 24 24"><path d="M5 4h11a3 3 0 0 1 3 3v13H8a3 3 0 0 1-3-3V4Z"/><path d="M5 17a3 3 0 0 1 3-3h11M9 8h6"/></svg>',
+    espanhol: '<svg viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4V5Z"/><path d="M9 10h6M12 7v6"/></svg>',
+    artes: '<svg viewBox="0 0 24 24"><path d="M12 3a9 9 0 1 0 0 18c1.2 0 1.8-.9 1.4-2-.5-1.3.4-2.5 1.8-2.5H18a3 3 0 0 0 3-3C21 7 17 3 12 3Z"/><circle cx="7.5" cy="11" r="1"/><circle cx="10" cy="7" r="1"/><circle cx="15" cy="7.5" r="1"/></svg>',
+    educacaoFisica: '<svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3.5 9.5c5 1.5 12 1.5 17 0M3.5 14.5c5-1.5 12-1.5 17 0M12 3v18"/></svg>',
+    tecnologia: '<svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4M9 9l-2 1.5L9 12M15 9l2 1.5-2 1.5"/></svg>',
+    redacao: '<svg viewBox="0 0 24 24"><path d="M4 20h4L19 9l-4-4L4 16v4Z"/><path d="M13 7l4 4M4 20h16"/></svg>',
+    filosofia: '<svg viewBox="0 0 24 24"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.5 10.9c.6.5 1 1.2 1 2V16h5v-.1c0-.8.4-1.5 1-2A6 6 0 0 0 12 3Z"/></svg>',
+    sociologia: '<svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><circle cx="17" cy="9" r="2.5"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6M15 14.5c3 0 6 1.8 6 5.5"/></svg>',
+    biologia: '<svg viewBox="0 0 24 24"><path d="M7 3c0 6 10 6 10 12s-10 0-10 6M17 3c0 6-10 6-10 12s10 0 10 6"/><path d="M8 7h8M8 17h8"/></svg>',
+    quimica: '<svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="2"/><ellipse cx="12" cy="12" rx="9" ry="3.5"/><ellipse cx="12" cy="12" rx="9" ry="3.5" transform="rotate(60 12 12)"/><ellipse cx="12" cy="12" rx="9" ry="3.5" transform="rotate(120 12 12)"/></svg>',
+    fisica: '<svg viewBox="0 0 24 24"><path d="M13 2 4 14h7l-1 8 9-12h-7l1-8Z"/></svg>',
+    estatistica: '<svg viewBox="0 0 24 24"><path d="M4 20V4M4 20h16"/><path d="M8 16v-4M12 16V8M16 16v-6"/></svg>',
+    algebra: '<svg viewBox="0 0 24 24"><path d="M4 20 20 4M4 4c4 0 6 4 8 8s4 8 8 8"/></svg>',
     padrao: '<svg viewBox="0 0 24 24"><path d="M4 19V5a2 2 0 0 1 2-2h14v16H6a2 2 0 0 0-2 2Zm0 0a2 2 0 0 0 2 2h14"/></svg>',
   };
 
@@ -84,18 +97,97 @@
     return card;
   }
 
+  /* ---------- Matérias do ENEM no portal (por área) ---------- */
+  const AREAS_ENEM = [
+    { nome: "Linguagens, Códigos e suas Tecnologias", materias: [
+      ["Português", "portugues", "violet"], ["Literatura", "literatura", "violet"], ["Inglês", "ingles", "blue"],
+      ["Espanhol", "espanhol", "blue"], ["Artes", "artes", "violet"], ["Educação Física", "educacaoFisica", "blue"],
+      ["Tecnologias da Informação e Comunicação", "tecnologia", "navy"],
+    ] },
+    { nome: "Redação", materias: [["Redação", "redacao", "orange"]] },
+    { nome: "Ciências Humanas e suas Tecnologias", materias: [
+      ["História", "historia", "brown"], ["Geografia", "geografia", "teal"], ["Filosofia", "filosofia", "brown"], ["Sociologia", "sociologia", "teal"],
+    ] },
+    { nome: "Ciências da Natureza e suas Tecnologias", materias: [
+      ["Ciências", "ciencias", "green"], ["Biologia", "biologia", "green"], ["Química", "quimica", "green"], ["Física", "fisica", "green"],
+    ] },
+    { nome: "Matemática e suas Tecnologias", materias: [
+      ["Geometria", "geometria", "orange"], ["Aritmética e proporção", "matematica", "orange"],
+      ["Álgebra e funções", "algebra", "orange"], ["Estatística e probabilidade", "estatistica", "orange"],
+    ] },
+  ];
+
+  // Matéria ainda sem questões: cartão esmaecido, sem ação.
+  function buildSoonCard(name, icon, tone) {
+    const card = document.createElement("div");
+    card.className = `subject-card subject-card--soon tone-${tone}`;
+    card.setAttribute("aria-label", `${name}: ainda sem questões`);
+    card.innerHTML = `
+      <span class="subject-icon" aria-hidden="true">${ICONS[icon] || ICONS.padrao}</span>
+      <span class="subject-info"><strong></strong></span>`;
+    card.querySelector("strong").textContent = name;
+    return card;
+  }
+
+  function renderPortalAreas(container) {
+    const subjects = unique(questions.map((q) => q.materia));
+    const used = new Set();
+    const groups = AREAS_ENEM.map((area) => {
+      const cards = area.materias.map(([name, icon, tone]) => {
+        const subject = subjects.find((item) => normalize(splitName(item).name) === normalize(name));
+        if (!subject) return buildSoonCard(name, icon, tone);
+        used.add(subject);
+        return buildSubjectCard(subject, questions.filter((q) => q.materia === subject), false);
+      });
+      return [area.nome, cards];
+    });
+    // Matérias com questões que não estão na lista do ENEM continuam aparecendo.
+    const others = subjects.filter((subject) => !used.has(subject));
+    if (others.length) groups.push(["Outras matérias", others.map((subject) => buildSubjectCard(subject, questions.filter((q) => q.materia === subject), false))]);
+    groups.push(["Simulado", [buildSubjectCard(ALL_SUBJECTS, questions, false)]]);
+
+    container.classList.add("is-areas");
+    container.replaceChildren(...groups.map(([title, cards]) => {
+      const section = document.createElement("section");
+      section.className = "area-group";
+      const heading = document.createElement("h3");
+      heading.className = "area-title";
+      heading.textContent = title;
+      const available = cards.filter((card) => !card.classList.contains("subject-card--soon")).length;
+      const count = document.createElement("span");
+      count.className = "area-count";
+      count.textContent = `${available} de ${cards.length} ${cards.length === 1 ? "matéria disponível" : "matérias disponíveis"}`;
+      if (title !== "Simulado") heading.appendChild(count);
+      // Disponíveis em cartões grandes; as ainda sem questões numa faixa compacta logo abaixo.
+      section.appendChild(heading);
+      const ready = cards.filter((card) => !card.classList.contains("subject-card--soon"));
+      const soon = cards.filter((card) => card.classList.contains("subject-card--soon"));
+      if (ready.length) {
+        const grid = document.createElement("div");
+        grid.className = "subject-grid area-grid";
+        grid.append(...ready);
+        section.appendChild(grid);
+      }
+      if (soon.length) {
+        const soonGrid = document.createElement("div");
+        soonGrid.className = "area-soon-grid";
+        soonGrid.append(...soon);
+        section.appendChild(soonGrid);
+      }
+      return section;
+    }));
+  }
+
   function renderSubjects() {
     const subjects = unique(questions.map((q) => q.materia));
-    [
-      [document.querySelector("#portal-subjects"), false],
-      [document.querySelector("#home-subjects"), true],
-    ].forEach(([container, compact]) => {
-      if (!container) return;
-      container.replaceChildren(
-        ...subjects.map((subject) => buildSubjectCard(subject, questions.filter((q) => q.materia === subject), compact)),
-        ...(compact ? [] : [buildSubjectCard(ALL_SUBJECTS, questions, false)]),
+    const portalContainer = document.querySelector("#portal-subjects");
+    if (portalContainer) renderPortalAreas(portalContainer);
+    const homeContainer = document.querySelector("#home-subjects");
+    if (homeContainer) {
+      homeContainer.replaceChildren(
+        ...subjects.map((subject) => buildSubjectCard(subject, questions.filter((q) => q.materia === subject), true)),
       );
-    });
+    }
 
     const values = {
       questions: questions.length.toLocaleString("pt-BR"),

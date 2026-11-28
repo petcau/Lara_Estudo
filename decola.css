@@ -1634,7 +1634,6 @@ body.solution-open { overflow: hidden; }
 .content-choice.is-pending:hover { background: transparent; }
 .content-choice.is-pending small { color: var(--orange-ink, #b84400); font-weight: 700; }
 .chapter-group.is-pending .chapter-toggle .chapter-soon { margin-right: 0; }
-.chapter-group.is-pending .chapter-toggle .chapter-count { display: none; }
 
 /* Filtros de dificuldade e tipo ao lado do título */
 .chapter-field .chapter-filters { grid-column: 3; grid-row: 1; display: flex; flex-direction: column; gap: 8px; align-items: flex-end; }
@@ -1745,3 +1744,67 @@ body.solution-open { overflow: hidden; }
 .content-choice.is-empty small { color: #b3bdc9; }
 .content-choice.is-empty span { color: var(--muted); }
 .chapter-count, .content-choice small { transition: color .2s; }
+
+/* ---------- Portal: matérias por área do ENEM ---------- */
+#portal-subjects.is-areas { display: flex; flex-direction: column; gap: 28px; }
+.area-group { display: flex; flex-direction: column; gap: 12px; }
+.area-title {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin: 0;
+  padding-bottom: 8px;
+  color: var(--navy);
+  border-bottom: 1px solid var(--line);
+  font-size: 1.1rem;
+  font-weight: 800;
+}
+.area-count { color: var(--muted); font-size: 0.8rem; font-weight: 600; }
+.area-grid { grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); }
+.subject-card--soon {
+  grid-template-columns: 44px 1fr;
+  align-items: center;
+  align-content: center;
+  gap: 12px;
+  min-height: 0;
+  padding: 14px 16px;
+  background: #fbfcfd;
+  border-style: dashed;
+  box-shadow: none;
+  cursor: default;
+}
+.subject-card--soon:hover { border-color: var(--line); box-shadow: none; transform: none; }
+.subject-card--soon .subject-icon { width: 44px; height: 44px; border-radius: 12px; grid-row: span 2; opacity: .75; }
+.subject-card--soon .subject-icon svg { width: 22px; height: 22px; }
+.subject-card--soon .subject-info strong { color: var(--muted); font-size: 0.95rem; font-weight: 700; }
+.subject-soon {
+  grid-column: 2;
+  justify-self: start;
+  padding: 2px 9px;
+  border-radius: 999px;
+  background: #fff3e8;
+  color: var(--orange-ink, #b84400);
+  font-size: 0.7rem;
+  font-weight: 700;
+}
+.area-soon-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 10px; }
+@media (max-width: 560px) {
+  .area-soon-grid { grid-template-columns: 1fr 1fr; gap: 8px; }
+  .subject-card--soon { grid-template-columns: 1fr; gap: 6px; padding: 12px; }
+  .subject-card--soon .subject-icon { width: 34px; height: 34px; grid-row: auto; }
+  .subject-card--soon .subject-icon svg { width: 18px; height: 18px; }
+  .subject-card--soon .subject-info strong { font-size: 0.85rem; }
+  .subject-soon { grid-column: 1; }
+}
+@media (max-width: 560px) {
+  .area-soon-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .area-soon-grid .subject-card.subject-card--soon { grid-template-columns: 1fr; column-gap: 0; row-gap: 6px; padding: 12px; }
+  .area-soon-grid .subject-card.subject-card--soon .subject-icon { grid-row: auto; }
+  .area-soon-grid .subject-card.subject-card--soon .subject-info strong { overflow-wrap: anywhere; }
+}
+/* Cartões de matérias ainda sem questões: só ícone e nome */
+.area-soon-grid .subject-card.subject-card--soon .subject-icon { grid-row: auto; }
+.area-soon-grid .subject-card.subject-card--soon { align-items: center; }
+.content-choice.is-pending small { color: #b3bdc9; font-weight: 600; }

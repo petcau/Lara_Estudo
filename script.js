@@ -471,7 +471,7 @@ function createChapterChoice(value, label, checked, isAll = false) {
 }
 
 // Capítulo com seus conteúdos: a seta expande e retrai a lista de conteúdos.
-// Capítulo da estrutura que ainda não tem questões: aparece como "Em breve".
+// Capítulo da estrutura que ainda não tem questões: aparece esmaecido, sem seleção.
 function createPendingChapter(chapter, subjects, index) {
   const group = document.createElement("div");
   group.className = "chapter-group is-pending";
@@ -487,7 +487,7 @@ function createPendingChapter(chapter, subjects, index) {
   toggle.setAttribute("aria-expanded", "false");
   toggle.setAttribute("aria-controls", listId);
   toggle.setAttribute("aria-label", `Mostrar assuntos de ${chapter}`);
-  toggle.innerHTML = `<span class="chapter-soon">Em breve</span><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 7.5 10 12.5 15 7.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
+  toggle.innerHTML = `<span class="chapter-count">0 questões</span><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 7.5 10 12.5 15 7.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
   row.append(name, toggle);
 
   const contents = document.createElement("div");
@@ -497,7 +497,7 @@ function createPendingChapter(chapter, subjects, index) {
   subjects.forEach((subject) => {
     const item = document.createElement("div");
     item.className = "content-choice is-pending";
-    item.innerHTML = "<span></span><small>Em breve</small>";
+    item.innerHTML = "<span></span><small>0 questões</small>";
     item.querySelector("span").textContent = subject;
     contents.appendChild(item);
   });
@@ -556,7 +556,7 @@ function createChapterGroup(chapter, chapterQuestions, index, pendingSubjects = 
   pendingSubjects.forEach((subject) => {
     const item = document.createElement("div");
     item.className = "content-choice is-pending";
-    item.innerHTML = `<span></span><small>Em breve</small>`;
+    item.innerHTML = `<span></span><small>0 questões</small>`;
     item.querySelector("span").textContent = subject;
     contents.appendChild(item);
   });
