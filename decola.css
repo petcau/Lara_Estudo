@@ -1238,3 +1238,6 @@ summary:focus-visible {
   .brand-logo { height: 40px; }
   .brand-logo--white { height: 56px; }
 }
+
+/* Cartões de matéria como links (página inicial) */
+a.subject-card { text-decoration: none; }

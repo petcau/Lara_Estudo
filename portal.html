@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Portal Educacional do Decola ENEM: escolha a matéria, monte seu quiz e acompanhe seu desempenho."
+    />
+    <meta name="theme-color" content="#0a2540" />
+    <title>Portal Educacional — Decola ENEM</title>
+    <link rel="icon" type="image/png" sizes="32x32" href="assets/web/favicon-32.png" />
+    <link rel="icon" type="image/png" sizes="64x64" href="assets/web/favicon-64.png" />
+    <link rel="apple-touch-icon" href="assets/web/apple-touch-icon.png" />
+    <meta property="og:title" content="Decola ENEM — Cada questão te leva mais alto" />
+    <meta property="og:image" content="assets/web/logo.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Nunito:wght@700;800;900&family=DM+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css?v=20261127-7" />
+    <link rel="stylesheet" href="decola.css?v=20261128-4" />
+  </head>
+  <body class="page-portal">
+    <div class="page-shell">
+      <header class="site-header">
+        <div class="container header-inner">
+          <a class="brand" href="index.html" aria-label="Decola ENEM — voltar ao site">
+            <img class="brand-logo" src="assets/web/logo.png" width="442" height="240" alt="Decola ENEM" />
+          </a>
+
+          <nav id="site-nav" class="site-nav" aria-label="Navegação principal">
+            <a href="index.html" class="nav-link">Início</a>
+            <a href="index.html#como-funciona" class="nav-link">Como funciona</a>
+            <a href="index.html#materias" class="nav-link">Matérias</a>
+            <a href="index.html#recursos" class="nav-link">Recursos</a>
+            <a href="index.html#duvidas" class="nav-link">Dúvidas</a>
+            <a href="portal.html" class="nav-portal" aria-current="page">Portal Educacional</a>
+          </nav>
+
+          <button id="nav-toggle" class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Abrir menu">
+            <span></span><span></span><span></span>
+          </button>
+        </div>
+      </header>
+
+      <!-- ===================== PORTAL EDUCACIONAL ===================== -->
+      <div class="portal-view">
+        <div class="portal-bar">
+          <div class="container portal-bar-inner">
+            <span class="portal-bar-title">Portal Educacional</span>
+            <div class="portal-tabs" role="tablist" aria-label="Seções do portal">
+              <button type="button" class="portal-tab" data-portal-tab="hub" data-go-home>Matérias</button>
+              <button type="button" class="portal-tab" data-portal-tab="setup" data-open-setup>Montar quiz</button>
+              <button type="button" class="portal-tab" data-portal-tab="performance" data-open-performance>Meu desempenho</button>
+            </div>
+          </div>
+        </div>
+
+      <main class="container portal-main">
+        <section id="welcome-screen" class="screen welcome-screen is-active" aria-labelledby="welcome-title">
+          <div class="hub-head">
+            <div>
+              <span class="eyebrow">Portal Educacional</span>
+              <h1 id="welcome-title">Para onde vamos hoje?</h1>
+              <p>Toque em uma matéria para montar seu quiz ou misture tudo em um simulado.</p>
+              <span id="material-status" class="material-status">Material disponível</span>
+            </div>
+            <div class="hub-actions">
+              <button id="start-button" class="primary-button" type="button">
+                Montar quiz personalizado
+                <span aria-hidden="true">→</span>
+              </button>
+              <button class="secondary-button" data-open-performance type="button">Meu desempenho</button>
+            </div>
+          </div>
+
+          <div id="portal-subjects" class="subject-grid" aria-label="Matérias disponíveis"></div>
+
+          <div class="hub-tips">
+            <article>
+              <span class="tip-icon tip-icon--orange">✦</span>
+              <div><strong>Travou em uma questão?</strong><span>Use o botão Aprender para ver o método antes de responder.</span></div>
+            </article>
+            <article>
+              <span class="tip-icon tip-icon--navy">↗</span>
+              <div><strong>Revise o que errou</strong><span>No painel de desempenho, filtre por “Precisa revisar”.</span></div>
+            </article>
+          </div>
+        </section>
+
+        <section id="setup-screen" class="screen setup-screen" aria-labelledby="setup-title">
+          <div class="setup-heading">
+            <button class="text-button" data-go-home type="button">← Voltar ao portal</button>
+            <span class="eyebrow">MONTE SEU QUIZ</span>
+            <h2 id="setup-title">O que você quer estudar?</h2>
+            <p>Escolha a matéria, o capítulo e o conteúdo. Você também pode misturar tudo.</p>
+          </div>
+
+          <div class="study-path" aria-label="Organização do material">
+            <div class="filter-field">
+              <span class="filter-number">1</span>
+              <span class="filter-copy">
+                <strong>Matéria</strong>
+                <small>Área de estudo</small>
+              </span>
+              <div id="subject-options" class="subject-options" role="radiogroup" aria-label="Escolha a matéria"></div>
+            </div>
+
+            <div class="filter-field">
+              <span class="filter-number">2</span>
+              <span class="filter-copy">
+                <strong>Capítulo</strong>
+                <small>Unidade do livro</small>
+              </span>
+              <div id="chapter-options" class="chapter-options" role="group" aria-label="Escolha um ou mais capítulos"></div>
+            </div>
+
+            <label class="filter-field">
+              <span class="filter-number">3</span>
+              <span class="filter-copy">
+                <strong>Conteúdo</strong>
+                <small>Tema para praticar</small>
+              </span>
+              <select id="content-select" aria-label="Escolha o conteúdo"></select>
+            </label>
+
+            <div id="difficulty-field" class="filter-field" hidden>
+              <span class="filter-number">4</span>
+              <span class="filter-copy">
+                <strong>Dificuldade</strong>
+                <small>Nível das questões</small>
+              </span>
+              <div id="difficulty-options" class="difficulty-options" role="radiogroup" aria-label="Escolha a dificuldade">
+                <button type="button" data-difficulty="__all" role="radio" aria-checked="true" class="is-selected">Todas</button>
+                <button type="button" data-difficulty="Fácil" role="radio" aria-checked="false">Fácil</button>
+                <button type="button" data-difficulty="Médio" role="radio" aria-checked="false">Médio</button>
+                <button type="button" data-difficulty="Difícil" role="radio" aria-checked="false">Difícil</button>
+              </div>
+            </div>
+          </div>
+
+          <section id="portuguese-guide" class="portuguese-guide" aria-labelledby="portuguese-guide-title" hidden>
+            <div class="guide-heading">
+              <span class="eyebrow">MAPA DE REVISÃO</span>
+              <h3 id="portuguese-guide-title">Português — 8º ano</h3>
+              <p>Use este esquema para lembrar o caminho da análise sintática antes de iniciar.</p>
+            </div>
+            <div class="grammar-flow" aria-label="Esquema de análise sintática">
+              <span>Localize os verbos</span><b aria-hidden="true">›</b>
+              <span>Separe as orações</span><b aria-hidden="true">›</b>
+              <span>Encontre sujeito e predicado</span><b aria-hidden="true">›</b>
+              <span>Analise verbos e complementos</span><b aria-hidden="true">›</b>
+              <span>Classifique as relações</span>
+            </div>
+            <div class="guide-grid">
+              <article><strong>Tipos de sujeito</strong><span>simples, composto, oculto, indeterminado e oração sem sujeito</span></article>
+              <article><strong>Tipos de predicado</strong><span>verbal, nominal e verbo-nominal</span></article>
+              <article><strong>Transitividade verbal</strong><span>VI, VTD, VTI, VTDI e verbo de ligação</span></article>
+              <article><strong>Complementos verbais</strong><span>objeto direto e objeto indireto</span></article>
+              <article><strong>Vozes verbais</strong><span>ativa, passiva analítica, passiva sintética e reflexiva</span></article>
+              <article><strong>Período composto</strong><span>coordenação e subordinação</span></article>
+              <article><strong>Orações coordenadas</strong><span>assindética, aditiva, adversativa, alternativa, conclusiva e explicativa</span></article>
+              <article><strong>Subordinadas substantivas</strong><span>subjetiva, objetiva direta, objetiva indireta, completiva nominal, predicativa e apositiva</span></article>
+            </div>
+          </section>
+
+          <div class="quiz-options">
+            <div>
+              <span class="option-label">QUANTIDADE DE QUESTÕES</span>
+              <div id="amount-options" class="amount-options" role="radiogroup" aria-label="Quantidade de questões">
+                <button type="button" data-amount="10" role="radio" aria-checked="false">10</button>
+                <button type="button" data-amount="20" role="radio" aria-checked="false">20</button>
+                <button type="button" data-amount="50" role="radio" aria-checked="false">50</button>
+                <button type="button" data-amount="all" role="radio" aria-checked="true" class="is-selected">Todas</button>
+              </div>
+            </div>
+
+            <div class="selection-summary">
+              <strong id="available-count">0</strong>
+              <span>questões disponíveis</span>
+            </div>
+          </div>
+
+          <button id="begin-quiz-button" class="primary-button begin-button" type="button">
+            Começar agora <span aria-hidden="true">→</span>
+          </button>
+        </section>
+
+        <section id="empty-screen" class="screen empty-screen" aria-labelledby="empty-title">
+          <div class="empty-icon" aria-hidden="true">⌁</div>
+          <span class="eyebrow">QUASE LÁ</span>
+          <h2 id="empty-title">O quiz ainda está vazio</h2>
+          <p>Assim que o material for adicionado, as perguntas aparecerão aqui.</p>
+          <button class="secondary-button" data-go-home type="button">Voltar ao portal</button>
+        </section>
+
+        <section id="quiz-screen" class="screen quiz-screen" aria-labelledby="question-text">
+          <div class="quiz-topbar">
+            <button class="text-button" data-go-home type="button">← Sair do quiz</button>
+            <div class="quiz-progress-summary">
+              <span id="question-counter">Pergunta 1 de 1</span>
+              <div class="answer-totals" aria-label="Placar do quiz" aria-live="polite">
+                <span class="answer-total answer-total--correct"><strong id="correct-count">0</strong> acertos</span>
+                <span class="answer-total answer-total--wrong"><strong id="wrong-count">0</strong> erros</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="progress-track" aria-label="Progresso do quiz">
+            <div id="progress-bar" class="progress-bar"></div>
+          </div>
+
+          <article class="question-card">
+            <div class="question-taxonomy" aria-label="Classificação da questão">
+              <span id="question-subject" class="subject-tag">Inglês</span>
+              <span id="question-difficulty" class="difficulty-tag" hidden></span>
+              <span aria-hidden="true">›</span>
+              <span id="question-chapter"></span>
+              <span aria-hidden="true">›</span>
+              <span id="question-content"></span>
+            </div>
+            <section id="source-text" class="source-text" aria-labelledby="source-text-label" hidden>
+              <span id="source-text-label" class="source-text-label">Texto para responder</span>
+              <p id="source-text-content"></p>
+            </section>
+            <h2 id="question-text"></h2>
+            <div id="question-geometry" class="question-geometry" hidden></div>
+            <div id="answer-list" class="answer-list" role="radiogroup" aria-label="Alternativas"></div>
+            <aside id="learn-panel" class="learn-panel" aria-labelledby="learn-title" hidden>
+              <div class="learn-panel-heading">
+                <div>
+                  <span class="learn-kicker" id="learn-kicker">GUIA DE APRENDIZAGEM</span>
+                  <h3 id="learn-title"></h3>
+                </div>
+                <button id="close-learn-button" class="learn-close-button" type="button" aria-label="Fechar guia">×</button>
+              </div>
+              <p id="learn-intro" class="learn-intro"></p>
+              <div id="learn-illustration" class="learn-illustration" aria-hidden="true"></div>
+              <div id="learn-diagram" class="learn-diagram" aria-label="Esquema do conteúdo"></div>
+              <div id="learn-sections" class="learn-sections"></div>
+              <div class="learn-reminder">
+                <strong>Agora é sua vez</strong>
+                <span>Volte à pergunta e aplique o método. O guia não analisa o enunciado atual.</span>
+              </div>
+            </aside>
+            <div class="question-footer">
+              <div class="question-help-area">
+                <button id="learn-button" class="learn-button" type="button" aria-expanded="false" aria-controls="learn-panel">
+                  <span aria-hidden="true">✦</span>
+                  APRENDER
+                </button>
+                <p id="feedback" class="feedback" aria-live="polite"></p>
+              </div>
+              <button id="next-button" class="primary-button" type="button" disabled>
+                Confirmar resposta
+              </button>
+            </div>
+          </article>
+        </section>
+
+        <section id="result-screen" class="screen result-screen" aria-labelledby="result-title">
+          <div class="result-badge" aria-hidden="true">★</div>
+          <span class="eyebrow">QUIZ CONCLUÍDO</span>
+          <h2 id="result-title">Muito bem!</h2>
+          <p id="result-message"></p>
+          <div class="result-stats">
+            <div class="score-card">
+              <strong id="score-value">0/0</strong>
+              <span>respostas corretas</span>
+            </div>
+            <div class="score-card score-card--wrong">
+              <strong id="wrong-score-value">0</strong>
+              <span>respostas erradas</span>
+            </div>
+          </div>
+          <div class="result-actions">
+            <button id="restart-button" class="primary-button" type="button">Tentar novamente</button>
+            <button class="secondary-button" data-open-performance type="button">Ver desempenho</button>
+            <button class="secondary-button" data-go-home type="button">Voltar ao portal</button>
+          </div>
+        </section>
+
+        <section id="performance-screen" class="screen performance-screen" aria-labelledby="performance-title">
+          <div class="performance-heading">
+            <button class="text-button" data-go-home type="button">← Voltar ao portal</button>
+            <span class="eyebrow">ACOMPANHAMENTO</span>
+            <h2 id="performance-title">Meu desempenho</h2>
+            <p>Veja o histórico de cada questão e descubra quais conteúdos precisam de mais revisão.</p>
+          </div>
+
+          <div id="performance-subjects" class="performance-subjects" role="radiogroup" aria-label="Escolha a matéria"></div>
+
+          <div class="performance-summary" aria-label="Resumo do desempenho">
+            <article class="performance-stat">
+              <span>Questões respondidas</span>
+              <strong id="performance-answered">0</strong>
+              <small id="performance-total">de 0 questões</small>
+            </article>
+            <article class="performance-stat performance-stat--correct">
+              <span>Acertos</span>
+              <strong id="performance-correct">0</strong>
+              <small>respostas corretas</small>
+            </article>
+            <article class="performance-stat performance-stat--wrong">
+              <span>Erros</span>
+              <strong id="performance-wrong">0</strong>
+              <small>respostas incorretas</small>
+            </article>
+            <article class="performance-stat performance-stat--rate">
+              <span>Aproveitamento</span>
+              <strong id="performance-rate">0%</strong>
+              <small id="performance-attempts">0 tentativas</small>
+            </article>
+          </div>
+
+          <div class="performance-filters" aria-label="Filtros do desempenho">
+            <label>
+              <span>Conteúdo</span>
+              <select id="performance-content-filter" aria-label="Filtrar por conteúdo"></select>
+            </label>
+            <label>
+              <span>Situação</span>
+              <select id="performance-status-filter" aria-label="Filtrar por situação">
+                <option value="__all">Todas as questões</option>
+                <option value="answered">Respondidas</option>
+                <option value="review">Precisa revisar</option>
+                <option value="mastered">Bom desempenho</option>
+                <option value="unanswered">Ainda não respondidas</option>
+              </select>
+            </label>
+            <label class="performance-search-field">
+              <span>Buscar questão</span>
+              <input id="performance-search" type="search" placeholder="Digite uma palavra do enunciado" autocomplete="off" />
+            </label>
+          </div>
+
+          <div class="performance-list-heading">
+            <div>
+              <span class="eyebrow">QUESTÃO POR QUESTÃO</span>
+              <h3 id="performance-list-title">Todas as questões</h3>
+            </div>
+            <strong id="performance-visible-count">0 questões</strong>
+          </div>
+          <div id="performance-question-list" class="performance-question-list"></div>
+          <p id="performance-empty" class="performance-empty" hidden>Nenhuma questão corresponde aos filtros escolhidos.</p>
+        </section>
+      </main>
+      </div>
+
+      <footer class="site-footer">
+        <div class="container footer-grid">
+          <div class="footer-brand">
+            <a class="footer-logo" href="index.html" aria-label="Decola ENEM — página inicial">
+              <img class="brand-logo brand-logo--white" src="assets/web/logo.png" width="442" height="240" alt="Decola ENEM" />
+            </a>
+            <p>Cada questão te leva mais alto.</p>
+          </div>
+          <nav class="footer-links" aria-label="Links do rodapé">
+            <strong>Navegação</strong>
+            <a href="index.html">Início</a>
+            <a href="index.html#como-funciona">Como funciona</a>
+            <a href="index.html#materias">Matérias</a>
+            <a href="index.html#duvidas">Dúvidas</a>
+          </nav>
+          <nav class="footer-links" aria-label="Portal">
+            <strong>Portal Educacional</strong>
+            <a href="portal.html">Matérias</a>
+            <a href="portal.html#desempenho">Meu desempenho</a>
+          </nav>
+        </div>
+        <div class="container footer-bottom">
+          <span>© <span id="footer-year">2026</span> Decola ENEM</span>
+          <span>Feito para quem estuda com propósito.</span>
+        </div>
+      </footer>
+    </div>
+
+
+    <script src="questions.js?v=20261127-7"></script>
+    <script src="english-extra-questions.js?v=20261127-7"></script>
+    <script src="english-text-questions.js?v=20261127-7"></script>
+    <script src="portuguese-questions.js?v=20261127-7"></script>
+    <script src="science-questions.js?v=20261127-7"></script>
+    <script src="geometry-questions.js?v=20261127-7"></script>
+    <script src="geometry-calculation-questions.js?v=20261127-7"></script>
+    <script src="learning-guides.js?v=20261127-7"></script>
+    <script src="script.js?v=20261127-7"></script>
+    <script src="decola.js?v=20261128-1"></script>
+  </body>
+</html>
