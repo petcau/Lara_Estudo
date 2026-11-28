@@ -200,6 +200,7 @@
       wrongAnswers = 0;
       answerConfirmed = false;
     }
+    if (typeof activeProvaId !== "undefined") activeProvaId = null;
     if (typeof renderPerformance === "function") renderPerformance();
   }
 

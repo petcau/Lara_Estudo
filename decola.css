@@ -1641,9 +1641,6 @@ body.solution-open { overflow: hidden; }
 .chapter-field .filter-inline { display: flex; align-items: center; gap: 10px; }
 .chapter-field .filter-inline[hidden] { display: none; }
 .filter-inline-label { color: var(--muted); font-size: 0.72rem; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; }
-.chapter-field .type-options button.is-soon,
-.chapter-field .type-options button:disabled { color: #9aa6b5; background: #f7f9fb; border-style: dashed; cursor: not-allowed; }
-.chapter-field .type-options button.is-soon::after { content: " · em breve"; font-size: 0.7rem; font-weight: 600; color: var(--orange-ink, #b84400); }
 @media (max-width: 980px) {
   .chapter-field { grid-template-columns: 36px 1fr; }
   .chapter-field .chapter-filters { grid-column: 1 / -1; grid-row: auto; align-items: stretch; }
@@ -1659,5 +1656,92 @@ body.solution-open { overflow: hidden; }
   .chapter-field .chapter-filters .difficulty-options { flex-wrap: nowrap; gap: 5px; }
   .chapter-field .chapter-filters .difficulty-options button { min-height: 34px; padding: 6px 11px; font-size: 0.8rem; white-space: nowrap; }
   .chapter-field .filter-inline-label { min-width: 78px; text-align: right; }
-  .chapter-field .type-options button.is-soon::after { content: " · breve"; }
 }
+
+/* ---------- Nome da prova + salvar ---------- */
+.prova-save {
+  margin: 14px 0 0;
+  padding: 18px 20px;
+  background: var(--surface, #fff);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-sm);
+}
+.prova-save .option-label { display: block; margin-bottom: 10px; }
+.prova-save-row { display: flex; gap: 10px; }
+.prova-save-row input {
+  flex: 1;
+  min-width: 0;
+  min-height: 46px;
+  padding: 10px 14px;
+  color: var(--ink);
+  background: #f7f9fb;
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius-sm);
+  font-family: var(--font);
+  font-size: 0.95rem;
+}
+.prova-save-row input:focus { border-color: var(--navy); box-shadow: 0 0 0 3px var(--navy-ring); outline: none; }
+.prova-save-row input[aria-invalid="true"] { border-color: var(--danger); box-shadow: 0 0 0 3px var(--danger-soft); }
+.prova-save-button { white-space: nowrap; background: var(--orange); border-color: var(--orange); box-shadow: 0 6px 16px rgba(255, 95, 0, .25); }
+.prova-save-button:not(:disabled):hover { background: #e65500; border-color: #e65500; }
+.prova-save-hint { margin: 8px 0 0; color: var(--muted); font-size: 0.8rem; }
+.prova-save-hint.is-error { color: var(--danger-ink); font-weight: 700; }
+@media (max-width: 560px) {
+  .prova-save-row { flex-direction: column; }
+}
+
+/* ---------- Minhas provas (histórico no portal) ---------- */
+.saved-provas { margin: 8px 0 26px; }
+.saved-provas[hidden] { display: none; }
+.saved-provas-heading { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; flex-wrap: wrap; margin-bottom: 12px; }
+.saved-provas-heading h2 { margin: 0; color: var(--navy); font-size: 1.25rem; }
+.saved-provas-heading span { color: var(--muted); font-size: 0.85rem; }
+.saved-provas-list { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 12px; }
+.saved-prova {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 16px 18px;
+  background: var(--surface, #fff);
+  border: 1px solid var(--line);
+  border-left: 4px solid var(--orange);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow-sm);
+}
+.saved-prova.is-finished { border-left-color: #2b9b74; }
+.saved-prova-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 10px; }
+.saved-prova-name { color: var(--navy); font-size: 1rem; line-height: 1.3; overflow-wrap: anywhere; }
+.saved-prova-status { flex: none; padding: 3px 10px; border-radius: 999px; background: #fff3e8; color: var(--orange-ink, #b84400); font-size: 0.72rem; font-weight: 700; }
+.saved-prova.is-finished .saved-prova-status { background: #e3f7ef; color: #176b4e; }
+.saved-prova-meta { margin: 0; color: var(--muted); font-size: 0.8rem; }
+.saved-prova-progress { height: 8px; background: #e8ecf2; border-radius: 999px; overflow: hidden; }
+.saved-prova-progress span { display: block; height: 100%; background: linear-gradient(90deg, var(--navy), var(--orange)); border-radius: inherit; }
+.saved-prova.is-finished .saved-prova-progress span { background: #2b9b74; }
+.saved-prova-numbers { margin: 0; color: var(--ink); font-size: 0.82rem; }
+.saved-prova-numbers .ok { color: #176b4e; font-weight: 700; }
+.saved-prova-numbers .bad { color: var(--danger-ink); font-weight: 700; }
+.saved-prova-actions { display: flex; gap: 8px; margin-top: 4px; }
+.saved-prova-actions button {
+  min-height: 38px;
+  padding: 7px 14px;
+  border-radius: var(--radius-sm);
+  font-family: var(--font);
+  font-size: 0.85rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+.saved-prova-open { flex: 1; color: #fff; background: var(--navy); border: 1px solid var(--navy); }
+.saved-prova-open:hover { background: var(--navy-800, #12335a); }
+.saved-prova-restart { color: var(--navy); background: #fff; border: 1px solid var(--line-strong); }
+.saved-prova-restart:hover { background: var(--navy-soft); }
+.saved-prova-delete { color: var(--danger-ink); background: #fff; border: 1px solid var(--line); }
+.saved-prova-delete:hover { background: var(--danger-soft); border-color: var(--danger); }
+.saved-prova-actions button:disabled { opacity: .5; cursor: not-allowed; }
+.saved-prova-actions button:focus-visible { outline: 3px solid var(--orange); outline-offset: 2px; }
+
+/* Capítulos e conteúdos sem questões para a dificuldade/tipo escolhidos */
+.chapter-group.is-empty .chapter-count,
+.content-choice.is-empty small { color: #b3bdc9; }
+.content-choice.is-empty span { color: var(--muted); }
+.chapter-count, .content-choice small { transition: color .2s; }

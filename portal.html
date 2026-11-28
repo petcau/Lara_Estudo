@@ -21,7 +21,7 @@
       rel="stylesheet"
     />
     <link rel="stylesheet" href="style.css?v=20261127-7" />
-    <link rel="stylesheet" href="decola.css?v=20261128-14" />
+    <link rel="stylesheet" href="decola.css?v=20261128-17" />
   </head>
   <body class="page-portal">
     <div class="page-shell">
@@ -84,6 +84,14 @@
             </div>
           </div>
 
+          <section id="saved-provas" class="saved-provas" aria-labelledby="saved-provas-title" hidden>
+            <div class="saved-provas-heading">
+              <h2 id="saved-provas-title">Minhas provas</h2>
+              <span>Provas que você salvou com nome, com o progresso de cada uma.</span>
+            </div>
+            <div id="saved-provas-list" class="saved-provas-list"></div>
+          </section>
+
           <div id="portal-subjects" class="subject-grid" aria-label="Matérias disponíveis"></div>
 
           <div class="hub-tips">
@@ -145,8 +153,6 @@
               </div>
               <div id="chapter-options" class="chapter-options" role="group" aria-label="Escolha capítulos e conteúdos"></div>
             </div>
-
-            </div>
           </div>
 
           <section id="portuguese-guide" class="portuguese-guide" aria-labelledby="portuguese-guide-title" hidden>
@@ -189,6 +195,15 @@
               <strong id="available-count">0</strong>
               <span>questões disponíveis</span>
             </div>
+          </div>
+
+          <div class="prova-save">
+            <label class="option-label" for="prova-name">NOME DA PROVA</label>
+            <div class="prova-save-row">
+              <input id="prova-name" type="text" maxlength="60" placeholder="Ex.: Revisão de triângulos" autocomplete="off" aria-describedby="prova-save-hint" />
+              <button id="save-prova-button" class="primary-button prova-save-button" type="button">Salvar prova</button>
+            </div>
+            <p id="prova-save-hint" class="prova-save-hint" aria-live="polite">Salvar guarda a prova no histórico e já começa. Sem salvar, nada fica gravado.</p>
           </div>
 
           <button id="begin-quiz-button" class="primary-button begin-button" type="button">
@@ -396,14 +411,14 @@
     <script src="geometry-calculation-questions.js?v=20261128-4"></script>
     <script src="learning-guides.js?v=20261128-7"></script>
     <script src="geometria-enem.js?v=20261128-3"></script>
-    <script src="script.js?v=20261128-18"></script>
-    <script src="decola.js?v=20261128-3"></script>
+    <script src="script.js?v=20261128-23"></script>
+    <script src="decola.js?v=20261128-4"></script>
 
     <dialog id="reset-dialog" class="reset-dialog" aria-labelledby="reset-dialog-title" aria-describedby="reset-dialog-text">
       <form method="dialog">
         <span class="reset-dialog-icon" aria-hidden="true">!</span>
         <h3 id="reset-dialog-title">Zerar todos os dados?</h3>
-        <p id="reset-dialog-text">Isso apaga o histórico de acertos e erros de todas as matérias e a prova em andamento neste navegador. Não dá para desfazer.</p>
+        <p id="reset-dialog-text">Isso apaga o histórico de acertos e erros de todas as matérias e as provas salvas neste navegador. Não dá para desfazer.</p>
         <div class="reset-dialog-actions">
           <button class="reset-dialog-cancel" value="cancel" type="submit" autofocus>Cancelar</button>
           <button id="reset-dialog-confirm" class="reset-dialog-confirm" value="confirm" type="submit">Sim, zerar dados</button>

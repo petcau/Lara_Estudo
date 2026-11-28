@@ -8,6 +8,9 @@ const resultScreen = document.querySelector("#result-screen");
 const performanceScreen = document.querySelector("#performance-screen");
 const startButton = document.querySelector("#start-button");
 const beginQuizButton = document.querySelector("#begin-quiz-button");
+const provaNameInput = document.querySelector("#prova-name");
+const saveProvaButton = document.querySelector("#save-prova-button");
+const provaSaveHint = document.querySelector("#prova-save-hint");
 const materialStatus = document.querySelector("#material-status");
 const subjectOptions = document.querySelector("#subject-options");
 const chapterOptions = document.querySelector("#chapter-options");
@@ -145,6 +148,8 @@ function getQuestionPerformance(question) {
 }
 
 function recordQuestionPerformance(question, isCorrect) {
+  // Só grava no navegador quando a prova foi salva com nome.
+  if (!activeProvaId) return;
   const id = getQuestionPerformanceId(question);
   const current = getQuestionPerformance(question);
   performanceData.questions[id] = {
@@ -408,7 +413,6 @@ function updateSubjectExtras(matchingQuestions) {
   const hasQuestionType = selectedSubject !== ALL
     && matchingQuestions.some((question) => Boolean(question.tipo));
   if (typeField) typeField.hidden = !hasQuestionType;
-  if (hasQuestionType) updateTypeAvailability();
   if (!hasQuestionType) {
     selectedQuestionType = ALL;
     typeButtons.forEach((button) => {
@@ -597,18 +601,6 @@ function getQuestionTypes(question) {
   return question.tipos || (question.tipo ? [question.tipo] : []);
 }
 
-// Tipos sem questões na matéria ficam desativados, com a etiqueta "em breve".
-function updateTypeAvailability() {
-  const pool = perguntas.filter((question) => selectedSubject === ALL || question.materia === selectedSubject);
-  typeButtons.forEach((button) => {
-    const type = button.dataset.questionType;
-    const empty = type !== ALL && !pool.some((question) => getQuestionTypes(question).includes(type));
-    button.disabled = empty;
-    button.classList.toggle("is-soon", empty);
-    button.title = empty ? "Em breve" : "";
-  });
-}
-
 function getFilteredQuestions() {
   return perguntas.filter((question) => {
     const subjectMatches = selectedSubject === ALL || question.materia === selectedSubject;
@@ -619,7 +611,34 @@ function getFilteredQuestions() {
   });
 }
 
+// Os números de cada capítulo e conteúdo acompanham a dificuldade e o tipo escolhidos.
+function refreshChapterCounts() {
+  const counts = new Map();
+  perguntas.forEach((question) => {
+    const subjectMatches = selectedSubject === ALL || question.materia === selectedSubject;
+    const difficultyMatches = selectedDifficulty === ALL || question.dificuldade === selectedDifficulty;
+    const typeMatches = selectedQuestionType === ALL || getQuestionTypes(question).includes(selectedQuestionType);
+    if (!subjectMatches || !difficultyMatches || !typeMatches) return;
+    const key = getContentKey(question);
+    counts.set(key, (counts.get(key) || 0) + 1);
+  });
+  chapterOptions.querySelectorAll(".chapter-group:not(.is-pending)").forEach((group) => {
+    let chapterTotal = 0;
+    group.querySelectorAll("input[data-content-key]").forEach((box) => {
+      const total = counts.get(box.dataset.contentKey) || 0;
+      chapterTotal += total;
+      const choice = box.closest(".content-choice");
+      choice.querySelector("small").textContent = formatQuestionCount(total);
+      choice.classList.toggle("is-empty", total === 0);
+    });
+    const label = group.querySelector(".chapter-count");
+    if (label) label.textContent = formatQuestionCount(chapterTotal);
+    group.classList.toggle("is-empty", chapterTotal === 0);
+  });
+}
+
 function updateAvailableCount() {
+  refreshChapterCounts();
   const count = getFilteredQuestions().length;
   availableCount.textContent = count;
   beginQuizButton.disabled = count === 0;
@@ -675,28 +694,74 @@ function updateQuizStats() {
   wrongCount.textContent = wrongAnswers;
 }
 
-function saveProgress(status = "quiz") {
-  if (!quizQuestions.length) return;
+/* ---------- Provas salvas (histórico) ----------
+   Só grava no localStorage quando a pessoa dá um nome e clica em "Salvar prova".
+   Provas sem nome correm apenas na memória. */
+const PROVAS_STORAGE_KEY = "estuda-plus-provas-v1";
+let activeProvaId = null;
 
-  const state = {
-    version: 1,
+function loadProvas() {
+  try {
+    const saved = JSON.parse(localStorage.getItem(PROVAS_STORAGE_KEY));
+    if (saved?.version === 1 && Array.isArray(saved.provas)) return saved.provas;
+  } catch {
+    // Histórico inválido: começa vazio.
+  }
+  return [];
+}
+
+function storeProvas(provas) {
+  try {
+    if (provas.length) localStorage.setItem(PROVAS_STORAGE_KEY, JSON.stringify({ version: 1, provas }));
+    else localStorage.removeItem(PROVAS_STORAGE_KEY);
+  } catch {
+    // A prova continua funcionando mesmo se o navegador bloquear o armazenamento local.
+  }
+}
+
+function questionsFromIds(ids) {
+  const questionsById = new Map();
+  perguntas.forEach((question) => {
+    questionsById.set(getQuestionStorageId(question), question);
+    if (!questionsById.has(question.pergunta)) questionsById.set(question.pergunta, question);
+  });
+  const questions = ids.map((id) => questionsById.get(id));
+  return questions.some((question) => !question) ? null : questions;
+}
+
+// Resumo dos filtros usados para montar a prova (aparece no histórico).
+function describeCurrentSelection() {
+  const parts = [selectedSubject === ALL ? "Todas as matérias" : selectedSubject];
+  const chapterCount = selectedChapters.size;
+  if (chapterCount) parts.push(`${chapterCount} ${chapterCount === 1 ? "capítulo" : "capítulos"}`);
+  if (selectedDifficulty !== ALL) parts.push(selectedDifficulty);
+  if (selectedQuestionType !== ALL) parts.push(selectedQuestionType);
+  return parts.join(" · ");
+}
+
+function saveProgress(status = "quiz") {
+  if (!activeProvaId || !quizQuestions.length) return;
+  const provas = loadProvas();
+  const prova = provas.find((item) => item.id === activeProvaId);
+  if (!prova) {
+    activeProvaId = null;
+    return;
+  }
+  Object.assign(prova, {
     status,
-    questionIds: quizQuestions.map(getQuestionStorageId),
     currentQuestion: status === "result" ? quizQuestions.length - 1 : currentQuestion,
     selectedAnswer,
     answerConfirmed,
     score,
     wrongAnswers,
-  };
-
-  try {
-    localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
-  } catch {
-    // O quiz continua funcionando mesmo se o navegador bloquear o armazenamento local.
-  }
+    respondidas: Math.min(quizQuestions.length, score + wrongAnswers),
+    atualizadaEm: new Date().toISOString(),
+  });
+  storeProvas(provas);
 }
 
 function clearSavedProgress() {
+  // Remove o salvamento automático antigo (de antes do histórico de provas).
   try {
     localStorage.removeItem(STORAGE_KEY);
   } catch {
@@ -704,79 +769,48 @@ function clearSavedProgress() {
   }
 }
 
-// Lê o quiz salvo e confere se ainda é válido; devolve null quando não há o que retomar.
-function readSavedQuiz() {
-  let state;
-  try {
-    state = JSON.parse(localStorage.getItem(STORAGE_KEY));
-  } catch {
-    clearSavedProgress();
-    return null;
-  }
-
-  if (!state || state.version !== 1 || !Array.isArray(state.questionIds) || !state.questionIds.length) {
-    return null;
-  }
-
-  const questionsById = new Map();
-  perguntas.forEach((question) => {
-    questionsById.set(getQuestionStorageId(question), question);
-    if (!questionsById.has(question.pergunta)) questionsById.set(question.pergunta, question);
-  });
-  const restoredQuestions = state.questionIds.map((id) => questionsById.get(id));
-  const validIndex = Number.isInteger(state.currentQuestion)
-    && state.currentQuestion >= 0
-    && state.currentQuestion < restoredQuestions.length;
-
-  if (!validIndex || restoredQuestions.some((question) => !question)) {
-    clearSavedProgress();
-    return null;
-  }
-
-  return { state, restoredQuestions };
+// Última prova salva ainda em andamento (para o botão "Voltar à prova").
+function latestOpenProva() {
+  return loadProvas()
+    .filter((prova) => prova.status !== "result" && questionsFromIds(prova.questionIds))
+    .sort((a, b) => String(b.atualizadaEm).localeCompare(String(a.atualizadaEm)))[0] || null;
 }
 
-// O portal não reabre a prova sozinho: mostra o botão "Voltar à prova" quando há uma prova salva.
 function updateResumeQuizButton() {
+  renderSavedProvas();
   if (!resumeQuizButton) return;
-  const saved = readSavedQuiz();
-  resumeQuizButton.hidden = !saved;
-  if (!saved) return;
-  const { state, restoredQuestions } = saved;
-  resumeQuizButton.querySelector(".resume-quiz-label").textContent = state.status === "result"
-    ? "Ver resultado da prova"
-    : "Voltar à prova";
-  resumeQuizButton.querySelector(".resume-quiz-detail").textContent = state.status === "result"
-    ? `${restoredQuestions.length} perguntas respondidas`
-    : `Pergunta ${state.currentQuestion + 1} de ${restoredQuestions.length}`;
+  const prova = latestOpenProva();
+  resumeQuizButton.hidden = !prova;
+  if (!prova) return;
+  resumeQuizButton.querySelector(".resume-quiz-label").textContent = "Voltar à prova";
+  resumeQuizButton.querySelector(".resume-quiz-detail").textContent = `${prova.nome} · pergunta ${prova.currentQuestion + 1} de ${prova.questionIds.length}`;
 }
 
-function restoreProgress() {
-  const saved = readSavedQuiz();
-  if (!saved) return false;
-  const { state, restoredQuestions } = saved;
+// Abre uma prova do histórico exatamente onde parou.
+function openProva(id) {
+  const prova = loadProvas().find((item) => item.id === id);
+  const questions = prova && questionsFromIds(prova.questionIds);
+  if (!questions) return false;
 
-  quizQuestions = restoredQuestions;
-  currentQuestion = state.currentQuestion;
-  score = Number.isInteger(state.score) && state.score >= 0 ? state.score : 0;
-  wrongAnswers = Number.isInteger(state.wrongAnswers) && state.wrongAnswers >= 0 ? state.wrongAnswers : 0;
+  activeProvaId = prova.id;
+  quizQuestions = questions;
+  currentQuestion = Number.isInteger(prova.currentQuestion) && prova.currentQuestion < questions.length ? prova.currentQuestion : 0;
+  score = Number.isInteger(prova.score) && prova.score >= 0 ? prova.score : 0;
+  wrongAnswers = Number.isInteger(prova.wrongAnswers) && prova.wrongAnswers >= 0 ? prova.wrongAnswers : 0;
+  selectedAnswer = null;
+  answerConfirmed = false;
   updateQuizStats();
 
-  if (state.status === "result") {
+  if (prova.status === "result") {
     showResults();
     return true;
   }
 
-  const savedAnswer = Number.isInteger(state.selectedAnswer)
-    && state.selectedAnswer >= 0
-    && state.selectedAnswer < 4
-    ? state.selectedAnswer
+  const savedAnswer = Number.isInteger(prova.selectedAnswer) && prova.selectedAnswer >= 0 && prova.selectedAnswer < 4
+    ? prova.selectedAnswer
     : null;
-  const savedConfirmation = Boolean(state.answerConfirmed && savedAnswer !== null);
-
   showScreen(quizScreen);
   renderQuestion();
-
   if (savedAnswer !== null) {
     const button = answerList.querySelectorAll(".answer-button")[savedAnswer];
     selectedAnswer = savedAnswer;
@@ -784,13 +818,99 @@ function restoreProgress() {
     button?.setAttribute("aria-checked", "true");
     nextButton.disabled = false;
   }
-
-  if (savedConfirmation) {
+  if (prova.answerConfirmed && savedAnswer !== null) {
     answerConfirmed = true;
     revealConfirmedAnswer();
   }
-
   return true;
+}
+
+function restoreProgress() {
+  const prova = latestOpenProva();
+  return prova ? openProva(prova.id) : false;
+}
+
+// Recomeça uma prova salva com as mesmas questões, zerando o progresso.
+function restartProva(id) {
+  const provas = loadProvas();
+  const prova = provas.find((item) => item.id === id);
+  if (!prova) return;
+  Object.assign(prova, {
+    status: "quiz", currentQuestion: 0, selectedAnswer: null, answerConfirmed: false,
+    score: 0, wrongAnswers: 0, respondidas: 0, atualizadaEm: new Date().toISOString(),
+  });
+  storeProvas(provas);
+  openProva(id);
+}
+
+function deleteProva(id) {
+  storeProvas(loadProvas().filter((item) => item.id !== id));
+  if (activeProvaId === id) activeProvaId = null;
+  updateResumeQuizButton();
+}
+
+function formatProvaDate(iso) {
+  const date = new Date(iso);
+  return Number.isNaN(date.getTime())
+    ? ""
+    : date.toLocaleDateString("pt-BR", { day: "2-digit", month: "2-digit", year: "numeric" });
+}
+
+// Histórico "Minhas provas" no portal.
+function renderSavedProvas() {
+  const section = document.querySelector("#saved-provas");
+  const list = document.querySelector("#saved-provas-list");
+  if (!section || !list) return;
+  const provas = loadProvas().sort((a, b) => String(b.atualizadaEm).localeCompare(String(a.atualizadaEm)));
+  section.hidden = !provas.length;
+  list.replaceChildren();
+  provas.forEach((prova) => {
+    const total = prova.questionIds.length;
+    const finished = prova.status === "result";
+    const answered = finished ? total : Math.min(total, prova.respondidas || 0);
+    const percent = total ? Math.round((answered / total) * 100) : 0;
+    const available = Boolean(questionsFromIds(prova.questionIds));
+
+    const card = document.createElement("article");
+    card.className = `saved-prova${finished ? " is-finished" : ""}`;
+    card.innerHTML = `
+      <div class="saved-prova-head">
+        <strong class="saved-prova-name"></strong>
+        <span class="saved-prova-status"></span>
+      </div>
+      <p class="saved-prova-meta"></p>
+      <div class="saved-prova-progress" role="progressbar" aria-valuemin="0" aria-valuemax="100"><span></span></div>
+      <p class="saved-prova-numbers"><b></b> de ${total} respondidas · <span class="ok"></span> acertos · <span class="bad"></span> erros</p>
+      <div class="saved-prova-actions">
+        <button type="button" class="saved-prova-open"></button>
+        <button type="button" class="saved-prova-restart">Refazer</button>
+        <button type="button" class="saved-prova-delete">Excluir</button>
+      </div>`;
+    card.querySelector(".saved-prova-name").textContent = prova.nome;
+    card.querySelector(".saved-prova-status").textContent = finished ? "Concluída" : "Em andamento";
+    card.querySelector(".saved-prova-meta").textContent = `${prova.descricao} · salva em ${formatProvaDate(prova.criadaEm)}`;
+    const bar = card.querySelector(".saved-prova-progress");
+    bar.setAttribute("aria-valuenow", String(percent));
+    bar.setAttribute("aria-label", `Progresso de ${prova.nome}`);
+    bar.querySelector("span").style.width = `${percent}%`;
+    card.querySelector(".saved-prova-numbers b").textContent = answered;
+    card.querySelector(".saved-prova-numbers .ok").textContent = prova.score || 0;
+    card.querySelector(".saved-prova-numbers .bad").textContent = prova.wrongAnswers || 0;
+
+    const open = card.querySelector(".saved-prova-open");
+    open.textContent = finished ? "Ver resultado" : "Continuar";
+    open.disabled = !available;
+    open.addEventListener("click", () => openProva(prova.id));
+    const restart = card.querySelector(".saved-prova-restart");
+    restart.disabled = !available;
+    restart.addEventListener("click", () => restartProva(prova.id));
+    const remove = card.querySelector(".saved-prova-delete");
+    remove.setAttribute("aria-label", `Excluir a prova ${prova.nome}`);
+    remove.addEventListener("click", () => {
+      if (window.confirm(`Excluir a prova "${prova.nome}" do histórico?`)) deleteProva(prova.id);
+    });
+    list.appendChild(card);
+  });
 }
 
 function openSetup() {
@@ -798,7 +918,8 @@ function openSetup() {
   updateAvailableCount();
 }
 
-function buildQuiz() {
+// Monta a prova. Com nome (botão "Salvar prova"), ela entra no histórico e o progresso é gravado.
+function buildQuiz(provaName = "") {
   const filtered = getFilteredQuestions();
   const limit = selectedAmount === "all"
     ? filtered.length
@@ -815,10 +936,47 @@ function buildQuiz() {
   score = 0;
   wrongAnswers = 0;
   answerConfirmed = false;
+  activeProvaId = null;
+  if (provaName) {
+    const now = new Date().toISOString();
+    const prova = {
+      id: `prova-${Date.now()}`,
+      nome: provaName,
+      descricao: describeCurrentSelection(),
+      criadaEm: now,
+      atualizadaEm: now,
+      questionIds: quizQuestions.map(getQuestionStorageId),
+      status: "quiz",
+      currentQuestion: 0,
+      selectedAnswer: null,
+      answerConfirmed: false,
+      score: 0,
+      wrongAnswers: 0,
+      respondidas: 0,
+    };
+    storeProvas([...loadProvas(), prova]);
+    activeProvaId = prova.id;
+  }
   updateQuizStats();
   showScreen(quizScreen);
   renderQuestion();
   saveProgress();
+}
+
+const PROVA_SAVE_HINT = "Salvar guarda a prova no histórico e já começa. Sem salvar, nada fica gravado.";
+
+function saveNamedProva() {
+  const name = provaNameInput.value.trim().replace(/\s+/g, " ");
+  provaNameInput.setAttribute("aria-invalid", String(!name));
+  provaSaveHint.classList.toggle("is-error", !name);
+  if (!name) {
+    provaSaveHint.textContent = "Digite um nome para salvar a prova.";
+    provaNameInput.focus();
+    return;
+  }
+  provaSaveHint.textContent = PROVA_SAVE_HINT;
+  provaNameInput.value = "";
+  buildQuiz(name);
 }
 
 function closeLearnGuide() {
@@ -2589,9 +2747,19 @@ function updateHomeState() {
 }
 
 startButton.addEventListener("click", openSetup);
-beginQuizButton.addEventListener("click", buildQuiz);
+beginQuizButton.addEventListener("click", () => buildQuiz());
+saveProvaButton?.addEventListener("click", saveNamedProva);
+provaNameInput?.addEventListener("keydown", (event) => {
+  if (event.key === "Enter") saveNamedProva();
+});
+provaNameInput?.addEventListener("input", () => {
+  provaNameInput.removeAttribute("aria-invalid");
+  provaSaveHint.classList.remove("is-error");
+  provaSaveHint.textContent = PROVA_SAVE_HINT;
+});
 nextButton.addEventListener("click", confirmOrAdvance);
-restartButton.addEventListener("click", buildQuiz);
+// "Tentar novamente": prova salva recomeça com as mesmas questões; sem nome, sorteia outra.
+restartButton.addEventListener("click", () => (activeProvaId ? restartProva(activeProvaId) : buildQuiz()));
 learnButton.addEventListener("click", toggleLearnGuide);
 closeLearnButton.addEventListener("click", closeLearnGuide);
 performanceContentFilter.addEventListener("change", renderPerformance);
@@ -2650,4 +2818,5 @@ resumeQuizButton?.addEventListener("click", restoreProgress);
 
 populateSubjects();
 updateHomeState();
+clearSavedProgress();
 updateResumeQuizButton();
