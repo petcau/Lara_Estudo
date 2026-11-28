@@ -155,7 +155,33 @@ function getQuestionPerformance(question) {
   };
 }
 
+// Desempenho de uma prova específica (aba Meu desempenho aberta pelo botão "Desempenho").
+let performanceProvaId = null;
+
+function getPerformanceProva() {
+  return performanceProvaId ? loadProvas().find((prova) => prova.id === performanceProvaId) || null : null;
+}
+
+function getStatsFor(question) {
+  const prova = getPerformanceProva();
+  if (!prova) return getQuestionPerformance(question);
+  const result = prova.respostas?.[getQuestionStorageId(question)];
+  if (result === undefined) return { attempts: 0, correct: 0, wrong: 0, lastCorrect: null, lastAnsweredAt: null };
+  return { attempts: 1, correct: result ? 1 : 0, wrong: result ? 0 : 1, lastCorrect: result, lastAnsweredAt: null };
+}
+
+// Guarda acerto/erro da questão dentro da prova salva.
+function recordProvaAnswer(question, isCorrect) {
+  if (!activeProvaId) return;
+  const provas = loadProvas();
+  const prova = provas.find((item) => item.id === activeProvaId);
+  if (!prova) return;
+  prova.respostas = { ...(prova.respostas || {}), [getQuestionStorageId(question)]: isCorrect };
+  storeProvas(provas);
+}
+
 function recordQuestionPerformance(question, isCorrect) {
+  recordProvaAnswer(question, isCorrect);
   // Só grava no navegador quando a prova foi salva com nome.
   if (!activeProvaId) return;
   const id = getQuestionPerformanceId(question);
@@ -215,7 +241,7 @@ function createPerformanceSubjectButtons() {
 }
 
 function populatePerformanceContents() {
-  const questions = perguntas.filter((question) => question.materia === selectedPerformanceSubject);
+  const questions = getPerformanceQuestions();
   const previousValue = performanceContentFilter.value || ALL;
   performanceContentFilter.replaceChildren();
   addOption(performanceContentFilter, ALL, "Todos os conteúdos");
@@ -238,7 +264,7 @@ function createMetric(label, value, modifier = "") {
 }
 
 function createPerformanceQuestionCard(question) {
-  const stats = getQuestionPerformance(question);
+  const stats = getStatsFor(question);
   const rate = stats.attempts ? Math.round((stats.correct / stats.attempts) * 100) : 0;
   const status = getPerformanceStatus(stats);
   const card = document.createElement("article");
@@ -264,6 +290,9 @@ function createPerformanceQuestionCard(question) {
   statusBadge.className = "performance-status";
   statusBadge.dataset.status = status;
   statusBadge.textContent = getPerformanceStatusLabel(status);
+  if (performanceProvaId) {
+    statusBadge.textContent = stats.attempts ? (stats.correct ? "Acertou" : "Errou") : "Não respondida";
+  }
   top.append(taxonomy, statusBadge);
 
   const title = document.createElement("h4");
@@ -301,10 +330,32 @@ function createPerformanceQuestionCard(question) {
   return card;
 }
 
+function getPerformanceQuestions() {
+  const prova = getPerformanceProva();
+  if (prova) return questionsFromIds(prova.questionIds) || [];
+  return perguntas.filter((question) => question.materia === selectedPerformanceSubject);
+}
+
+// Faixa "Desempenho da prova…" e abas de matéria, conforme o modo.
+function updatePerformanceMode() {
+  const prova = getPerformanceProva();
+  if (performanceProvaId && !prova) performanceProvaId = null;
+  const banner = document.querySelector("#performance-prova");
+  performanceSubjects.hidden = Boolean(prova);
+  if (!banner) return;
+  banner.hidden = !prova;
+  if (prova) {
+    banner.querySelector(".performance-prova-name").textContent = prova.nome;
+    banner.querySelector(".performance-prova-meta").textContent = `${prova.descricao} · salva em ${formatProvaDate(prova.criadaEm)}`;
+  }
+}
+
 function renderPerformance() {
   performanceData = loadPerformanceData();
-  const subjectQuestions = perguntas.filter((question) => question.materia === selectedPerformanceSubject);
-  const subjectStats = subjectQuestions.map((question) => getQuestionPerformance(question));
+  updatePerformanceMode();
+  const prova = getPerformanceProva();
+  const subjectQuestions = getPerformanceQuestions();
+  const subjectStats = subjectQuestions.map((question) => getStatsFor(question));
   const answered = subjectStats.filter((stats) => stats.attempts > 0).length;
   const attempts = subjectStats.reduce((total, stats) => total + stats.attempts, 0);
   const correct = subjectStats.reduce((total, stats) => total + stats.correct, 0);
@@ -317,11 +368,11 @@ function renderPerformance() {
   performanceWrong.textContent = wrong;
   performanceRate.textContent = `${rate}%`;
   performanceAttempts.textContent = `${attempts} ${attempts === 1 ? "tentativa" : "tentativas"}`;
-  performanceListTitle.textContent = displaySubject(selectedPerformanceSubject);
+  performanceListTitle.textContent = prova ? prova.nome : displaySubject(selectedPerformanceSubject);
 
   const normalizedSearch = performanceSearch.value.trim().toLocaleLowerCase("pt-BR");
   const filtered = subjectQuestions.filter((question) => {
-    const stats = getQuestionPerformance(question);
+    const stats = getStatsFor(question);
     const status = getPerformanceStatus(stats);
     const contentMatches = performanceContentFilter.value === ALL
       || question.conteudo === performanceContentFilter.value;
@@ -338,7 +389,19 @@ function renderPerformance() {
   performanceEmpty.hidden = filtered.length > 0;
 }
 
+// Abre Meu desempenho mostrando só a prova escolhida.
+function openProvaPerformance(id) {
+  performanceProvaId = id;
+  performanceContentFilter.value = ALL;
+  performanceStatusFilter.value = ALL;
+  performanceSearch.value = "";
+  populatePerformanceContents();
+  renderPerformance();
+  showScreen(performanceScreen);
+}
+
 function openPerformance() {
+  performanceProvaId = null;
   createPerformanceSubjectButtons();
   populatePerformanceContents();
   renderPerformance();
@@ -910,7 +973,7 @@ function restartProva(id) {
   if (!prova) return;
   Object.assign(prova, {
     status: "quiz", currentQuestion: 0, selectedAnswer: null, answerConfirmed: false,
-    score: 0, wrongAnswers: 0, respondidas: 0, atualizadaEm: new Date().toISOString(),
+    score: 0, wrongAnswers: 0, respondidas: 0, respostas: {}, atualizadaEm: new Date().toISOString(),
   });
   storeProvas(provas);
   openProva(id);
@@ -957,6 +1020,7 @@ function renderSavedProvas() {
       <p class="saved-prova-numbers"><b></b> de ${total} respondidas · <span class="ok"></span> acertos · <span class="bad"></span> erros</p>
       <div class="saved-prova-actions">
         <button type="button" class="saved-prova-open"></button>
+        <button type="button" class="saved-prova-performance">Desempenho</button>
         <button type="button" class="saved-prova-restart">Refazer</button>
         <button type="button" class="saved-prova-delete">Excluir</button>
       </div>`;
@@ -975,6 +1039,10 @@ function renderSavedProvas() {
     open.textContent = finished ? "Ver resultado" : "Continuar";
     open.disabled = !available;
     open.addEventListener("click", () => openProva(prova.id));
+    const performance = card.querySelector(".saved-prova-performance");
+    performance.disabled = !available;
+    performance.setAttribute("aria-label", `Desempenho da prova ${prova.nome}`);
+    performance.addEventListener("click", () => openProvaPerformance(prova.id));
     const restart = card.querySelector(".saved-prova-restart");
     restart.disabled = !available;
     restart.addEventListener("click", () => restartProva(prova.id));
@@ -2845,6 +2913,9 @@ closeLearnButton.addEventListener("click", closeLearnGuide);
 performanceContentFilter.addEventListener("change", renderPerformance);
 performanceStatusFilter.addEventListener("change", renderPerformance);
 performanceSearch.addEventListener("input", renderPerformance);
+
+document.querySelector("#performance-prova-clear")?.addEventListener("click", openPerformance);
+document.querySelector("#performance-prova-back")?.addEventListener("click", openProvas);
 
 document.querySelectorAll("[data-open-provas]").forEach((button) => {
   button.addEventListener("click", openProvas);
