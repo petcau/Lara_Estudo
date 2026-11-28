@@ -45,9 +45,11 @@
       const clean = word.replace(/[,;]$/, "");
       if (/^[(\d]/.test(clean)) return true;
       if (/^[A-Za-z]{1,3}\(/.test(clean)) return true;
-      return /^[A-Za-z]{1,3}$/.test(clean) && words[index + 1] === "=";
+      // Variável seguida de operador ("x + …", "A = …", "n × …") também inicia a conta.
+      return /^[A-Za-z]{1,3}$/.test(clean) && /^[=+−×÷·\-]$/.test(words[index + 1] || "");
     });
-    let narrative = start <= 0 ? "" : words.slice(0, start).join(" ").replace(/[,]$/, "");
+    // "Volume = 50 × 30 × 20 …" → texto "Volume" e conta "50 × 30 × 20 …"
+    let narrative = start <= 0 ? "" : words.slice(0, start).join(" ").replace(/[,]$/, "").replace(/\s*=$/, "");
     let expression = start <= 0 ? sentence : words.slice(start).join(" ");
     // "n = 10: 10 × 7 ÷ 2 = 35" → a substituição vai para o texto e a conta fica na linha.
     const substitution = expression.match(/^([^:]+=[^:]+):\s*(.+)$/);
@@ -89,7 +91,10 @@
         built.push({
           title: built.length === 1 ? "Monte o cálculo" : "Calcule",
           narrative: index === 0
-            ? (narrative ? `${narrative.replace(/[:.]$/, "")}:` : (/\d/.test(partial) ? "Substitua os valores:" : "Escreva a fórmula:"))
+            ? (narrative
+              ? `${narrative.replace(/[:.]$/, "")}:`
+              : /(^|[^a-z])\d*x\b/i.test(partial) && /\d/.test(partial) ? "Monte a equação:"
+                : /\d/.test(partial) ? "Substitua os valores:" : "Escreva a fórmula:")
             : "Continue a conta:",
           lines: current,
           focus: partial,
