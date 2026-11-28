@@ -53,7 +53,8 @@ function inferirDiagramaGeometria(pergunta) {
 
   if (contem("possui um ângulo de 90°")) return { tipo: "triangulo-angulos-calculo", angulos: ["90°", "45°", "45°"], forma: [90, 45, 45] };
   if (contem("todos os ângulos menores que 90°")) return { tipo: "triangulo-angulos-calculo", angulos: ["60°", "60°", "60°"], forma: [60, 60, 60] };
-  if (contem("parte de um vértice e forma 90°")) return { tipo: "triangulo-altura", rotulo: "90°" };
+  if (contem("parte de um vértice e forma 90°")) return { tipo: "triangulo-altura", rotulo: "90°", nome: "?" };
+  if (contem("Quais medidas podem formar um triângulo")) return { tipo: "triangulo-lados-calculo", lados: ["a", "b", "c"] };
   if (contem("50° e 60°")) return { tipo: "triangulo-angulos-calculo", angulos: ["50°", "60°", "x"], forma: [50, 60, 70] };
   if (contem("base de 12 cm e altura de 5 cm")) return { tipo: "triangulo-area", base: "12 cm", altura: "5 cm" };
   if (contem("45°, 45° e 90°")) return { tipo: "triangulo-angulos-calculo", angulos: ["45°", "90°", "45°"], forma: [45, 90, 45] };

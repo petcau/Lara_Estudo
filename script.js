@@ -1644,7 +1644,7 @@ function createGeometryQuestionDiagram(spec) {
   if (spec.tipo === "triangulo-altura") return `${open("Altura perpendicular ao lado oposto")}
     <path d="M55 195 235 35 425 195Z" fill="#e7f2ff" stroke="#3278c8" stroke-width="5"/>
     <path d="M235 35V195" stroke="#7157d9" stroke-width="5" stroke-dasharray="9 7"/>${geometryRightAngleMarker({ x: 235, y: 195 }, { x: 235, y: 35 }, { x: 425, y: 195 }, 20)}
-    ${label(235, 25, "A")}${label(43, 215, "B")}${label(437, 215, "C")}${label(262, 181, spec.rotulo || "90°", "start")}${label(250, 112, "altura", "start")}${close}`;
+    ${label(235, 25, "A")}${label(43, 215, "B")}${label(437, 215, "C")}${label(262, 181, spec.rotulo || "90°", "start")}${label(250, 112, spec.nome ?? "altura", "start")}${close}`;
 
   if (spec.tipo === "triangulo-isosceles") {
     const vertexAngle = Number.parseFloat(spec.vertice);

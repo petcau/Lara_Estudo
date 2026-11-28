@@ -135,9 +135,9 @@
     chapter: chapters.quadrilaterals, content: contents.quadrilaterals, difficulty: "Fácil", prompt: "Calcule a área do quadrado.", answer,
     distractors: [side * 2, side * 4, answer + side], unit: " cm²", explanation: `A = lado² = ${side} × ${side} = ${answer} cm².`, diagram: { tipo: "quadrado", lado: `${side} cm` },
   }));
-  [[70, 110, 70, 110], [82, 98, 82, 98]].forEach(([a, b, c, answer]) => addCalculationQuestion({
+  [[75, 110, 80, 95], [82, 98, 95, 85]].forEach(([a, b, c, answer]) => addCalculationQuestion({
     chapter: chapters.quadrilaterals, content: contents.quadrilaterals, difficulty: "Fácil", prompt: "A soma interna do quadrilátero é 360°. Calcule x.", answer,
-    distractors: [answer - 10, answer + 10, 360 - answer], unit: "°", explanation: `x = 360° − (${a}° + ${b}° + ${c}°) = ${answer}°.`, diagram: { tipo: "quadrilatero-angulos-calculo", angulos: [`${a}°`, `${b}°`, `${c}°`, "x"] },
+    distractors: [answer - 10, answer + 10, 360 - answer], unit: "°", explanation: `x = 360° − (${a}° + ${b}° + ${c}°) = ${answer}°.`, diagram: { tipo: "quadrilatero-quatro-angulos", angulos: [`${a}°`, `${b}°`, `${c}°`, "x"], forma: [a, b, c, answer] },
   }));
   [[14, 8, 5, 55], [18, 10, 6, 84], [20, 12, 7, 112], [16, 6, 8, 88]].forEach(([big, small, height, answer]) => addCalculationQuestion({
     chapter: chapters.quadrilaterals, content: contents.quadrilaterals, difficulty: "Médio", prompt: "Calcule a área do trapézio.", answer,
