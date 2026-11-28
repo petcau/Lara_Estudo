@@ -1241,3 +1241,23 @@ summary:focus-visible {
 
 /* Cartões de matéria como links (página inicial) */
 a.subject-card { text-decoration: none; }
+
+/* Tipo de questão (Conceitos / Cálculos) */
+.type-options { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.type-tag {
+  display: inline-block;
+  padding: 6px 9px;
+  border-radius: 8px;
+  font-size: 0.7rem;
+  font-weight: 800;
+  text-transform: uppercase;
+}
+.type-tag[data-type="Conceitos"] { color: var(--navy); background: var(--navy-soft); }
+.type-tag[data-type="Cálculos"] { color: var(--orange-ink); background: var(--orange-soft); }
+.subject-types { display: flex; flex-wrap: wrap; gap: 6px; }
+.subject-types span { padding: 3px 8px; color: var(--navy); background: var(--navy-soft); border-radius: 99px; font-size: 0.74rem; font-weight: 700; }
+.subject-card--all .subject-types span { color: #fff; background: rgba(255, 255, 255, 0.14); }
+
+@media (max-width: 600px) {
+  .type-options { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}

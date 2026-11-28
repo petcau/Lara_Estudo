@@ -219,3 +219,26 @@
     }
   });
 })();
+
+// Classificação das questões de Geometria por tipo: "Conceitos" ou "Cálculos".
+// Cálculo: questões marcadas como cálculo ou cuja resposta é um valor obtido a partir dos dados do enunciado.
+(() => {
+  const calculosPorEnunciado = [
+    "Compare suas áreas",
+    "Qual figura tem maior área",
+    "Qual é a soma dos ângulos internos de um pentágono",
+    "Quanto mede cada ângulo interno de um hexágono regular",
+    "Quantas diagonais possui um pentágono",
+    "Quanto mede cada ângulo externo de um octógono regular",
+  ];
+  perguntas.forEach((question) => {
+    if (!/Geometria/.test(question.materia)) return;
+    const answer = String(question.alternativas[question.correta]).trim();
+    const answerIsValue = /^[\d(]/.test(answer);
+    const promptHasData = /\d/.test(question.pergunta) || /\bx\b/.test(question.pergunta);
+    const isCalculation = question.calculo
+      || (answerIsValue && promptHasData)
+      || calculosPorEnunciado.some((text) => question.pergunta.includes(text));
+    question.tipo = isCalculation ? "Cálculos" : "Conceitos";
+  });
+})();

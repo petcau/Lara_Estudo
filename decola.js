@@ -49,6 +49,10 @@
     const { name, detail } = isAll ? { name: "Simulado misto", detail: "Todas as matérias" } : splitName(subject);
     const levels = ["Fácil", "Médio", "Difícil"].map((level) => items.filter((q) => q.dificuldade === level).length);
     const chapters = unique(items.map((q) => q.capitulo)).length;
+    const typeCounts = ["Conceitos", "Cálculos"].map((type) => [type, items.filter((q) => q.tipo === type).length]);
+    const typesMarkup = typeCounts.some(([, count]) => count)
+      ? `<span class="subject-types">${typeCounts.filter(([, count]) => count).map(([type, count]) => `<span>${type} ${count}</span>`).join("")}</span>`
+      : "";
 
     // No site, o cartão é um link para o portal; no portal, um botão que abre o quiz.
     const card = document.createElement(isPortal ? "button" : "a");
@@ -72,6 +76,7 @@
         <span>${plural(items.length, "questão", "questões")}</span>
         <span>${plural(chapters, "capítulo", "capítulos")}</span>
       </span>
+      ${compact ? "" : typesMarkup}
       ${compact ? "" : levelsMarkup}
       <span class="subject-go" aria-hidden="true">${compact ? "→" : "Praticar →"}</span>`;
     if (isPortal) card.addEventListener("click", () => openSubject(subject));

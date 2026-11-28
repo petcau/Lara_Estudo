@@ -13,6 +13,8 @@ const chapterOptions = document.querySelector("#chapter-options");
 const contentSelect = document.querySelector("#content-select");
 const difficultyField = document.querySelector("#difficulty-field");
 const difficultyButtons = document.querySelectorAll("[data-difficulty]");
+const typeField = document.querySelector("#type-field");
+const typeButtons = document.querySelectorAll("[data-question-type]");
 const portugueseGuide = document.querySelector("#portuguese-guide");
 const availableCount = document.querySelector("#available-count");
 const amountButtons = document.querySelectorAll("[data-amount]");
@@ -22,6 +24,7 @@ const wrongCount = document.querySelector("#wrong-count");
 const progressBar = document.querySelector("#progress-bar");
 const questionSubject = document.querySelector("#question-subject");
 const questionDifficulty = document.querySelector("#question-difficulty");
+const questionType = document.querySelector("#question-type");
 const questionChapter = document.querySelector("#question-chapter");
 const questionContent = document.querySelector("#question-content");
 const sourceText = document.querySelector("#source-text");
@@ -67,6 +70,7 @@ const PERFORMANCE_STORAGE_KEY = "estuda-plus-question-performance-v1";
 let selectedSubject = ALL;
 let selectedChapters = new Set();
 let selectedDifficulty = ALL;
+let selectedQuestionType = ALL;
 let selectedAmount = "all";
 let quizQuestions = [];
 let currentQuestion = 0;
@@ -381,6 +385,18 @@ function updateSubjectExtras(matchingQuestions) {
   difficultyField.hidden = !hasDifficulty;
   portugueseGuide.hidden = selectedSubject !== "Português — 8º ano";
 
+  const hasQuestionType = selectedSubject !== ALL
+    && matchingQuestions.some((question) => Boolean(question.tipo));
+  if (typeField) typeField.hidden = !hasQuestionType;
+  if (!hasQuestionType) {
+    selectedQuestionType = ALL;
+    typeButtons.forEach((button) => {
+      const isSelected = button.dataset.questionType === ALL;
+      button.classList.toggle("is-selected", isSelected);
+      button.setAttribute("aria-checked", String(isSelected));
+    });
+  }
+
   if (!hasDifficulty) {
     selectedDifficulty = ALL;
     difficultyButtons.forEach((button) => {
@@ -454,7 +470,8 @@ function getFilteredQuestions() {
     const chapterMatches = selectedChapters.has(question.capitulo);
     const contentMatches = contentSelect.value === ALL || question.conteudo === contentSelect.value;
     const difficultyMatches = selectedDifficulty === ALL || question.dificuldade === selectedDifficulty;
-    return subjectMatches && chapterMatches && contentMatches && difficultyMatches;
+    const typeMatches = selectedQuestionType === ALL || question.tipo === selectedQuestionType;
+    return subjectMatches && chapterMatches && contentMatches && difficultyMatches && typeMatches;
   });
 }
 
@@ -2065,6 +2082,11 @@ function renderQuestion() {
   questionDifficulty.hidden = !question.dificuldade;
   questionDifficulty.textContent = question.dificuldade || "";
   questionDifficulty.dataset.level = question.dificuldade || "";
+  if (questionType) {
+    questionType.hidden = !question.tipo;
+    questionType.textContent = question.tipo === "Cálculos" ? "Cálculo" : question.tipo === "Conceitos" ? "Conceito" : "";
+    questionType.dataset.type = question.tipo || "";
+  }
   questionChapter.textContent = question.capitulo;
   const sourceReference = question.pagina === "Prova Final"
     ? question.pagina
@@ -2221,6 +2243,18 @@ difficultyButtons.forEach((button) => {
   button.addEventListener("click", () => {
     selectedDifficulty = button.dataset.difficulty;
     difficultyButtons.forEach((item) => {
+      const isSelected = item === button;
+      item.classList.toggle("is-selected", isSelected);
+      item.setAttribute("aria-checked", String(isSelected));
+    });
+    updateAvailableCount();
+  });
+});
+
+typeButtons.forEach((button) => {
+  button.addEventListener("click", () => {
+    selectedQuestionType = button.dataset.questionType;
+    typeButtons.forEach((item) => {
       const isSelected = item === button;
       item.classList.toggle("is-selected", isSelected);
       item.setAttribute("aria-checked", String(isSelected));

@@ -21,7 +21,7 @@
       rel="stylesheet"
     />
     <link rel="stylesheet" href="style.css?v=20261127-7" />
-    <link rel="stylesheet" href="decola.css?v=20261128-4" />
+    <link rel="stylesheet" href="decola.css?v=20261128-5" />
   </head>
   <body class="page-portal">
     <div class="page-shell">
@@ -140,6 +140,19 @@
                 <button type="button" data-difficulty="Difícil" role="radio" aria-checked="false">Difícil</button>
               </div>
             </div>
+
+            <div id="type-field" class="filter-field" hidden>
+              <span class="filter-number">5</span>
+              <span class="filter-copy">
+                <strong>Tipo</strong>
+                <small>Conceitos ou cálculos</small>
+              </span>
+              <div id="type-options" class="difficulty-options type-options" role="radiogroup" aria-label="Escolha o tipo de questão">
+                <button type="button" data-question-type="__all" role="radio" aria-checked="true" class="is-selected">Todos</button>
+                <button type="button" data-question-type="Conceitos" role="radio" aria-checked="false">Conceitos</button>
+                <button type="button" data-question-type="Cálculos" role="radio" aria-checked="false">Cálculos</button>
+              </div>
+            </div>
           </div>
 
           <section id="portuguese-guide" class="portuguese-guide" aria-labelledby="portuguese-guide-title" hidden>
@@ -217,6 +230,7 @@
             <div class="question-taxonomy" aria-label="Classificação da questão">
               <span id="question-subject" class="subject-tag">Inglês</span>
               <span id="question-difficulty" class="difficulty-tag" hidden></span>
+              <span id="question-type" class="type-tag" hidden></span>
               <span aria-hidden="true">›</span>
               <span id="question-chapter"></span>
               <span aria-hidden="true">›</span>
@@ -385,9 +399,9 @@
     <script src="portuguese-questions.js?v=20261127-7"></script>
     <script src="science-questions.js?v=20261127-7"></script>
     <script src="geometry-questions.js?v=20261128-3"></script>
-    <script src="geometry-calculation-questions.js?v=20261128-2"></script>
+    <script src="geometry-calculation-questions.js?v=20261128-3"></script>
     <script src="learning-guides.js?v=20261128-3"></script>
-    <script src="script.js?v=20261128-4"></script>
-    <script src="decola.js?v=20261128-1"></script>
+    <script src="script.js?v=20261128-5"></script>
+    <script src="decola.js?v=20261128-2"></script>
   </body>
 </html>
