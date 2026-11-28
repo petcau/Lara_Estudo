@@ -1615,3 +1615,21 @@ body.solution-open { overflow: hidden; }
 .resume-quiz-button:focus-visible { outline: 3px solid var(--navy); outline-offset: 2px; }
 .resume-quiz-text { display: flex; flex-direction: column; line-height: 1.2; }
 .resume-quiz-detail { font-size: .75rem; font-weight: 600; opacity: .9; }
+
+/* Capítulos e assuntos da estrutura ENEM ainda sem questões */
+.chapter-group.is-pending { background: #fbfcfd; border-style: dashed; }
+.chapter-group.is-pending .chapter-choice { color: var(--muted); cursor: default; }
+.chapter-soon {
+  align-self: center;
+  margin-right: 14px;
+  padding: 3px 10px;
+  border-radius: 999px;
+  background: #fff3e8;
+  color: var(--orange-ink, #b84400);
+  font-size: 0.72rem;
+  font-weight: 700;
+  white-space: nowrap;
+}
+.content-choice.is-pending { color: var(--muted); cursor: default; padding-left: 37px; }
+.content-choice.is-pending:hover { background: transparent; }
+.content-choice.is-pending small { color: var(--orange-ink, #b84400); font-weight: 700; }

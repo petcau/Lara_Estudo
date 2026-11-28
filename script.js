@@ -100,7 +100,13 @@ function addOption(select, value, label) {
 }
 
 function getQuestionPerformanceId(question) {
-  return question.id || [question.materia, question.capitulo, question.conteudo, question.pergunta].join("|||" );
+  // Usa a classificação original do livro: o histórico salvo continua valendo após a reorganização ENEM.
+  return question.id || [
+    question.materia,
+    question.capituloLivro || question.capitulo,
+    question.conteudoLivro || question.conteudo,
+    question.pergunta,
+  ].join("|||");
 }
 
 function getQuestionStorageId(question) {
@@ -364,7 +370,11 @@ function populateChapters() {
   const matchingQuestions = selectedSubject === ALL
     ? perguntas
     : perguntas.filter((question) => question.materia === selectedSubject);
-  const chapters = unique(matchingQuestions.map((question) => question.capitulo));
+  // Geometria segue a estrutura ENEM, inclusive os capítulos que ainda não têm questões.
+  const structure = selectedSubject === GEOMETRY_SUBJECT ? window.estruturaGeometriaEnem : null;
+  const chapters = structure
+    ? structure.map((chapter) => chapter.nome)
+    : unique(matchingQuestions.map((question) => question.capitulo));
 
   updateSubjectExtras(matchingQuestions);
 
@@ -376,7 +386,13 @@ function populateChapters() {
   list.className = "chapter-list";
   chapters.forEach((chapter, index) => {
     const chapterQuestions = matchingQuestions.filter((question) => question.capitulo === chapter);
-    list.appendChild(createChapterGroup(chapter, chapterQuestions, index));
+    const pending = structure
+      ? structure[index].assuntos.map((subject) => subject.nome)
+        .filter((name) => !chapterQuestions.some((question) => question.conteudo === name))
+      : [];
+    list.appendChild(chapterQuestions.length
+      ? createChapterGroup(chapter, chapterQuestions, index, pending)
+      : createPendingChapter(chapter, pending));
   });
   chapterOptions.appendChild(list);
 
@@ -445,7 +461,25 @@ function createChapterChoice(value, label, checked, isAll = false) {
 }
 
 // Capítulo com seus conteúdos: a seta expande e retrai a lista de conteúdos.
-function createChapterGroup(chapter, chapterQuestions, index) {
+// Capítulo da estrutura que ainda não tem questões: aparece como "Em breve".
+function createPendingChapter(chapter, subjects) {
+  const group = document.createElement("div");
+  group.className = "chapter-group is-pending";
+  const row = document.createElement("div");
+  row.className = "chapter-row";
+  const name = document.createElement("span");
+  name.className = "chapter-choice";
+  name.textContent = chapter;
+  const badge = document.createElement("span");
+  badge.className = "chapter-soon";
+  badge.textContent = "Em breve";
+  row.append(name, badge);
+  if (subjects.length) row.title = subjects.join(" · ");
+  group.appendChild(row);
+  return group;
+}
+
+function createChapterGroup(chapter, chapterQuestions, index, pendingSubjects = []) {
   const group = document.createElement("div");
   group.className = "chapter-group";
   const row = document.createElement("div");
@@ -467,7 +501,10 @@ function createChapterGroup(chapter, chapterQuestions, index) {
   contents.className = "chapter-contents";
   contents.id = listId;
   contents.hidden = true;
-  unique(chapterQuestions.map((question) => question.conteudo)).forEach((content) => {
+  // Na estrutura ENEM, os assuntos seguem a ordem definida para o capítulo.
+  const order = (window.estruturaGeometriaEnem || []).find((item) => item.nome === chapter)?.assuntos.map((subject) => subject.nome) || [];
+  const rank = (content) => (order.includes(content) ? order.indexOf(content) : order.length);
+  unique(chapterQuestions.map((question) => question.conteudo)).sort((a, b) => rank(a) - rank(b)).forEach((content) => {
     const total = chapterQuestions.filter((question) => question.conteudo === content).length;
     const choice = document.createElement("label");
     const checkbox = document.createElement("input");
@@ -482,6 +519,14 @@ function createChapterGroup(chapter, chapterQuestions, index) {
     choice.append(checkbox, text, count);
     checkbox.addEventListener("change", syncSelectedChapters);
     contents.appendChild(choice);
+  });
+
+  pendingSubjects.forEach((subject) => {
+    const item = document.createElement("div");
+    item.className = "content-choice is-pending";
+    item.innerHTML = `<span></span><small>Em breve</small>`;
+    item.querySelector("span").textContent = subject;
+    contents.appendChild(item);
   });
 
   toggle.addEventListener("click", () => {
