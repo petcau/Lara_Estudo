@@ -51,6 +51,12 @@ function inferirDiagramaGeometria(pergunta) {
   const texto = `${pergunta}`;
   const contem = (trecho) => texto.includes(trecho);
 
+  if (contem("unidade adequada para medir a área de uma sala")) return { tipo: "retangulo", base: "comprimento", altura: "largura", interno: "superfície da sala" };
+  if (contem("unidade adequada para o volume de uma caixa")) return { tipo: "bloco", comprimento: "comprimento", largura: "largura", altura: "altura", preenchimento: "espaço ocupado" };
+  if (contem("Um litro corresponde a")) return { tipo: "cubo", aresta: "1 dm", interno: "capacidade = ?" };
+  if (contem("Um metro cúbico corresponde a")) return { tipo: "cubo", aresta: "1 m", interno: "capacidade = ?" };
+  if (contem("fórmula do volume de um bloco retangular")) return { tipo: "bloco", comprimento: "comprimento", largura: "largura", altura: "altura", preenchimento: "volume = ?" };
+  if (contem("área de um círculo de raio r")) return { tipo: "circulo-calculo", raio: "r" };
   if (contem("possui um ângulo de 90°")) return { tipo: "triangulo-angulos-calculo", angulos: ["90°", "45°", "45°"], forma: [90, 45, 45] };
   if (contem("todos os ângulos menores que 90°")) return { tipo: "triangulo-angulos-calculo", angulos: ["60°", "60°", "60°"], forma: [60, 60, 60] };
   if (contem("parte de um vértice e forma 90°")) return { tipo: "triangulo-altura", rotulo: "90°", nome: "?" };
@@ -101,6 +107,18 @@ function inferirDiagramaGeometria(pergunta) {
   return null;
 }
 
+function inferirResolucaoGeometria(pergunta) {
+  const resolucoes = {
+    "Qual é a unidade adequada para medir a área de uma sala?": "A questão pede a unidade da superfície do piso. Superfícies são medidas em unidades quadradas. Como as dimensões de uma sala costumam ser dadas em metros, a unidade adequada é metro quadrado, m². Metro mede comprimento, metro cúbico mede volume e litro mede capacidade. Portanto, a alternativa correta é Metro quadrado.",
+    "Qual é a unidade adequada para o volume de uma caixa?": "A caixa possui comprimento, largura e altura, portanto a grandeza é volume. Volume usa unidade cúbica. Com medidas em centímetros, a unidade é cm³. cm mede comprimento, cm² mede área e L² não é unidade de capacidade. Portanto, a alternativa correta é cm³.",
+    "Um litro corresponde a:": "Litro mede capacidade, e sua equivalência fundamental com volume é 1 L = 1 dm³. Um cubo de 1 dm de aresta tem volume 1 dm × 1 dm × 1 dm = 1 dm³ e capacidade de 1 L. Portanto, a alternativa correta é 1 dm³.",
+    "Um metro cúbico corresponde a:": "Converta as três dimensões usando 1 m = 10 dm. Assim, 1 m³ = (10 dm)³ = 1.000 dm³. Como 1 dm³ = 1 L, então 1 m³ = 1.000 L. Portanto, a alternativa correta é 1.000 L.",
+    "A fórmula do volume de um bloco retangular é:": "O volume conta unidades cúbicas nas três dimensões do bloco. Por isso usamos V = comprimento × largura × altura. Somar as dimensões não calcula volume. Multiplicar apenas base e altura usa somente duas dimensões e calcula área. Portanto, a alternativa correta é comprimento × largura × altura.",
+    "A área de um círculo de raio r é calculada por:": "A questão pede a área, isto é, a superfície interna do círculo. Para raio r, usamos A = πr²: elevamos o raio ao quadrado e multiplicamos por π. As expressões 2πr e πd calculam o comprimento da circunferência, não a área. Portanto, a alternativa correta é πr².",
+  };
+  return resolucoes[pergunta] || "";
+}
+
 const criarQuestaoGeometria = (capitulo, conteudo, dificuldade, pergunta, alternativas, correta, explicacao, textoBase = "") => ({
   materia: "Geometria — 8º ano",
   aprenderId: `geo-${proximoGuiaGeometria++}`,
@@ -114,6 +132,7 @@ const criarQuestaoGeometria = (capitulo, conteudo, dificuldade, pergunta, altern
   explicacao,
   visualGeometria: inferirVisualGeometria(capitulo, pergunta),
   ...(inferirDiagramaGeometria(pergunta) ? { diagrama: inferirDiagramaGeometria(pergunta) } : {}),
+  ...(inferirResolucaoGeometria(pergunta) ? { resolucao: inferirResolucaoGeometria(pergunta) } : {}),
   ...(textoBase ? { textoBase } : {}),
 });
 

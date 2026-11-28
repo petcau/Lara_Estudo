@@ -23,7 +23,7 @@
   const currentQuestion_ = () => (typeof quizQuestions !== "undefined" && typeof currentQuestion !== "undefined"
     ? quizQuestions[currentQuestion]
     : null);
-  const isCalculation = (question) => Boolean(question && (question.tipo === "Cálculos" || question.calculo));
+  const hasResolution = (question) => Boolean(question && (question.resolucao || question.tipo === "Cálculos" || question.calculo));
 
   /* ---------- Montagem dos passos ---------- */
   function splitSentences(explanation) {
@@ -124,7 +124,7 @@
       context.values.push(next.value);
       return true;
     };
-    splitSentences(question.explicacao).forEach((sentence) => {
+    splitSentences(question.resolucao || question.explicacao).forEach((sentence) => {
       const { narrative, expression } = splitNarrativeAndMath(sentence);
       if (!expression) {
         if (tryFollowUp(sentence, null)) return;
@@ -262,7 +262,7 @@
 
   function open() {
     const question = currentQuestion_();
-    if (!isCalculation(question)) return;
+    if (!hasResolution(question)) return;
     steps = buildSteps(question);
     stepIndex = 0;
     const markup = figureMarkup(question);
@@ -300,9 +300,9 @@
     if (event.key === "ArrowLeft") go(-1);
   });
 
-  // Mostra o botão apenas nas questões de cálculo e fecha a janela ao trocar de questão.
+  // Mostra o botão quando existe uma resolução própria e fecha a janela ao trocar de questão.
   function sync() {
-    button.hidden = !isCalculation(currentQuestion_());
+    button.hidden = !hasResolution(currentQuestion_());
     if (!dialog.hidden) close();
   }
   if (questionText) new MutationObserver(sync).observe(questionText, { childList: true, characterData: true, subtree: true });
