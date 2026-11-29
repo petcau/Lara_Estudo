@@ -86,10 +86,10 @@ function inferirDiagramaGeometria(pergunta) {
   if (contem("ângulo externo de um polígono regular mede 30°")) return { tipo: "poligono-calculo", n: 12, ocultarLados: true, centro: "n lados", detalhe: "externo = 30°" };
   if (contem("polígono possui 20 diagonais")) return { tipo: "poligono-calculo", n: 8, ocultarLados: true, centro: "n lados", detalhe: "D = 20" };
   if (contem("ângulo interno de um polígono regular mede 150°")) return { tipo: "poligono-calculo", n: 12, ocultarLados: true, centro: "n lados", detalhe: "interno = 150°" };
-  if (contem("construir um ângulo de 90°")) return { tipo: "construcao-angulo", angulo: "90°", etapa: "reta perpendicular" };
-  if (contem("ângulo de 45° a partir de um ângulo reto")) return { tipo: "construcao-angulo", angulo: "45°", etapa: "bissetriz de 90°" };
-  if (contem("ângulo de 30° depois de construir um de 60°")) return { tipo: "construcao-angulo", angulo: "30°", etapa: "bissetriz de 60°" };
-  if (contem("ângulo de 60° com régua e compasso")) return { tipo: "construcao-angulo-60" };
+  if (contem("construir um ângulo de 90°")) return { tipo: "construcao-perpendicular-neutra" };
+  if (contem("ângulo de 45° a partir de um ângulo reto")) return { tipo: "angulo-inicial-neutro", angulo: 90 };
+  if (contem("ângulo de 30° depois de construir um de 60°")) return { tipo: "angulo-inicial-neutro", angulo: 60 };
+  if (contem("ângulo de 60° com régua e compasso")) return { tipo: "construcao-60-neutra" };
   if (contem("cubo de aresta 2 cm")) return { tipo: "cubo", aresta: "2 cm" };
   if (contem("caixa mede 5 cm × 4 cm × 3 cm")) return { tipo: "bloco", comprimento: "5 cm", largura: "4 cm", altura: "3 cm" };
   if (contem("volume de 5 dm³")) return { tipo: "recipiente-capacidade", volume: "5 dm³", capacidade: "? L" };
@@ -264,6 +264,66 @@ perguntas.push(
   gq(GR, "Áreas, capacidade e volume", "Difícil", "Uma caixa de 40 cm × 25 cm × 20 cm está com 75% de sua capacidade. Quantos litros há nela?", ["10 L", "15 L", "20 L", "25 L"], 1, "Volume total: 40 × 25 × 20 = 20.000 cm³ = 20 L. 75% de 20 L é 15 L."),
   gq(GR, "Áreas, capacidade e volume", "Difícil", "Um círculo de raio 4 m e um quadrado de lado 7 m têm áreas aproximadas. Use π = 3. Qual figura tem maior área?", ["O círculo, com 48 m²", "O quadrado, com 49 m²", "São iguais", "Não é possível calcular"], 1, "Círculo: 3 × 4² = 48 m². Quadrado: 7² = 49 m². O quadrado é maior por 1 m²."),
 );
+
+// Conteúdo explícito do item 1 da revisão de Geometria. A configuração por ID mantém
+// enunciados, alternativas e gabaritos originais e isola os novos estados de resolução.
+(() => {
+  const configuracoes = {
+    "geo-67": {
+      passosResolucao: [
+        { titulo: "Marque o ponto de construção", explicacao: "O ponto O pertence à reta inicial e será o vértice do ângulo construído.", expressao: "O ∈ r", foco: "O", estadoVisual: "base" },
+        { titulo: "Marque pontos equidistantes", explicacao: "Com centro em O, use uma única abertura do compasso para marcar A e B na reta inicial.", expressao: "AO = BO", foco: "AO = BO", estadoVisual: "pontos-ab" },
+        { titulo: "Cruze arcos de raio comum", explicacao: "Sem mudar a nova abertura, trace um arco com centro em A e outro com centro em B; a interseção é P.", expressao: "AP = BP", foco: "AP = BP", estadoVisual: "arcos-comuns" },
+        { titulo: "Una os pontos O e P", explicacao: "A reta que passa por O e P é o eixo de simetria dos pontos A e B.", expressao: "s = OP", foco: "OP", estadoVisual: "reta-perpendicular" },
+        { titulo: "Reconheça o ângulo reto", explicacao: "Como O e P são equidistantes de A e B, a reta OP encontra AB formando quatro ângulos congruentes.", expressao: "m(∠(r,s)) = 90°", foco: "90°", estadoVisual: "marcador-90" },
+        { titulo: "Verifique a volta completa", explicacao: "Os quatro ângulos congruentes ao redor de O completam exatamente uma volta.", expressao: "4 × 90° = 360°", foco: "360°", estadoVisual: "verificacao" },
+        { titulo: "Conclua", explicacao: "A alternativa que apresenta a relação exigida é a correta.", expressao: "Alternativa A — Duas retas perpendiculares", foco: "90°", estadoVisual: "final", final: true, answer: "Duas retas perpendiculares" },
+      ],
+    },
+    "geo-70": {
+      passosResolucao: [
+        { titulo: "Identifique o ângulo inicial", explicacao: "O ângulo dado é reto e sua medida total é 90°.", expressao: "θ = 90°", foco: "90°", estadoVisual: "base" },
+        { titulo: "Trace a divisão simbólica", explicacao: "A semirreta interna representa a divisão do ângulo, ainda sem calcular as medidas das partes.", expressao: "semirreta interna", foco: "semirreta", estadoVisual: "bissetriz-simbolica" },
+        { titulo: "Iguale as duas partes", explicacao: "Pela propriedade da bissetriz, as medidas α e β são iguais.", expressao: "α = β = θ ÷ 2", foco: "α = β", estadoVisual: "partes-iguais" },
+        { titulo: "Substitua a medida", explicacao: "Troque θ pela medida do ângulo inicial.", expressao: "α = β = 90° ÷ 2", foco: "90° ÷ 2", estadoVisual: "substituicao" },
+        { titulo: "Efetue a divisão", explicacao: "Divida a medida total em duas partes iguais.", expressao: "90° ÷ 2 = 45°", foco: "45°", estadoVisual: "resultado" },
+        { titulo: "Verifique a soma", explicacao: "As duas partes recompõem o ângulo reto.", expressao: "45° + 45° = 90°", foco: "90°", estadoVisual: "verificacao" },
+        { titulo: "Conclua", explicacao: "O traçado que divide o ângulo reto em duas partes iguais produz a medida pedida.", expressao: "Alternativa B — Traçando a bissetriz do ângulo de 90°", foco: "45°", estadoVisual: "final", final: true, answer: "Traçando a bissetriz do ângulo de 90°" },
+      ],
+    },
+    "geo-75": {
+      passosResolucao: [
+        { titulo: "Identifique o ângulo inicial", explicacao: "A construção já fornece um ângulo total de 60°.", expressao: "θ = 60°", foco: "60°", estadoVisual: "base" },
+        { titulo: "Trace a divisão simbólica", explicacao: "A semirreta interna representa a divisão do ângulo, ainda sem calcular as medidas das partes.", expressao: "semirreta interna", foco: "semirreta", estadoVisual: "bissetriz-simbolica" },
+        { titulo: "Iguale as duas partes", explicacao: "Pela propriedade da bissetriz, as medidas α e β são iguais.", expressao: "α = β = θ ÷ 2", foco: "α = β", estadoVisual: "partes-iguais" },
+        { titulo: "Substitua a medida", explicacao: "Troque θ pela medida conhecida.", expressao: "α = β = 60° ÷ 2", foco: "60° ÷ 2", estadoVisual: "substituicao" },
+        { titulo: "Efetue a divisão", explicacao: "Divida o ângulo total em duas partes iguais.", expressao: "60° ÷ 2 = 30°", foco: "30°", estadoVisual: "resultado" },
+        { titulo: "Verifique a soma", explicacao: "As duas partes recompõem o ângulo inicial.", expressao: "30° + 30° = 60°", foco: "60°", estadoVisual: "verificacao" },
+        { titulo: "Conclua", explicacao: "O procedimento que divide o ângulo de 60° igualmente produz a medida solicitada.", expressao: "Alternativa A — Traçando sua bissetriz", foco: "30°", estadoVisual: "final", final: true, answer: "Traçando sua bissetriz" },
+      ],
+    },
+    "geo-76": {
+      passosResolucao: [
+        { titulo: "Trace o primeiro arco", explicacao: "Com centro em O e abertura r, o primeiro arco marca Q na semirreta.", expressao: "raio r", foco: "r", estadoVisual: "primeiro-arco" },
+        { titulo: "Trace o segundo arco", explicacao: "Sem alterar a abertura, use Q como centro; a interseção dos arcos é P.", expressao: "mesma abertura r", foco: "r", estadoVisual: "segundo-arco" },
+        { titulo: "Una os três pontos", explicacao: "Ligue O a P e P a Q para explicitar os três segmentos da construção.", expressao: "△OPQ", foco: "OPQ", estadoVisual: "triangulo" },
+        { titulo: "Leia o primeiro raio", explicacao: "Q pertence ao arco de centro O e raio r.", expressao: "OQ = r", foco: "OQ = r", estadoVisual: "oq-r" },
+        { titulo: "Leia o segundo raio de centro O", explicacao: "P também pertence ao arco de centro O e raio r.", expressao: "OP = r", foco: "OP = r", estadoVisual: "op-r" },
+        { titulo: "Leia o raio de centro Q", explicacao: "P pertence ao arco de centro Q, traçado com a mesma abertura r.", expressao: "PQ = r", foco: "PQ = r", estadoVisual: "pq-r" },
+        { titulo: "Combine as igualdades", explicacao: "Os três segmentos têm o mesmo comprimento porque todos medem r.", expressao: "OP = OQ = PQ", foco: "OP = OQ = PQ", estadoVisual: "lados-congruentes" },
+        { titulo: "Classifique pelos lados", explicacao: "Uma figura de três lados congruentes é um triângulo equilátero.", expressao: "△OPQ é equilátero", foco: "OPQ", estadoVisual: "classificacao" },
+        { titulo: "Use a propriedade angular", explicacao: "Todo ângulo interno de um triângulo equilátero mede 60°.", expressao: "m(∠POQ) = 60°", foco: "60°", estadoVisual: "angulo-60" },
+        { titulo: "Verifique a soma interna", explicacao: "Os três ângulos congruentes completam a soma interna de um triângulo.", expressao: "60° + 60° + 60° = 180°", foco: "180°", estadoVisual: "verificacao" },
+        { titulo: "Conclua", explicacao: "A propriedade geométrica que justifica a construção é a indicada pela alternativa correta.", expressao: "Alternativa B — Triângulo equilátero", foco: "60°", estadoVisual: "final", final: true, answer: "Triângulo equilátero" },
+      ],
+    },
+  };
+
+  perguntas.forEach((questao) => {
+    const configuracao = configuracoes[questao.aprenderId];
+    if (configuracao) Object.assign(questao, configuracao);
+  });
+})();
 
 // Aprofundamento baseado no material didático enviado em 28/11/2026.
 // As questões originais acima permanecem intactas; estes dois conteúdos são adicionais.

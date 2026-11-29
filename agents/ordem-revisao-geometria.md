@@ -6,8 +6,8 @@ Os itens seguem a ordem dos capítulos e dos assuntos em `geometria-enem.js`. De
 
 | Nº | Tipo — Assunto | Quantidade |
 |---:|---|---:|
-| 1 | Conceitos — Ângulos: classificação, complementares e suplementares, opostos pelo vértice | 4 |
-| 2 | Cálculos — Ângulos: classificação, complementares e suplementares, opostos pelo vértice | 1 |
+| 1 | Conceitos — Construções geométricas de ângulos: perpendicular, bissetriz e 60° com régua e compasso | 4 |
+| 2 | Cálculos — Construções geométricas de ângulos: perpendicular, bissetriz e 60° com régua e compasso | 1 |
 | 3 | Conceitos — Classificação, condição de existência, soma dos ângulos internos, ângulo externo | 19 |
 | 4 | Cálculos — Classificação, condição de existência, soma dos ângulos internos, ângulo externo | 29 |
 | 5 | Conceitos — Congruência de triângulos (LLL, LAL, ALA, LAAo) | 10 |
@@ -49,7 +49,7 @@ Os itens seguem a ordem dos capítulos e dos assuntos em `geometria-enem.js`. De
 
 ## Regra de uso
 
-- “Item 1” significa `Conceitos — Ângulos: classificação, complementares e suplementares, opostos pelo vértice`.
+- “Item 1” significa `Conceitos — Construções geométricas de ângulos: perpendicular, bissetriz e 60° com régua e compasso`.
 - “Próximo item” segue a numeração desta tabela.
 - Assuntos sem questões não entram na ordem de execução.
 - A quantidade deve ser recontada após mudanças nas questões. Se houver divergência, atualizar a quantidade sem alterar a ordem, salvo decisão explícita do usuário.

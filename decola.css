@@ -1369,6 +1369,7 @@ body.solution-open { overflow: hidden; }
 .solution-figure { align-self: start; overflow: hidden; background: #f7f9fb; border: 1px solid var(--line); border-radius: 14px; }
 .solution-figure[hidden] { display: none; }
 .solution-figure svg { display: block; width: 100%; height: auto; }
+.solution-figure.is-step-change svg { animation: solution-stage-in 0.3s ease both; }
 .solution-figure text {
   fill: var(--ink);
   font-family: var(--font);
@@ -1421,6 +1422,7 @@ body.solution-open { overflow: hidden; }
 @keyframes solution-fade { from { opacity: 0; } to { opacity: 1; } }
 @keyframes solution-rise { from { opacity: 0; transform: translateY(16px) scale(0.98); } to { opacity: 1; transform: none; } }
 @keyframes solution-line-in { from { opacity: 0; transform: translateX(-10px); } to { opacity: 1; transform: none; } }
+@keyframes solution-stage-in { from { opacity: 0.35; } to { opacity: 1; } }
 @keyframes solution-pulse { 0%, 100% { transform: scale(1); } 50% { transform: scale(1.18); } }
 @keyframes solution-pop { 0% { transform: scale(0.6); opacity: 0; } 70% { transform: scale(1.15); opacity: 1; } 100% { transform: scale(1); } }
 

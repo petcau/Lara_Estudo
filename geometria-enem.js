@@ -8,6 +8,7 @@
     { nome: "Capítulo 1 — Fundamentos da geometria plana", assuntos: [
       { chave: "f-retas", nome: "Ponto, reta, plano; posições relativas entre retas (paralelas, perpendiculares, concorrentes)" },
       { chave: "f-angulos", nome: "Ângulos: classificação, complementares e suplementares, opostos pelo vértice" },
+      { chave: "f-construcoes", nome: "Construções geométricas de ângulos: perpendicular, bissetriz e 60° com régua e compasso" },
       { chave: "f-paralelas", nome: "Retas paralelas cortadas por uma transversal (alternos, correspondentes, colaterais)" },
       { chave: "f-simetria", nome: "Simetria: reflexão, rotação e translação" },
     ] },
@@ -65,7 +66,7 @@
 
   // Assunto de cada questão (por id), definido pelo tema que a questão ensina.
   const classificacao = {
-    "f-angulos": {
+    "f-construcoes": {
       "geo-": [67, 70, 75, 76],
       "geometry-material-": [80],
     },

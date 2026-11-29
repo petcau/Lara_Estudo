@@ -1131,6 +1131,7 @@ function closeLearnGuide() {
   learnPanel.hidden = true;
   learnButton.setAttribute("aria-expanded", "false");
   learnButton.classList.remove("is-open");
+  learnSections.replaceChildren();
 }
 
 const GEOMETRY_EPSILON = 0.001;
@@ -2097,6 +2098,63 @@ function renderLearnGuide() {
         : createGeometryQuestionDiagram(section.figura);
       article.appendChild(exampleFigure);
     }
+    if (section.microquestao) {
+      const micro = section.microquestao;
+      const prompt = document.createElement("p");
+      const options = document.createElement("div");
+      const localFeedback = document.createElement("p");
+      const retry = document.createElement("button");
+      prompt.textContent = micro.pergunta;
+      options.className = "answer-list";
+      options.setAttribute("role", "radiogroup");
+      options.setAttribute("aria-label", "Alternativas da microquestão de fixação");
+      localFeedback.className = "feedback";
+      localFeedback.setAttribute("aria-live", "polite");
+      retry.type = "button";
+      retry.className = "secondary-button";
+      retry.textContent = "Tentar novamente";
+      retry.hidden = true;
+
+      const resetMicroquestion = () => {
+        options.querySelectorAll(".answer-button").forEach((button) => {
+          button.disabled = false;
+          button.classList.remove("is-selected", "is-correct", "is-wrong");
+          button.setAttribute("aria-checked", "false");
+        });
+        localFeedback.textContent = "";
+        localFeedback.className = "feedback";
+        retry.hidden = true;
+      };
+
+      micro.alternativas.forEach((alternative, alternativeIndex) => {
+        const option = document.createElement("button");
+        const letter = document.createElement("span");
+        const copy = document.createElement("span");
+        option.type = "button";
+        option.className = "answer-button";
+        option.setAttribute("role", "radio");
+        option.setAttribute("aria-checked", "false");
+        letter.className = "answer-letter";
+        letter.textContent = String.fromCharCode(65 + alternativeIndex);
+        copy.textContent = alternative;
+        option.append(letter, copy);
+        option.addEventListener("click", () => {
+          const correct = alternativeIndex === micro.correta;
+          options.querySelectorAll(".answer-button").forEach((button) => {
+            button.disabled = true;
+            button.setAttribute("aria-checked", "false");
+          });
+          option.setAttribute("aria-checked", "true");
+          option.classList.add(correct ? "is-correct" : "is-wrong");
+          localFeedback.classList.add(correct ? "is-correct" : "is-wrong");
+          localFeedback.textContent = correct ? micro.feedbackCorreto : micro.feedbackErro;
+          retry.hidden = false;
+        });
+        options.appendChild(option);
+      });
+      retry.addEventListener("click", resetMicroquestion);
+      article.append(prompt, options, localFeedback, retry);
+    }
     learnSections.appendChild(article);
   });
 
@@ -2642,6 +2700,128 @@ function createGeometryQuestionDiagram(spec) {
         return `<path d="M${arcMiddle.x} ${arcMiddle.y} L286 132" stroke="#df7a30" stroke-width="2"/>`
           + label(290, 140, spec.central, "start") + label(interiorLabel.x - 20, interiorLabel.y, spec.interno);
       })()}${close}`;
+  }
+
+  if (spec.tipo === "construcao-perpendicular-neutra") {
+    const state = spec.estado || "base";
+    const hasAB = ["pontos-ab", "arcos-comuns", "reta-perpendicular", "marcador-90", "verificacao", "final"].includes(state);
+    const hasArcs = ["arcos-comuns", "reta-perpendicular", "marcador-90", "verificacao", "final"].includes(state);
+    const hasPerpendicular = ["reta-perpendicular", "marcador-90", "verificacao", "final"].includes(state);
+    const hasMarker = ["marcador-90", "verificacao", "final"].includes(state);
+    const showVerification = ["verificacao", "final"].includes(state);
+    const isFinal = state === "final";
+    const O = { x: 240, y: 190 };
+    const A = { x: 150, y: 190 };
+    const B = { x: 330, y: 190 };
+    const commonRadius = 130;
+    const P = { x: 240, y: O.y - Math.sqrt(commonRadius ** 2 - (O.x - A.x) ** 2) };
+    const aria = isFinal ? "Construção concluída com duas retas perpendiculares e quatro ângulos de noventa graus"
+      : hasMarker ? "Reta construída com marcador de ângulo reto"
+        : hasPerpendicular ? "Reta auxiliar passando pelos pontos O e P"
+          : hasArcs ? "Arcos de mesmo raio com centros A e B encontrando-se em P"
+            : hasAB ? "Pontos A e B equidistantes de O"
+            : "Reta inicial com um ponto O marcado";
+    return `${open(aria)}
+      <path d="M45 190H435" fill="none" stroke="#7157d9" stroke-width="5" stroke-linecap="round"/>
+      <circle cx="240" cy="190" r="7" fill="#df7a30"/>
+      ${label(258, 210, "O", "start")}
+      ${hasAB ? `<path d="M${geometryPoint(A)} A90 90 0 0 1 ${geometryPoint(B)}" fill="none" stroke="#a8b7c8" stroke-width="3" stroke-dasharray="7 6"/>
+        <circle cx="${A.x}" cy="${A.y}" r="5" fill="#3278c8"/><circle cx="${B.x}" cy="${B.y}" r="5" fill="#3278c8"/>
+        ${label(A.x, 218, "A")}${label(B.x, 218, "B")}` : ""}
+      ${hasArcs ? `<path d="M280 190 A${commonRadius} ${commonRadius} 0 0 0 ${geometryPoint(P)} M200 190 A${commonRadius} ${commonRadius} 0 0 1 ${geometryPoint(P)}" fill="none" stroke="#3278c8" stroke-width="4" stroke-dasharray="8 6"/>
+        <circle cx="${geometryRound(P.x)}" cy="${geometryRound(P.y)}" r="6" fill="#3278c8"/>${label(P.x, P.y - 14, "P")}` : ""}
+      ${hasPerpendicular ? `<path d="M240 35V225" fill="none" stroke="#7157d9" stroke-width="5" stroke-linecap="round"/>` : ""}
+      ${hasMarker ? `${geometryRightAngleMarker(O, B, P, 18, "#df7a30", 4)}${label(276, 158, "90°")}` : ""}
+      ${showVerification ? label(365, 30, "4 × 90° = 360°") : ""}
+      ${isFinal ? `${label(385, 178, "r")}${label(253, 45, "s")}` : ""}${close}`;
+  }
+
+  if (spec.tipo === "angulo-inicial-neutro") {
+    const total = Number(spec.angulo) === 60 ? 60 : 90;
+    const state = spec.estado || "base";
+    const hasDivider = state !== "base";
+    const hasEqualParts = ["partes-iguais", "substituicao", "resultado", "verificacao", "final"].includes(state);
+    const hasSubstitution = ["substituicao", "resultado", "verificacao", "final"].includes(state);
+    const hasResult = ["resultado", "verificacao", "final"].includes(state);
+    const hasVerification = ["verificacao", "final"].includes(state);
+    const isFinal = state === "final";
+    const origin = { x: 100, y: 190 };
+    const baseEnd = { x: 430, y: 190 };
+    const rayEnd = {
+      x: origin.x + 165 * Math.cos(total * Math.PI / 180),
+      y: origin.y - 165 * Math.sin(total * Math.PI / 180),
+    };
+    const halfEnd = {
+      x: origin.x + 190 * Math.cos(total * Math.PI / 360),
+      y: origin.y - 190 * Math.sin(total * Math.PI / 360),
+    };
+    const totalLabel = geometryAngleLabelPoint(origin, baseEnd, rayEnd, 62);
+    const firstLabel = geometryAngleLabelPoint(origin, baseEnd, halfEnd, 85);
+    const secondLabel = geometryAngleLabelPoint(origin, halfEnd, rayEnd, 85);
+    const half = total / 2;
+    const aria = isFinal ? `Ângulo de ${total} graus dividido em duas partes iguais de ${half} graus`
+      : hasResult ? `Duas partes iguais calculadas a partir do ângulo de ${total} graus`
+        : hasDivider ? `Ângulo de ${total} graus com uma semirreta interna auxiliar`
+          : `Ângulo inicial de ${total} graus`;
+    return `${open(aria)}
+      <path d="M${geometryPoint(origin)} L${geometryPoint(baseEnd)} M${geometryPoint(origin)} L${geometryPoint(rayEnd)}" fill="none" stroke="#7157d9" stroke-width="5" stroke-linecap="round"/>
+      <path d="${geometryAngleArc(origin, baseEnd, rayEnd, 38)}" fill="none" stroke="#df7a30" stroke-width="4"/>
+      ${label(totalLabel.x, totalLabel.y, `${total}°`)}
+      ${hasDivider ? `<path d="M${geometryPoint(origin)} L${geometryPoint(halfEnd)}" fill="none" stroke="#3278c8" stroke-width="5" stroke-linecap="round"/>` : ""}
+      ${hasEqualParts && !hasResult ? `${label(firstLabel.x, firstLabel.y, "α")}${label(secondLabel.x, secondLabel.y, "β")}` : ""}
+      ${hasSubstitution && !hasResult ? label(300, 218, `α = β = ${total}° ÷ 2`) : ""}
+      ${hasResult ? `${label(firstLabel.x, firstLabel.y, `${half}°`)}${label(secondLabel.x, secondLabel.y, `${half}°`)}` : ""}
+      ${hasResult && !hasVerification ? label(300, 218, `${total}° ÷ 2 = ${half}°`) : ""}
+      ${hasVerification ? label(300, 218, `${half}° + ${half}° = ${total}°`) : ""}
+      ${isFinal ? label(360, 45, "bissetriz") : ""}${close}`;
+  }
+
+  if (spec.tipo === "construcao-60-neutra") {
+    const state = spec.estado || "primeiro-arco";
+    const order = ["primeiro-arco", "segundo-arco", "triangulo", "oq-r", "op-r", "pq-r", "lados-congruentes", "classificacao", "angulo-60", "verificacao", "final"];
+    const atLeast = (target) => order.indexOf(state) >= order.indexOf(target);
+    const showSecond = atLeast("segundo-arco");
+    const showTriangle = atLeast("triangulo");
+    const showOQ = atLeast("oq-r");
+    const showOP = atLeast("op-r");
+    const showPQ = atLeast("pq-r");
+    const showCombined = atLeast("lados-congruentes");
+    const showClassification = atLeast("classificacao");
+    const showAngle = atLeast("angulo-60");
+    const showVerification = atLeast("verificacao");
+    const isFinal = state === "final";
+    const O = { x: 90, y: 190 };
+    const radius = 120;
+    const Q = { x: O.x + radius, y: O.y };
+    const P = { x: O.x + radius / 2, y: O.y - radius * Math.sqrt(3) / 2 };
+    const firstArcEnd = { x: O.x + radius * Math.cos(85 * Math.PI / 180), y: O.y - radius * Math.sin(85 * Math.PI / 180) };
+    const angleSpot = geometryAngleLabelPoint(O, Q, P, 56);
+    const verificationOSpot = geometryAngleLabelPoint(O, Q, P, 48);
+    const apexAngleSpot = geometryAngleLabelPoint(P, O, Q, 48);
+    const qAngleSpot = geometryAngleLabelPoint(Q, P, O, 48);
+    const aria = isFinal
+      ? "Construção concluída com triângulo equilátero e ângulo de sessenta graus"
+      : showAngle ? "Ângulo interno calculado após demonstrar três lados congruentes"
+        : showTriangle ? "Três segmentos construídos por dois arcos de mesma abertura"
+        : showSecond
+          ? "Dois arcos de mesma abertura com uma interseção marcada"
+          : "Semirreta de origem O e primeiro arco com ponto Q marcado";
+    return `${open(aria)}
+      <path d="M${geometryPoint(O)}H435" fill="none" stroke="#7157d9" stroke-width="5" stroke-linecap="round"/>
+      <path d="M${geometryPoint(Q)} A${radius} ${radius} 0 0 0 ${geometryPoint(firstArcEnd)}" fill="none" stroke="#3278c8" stroke-width="4" stroke-dasharray="8 6"/>
+      <circle cx="${geometryRound(O.x)}" cy="${geometryRound(O.y)}" r="6" fill="#df7a30"/><circle cx="${geometryRound(Q.x)}" cy="${geometryRound(Q.y)}" r="6" fill="#df7a30"/>
+      ${label(O.x, 218, "O")}${label(Q.x, 218, "Q")}
+      ${showSecond ? `<path d="M${geometryPoint(O)} A${radius} ${radius} 0 0 1 ${geometryPoint(P)}" fill="none" stroke="#2b9b74" stroke-width="4" stroke-dasharray="8 6"/><circle cx="${geometryRound(P.x)}" cy="${geometryRound(P.y)}" r="6" fill="#df7a30"/>${label(P.x, P.y - 14, "P")}` : ""}
+      ${showTriangle ? `<path d="M${geometryPoint(O)} L${geometryPoint(P)} L${geometryPoint(Q)}" fill="none" stroke="#7157d9" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>` : ""}
+      ${showOQ ? `<path d="M150 184V196" stroke="#df7a30" stroke-width="4"/>${label(150, 214, "OQ = r")}` : ""}
+      ${showOP ? `<path d="M114.804 135.038L125.196 141.038" stroke="#df7a30" stroke-width="4"/>${label(105, 133, "OP = r", "end")}` : ""}
+      ${showPQ ? `<path d="M185.196 135.038L174.804 141.038" stroke="#df7a30" stroke-width="4"/>${label(195, 133, "PQ = r", "start")}` : ""}
+      ${showCombined && !showClassification ? label(330, 65, "OP = OQ = PQ") : ""}
+      ${showClassification && !isFinal ? label(335, 65, "triângulo equilátero") : ""}
+      ${showAngle ? `<path d="${geometryAngleArc(O, Q, P, 34)}" fill="none" stroke="#df7a30" stroke-width="4"/>${label(showVerification ? verificationOSpot.x : angleSpot.x, showVerification ? verificationOSpot.y : angleSpot.y, "60°")}` : ""}
+      ${showVerification ? `<path d="${geometryAngleArc(P, O, Q, 27)} ${geometryAngleArc(Q, P, O, 27)}" fill="none" stroke="#df7a30" stroke-width="4"/>
+        ${label(apexAngleSpot.x, apexAngleSpot.y, "60°")}${label(qAngleSpot.x, qAngleSpot.y, "60°")}${label(330, 30, "60° + 60° + 60° = 180°")}` : ""}
+      ${isFinal ? label(335, 65, "Alternativa B — triângulo equilátero") : ""}${close}`;
   }
 
   if (spec.tipo === "construcao-angulo-60") {

@@ -23,7 +23,7 @@
   const currentQuestion_ = () => (typeof quizQuestions !== "undefined" && typeof currentQuestion !== "undefined"
     ? quizQuestions[currentQuestion]
     : null);
-  const hasResolution = (question) => Boolean(question && (question.resolucao || question.tipo === "Cálculos" || question.calculo));
+  const hasResolution = (question) => Boolean(question && (question.passosResolucao?.length || question.resolucao || question.tipo === "Cálculos" || question.calculo));
 
   /* ---------- Montagem dos passos ---------- */
   function splitSentences(explanation) {
@@ -98,6 +98,22 @@
   }
 
   function buildSteps(question) {
+    if (Array.isArray(question.passosResolucao) && question.passosResolucao.length) {
+      const accumulated = [];
+      return question.passosResolucao.map((step) => {
+        if (step.expressao) accumulated.push(step.expressao);
+        return {
+          title: step.titulo,
+          narrative: step.explicacao,
+          lines: [...accumulated],
+          focus: step.foco || step.expressao || step.explicacao,
+          newLine: Boolean(step.expressao),
+          final: Boolean(step.final),
+          answer: step.answer,
+          visualState: step.estadoVisual,
+        };
+      });
+    }
     const answer = question.alternativas[question.correta];
     const built = [{
       title: "Entenda o que é pedido",
@@ -190,10 +206,23 @@
   }
 
   /* ---------- Figura com destaques ---------- */
-  function figureMarkup(question) {
-    if (question.diagrama && typeof createGeometryQuestionDiagram === "function") return createGeometryQuestionDiagram(question.diagrama);
+  function figureMarkup(question, step = {}) {
+    if (question.diagrama && typeof createGeometryQuestionDiagram === "function") {
+      return createGeometryQuestionDiagram({ ...question.diagrama, ...(step.visualState ? { estado: step.visualState } : {}) });
+    }
     if (question.visualGeometria && typeof createGeometryWorkedDiagram === "function") return createGeometryWorkedDiagram(question.visualGeometria, 0, question, true);
     return "";
+  }
+
+  function renderFigure(question, step) {
+    const state = step.visualState || "default";
+    const markup = figureMarkup(question, step);
+    figure.innerHTML = markup;
+    figure.hidden = !markup;
+    figure.dataset.visualState = state;
+    figure.classList.remove("is-step-change");
+    void figure.offsetWidth;
+    figure.classList.add("is-step-change");
   }
 
   const normalize = (value) => String(value).replace(/\s+/g, " ").replace(",", ".").trim().toLowerCase();
@@ -231,6 +260,7 @@
   /* ---------- Exibição ---------- */
   function render() {
     const step = steps[stepIndex];
+    renderFigure(currentQuestion_(), step);
     title.textContent = step.title;
     text.textContent = step.narrative;
     math.replaceChildren();
@@ -265,9 +295,8 @@
     if (!hasResolution(question)) return;
     steps = buildSteps(question);
     stepIndex = 0;
-    const markup = figureMarkup(question);
-    figure.innerHTML = markup;
-    figure.hidden = !markup;
+    figure.replaceChildren();
+    delete figure.dataset.visualState;
     dialog.hidden = false;
     document.body.classList.add("solution-open");
     render();
