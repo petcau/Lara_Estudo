@@ -7,7 +7,7 @@ A ordem oficial dos grupos de Geometria está em `ordem-revisao-geometria.md` e 
 ## Pacote mínimo de uma questão
 
 - Identificador estável
-- Classificação: matéria, capítulo e conteúdo (nomes de `geometria-enem.js`), tipos, habilidade da Matriz do ENEM (H1–H30) e dificuldade
+- Classificação: matéria, capítulo e conteúdo (nomes de `geometria-enem.js`), tipos, habilidade e dificuldade
 - Enunciado
 - Alternativas e gabarito
 - Figura ou justificativa de que ela não é necessária

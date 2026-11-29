@@ -26,14 +26,11 @@ Produzir questões educacionais corretas, claras e testadas, mantendo coerência
 - Somente o agente Integrador pode editar arquivos da aplicação durante um fluxo multiagente.
 - Agentes revisores trabalham em modo somente leitura e entregam evidências objetivas.
 
-## Padrão ENEM
+## Classificação
 
-- O público é o estudante que se prepara para o ENEM. Não usar "série" ou "8º ano" como referência de nível.
-- Cada questão indica a habilidade da Matriz de Referência de Matemática do ENEM (H1 a H30) que exercita, além de matéria, capítulo, conteúdo, tipos e dificuldade.
 - Capítulo e conteúdo usam exatamente os nomes de `geometria-enem.js`. Uma questão nova deve ganhar entrada no mapa de classificação desse arquivo.
 - Tipos possíveis: `Conceitos`, `Cálculos`, `Problemas` e `Formato ENEM`. `Problemas` e `Formato ENEM` são tipos adicionais e se somam a Conceitos ou Cálculos.
-- `Formato ENEM` só vale para questões com texto-base ou situação contextualizada, comando claro que depende do texto e distratores ligados a erros reais.
-- Quantidade de alternativas: as questões atuais têm 4. Usar 5 alternativas (A–E) no `Formato ENEM` depende de decisão explícita do usuário; até lá, manter 4.
+- Não aplicar critérios de adequação ao ENEM (Matriz de Referência, habilidades H1–H30, formato de prova, quantidade de alternativas) salvo pedido explícito do usuário. As questões mantêm 4 alternativas.
 
 ## Arquivos compartilhados e versões
 
