@@ -95,4 +95,4 @@ Depois vem a seção "Achados fora do escopo".
    - `node tests/contagem-geometria.js` → 0 fora da estrutura e 0 chaves repetidas;
    - `node tests/capturas-item.js N` → 0 erro de JavaScript e 0 erro de comportamento (avanço e retorno da resolução, microquestão).
 8. Entregar ao Revisor as imagens de `tests/capturas/item-N/` para a checagem visual (sobreposição, cortes, rótulos), que os scripts não fazem. Correções visuais voltam ao passo 4.
-9. Commit (um por item) e push, seguindo "Trabalho em paralelo" em `agents/README.md`, e marcar o item como finalizado.
+9. Com autorização do usuário (regra de `AGENTS.md`), commit (um por item) e push, seguindo "Trabalho em paralelo" em `agents/README.md`, e marcar o item como finalizado.
