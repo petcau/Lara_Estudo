@@ -2,10 +2,13 @@
 
 ## Recebe
 
-Tema, habilidade, série, dificuldade, material de referência e formato desejado.
+Tema, habilidade da Matriz do ENEM (H1–H30), dificuldade, material de referência e formato desejado.
 
 ## Responsabilidades
 
+- Classificar a questão com matéria, capítulo e conteúdo exatamente como em `geometria-enem.js`, tipos (`Conceitos`, `Cálculos`, `Problemas`, `Formato ENEM`), dificuldade e habilidade do ENEM.
+- Propor um `id` novo e estável, sem reaproveitar nem alterar identificadores existentes.
+- Para `Formato ENEM`, escrever texto-base ou situação contextualizada e um comando que dependa dele; manter 4 alternativas até decisão do usuário sobre usar 5.
 - Criar enunciado claro, completo e sem ambiguidade.
 - Criar uma única alternativa correta e distratores plausíveis.
 - Definir gabarito preliminar e raciocínio esperado.

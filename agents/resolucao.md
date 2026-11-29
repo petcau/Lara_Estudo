@@ -20,6 +20,10 @@ Questão completa, figura, alternativas e gabarito aprovado.
 - Manter unidades corretas.
 - Verificar o resultado e indicar a alternativa correspondente.
 
+## Resolução automática
+
+Questões de cálculo cuja resolução é gerada por `resolucao-calculo.js` não recebem roteiro escrito à mão. Nelas, o agente confere se a expressão de origem produz passos corretos, atômicos e sem resposta antecipada; se não produzir, propõe correção da expressão ou uma resolução manual, nunca as duas ao mesmo tempo.
+
 ## Entrega
 
 Resolução autossuficiente com passos atômicos e, para cada passo, título, explicação curta, expressão matemática, foco visual e transição esperada.

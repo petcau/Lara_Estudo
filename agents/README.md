@@ -2,12 +2,12 @@
 
 Cada agente recebe uma tarefa delimitada e entrega um relatório ao Coordenador. Criadores não editam a aplicação; produzem propostas. Revisores não corrigem diretamente; apontam aprovação ou reprovação com justificativa. O Integrador é o único agente autorizado a aplicar mudanças.
 
-A ordem oficial dos grupos de Geometria está em `ordem-revisao-geometria.md` e deve ser usada sempre que o usuário se referir a um item pelo número.
+A ordem oficial dos grupos de Geometria está em `ordem-revisao-geometria.md` e deve ser usada sempre que o usuário se referir a um item pelo número. A prioridade de criação de questões novas está em `plano-criacao-geometria.md`.
 
 ## Pacote mínimo de uma questão
 
 - Identificador estável
-- Classificação: matéria, capítulo, conteúdo, habilidade e dificuldade
+- Classificação: matéria, capítulo e conteúdo (nomes de `geometria-enem.js`), tipos, habilidade da Matriz do ENEM (H1–H30) e dificuldade
 - Enunciado
 - Alternativas e gabarito
 - Figura ou justificativa de que ela não é necessária

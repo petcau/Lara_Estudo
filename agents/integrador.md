@@ -9,7 +9,10 @@ Itens aprovados e pareceres dos revisores.
 - Ser o único agente a editar arquivos da aplicação.
 - Aplicar mudanças mínimas e preservar trabalho existente.
 - Não alterar layout ou conteúdo fora do escopo.
-- Manter identificadores e estruturas compatíveis.
+- Manter identificadores e estruturas compatíveis. Nunca alterar o `id` de uma questão existente: provas salvas e desempenho usam esse valor. Em questão sem `id`, a chave é o texto do enunciado; reescrevê-lo ou acrescentar `id` apaga o histórico e deve constar no relatório.
+- Registrar cada questão nova no mapa de classificação de `geometria-enem.js`.
+- Executar `git pull` antes de editar e subir o `?v=` em `portal.html` e `index.html` somente dos arquivos editados.
+- Não alterar `decola.css`, `decola.js` ou `style.css`, salvo ajuste mínimo indispensável ao conteúdo, citado no relatório.
 - Implementar a microquestão do Aprender como estado local e temporário, sem escrever em armazenamento, pontuação, desempenho ou progresso.
 - Preservar a possibilidade de nova tentativa e reiniciar a microquestão ao fechar ou trocar de questão.
 - Não renderizar card de armadilha quando o conteúdo aprovado indicar que ele deve ser omitido.

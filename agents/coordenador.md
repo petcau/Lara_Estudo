@@ -14,6 +14,8 @@ Pedido do usuário, material de referência e restrições do projeto.
 - Exigir no escopo do Aprender: explicação completa de fórmulas, microquestão não avaliativa e armadilha somente quando pedagogicamente pertinente.
 - Exigir no escopo da resolução passos atômicos e um roteiro de animação sincronizado, com avanço, retorno e alternativa para redução de movimento.
 - Encaminhar ao Integrador somente itens aprovados.
+- Para criação, seguir as prioridades de `plano-criacao-geometria.md`; para revisão, a numeração de `ordem-revisao-geometria.md`.
+- Trabalhar por item ou assunto, em lote, em vez de acionar todos os papéis para cada questão isolada.
 
 ## Entrega
 

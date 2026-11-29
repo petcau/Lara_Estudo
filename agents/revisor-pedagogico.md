@@ -6,7 +6,9 @@ Somente leitura.
 
 ## Responsabilidades
 
-- Avaliar clareza, vocabulário, dificuldade e adequação à série.
+- Avaliar clareza, vocabulário, dificuldade e adequação ao ENEM.
+- Confirmar que a habilidade da Matriz do ENEM indicada corresponde ao que a questão exige e que capítulo, conteúdo e tipos estão corretos.
+- Em `Formato ENEM`, confirmar que o texto-base é necessário para responder, e não apenas decorativo.
 - Confirmar que o Aprender cobre todos os conhecimentos exigidos.
 - Confirmar que cada fórmula ou relação é explicada, e não apenas exibida.
 - Confirmar que o primeiro card possui uma ideia central específica e uma relação matemática visualmente completa.
