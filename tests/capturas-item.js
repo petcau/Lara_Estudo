@@ -1,10 +1,18 @@
-// Tira capturas de tela das questões de um item em 390, 1024 e 1500 px:
-// questão, Aprender e último passo da resolução. Substitui a navegação manual do Auditor Visual;
-// alguém (pessoa ou agente) só precisa olhar as imagens geradas.
+// Abre cada questão de um item no navegador e:
+// 1. tira capturas em 390, 1024 e 1500 px: questão, Aprender e último passo da resolução;
+// 2. verifica sozinho, sem imagem (na primeira largura):
+//    - resolução: avança até o fim, volta até o início e confere que cada passo restaura
+//      exatamente o estado anterior (título, texto, contas, figura, contador), e que a figura
+//      não mostra a resposta antes do último passo;
+//    - microquestão: erro → feedback de erro e "Tentar novamente"; nova tentativa reinicia;
+//      acerto → feedback de acerto; nada gravado no navegador; reabrir o Aprender reinicia.
+// As imagens NÃO verificam sobreposição nem posição: o Revisor precisa olhá-las.
 // Uso:
-//   node tests/capturas-item.js 3              → item 3, imagens em tests/capturas/item-3/
-//   node tests/capturas-item.js <id>           → uma questão
+//   node tests/capturas-item.js 3                  → item 3, imagens em tests/capturas/item-3/
+//   node tests/capturas-item.js <id>               → uma questão
 //   node tests/capturas-item.js 3 --larguras 390,1500
+//   node tests/capturas-item.js 3 --todos-passos   → também uma imagem por passo da resolução
+//   node tests/capturas-item.js 3 --microquestao   → também imagens da microquestão (erro e acerto)
 // Requer Google Chrome. Outro caminho: variável de ambiente CHROME.
 const fs = require("fs");
 const path = require("path");
@@ -19,6 +27,8 @@ if (!target) {
   console.log("Uso: node tests/capturas-item.js <item ou id> [--larguras 390,1024,1500]");
   process.exit(1);
 }
+const withAllSteps = args.includes("--todos-passos");
+const withMicroShots = args.includes("--microquestao");
 const widthsArg = args[args.indexOf("--larguras") + 1];
 const widths = args.includes("--larguras") ? widthsArg.split(",").map(Number) : [390, 1024, 1500];
 const data = load();
@@ -77,6 +87,8 @@ const getJson = (url) => new Promise((resolve, reject) => http.get(url, (respons
   await send("Runtime.enable");
   const url = pathToFileURL(path.join(root, "portal.html")).href;
   const files = [];
+  const behaviorErrors = [];
+  const checked = { resolucao: 0, micro: 0 };
 
   for (const width of widths) {
     await send("Emulation.setDeviceMetricsOverride", { width, height: 900, deviceScaleFactor: 1, mobile: width < 600 });
@@ -92,19 +104,85 @@ const getJson = (url) => new Promise((resolve, reject) => http.get(url, (respons
       })()`);
       await shot(`${name}-questao.png`, width);
       files.push(`${name}-questao.png`);
+      const label = String(data.storageKey(question)).slice(0, 60);
+      const checkBehavior = width === widths[0]; // a lógica não depende da largura
       if (await evaluate("!learnButton.hidden && !learnButton.disabled")) {
         await evaluate("learnButton.click(); scrollTo(0, 0)");
         await shot(`${name}-aprender.png`, width);
         files.push(`${name}-aprender.png`);
+        if (checkBehavior || withMicroShots) {
+          // Microquestão: errar → tentar de novo → acertar, sem gravar nada no navegador.
+          const micro = await evaluate(`(() => {
+            const group = document.querySelector('[aria-label="Alternativas da microquestão de fixação"]');
+            if (!group) return null;
+            const section = (obterGuiaAprender(quizQuestions[0]).secoes || []).find((item) => item.microquestao);
+            const m = section.microquestao;
+            const buttons = () => [...group.querySelectorAll(".answer-button")];
+            const feedback = group.nextElementSibling;
+            const retry = feedback.nextElementSibling;
+            const storage = JSON.stringify(Object.entries(localStorage).sort());
+            const problems = [];
+            const wrong = (m.correta + 1) % buttons().length;
+            buttons()[wrong].click();
+            if (feedback.textContent !== m.feedbackErro || !feedback.classList.contains("is-wrong")) problems.push("feedback de erro ausente");
+            if (retry.hidden) problems.push("botão Tentar novamente não apareceu após erro");
+            if (!buttons().every((button) => button.disabled)) problems.push("alternativas não travaram após responder");
+            group.scrollIntoView({ block: "center" });
+            return { problems, storage, wrong, correta: m.correta, feedbackCorreto: m.feedbackCorreto };
+          })()`);
+          if (micro) {
+            if (withMicroShots) { await shot(`${name}-micro-erro.png`, width, false); files.push(`${name}-micro-erro.png`); }
+            const result = await evaluate(`(() => {
+              const group = document.querySelector('[aria-label="Alternativas da microquestão de fixação"]');
+              const buttons = () => [...group.querySelectorAll(".answer-button")];
+              const feedback = group.nextElementSibling;
+              const retry = feedback.nextElementSibling;
+              const problems = ${JSON.stringify(micro.problems)};
+              retry.click();
+              if (feedback.textContent || !retry.hidden || buttons().some((b) => b.disabled || b.classList.contains("is-wrong"))) problems.push("Tentar novamente não reiniciou a microquestão");
+              buttons()[${micro.correta}].click();
+              if (feedback.textContent !== ${JSON.stringify(micro.feedbackCorreto)} || !feedback.classList.contains("is-correct")) problems.push("feedback de acerto ausente");
+              if (JSON.stringify(Object.entries(localStorage).sort()) !== ${JSON.stringify(micro.storage)}) problems.push("microquestão alterou o armazenamento do navegador");
+              return problems;
+            })()`);
+            if (withMicroShots) { await shot(`${name}-micro-acerto.png`, width, false); files.push(`${name}-micro-acerto.png`); }
+            // Fechar e reabrir o Aprender deve reiniciar a microquestão.
+            const reset = await evaluate(`(() => { closeLearnGuide(); learnButton.click();
+              const group = document.querySelector('[aria-label="Alternativas da microquestão de fixação"]');
+              return [...group.querySelectorAll(".answer-button")].some((b) => b.disabled || b.classList.contains("is-correct")); })()`);
+            if (reset) result.push("microquestão não reiniciou ao reabrir o Aprender");
+            if (checkBehavior) result.forEach((problem) => behaviorErrors.push(`${label}: ${problem}`));
+            if (checkBehavior) checked.micro += 1;
+          }
+        }
         await evaluate("closeLearnGuide()");
       }
       const solution = "document.querySelector('#solution-button')";
       if (await evaluate(`!${solution}.hidden`)) {
         await evaluate(`${solution}.click()`);
         const count = await evaluate("decolaResolucao.buildSteps(quizQuestions[0]).length");
-        for (let step = 1; step < count; step += 1) await evaluate("document.querySelector('#solution-next').click()");
+        // Estado de cada passo: título, texto, contas, figura e contador.
+        const snapshot = `(() => { const pick = (s) => document.querySelector(s);
+          return JSON.stringify([pick('#solution-title').textContent, pick('#solution-text').textContent, pick('#solution-math').innerHTML,
+            pick('#solution-figure').innerHTML.replace(/ class="is-step-change"/g, ""), pick('#solution-counter').textContent]); })()`;
+        const forward = [await evaluate(snapshot)];
+        for (let step = 1; step < count; step += 1) {
+          if (withAllSteps) { await shot(`${name}-passo-${String(step).padStart(2, "0")}.png`, width, false); files.push(`${name}-passo-${String(step).padStart(2, "0")}.png`); }
+          // A resposta não pode ser substituída na figura antes do último passo.
+          if (checkBehavior && await evaluate("Boolean(document.querySelector('#solution-figure .is-answer'))")) behaviorErrors.push(`${label}: figura mostra a resposta já no passo ${step} de ${count}`);
+          await evaluate("document.querySelector('#solution-next').click()");
+          forward.push(await evaluate(snapshot));
+        }
         await shot(`${name}-resolucao-final.png`, width, false);
         files.push(`${name}-resolucao-final.png`);
+        if (checkBehavior) {
+          // Voltar passo a passo deve restaurar exatamente cada estado anterior.
+          for (let step = count - 2; step >= 0; step -= 1) {
+            await evaluate("document.querySelector('#solution-prev').click()");
+            if (await evaluate(snapshot) !== forward[step]) behaviorErrors.push(`${label}: voltar ao passo ${step + 1} não restaurou o estado`);
+          }
+          checked.resolucao += 1;
+        }
         await evaluate("document.querySelector('#solution-close').click()");
       }
     }
@@ -115,7 +193,11 @@ const getJson = (url) => new Promise((resolve, reject) => http.get(url, (respons
   console.log(titulo);
   console.log(`${questoes.length} questão(ões) × ${widths.length} largura(s) → ${files.length} imagens em ${outDir}`);
   console.log(`Erros de JavaScript na página: ${jsErrors.length ? jsErrors.join(" | ") : "nenhum"}`);
-  process.exitCode = jsErrors.length ? 1 : 0;
+  console.log(`Comportamento (largura ${widths[0]}): ${checked.resolucao} resolução(ões) com avanço e retorno, ${checked.micro} microquestão(ões) com erro, nova tentativa e acerto.`);
+  behaviorErrors.forEach((problem) => console.log(`  ERRO ${problem}`));
+  console.log(`Erros de comportamento: ${behaviorErrors.length || "nenhum"}`);
+  console.log("As imagens não verificam sobreposição nem posição: o Revisor precisa olhá-las.");
+  process.exitCode = jsErrors.length || behaviorErrors.length ? 1 : 0;
 })().catch((error) => {
   browser.kill();
   console.log("Falhou:", error.message);

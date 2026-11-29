@@ -6,9 +6,9 @@ Um único revisor faz a revisão matemática, pedagógica e visual. Trabalha em 
 
 - A entrega do Criador.
 - Saída de `node tests/extrair-item.js <item>` e de `node tests/validar-questoes.js <item>`.
-- Imagens de `node tests/capturas-item.js <item>`, somente quando houver figura nova ou alterada.
+- Na segunda etapa, depois que o Integrador aplicar o item: as imagens de `node tests/capturas-item.js <item>` (pasta `tests/capturas/item-N/`).
 
-Não precisa reler arquivos inteiros nem navegar pelo site: o que é mecânico já foi verificado pelos scripts.
+A revisão tem duas etapas: (1) conteúdo, sobre a proposta, antes da integração; (2) visual, sobre as imagens, depois da integração e antes do commit. Não precisa reler arquivos inteiros nem navegar pelo site: avanço e retorno da resolução e o funcionamento da microquestão já são verificados pelo script; sobreposição, cortes e posição de rótulos não são, e cabem a você nas imagens.
 
 ## Verifica
 
@@ -25,8 +25,8 @@ Não precisa reler arquivos inteiros nem navegar pelo site: o que é mecânico j
 - Armadilha corresponde a um erro real, ou foi corretamente omitida.
 - Passos sem acúmulo, sem repetição artificial e com ligação clara entre si.
 
-### Visual (só com figura nova ou alterada)
-- Nas imagens de 390, 1024 e 1500 px: marcas no vértice, lado ou interseção certos; sem cortes, sobreposições ou rótulos ilegíveis; fórmulas inteiras, com operadores.
+### Visual (etapa 2, depois da integração; obrigatória com figura nova ou alterada, por amostragem nos demais casos)
+- Nas imagens de 390, 1024 e 1500 px (use `--todos-passos` e `--microquestao` quando precisar ver cada passo ou a microquestão): marcas no vértice, lado ou interseção certos; sem cortes, sobreposições ou rótulos ilegíveis; fórmulas inteiras, com operadores.
 
 ## Parecer
 

@@ -24,7 +24,7 @@ Todos devem passar antes de encerrar:
 
 1. `node tests/validar-questoes.js <item>`: 0 erro. Avisos novos precisam de justificativa.
 2. `node tests/contagem-geometria.js`: sem questões fora da estrutura e sem chaves repetidas; atualizar a quantidade em `ordem-revisao-geometria.md` se mudou.
-3. `node tests/capturas-item.js <item>`: sem erros de JavaScript. As imagens vão para o Revisor quando houver figura nova ou alterada.
+3. `node tests/capturas-item.js <item>`: sem erros de JavaScript e sem erros de comportamento (avanço e retorno da resolução, microquestão). As imagens vão para a etapa visual do Revisor; o commit só acontece depois dela.
 
 ## Entrega
 

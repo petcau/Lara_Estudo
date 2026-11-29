@@ -15,8 +15,8 @@ O Coordenador é a própria sessão principal que recebe o pedido do usuário. N
 
 | Mudança | Fluxo |
 |---|---|
-| Questão nova ou figura nova/alterada | Criador → Revisor (com capturas) → Integrador |
-| Mudança de texto, Aprender ou resolução | Criador → Revisor (sem capturas) → Integrador |
+| Questão nova ou figura nova/alterada | Criador → Revisor (conteúdo) → Integrador → Revisor (imagens) → commit |
+| Mudança de texto, Aprender ou resolução | Criador → Revisor (conteúdo) → Integrador → Revisor (imagens por amostragem) → commit |
 | Correção de digitação ou de valor apontado pelo usuário | Integrador → `validar-questoes.js` |
 
 ## Modelos

@@ -41,7 +41,7 @@ Produzir questões educacionais corretas, claras e testadas, mantendo coerência
 
 Quando o usuário solicitar uso de agentes para conteúdo educacional, o Coordenador deve consultar `agents/README.md` e os contratos aplicáveis em `agents/`.
 
-Para revisão de Geometria por grupos, consultar `agents/ordem-revisao-geometria.md`. Essa numeração é a ordem oficial e não deve ser reordenada sem solicitação explícita do usuário.
+Para revisão de Geometria por grupos, consultar `agents/ordem-revisao-geometria.md` e seguir `agents/especificacao-revisao.md`. Várias IAs podem trabalhar ao mesmo tempo: antes de começar, reservar o item conforme "Como pegar um item" em `agents/README.md`. Essa numeração é a ordem oficial e não deve ser reordenada sem solicitação explícita do usuário.
 
 Para criar questões em assuntos vazios ou com poucas questões, consultar `agents/plano-criacao-geometria.md`.
 
@@ -50,8 +50,9 @@ Fluxo padrão:
 1. Coordenador (a sessão principal) define o escopo por item e escolhe o fluxo pela tabela de rigor de `agents/coordenador.md`.
 2. Criador produz questão, figura, Aprender e resolução a partir do recorte de `tests/extrair-item.js`.
 3. Revisor, outro agente, faz a revisão matemática, pedagógica e visual: `APROVADO`, `APROVADO COM AJUSTES` ou `REPROVADO`.
-4. Integrador aplica os itens aprovados e roda `validar-questoes.js`, `contagem-geometria.js` e, com figura nova ou alterada, `capturas-item.js`.
-5. Coordenador apresenta o resultado e encerra sem commit ou push, salvo autorização. Um commit por item.
+4. Integrador aplica os itens aprovados e roda `validar-questoes.js`, `contagem-geometria.js` e `capturas-item.js`.
+5. Revisor confere as imagens geradas depois da integração (sobreposição, cortes, rótulos).
+6. Coordenador apresenta o resultado e encerra sem commit ou push, salvo autorização. Um commit por item.
 
 Correção simples apontada pelo usuário vai direto ao Integrador, seguida de `validar-questoes.js`.
 
@@ -70,5 +71,6 @@ Evite agentes editando o mesmo arquivo em paralelo. Quando houver dependência e
 - `agents/plano-criacao-geometria.md`: prioridade de criação de questões novas.
 - `tests/extrair-item.js <item>`: imprime só o material do item (questão, Aprender e resolução) para entregar a um agente.
 - `tests/validar-questoes.js <item>`: verifica as regras mecânicas; termina com erro se alguma falhar.
-- `tests/capturas-item.js <item>`: capturas da questão, do Aprender e da resolução em 390, 1024 e 1500 px, em `tests/capturas/`.
+- `tests/capturas-item.js <item>`: capturas em 390, 1024 e 1500 px em `tests/capturas/` e verificação automática do avanço e retorno da resolução e da microquestão (`--todos-passos` e `--microquestao` geram imagens extras).
+- `agents/especificacao-revisao.md`: passo a passo e formatos de um item, para qualquer IA.
 - `tests/contagem-geometria.js`: reconta questões por capítulo, conteúdo e tipo e confere classificação e chaves de histórico.

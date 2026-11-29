@@ -111,5 +111,5 @@ for (const { key, erro, aviso } of report) {
   erro.forEach((message) => console.log(`  ERRO  ${message}`));
   aviso.forEach((message) => console.log(`  AVISO ${message}`));
 }
-console.log(`\nResultado: ${errors} erro(s), ${warnings} aviso(s) em ${report.length} questão(ões).`);
+console.log(`\nResultado: ${questoes.length} questão(ões) verificada(s); ${errors} erro(s) e ${warnings} aviso(s)${report.length ? ` em ${report.length} questão(ões) com apontamentos` : ""}.`);
 process.exitCode = errors ? 1 : 0;

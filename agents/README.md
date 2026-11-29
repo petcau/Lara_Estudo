@@ -1,24 +1,47 @@
 # Equipe de agentes educacionais
 
-Três papéis, coordenados pela sessão principal:
+Três agentes, coordenados pela sessão principal:
 
 | Papel | Contrato | Edita arquivos? |
 |---|---|---|
-| Coordenador (sessão principal) | `coordenador.md` | Não |
-| Criador | `criador.md` | Não: produz propostas |
-| Revisor | `revisor.md` | Não: somente leitura |
-| Integrador | `integrador.md` | Sim: único que edita e roda os testes |
+| Coordenador: a sessão principal, não é um agente | `coordenador.md` | Não |
+| Agente Criador | `criador.md` | Não: produz propostas |
+| Agente Revisor | `revisor.md` | Não: somente leitura |
+| Agente Integrador | `integrador.md` | Sim: único que edita e roda os testes |
+
+O passo a passo detalhado de um item (formatos, arquivos e testes) está em `especificacao-revisao.md`. Qualquer IA (Claude Code, Codex, Antigravity, Copilot ou outra) deve segui-lo, para que o trabalho saia igual.
 
 O que é mecânico é verificado por scripts, não por agentes:
 
-| Script | Substitui |
+| Script | O que faz |
 |---|---|
-| `node tests/extrair-item.js <item>` | Leitura dos arquivos inteiros por cada agente |
-| `node tests/validar-questoes.js <item>` | Conferências estruturais do Agente de Testes |
-| `node tests/capturas-item.js <item>` | Navegação manual do Auditor Visual |
-| `node tests/contagem-geometria.js` | Recontagem manual da ordem de revisão |
+| `node tests/extrair-item.js <item>` | Recorte do item para entregar aos agentes |
+| `node tests/validar-questoes.js <item>` | Regras estruturais (alternativas, gabarito, microquestão, passos) |
+| `node tests/capturas-item.js <item>` | Capturas em 390/1024/1500 px e verificação automática de avanço e retorno da resolução e da microquestão (erro, nova tentativa, acerto, sem gravar nada) |
+| `node tests/contagem-geometria.js` | Recontagem da ordem de revisão e chaves de histórico |
 
-A ordem oficial dos grupos de Geometria está em `ordem-revisao-geometria.md` e deve ser usada sempre que o usuário se referir a um item pelo número. A prioridade de criação de questões novas está em `plano-criacao-geometria.md`.
+`ordem-revisao-geometria.md` traz a ordem oficial, quem está fazendo cada item e o que já foi finalizado. `plano-criacao-geometria.md` traz a prioridade de criação de questões novas.
+
+## Como pegar um item
+
+1. `git pull`.
+2. Em `ordem-revisao-geometria.md`, escolha um item com "IA fazendo" vazio (`—`) e "Finalizado" = Não.
+3. Escreva o nome da sua IA em "IA fazendo" e faça commit e push só dessa linha (mensagem: `Reserva item N para <IA>`). Se o push falhar por conflito, faça `git pull`. Se outra IA reservou o mesmo item, escolha outro.
+4. Só depois disso comece o trabalho.
+5. Ao terminar, marque "Finalizado" = Sim e preencha "Commit" com o commit do item.
+6. Se desistir, volte "IA fazendo" para `—` e faça push.
+
+## Trabalho em paralelo
+
+Várias IAs acrescentam blocos nos mesmos arquivos (`guias-revisao.js`, `geometria-revisao.js`) e mudam o `?v=` em `portal.html` e `index.html`.
+
+- Faça `git pull` antes de começar e de novo imediatamente antes do commit.
+- Só acrescente o bloco do seu item (`// Item N — ...`). Não reescreva, reformate nem reordene blocos de outros itens.
+- Não edite arquivos fora da lista do `integrador.md`.
+- Conflito no `?v=`: fique com o número maior e some 1.
+- Conflito em bloco de outro item: mantenha os dois blocos.
+- Depois de resolver um conflito, rode `node tests/validar-questoes.js` e `node tests/contagem-geometria.js` antes do push.
+- Um commit por item. Nunca force push.
 
 ## Pacote mínimo de uma questão
 
@@ -36,10 +59,10 @@ A ordem oficial dos grupos de Geometria está em `ordem-revisao-geometria.md` e 
 - `REPROVADO`: precisa ser refeito
 - `APROVADO` ou `APROVADO COM AJUSTES`: liberado para integrar
 - `INTEGRADO`: aplicado pelo Integrador
-- `TESTADO`: scripts passaram
+- `TESTADO`: scripts passaram e o Revisor conferiu as imagens
 
 Uma questão só está concluída no estado `TESTADO`.
 
 ## Ativação sugerida
 
-> Use os agentes do projeto no item N: Criador, depois Revisor, depois Integrador. Entregue a cada um só o recorte de `tests/extrair-item.js` e apresente o resultado dos testes antes de qualquer commit.
+> Pegue o próximo item livre de `agents/ordem-revisao-geometria.md` seguindo `agents/especificacao-revisao.md`: Criador, depois Revisor (outro agente), depois Integrador. Apresente o resultado dos testes antes do commit.
