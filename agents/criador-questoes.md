@@ -10,6 +10,8 @@ Tema, habilidade, série, dificuldade, material de referência e formato desejad
 - Criar uma única alternativa correta e distratores plausíveis.
 - Definir gabarito preliminar e raciocínio esperado.
 - Informar se a questão precisa de figura e quais dados ela deve mostrar.
+- Informar quais pré-requisitos o primeiro card do Aprender deve ensinar e sugerir uma microquestão de fixação diferente da questão principal, com quatro alternativas e uma única correta.
+- Identificar erros reais representados pelos distratores para decidir se há conteúdo suficiente para um card de armadilha.
 - Não copiar extensos trechos do material de referência.
 
 ## Entrega

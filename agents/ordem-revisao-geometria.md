@@ -1,0 +1,55 @@
+# Ordem de revisão das questões de Geometria
+
+Esta é a ordem oficial de trabalho baseada na classificação atual de Geometria para o ENEM. Ela deve ser preservada em relatórios, pedidos como “faça o próximo” e referências por número.
+
+Os itens seguem a ordem dos capítulos e dos assuntos em `geometria-enem.js`. Dentro de cada assunto, a ordem dos tipos é: Conceitos, Cálculos e Problemas.
+
+| Nº | Tipo — Assunto | Quantidade |
+|---:|---|---:|
+| 1 | Conceitos — Ângulos: classificação, complementares e suplementares, opostos pelo vértice | 4 |
+| 2 | Cálculos — Ângulos: classificação, complementares e suplementares, opostos pelo vértice | 1 |
+| 3 | Conceitos — Classificação, condição de existência, soma dos ângulos internos, ângulo externo | 19 |
+| 4 | Cálculos — Classificação, condição de existência, soma dos ângulos internos, ângulo externo | 29 |
+| 5 | Conceitos — Congruência de triângulos (LLL, LAL, ALA, LAAo) | 10 |
+| 6 | Cálculos — Congruência de triângulos (LLL, LAL, ALA, LAAo) | 4 |
+| 7 | Conceitos — Mediana, bissetriz, altura, mediatriz; baricentro, incentro, circuncentro e ortocentro | 19 |
+| 8 | Cálculos — Mediana, bissetriz, altura, mediatriz; baricentro, incentro, circuncentro e ortocentro | 29 |
+| 9 | Cálculos — Razão entre áreas (k²) e entre volumes (k³) | 1 |
+| 10 | Conceitos — Paralelogramo, retângulo, losango, quadrado, trapézio | 22 |
+| 11 | Cálculos — Paralelogramo, retângulo, losango, quadrado, trapézio | 14 |
+| 12 | Conceitos — Polígonos regulares: ângulos internos e externos, diagonais | 14 |
+| 13 | Cálculos — Polígonos regulares: ângulos internos e externos, diagonais | 35 |
+| 14 | Conceitos — Polígonos inscritos e circunscritos; ladrilhamento (pisos) | 1 |
+| 15 | Cálculos — Polígonos inscritos e circunscritos; ladrilhamento (pisos) | 1 |
+| 16 | Conceitos — Comprimento da circunferência; área do círculo, do setor e da coroa | 1 |
+| 17 | Cálculos — Comprimento da circunferência; área do círculo, do setor e da coroa | 7 |
+| 18 | Conceitos — Áreas de triângulos, quadriláteros e círculo | 3 |
+| 19 | Cálculos — Áreas de triângulos, quadriláteros e círculo | 34 |
+| 20 | Cálculos — Figuras compostas e regiões sombreadas | 2 |
+| 21 | Problemas — Figuras compostas e regiões sombreadas | 2 |
+| 22 | Cálculos — Problemas do cotidiano: pisos, terrenos, pintura, custo por m² | 4 |
+| 23 | Problemas — Problemas do cotidiano: pisos, terrenos, pintura, custo por m² | 4 |
+| 24 | Conceitos — Unidades de comprimento, área, volume e capacidade; conversões | 3 |
+| 25 | Cálculos — Unidades de comprimento, área, volume e capacidade; conversões | 2 |
+| 26 | Problemas — Unidades de comprimento, área, volume e capacidade; conversões | 3 |
+| 27 | Conceitos — Litro e dm³; massa, tempo e velocidade | 1 |
+| 28 | Cálculos — Litro e dm³; massa, tempo e velocidade | 5 |
+| 29 | Problemas — Litro e dm³; massa, tempo e velocidade | 5 |
+| 30 | Conceitos — Prismas e cubo: área total e volume | 1 |
+| 31 | Cálculos — Prismas e cubo: área total e volume | 14 |
+| 32 | Problemas — Prismas e cubo: área total e volume | 7 |
+
+## Totais e sobreposição
+
+- Questões únicas de Geometria: **280**.
+- Conceitos: **98**.
+- Cálculos: **182**.
+- Questões que também recebem o tipo Problemas: **21**.
+- Problemas é um tipo adicional e se sobrepõe a Conceitos ou Cálculos; por isso, não deve ser somado aos 280 como se fossem questões novas.
+
+## Regra de uso
+
+- “Item 1” significa `Conceitos — Ângulos: classificação, complementares e suplementares, opostos pelo vértice`.
+- “Próximo item” segue a numeração desta tabela.
+- Assuntos sem questões não entram na ordem de execução.
+- A quantidade deve ser recontada após mudanças nas questões. Se houver divergência, atualizar a quantidade sem alterar a ordem, salvo decisão explícita do usuário.

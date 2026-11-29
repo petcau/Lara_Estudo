@@ -2,7 +2,7 @@
 
 ## Recebe
 
-Questão aprovada preliminarmente, dados matemáticos e requisitos visuais.
+Questão aprovada preliminarmente, microquestão do Aprender quando houver, dados matemáticos e requisitos visuais.
 
 ## Responsabilidades
 
@@ -11,6 +11,9 @@ Questão aprovada preliminarmente, dados matemáticos e requisitos visuais.
 - Usar corretamente paralelismo, congruência, perpendicularidade, tracejados e prolongamentos.
 - Evitar sugerir propriedades que não foram dadas.
 - Produzir figura legível em telas pequenas e grandes.
+- Quando a microquestão precisar de figura, criar uma representação própria que não revele a resposta e não reutilize dados incompatíveis da questão principal.
+- Preparar a figura para estados de resolução: elementos identificáveis separadamente, destaque do dado usado no passo atual e substituição do desconhecido somente na conclusão.
+- Evitar que a animação dependa de escala, reposicione o desenho ou revele antecipadamente propriedades e respostas.
 
 ## Entrega
 

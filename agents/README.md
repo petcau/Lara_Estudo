@@ -2,6 +2,8 @@
 
 Cada agente recebe uma tarefa delimitada e entrega um relatório ao Coordenador. Criadores não editam a aplicação; produzem propostas. Revisores não corrigem diretamente; apontam aprovação ou reprovação com justificativa. O Integrador é o único agente autorizado a aplicar mudanças.
 
+A ordem oficial dos grupos de Geometria está em `ordem-revisao-geometria.md` e deve ser usada sempre que o usuário se referir a um item pelo número.
+
 ## Pacote mínimo de uma questão
 
 - Identificador estável
@@ -10,6 +12,8 @@ Cada agente recebe uma tarefa delimitada e entrega um relatório ao Coordenador.
 - Alternativas e gabarito
 - Figura ou justificativa de que ela não é necessária
 - Conteúdo Aprender
+- Microquestão de fixação do Aprender, com quatro alternativas, feedback e sem persistência
+- Armadilha relevante ou justificativa de que esse card deve ser omitido
 - Resolução completa
 - Evidências das revisões
 
