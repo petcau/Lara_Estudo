@@ -25,6 +25,68 @@
         {titulo: "Conclua com a alternativa", explicacao: "O único passo que garante PQ = r, completando o triângulo de três lados iguais, é traçar o segundo arco com centro na primeira interseção Q e a mesma abertura r.", expressao: "Alternativa B — Marcar, com a mesma abertura, um segundo arco a partir da primeira interseção", foco: "mesma abertura", estadoVisual: "angulo-60", final: true, answer: "Marcar, com a mesma abertura, um segundo arco a partir da primeira interseção"},
       ],
     },
+    // Item 6 — Cálculos — congruência de triângulos
+    "geo-material-29": {
+      guiaRevisado: "item6MedidasCorrespondentes",
+      passosResolucao: [
+        {titulo: "Identifique a medida pedida", explicacao: "A pergunta pede o comprimento do lado EF do triângulo DEF.", expressao: "EF = ?", foco: "EF"},
+        {titulo: "Registre a medida dada", explicacao: "O enunciado informa o comprimento do lado BC do triângulo ABC.", expressao: "BC = 9 cm", foco: "BC = 9 cm"},
+        {titulo: "Registre a correspondência dos vértices", explicacao: "O enunciado diz qual vértice de um triângulo corresponde a qual vértice do outro.", expressao: "A↔D, B↔E, C↔F", foco: "B↔E"},
+        {titulo: "Retome a propriedade da congruência", explicacao: "Triângulos congruentes podem ser sobrepostos sem esticar nem encolher; lados correspondentes têm a mesma medida.", expressao: "ΔABC ≅ ΔDEF ⇒ lado de ABC = lado correspondente de DEF", foco: "≅"},
+        {titulo: "Ache o par do lado BC", explicacao: "O lado BC liga B e C; seus correspondentes são E e F, então o par de BC é o lado EF.", expressao: "BC ↔ EF", foco: "BC ↔ EF"},
+        {titulo: "Escreva a igualdade dos lados correspondentes", explicacao: "Como BC e EF são correspondentes, têm a mesma medida.", expressao: "EF = BC", foco: "EF = BC"},
+        {titulo: "Substitua a medida de BC", explicacao: "Troque BC pelo valor dado; a unidade continua sendo centímetro.", expressao: "EF = 9 cm", foco: "9 cm"},
+        {titulo: "Verifique que não há mudança de tamanho", explicacao: "Em congruência a razão entre lados correspondentes é 1; um valor como o dobro indicaria triângulos apenas semelhantes.", expressao: "EF ÷ BC = 9 cm ÷ 9 cm = 1", foco: "= 1"},
+        {titulo: "Conclua com a alternativa", explicacao: "A alternativa que corresponde ao resultado verificado é a correta.", expressao: "Alternativa C — 9 cm", foco: "9 cm", final: true, answer: "9 cm"},
+      ],
+    },
+    "geo-material-30": {
+      guiaRevisado: "item6MedidasCorrespondentes",
+      passosResolucao: [
+        {titulo: "Identifique o valor pedido", explicacao: "A pergunta pede o número x que aparece na medida de AB.", expressao: "x = ?", foco: "x"},
+        {titulo: "Registre a medida de AB", explicacao: "O lado AB do triângulo ABC vem escrito em função de x.", expressao: "AB = 2x + 1", foco: "AB = 2x + 1"},
+        {titulo: "Registre a medida de DE", explicacao: "O lado DE do triângulo DEF tem medida conhecida.", expressao: "DE = 13", foco: "DE = 13"},
+        {titulo: "Leia a correspondência na notação", explicacao: "Em ΔABC ≅ ΔDEF, a ordem das letras dá A↔D e B↔E; logo, o lado AB corresponde ao lado DE.", expressao: "AB ↔ DE", foco: "AB ↔ DE"},
+        {titulo: "Iguale os lados correspondentes", explicacao: "Lados correspondentes de triângulos congruentes têm a mesma medida.", expressao: "AB = DE", foco: "AB = DE"},
+        {titulo: "Substitua as duas medidas", explicacao: "Troque AB por 2x + 1 e DE por 13 para obter uma equação em x.", expressao: "2x + 1 = 13", foco: "2x + 1 = 13"},
+        {titulo: "Desfaça a soma de 1", explicacao: "Subtraia 1 dos dois lados para isolar o termo 2x.", expressao: "2x + 1 − 1 = 13 − 1", foco: "− 1"},
+        {titulo: "Efetue a subtração", explicacao: "À esquerda resta 2x; à direita, 13 − 1.", expressao: "2x = 12", foco: "2x = 12"},
+        {titulo: "Desfaça a multiplicação por 2", explicacao: "Divida os dois lados por 2; 12 ainda é o valor de 2x, não de x.", expressao: "2x ÷ 2 = 12 ÷ 2", foco: "÷ 2"},
+        {titulo: "Efetue a divisão", explicacao: "À esquerda resta x; à direita, 12 ÷ 2.", expressao: "x = 6", foco: "x = 6"},
+        {titulo: "Verifique na medida de AB", explicacao: "Substituindo x em 2x + 1, AB deve resultar igual a DE.", expressao: "2 · 6 + 1 = 12 + 1 = 13", foco: "13"},
+        {titulo: "Conclua com a alternativa", explicacao: "A alternativa que corresponde ao resultado verificado é a correta.", expressao: "Alternativa B — 6", foco: "6", final: true, answer: "6"},
+      ],
+    },
+    "geo-material-31": {
+      guiaRevisado: "item6TerceiroAngulo",
+      passosResolucao: [
+        {titulo: "Identifique o ângulo pedido", explicacao: "A pergunta pede o terceiro ângulo interno, chamado x na figura.", expressao: "x = ?", foco: "x"},
+        {titulo: "Registre os ângulos dados", explicacao: "Dois ângulos internos do mesmo triângulo são conhecidos.", expressao: "45° e 70°", foco: "45°"},
+        {titulo: "Interprete o caso ALA", explicacao: "ALA garante a congruência; então os ângulos correspondentes dos dois triângulos são iguais, e o terceiro ângulo é o mesmo nos dois. Basta calculá-lo em um deles.", expressao: "ALA ⇒ ângulos correspondentes iguais", foco: "ALA"},
+        {titulo: "Escreva a soma dos ângulos internos", explicacao: "Em qualquer triângulo, os três ângulos internos juntos formam um ângulo raso.", expressao: "Â + B̂ + Ĉ = 180°", foco: "180°"},
+        {titulo: "Substitua os ângulos conhecidos", explicacao: "Troque dois dos ângulos por 45° e 70° e o terceiro por x.", expressao: "45° + 70° + x = 180°", foco: "45° + 70°"},
+        {titulo: "Some os ângulos conhecidos", explicacao: "Junte os dois valores conhecidos em um só.", expressao: "115° + x = 180°", foco: "115°"},
+        {titulo: "Isole x", explicacao: "Subtraia 115° dos dois lados da equação.", expressao: "x = 180° − 115°", foco: "180° − 115°"},
+        {titulo: "Efetue a subtração", explicacao: "Nas unidades, 0 − 5 exige pedir emprestado: 10 − 5 = 5; nas dezenas, 7 − 1 = 6. A unidade é grau.", expressao: "x = 65°", foco: "65°"},
+        {titulo: "Verifique a soma interna", explicacao: "Os três ângulos devem somar 180°.", expressao: "45° + 70° + 65° = 180°", foco: "180°"},
+        {titulo: "Conclua com a alternativa", explicacao: "A alternativa que corresponde ao resultado verificado é a correta.", expressao: "Alternativa C — 65°", foco: "65°", final: true, answer: "65°"},
+      ],
+    },
+    "geo-material-32": {
+      guiaRevisado: "item6MedidasCorrespondentes",
+      passosResolucao: [
+        {titulo: "Identifique o valor pedido", explicacao: "A pergunta pede o número x que aparece na medida de um dos catetos.", expressao: "x = ?", foco: "x"},
+        {titulo: "Registre o cateto do primeiro triângulo", explicacao: "O cateto do primeiro triângulo vem escrito em função de x.", expressao: "cateto 1 = x + 3", foco: "x + 3"},
+        {titulo: "Registre o cateto correspondente", explicacao: "O cateto correspondente, no segundo triângulo, tem medida conhecida.", expressao: "cateto 2 = 11 cm", foco: "11 cm"},
+        {titulo: "Interprete o caso A.L.L.", explicacao: "Ângulo reto, hipotenusa e um cateto congruentes garantem que os dois triângulos retângulos são congruentes.", expressao: "A.L.L. ⇒ triângulos congruentes", foco: "A.L.L."},
+        {titulo: "Iguale os catetos correspondentes", explicacao: "Em triângulos congruentes, elementos correspondentes têm a mesma medida.", expressao: "cateto 1 = cateto 2", foco: "cateto 1 = cateto 2"},
+        {titulo: "Substitua as duas medidas", explicacao: "Troque cada cateto pela sua medida; x fica em centímetros, como 11 cm.", expressao: "x + 3 = 11", foco: "x + 3 = 11"},
+        {titulo: "Desfaça a soma de 3", explicacao: "Subtraia 3 dos dois lados; somar 3 seria repetir a operação, não desfazê-la.", expressao: "x + 3 − 3 = 11 − 3", foco: "− 3"},
+        {titulo: "Efetue a subtração", explicacao: "À esquerda resta x; à direita, 11 − 3.", expressao: "x = 8", foco: "x = 8"},
+        {titulo: "Verifique no cateto", explicacao: "Substituindo x em x + 3, o cateto deve medir 11 cm.", expressao: "8 + 3 = 11", foco: "11"},
+        {titulo: "Conclua com a alternativa", explicacao: "A alternativa que corresponde ao resultado verificado é a correta.", expressao: "Alternativa C — 8", foco: "8", final: true, answer: "8"},
+      ],
+    },
   };
   perguntas.forEach((questao) => {
     const revisao = revisoes[questao.aprenderId];

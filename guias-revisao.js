@@ -18,4 +18,37 @@ Object.assign(guiasGeometriaFocados, {
     estrategia: "Liste as distâncias que os traços já feitos garantem, lembrando que cada arco garante apenas distâncias até o seu centro. Escreva as três igualdades de lados que o triângulo-alvo exige e veja qual delas ainda não está garantida. O próximo passo é a ação que garante essa igualdade sem desfazer as anteriores; descarte as ações que não criam nenhuma distância igual à já usada.",
     armadilha: "Erro comum: dividir a semirreta em seis partes iguais. Parece plausível porque 60° = 360° ÷ 6 e porque o número 6 aparece na construção do hexágono regular. Está errado porque as divisões marcam comprimentos sobre uma mesma linha: todos os pontos continuam alinhados com O, então nenhum novo lado de ângulo surge e não se obtém 60°. O raciocínio correto é obter um ponto fora da semirreta que forme, com O e com um ponto da semirreta, um triângulo de três lados iguais.",
   }),
+  // Item 6 — Cálculos — congruência de triângulos
+  item6MedidasCorrespondentes: criarGuiaFocado({
+    titulo: "Iguale as medidas de elementos correspondentes",
+    introducao: "Depois que dois triângulos são reconhecidos como congruentes, cada lado e cada ângulo de um tem um par com a mesma medida no outro; a ordem das letras diz quem é par de quem.",
+    diagrama: ["Leia a correspondência","Ache o par do elemento","Iguale as medidas","Resolva e confira"],
+    ideia: "Escrever ΔPQR ≅ ΔSTU significa que os vértices se correspondem na ordem em que aparecem: P↔S, Q↔T e R↔U. Por isso, cada lado corresponde ao lado formado pelos vértices correspondentes: PQ ↔ ST, QR ↔ TU e RP ↔ US; e cada ângulo ao ângulo do vértice correspondente: P̂ ↔ Ŝ, Q̂ ↔ T̂, R̂ ↔ Û. O que a relação calcula: a medida desconhecida de um lado (ou ângulo) a partir da medida do seu par. Símbolos: PQ, ST etc. são comprimentos (cm, m...), na mesma unidade nos dois triângulos; P̂, Ŝ etc. são ângulos em graus; quando uma medida vem como expressão, como 3y − 2, a letra representa um número na mesma unidade da medida. Por que funciona: congruentes significa que um triângulo pode ser colocado exatamente sobre o outro, sem esticar nem encolher; ao sobrepor, cada lado cai sobre o seu correspondente e tem, portanto, o mesmo comprimento. Os casos LLL, LAL, ALA, LAAo e, nos triângulos retângulos, A.L.L. (ângulo reto, hipotenusa e um cateto) servem para garantir a congruência a partir de três dados; garantida a congruência, todos os seis pares de elementos correspondentes ficam iguais. Quando se aplica: sempre que o enunciado afirma a congruência (pela notação, pela lista de correspondências ou pelo caso usado) e pede uma medida. Exemplo: em ΔPQR ≅ ΔSTU, QR = 3y − 2 e TU = 19 cm; QR ↔ TU, então 3y − 2 = 19, 3y = 21 e y = 7. Erro comum: emparelhar lados pela posição no desenho ou pela ordem alfabética, e não pela ordem dos vértices na notação.",
+    relacao: "ΔPQR ≅ ΔSTU ⇒ PQ = ST, QR = TU, RP = US",
+    microquestao: {
+      pergunta: "Em ΔMNP ≅ ΔRST, NP = y − 4 e ST = 10 cm. Quanto vale y?",
+      alternativas: ["2,5","10","14","40"],
+      correta: 2,
+      feedbackCorreto: "Correto: N↔S e P↔T, então NP ↔ ST. Assim, y − 4 = 10 e, somando 4 aos dois lados, y = 14. Confira: 14 − 4 = 10.",
+      feedbackErro: "Use a ordem das letras: N corresponde a S e P corresponde a T, logo NP e ST têm a mesma medida. Escreva y − 4 = 10 e desfaça a subtração somando 4 aos dois lados.",
+    },
+    estrategia: "Escreva a correspondência dos vértices, descubra o par do elemento que tem a incógnita, iguale as duas medidas e resolva a equação desfazendo uma operação de cada vez. No fim, substitua o valor encontrado para conferir.",
+    armadilha: "Erro comum: parar no meio da equação ou desfazer a operação errada. No exemplo 3y − 2 = 19, responder 21 (que é o valor de 3y) ou fazer 19 − 2 = 17 em vez de 19 + 2. Parece plausível porque 21 e 17 aparecem nas contas e parecem 'o resultado'. Está errado porque a pergunta pede y, não 3y, e para desfazer uma subtração é preciso somar. O raciocínio correto é isolar a letra completamente, uma operação inversa por vez, e conferir substituindo: 3 · 7 − 2 = 19.",
+  }),
+  item6TerceiroAngulo: criarGuiaFocado({
+    titulo: "Complete o terceiro ângulo com a soma interna",
+    introducao: "Em triângulos congruentes, os ângulos correspondentes são iguais; e, em cada triângulo, dois ângulos conhecidos determinam o terceiro.",
+    diagrama: ["Reconheça a congruência","Some os dois conhecidos","Subtraia de 180°","Confira a soma"],
+    ideia: "Em qualquer triângulo, Â + B̂ + Ĉ = 180°; isolando o ângulo que falta, Ĉ = 180° − (Â + B̂). O que a relação calcula: a medida do terceiro ângulo interno, em graus, a partir dos outros dois. Símbolos: Â, B̂ e Ĉ são as medidas dos ângulos internos nos vértices A, B e C. Por que funciona: os três ângulos internos, colocados lado a lado, formam um ângulo raso (180°); o que os dois conhecidos não ocupam é exatamente o terceiro. Onde entra a congruência: se ΔABC ≅ ΔDEF (por LLL, LAL, ALA, LAAo ou A.L.L.), então Â = D̂, B̂ = Ê e Ĉ = F̂; o terceiro ângulo de um triângulo é igual ao terceiro ângulo do outro, e basta fazer a conta em um deles. Quando se aplica: sempre que dois ângulos internos de um triângulo são conhecidos. Exemplo: ângulos de 35° e 100° → 35° + 100° = 135° e 180° − 135° = 45°; confira: 35° + 100° + 45° = 180°. Erro comum: subtrair de 180° só um dos ângulos conhecidos.",
+    relacao: "Ĉ = 180° − (Â + B̂)",
+    microquestao: {
+      pergunta: "Em ΔABC ≅ ΔDEF, Â = 50° e B̂ = 60°. Quanto mede F̂?",
+      alternativas: ["50°","60°","70°","110°"],
+      correta: 2,
+      feedbackCorreto: "Correto: Ĉ = 180° − (50° + 60°) = 180° − 110° = 70°, e F̂ corresponde a Ĉ, logo F̂ = 70°.",
+      feedbackErro: "F̂ corresponde a Ĉ (terceira letra de cada triângulo). Calcule Ĉ subtraindo de 180° a soma dos dois ângulos conhecidos; 110° é só essa soma.",
+    },
+    estrategia: "Use o caso de congruência apenas para saber que os ângulos correspondentes são iguais; a conta é feita dentro de um único triângulo. Some primeiro os dois ângulos conhecidos e só depois subtraia de 180°. Confira somando os três ângulos.",
+    armadilha: "Erro comum: errar a subtração por não 'pedir emprestado'. No exemplo, 180° − 135°: na casa das unidades, fazer 5 − 0 em vez de 10 − 5 leva a 55° em vez de 45°. Parece plausível porque o resultado fica próximo e 'tem cara' de ângulo. Está errado porque, conferindo, 35° + 100° + 55° = 190°, que não é 180°. O raciocínio correto é fazer a subtração com cuidado e sempre verificar se os três ângulos somam 180°.",
+  }),
 });
