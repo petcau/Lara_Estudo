@@ -1,6 +1,22 @@
 # Equipe de agentes educacionais
 
-Cada agente recebe uma tarefa delimitada e entrega um relatório ao Coordenador. Criadores não editam a aplicação; produzem propostas. Revisores não corrigem diretamente; apontam aprovação ou reprovação com justificativa. O Integrador é o único agente autorizado a aplicar mudanças.
+Três papéis, coordenados pela sessão principal:
+
+| Papel | Contrato | Edita arquivos? |
+|---|---|---|
+| Coordenador (sessão principal) | `coordenador.md` | Não |
+| Criador | `criador.md` | Não: produz propostas |
+| Revisor | `revisor.md` | Não: somente leitura |
+| Integrador | `integrador.md` | Sim: único que edita e roda os testes |
+
+O que é mecânico é verificado por scripts, não por agentes:
+
+| Script | Substitui |
+|---|---|
+| `node tests/extrair-item.js <item>` | Leitura dos arquivos inteiros por cada agente |
+| `node tests/validar-questoes.js <item>` | Conferências estruturais do Agente de Testes |
+| `node tests/capturas-item.js <item>` | Navegação manual do Auditor Visual |
+| `node tests/contagem-geometria.js` | Recontagem manual da ordem de revisão |
 
 A ordem oficial dos grupos de Geometria está em `ordem-revisao-geometria.md` e deve ser usada sempre que o usuário se referir a um item pelo número. A prioridade de criação de questões novas está em `plano-criacao-geometria.md`.
 
@@ -8,25 +24,22 @@ A ordem oficial dos grupos de Geometria está em `ordem-revisao-geometria.md` e 
 
 - Identificador estável
 - Classificação: matéria, capítulo e conteúdo (nomes de `geometria-enem.js`), tipos, habilidade e dificuldade
-- Enunciado
-- Alternativas e gabarito
+- Enunciado, 4 alternativas e gabarito
 - Figura ou justificativa de que ela não é necessária
-- Conteúdo Aprender
-- Microquestão de fixação do Aprender, com quatro alternativas, feedback e sem persistência
-- Armadilha relevante ou justificativa de que esse card deve ser omitido
-- Resolução completa
-- Evidências das revisões
+- Aprender: card 1 com a ideia central, card 2 com microquestão sem persistência, armadilha quando houver erro real
+- Resolução em passos atômicos
+- Parecer do Revisor e saída dos testes
 
 ## Estados
 
-- `RASCUNHO`: ainda não revisado
-- `REPROVADO`: possui falha objetiva
-- `APROVADO_CONTEUDO`: aprovado pelos revisores
+- `RASCUNHO`: entregue pelo Criador
+- `REPROVADO`: precisa ser refeito
+- `APROVADO` ou `APROVADO COM AJUSTES`: liberado para integrar
 - `INTEGRADO`: aplicado pelo Integrador
-- `TESTADO`: validado individualmente no site
+- `TESTADO`: scripts passaram
 
 Uma questão só está concluída no estado `TESTADO`.
 
 ## Ativação sugerida
 
-> Use os agentes do projeto para criar ou revisar estas questões. Mantenha os revisores em modo somente leitura, deixe apenas o Integrador editar e apresente as evidências antes de qualquer commit ou push.
+> Use os agentes do projeto no item N: Criador, depois Revisor, depois Integrador. Entregue a cada um só o recorte de `tests/extrair-item.js` e apresente o resultado dos testes antes de qualquer commit.

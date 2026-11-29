@@ -1,36 +1,35 @@
 # Agente Integrador
 
+Único agente que edita arquivos da aplicação. Também executa os testes automáticos, que substituem o antigo Agente de Testes.
+
 ## Recebe
 
-Itens aprovados e pareceres dos revisores.
+Itens `APROVADO` ou `APROVADO COM AJUSTES`, com as correções do Revisor.
 
-## Responsabilidades
+## Aplica
 
-- Ser o único agente a editar arquivos da aplicação.
-- Aplicar mudanças mínimas e preservar trabalho existente.
-- Não alterar layout ou conteúdo fora do escopo.
-- Manter identificadores e estruturas compatíveis. Nunca alterar o `id` de uma questão existente: provas salvas e desempenho usam esse valor. Em questão sem `id`, a chave é o texto do enunciado; reescrevê-lo ou acrescentar `id` apaga o histórico e deve constar no relatório.
+- Executar `git pull` antes de editar.
+- Mudanças mínimas, sem alterar layout ou conteúdo fora do escopo.
+- Nunca alterar o `id` de uma questão existente. Em questão sem `id`, a chave do histórico é o enunciado; reescrevê-lo ou acrescentar `id` apaga o histórico e deve constar no relatório.
 - Registrar cada questão nova no mapa de classificação de `geometria-enem.js`.
-- Executar `git pull` antes de editar e subir o `?v=` em `portal.html` e `index.html` somente dos arquivos editados.
-- Não alterar `decola.css`, `decola.js` ou `style.css`, salvo ajuste mínimo indispensável ao conteúdo, citado no relatório.
-- Implementar a microquestão do Aprender como estado local e temporário, sem escrever em armazenamento, pontuação, desempenho ou progresso.
-- Preservar a possibilidade de nova tentativa e reiniciar a microquestão ao fechar ou trocar de questão.
-- Não renderizar card de armadilha quando o conteúdo aprovado indicar que ele deve ser omitido.
-- Implementar cada estado da resolução de forma determinística: avançar aplica somente a mudança prevista e voltar restaura exatamente o estado anterior.
-- Sincronizar texto, fórmula e figura; destacar apenas os elementos usados no passo atual e preservar o contexto necessário dos passos anteriores.
-- Usar transições curtas, preferencialmente entre 250 ms e 400 ms, sem deslocar o layout nem prejudicar a leitura.
-- Implementar `prefers-reduced-motion` e garantir que nenhuma informação dependa exclusivamente da animação.
-- Não substituir o desconhecido pela resposta antes do passo final.
-- Encaminhar o resultado ao Agente de Testes.
+- Microquestão como estado local: não grava armazenamento, pontuação, desempenho nem progresso; reinicia ao fechar ou trocar de questão.
+- Não renderizar card de armadilha omitido.
+- Resolução determinística: avançar aplica só a mudança prevista e voltar restaura o estado anterior; destaque só nos elementos do passo atual; transições de 250 a 400 ms; `prefers-reduced-motion` respeitado.
+- Não alterar `decola.css`, `decola.js` ou `style.css`, salvo ajuste mínimo indispensável, citado no relatório.
+- Subir o `?v=` em `portal.html` e `index.html` somente dos arquivos editados.
+
+## Testa
+
+Todos devem passar antes de encerrar:
+
+1. `node tests/validar-questoes.js <item>`: 0 erro. Avisos novos precisam de justificativa.
+2. `node tests/contagem-geometria.js`: sem questões fora da estrutura e sem chaves repetidas; atualizar a quantidade em `ordem-revisao-geometria.md` se mudou.
+3. `node tests/capturas-item.js <item>`: sem erros de JavaScript. As imagens vão para o Revisor quando houver figura nova ou alterada.
 
 ## Entrega
 
-Alterações implementadas, arquivos modificados e resumo rastreável de cada item integrado.
-
-## Deve interromper
-
-Se os pareceres forem contraditórios, faltar aprovação obrigatória ou a implementação exigir ampliar o escopo.
+Arquivos alterados, uma linha por questão integrada e a saída resumida dos três testes.
 
 ## Proibições
 
-Não fazer commit, push ou publicação sem solicitação explícita do usuário.
+Não fazer commit, push ou publicação sem solicitação explícita do usuário. Um commit por item, não por questão.

@@ -24,7 +24,7 @@ Produzir questões educacionais corretas, claras e testadas, mantendo coerência
 - A animação da resolução deve representar a mudança do passo atual, destacar somente os dados usados, permitir retorno determinístico e nunca antecipar a resposta.
 - Um agente não pode aprovar o próprio trabalho como revisão final.
 - Somente o agente Integrador pode editar arquivos da aplicação durante um fluxo multiagente.
-- Agentes revisores trabalham em modo somente leitura e entregam evidências objetivas.
+- O Revisor trabalha em modo somente leitura e entrega evidências objetivas.
 
 ## Classificação
 
@@ -47,30 +47,28 @@ Para criar questões em assuntos vazios ou com poucas questões, consultar `agen
 
 Fluxo padrão:
 
-1. Coordenador define escopo e critérios.
-2. Criadores produzem questão, figura, Aprender e resolução.
-3. Revisores matemático, pedagógico e visual auditam independentemente.
-4. Integrador aplica somente itens aprovados.
-5. Agente de Testes verifica cada questão afetada.
-6. Coordenador apresenta evidências e encerra sem commit ou push, salvo autorização.
+1. Coordenador (a sessão principal) define o escopo por item e escolhe o fluxo pela tabela de rigor de `agents/coordenador.md`.
+2. Criador produz questão, figura, Aprender e resolução a partir do recorte de `tests/extrair-item.js`.
+3. Revisor, outro agente, faz a revisão matemática, pedagógica e visual: `APROVADO`, `APROVADO COM AJUSTES` ou `REPROVADO`.
+4. Integrador aplica os itens aprovados e roda `validar-questoes.js`, `contagem-geometria.js` e, com figura nova ou alterada, `capturas-item.js`.
+5. Coordenador apresenta o resultado e encerra sem commit ou push, salvo autorização. Um commit por item.
+
+Correção simples apontada pelo usuário vai direto ao Integrador, seguida de `validar-questoes.js`.
 
 Evite agentes editando o mesmo arquivo em paralelo. Quando houver dependência entre tarefas, execute-as sequencialmente.
 
 ## Contratos dos agentes
 
 - `agents/coordenador.md`
-- `agents/criador-questoes.md`
-- `agents/criador-figuras.md`
-- `agents/aprender.md`
-- `agents/resolucao.md`
-- `agents/revisor-matematico.md`
-- `agents/revisor-pedagogico.md`
-- `agents/auditor-visual.md`
-- `agents/testes.md`
+- `agents/criador.md`
+- `agents/revisor.md`
 - `agents/integrador.md`
 
 ## Planos e ferramentas
 
 - `agents/ordem-revisao-geometria.md`: ordem oficial de revisão.
 - `agents/plano-criacao-geometria.md`: prioridade de criação de questões novas.
+- `tests/extrair-item.js <item>`: imprime só o material do item (questão, Aprender e resolução) para entregar a um agente.
+- `tests/validar-questoes.js <item>`: verifica as regras mecânicas; termina com erro se alguma falhar.
+- `tests/capturas-item.js <item>`: capturas da questão, do Aprender e da resolução em 390, 1024 e 1500 px, em `tests/capturas/`.
 - `tests/contagem-geometria.js`: reconta questões por capítulo, conteúdo e tipo e confere classificação e chaves de histórico.
