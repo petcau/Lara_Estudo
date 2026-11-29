@@ -462,3 +462,263 @@ perguntas.push(
   addMaterialQuestion(P, "Difícil", "Na construção de um hexágono regular inscrito em uma circunferência de raio 7 cm, quanto mede cada lado?", ["3,5 cm", "7 cm", "14 cm", "21 cm"], 1, "No hexágono regular inscrito, cada lado tem a mesma medida do raio.", "construcoesFluxogramas", { calculation: true, visual: "hexagono-inscrito", diagram: { tipo: "poligono-calculo", n: 6, centro: "hexágono", detalhe: "raio = 7 cm" } });
   addMaterialQuestion(P, "Difícil", "Para construir um ângulo de 60°, depois de traçar a semirreta e um arco com centro no vértice, qual é o próximo passo essencial?", ["Alterar livremente a abertura do compasso", "Marcar, com a mesma abertura, um segundo arco a partir da primeira interseção", "Traçar imediatamente uma perpendicular", "Dividir a semirreta em seis partes"], 1, "A mesma abertura produz um triângulo equilátero; a nova interseção determina a segunda semirreta do ângulo de 60°.", "construcoesFluxogramas", { calculation: true, visual: "construcao-angulos", diagram: { tipo: "construcao-angulo-60" } });
 })();
+
+// Conteúdo explícito do item 3 da revisão de Geometria (classificação, condição de existência,
+// soma dos ângulos internos e ângulo externo). Enunciados, alternativas, gabaritos e figuras
+// originais permanecem intactos; só entram a resolução e, nas questões do material, o guia.
+(() => {
+  const configuracoes = {
+    "geo-1": {
+      passosResolucao: [
+        { "titulo":"Identifique o critério pedido", "explicacao":"O enunciado informa apenas a comparação entre os lados; a classificação é quanto aos lados.", "expressao":"critério: lados", "foco":"lados" },
+        { "titulo":"Registre o dado dos lados", "explicacao":"Os três lados têm a mesma medida.", "expressao":"AB = BC = CA", "foco":"AB = BC = CA" },
+        { "titulo":"Conte os lados congruentes", "explicacao":"Os três lados pertencem ao mesmo grupo de medidas iguais.", "expressao":"k = 3", "foco":"k = 3" },
+        { "titulo":"Descarte a classificação angular", "explicacao":"Retângulo descreve um ângulo de 90°, não a comparação entre lados.", "expressao":"Retângulo → critério: ângulos", "foco":"ângulos" },
+        { "titulo":"Compare com o nome geral de lados iguais", "explicacao":"Isósceles indica pelo menos dois lados iguais, e alguns livros incluem o caso k = 3 nesse grupo; a pergunta, porém, pede o nome que descreve exatamente três lados iguais.", "expressao":"isósceles: k ≥ 2 (nome geral)", "foco":"k ≥ 2" },
+        { "titulo":"Descarte o caso sem lados iguais", "explicacao":"Escaleno nomeia três medidas diferentes, o que contradiz o dado.", "expressao":"escaleno: k = 1 ≠ 3", "foco":"k = 1 ≠ 3" },
+        { "titulo":"Confira o nome restante", "explicacao":"Equi-látero significa 'lados iguais': o nome descreve exatamente k = 3.", "expressao":"equi (igual) + látero (lado) ⇒ k = 3", "foco":"k = 3" },
+        { "titulo":"Conclua com a alternativa", "explicacao":"A alternativa que corresponde ao resultado verificado é a correta.", "expressao":"Alternativa C — Equilátero", "foco":"Equilátero", "final":true,"answer":"Equilátero" },
+      ],
+    },
+    "geo-2": {
+      passosResolucao: [
+        { "titulo":"Identifique o critério pedido", "explicacao":"O enunciado compara medidas de lados; a classificação é quanto aos lados.", "expressao":"critério: lados", "foco":"lados" },
+        { "titulo":"Registre o dado dos lados", "explicacao":"Exatamente dois lados são iguais e o terceiro é diferente.", "expressao":"AB = CA ≠ BC", "foco":"AB = CA ≠ BC" },
+        { "titulo":"Conte os lados congruentes", "explicacao":"O maior grupo de medidas iguais tem dois lados.", "expressao":"k = 2", "foco":"k = 2" },
+        { "titulo":"Descarte a classificação angular", "explicacao":"Obtusângulo descreve um ângulo maior que 90°, não os lados.", "expressao":"Obtusângulo → critério: ângulos", "foco":"ângulos" },
+        { "titulo":"Descarte o caso de três lados iguais", "explicacao":"Equilátero exige k = 3, mas o enunciado diz exatamente dois.", "expressao":"equilátero: k = 3 ≠ 2", "foco":"k = 3 ≠ 2" },
+        { "titulo":"Descarte o caso sem lados iguais", "explicacao":"Escaleno exige três medidas diferentes.", "expressao":"escaleno: k = 1 ≠ 2", "foco":"k = 1 ≠ 2" },
+        { "titulo":"Confira o nome restante", "explicacao":"Ísos (igual) + skélos (perna): duas 'pernas' iguais, isto é, k = 2.", "expressao":"ísos + skélos ⇒ k = 2", "foco":"k = 2" },
+        { "titulo":"Conclua com a alternativa", "explicacao":"A alternativa que corresponde ao resultado verificado é a correta.", "expressao":"Alternativa A — Isósceles", "foco":"Isósceles", "final":true,"answer":"Isósceles" },
+      ],
+    },
+    "geo-3": {
+      passosResolucao: [
+        { "titulo":"Identifique o critério pedido", "explicacao":"A pergunta fala das medidas dos lados; a classificação é quanto aos lados.", "expressao":"critério: lados", "foco":"lados" },
+        { "titulo":"Registre o dado dos lados", "explicacao":"As três medidas são diferentes entre si.", "expressao":"AB ≠ BC, BC ≠ CA, CA ≠ AB", "foco":"AB ≠ BC" },
+        { "titulo":"Conte os lados congruentes", "explicacao":"Nenhum par é igual; cada lado forma sozinho seu grupo.", "expressao":"k = 1", "foco":"k = 1" },
+        { "titulo":"Descarte a classificação angular", "explicacao":"Acutângulo descreve três ângulos agudos, não os lados.", "expressao":"Acutângulo → critério: ângulos", "foco":"ângulos" },
+        { "titulo":"Descarte o caso de três lados iguais", "explicacao":"Equilátero exige k = 3.", "expressao":"equilátero: k = 3 ≠ 1", "foco":"k = 3 ≠ 1" },
+        { "titulo":"Descarte o caso de dois lados iguais", "explicacao":"Isósceles exige k = 2.", "expressao":"isósceles: k = 2 ≠ 1", "foco":"k = 2 ≠ 1" },
+        { "titulo":"Confira o nome restante", "explicacao":"Skalenós significa 'desigual': o nome descreve k = 1.", "expressao":"skalenós (desigual) ⇒ k = 1", "foco":"k = 1" },
+        { "titulo":"Conclua com a alternativa", "explicacao":"A alternativa que corresponde ao resultado verificado é a correta.", "expressao":"Alternativa B — Escaleno", "foco":"Escaleno", "final":true,"answer":"Escaleno" },
+      ],
+    },
+    "geo-4": {
+      passosResolucao: [
+        { "titulo":"Identifique o critério pedido", "explicacao":"O dado é uma medida de ângulo; a classificação é quanto aos ângulos.", "expressao":"critério: ângulos", "foco":"ângulos" },
+        { "titulo":"Registre o ângulo dado", "explicacao":"Um dos ângulos internos mede 90°.", "expressao":"Ĉ = 90°", "foco":"90°" },
+        { "titulo":"Calcule o que sobra para os outros dois", "explicacao":"Os internos somam 180°; retire o ângulo dado.", "expressao":"Â + B̂ = 180° − 90° = 90°", "foco":"180° − 90°" },
+        { "titulo":"Identifique o maior ângulo", "explicacao":"Como Â + B̂ = 90°, cada um é menor que 90°; o maior é o ângulo dado.", "expressao":"M = Ĉ = 90°", "foco":"M = Ĉ" },
+        { "titulo":"Compare M com 90°", "explicacao":"O maior ângulo é exatamente igual a 90°.", "expressao":"M = 90°", "foco":"M = 90°" },
+        { "titulo":"Descarte os outros casos angulares", "explicacao":"Acutângulo exige M < 90° e obtusângulo exige M > 90°.", "expressao":"M < 90° ✗ ; M > 90° ✗", "foco":"✗" },
+        { "titulo":"Descarte a classificação pelos lados", "explicacao":"Equilátero classifica lados e tem ângulos de 60°, incompatíveis com 90°.", "expressao":"equilátero: 60° ≠ 90°", "foco":"60° ≠ 90°" },
+        { "titulo":"Conclua com a alternativa", "explicacao":"A alternativa que corresponde ao resultado verificado é a correta.", "expressao":"Alternativa C — Retângulo", "foco":"Retângulo", "final":true,"answer":"Retângulo" },
+      ],
+    },
+    "geo-7": {
+      passosResolucao: [
+        { "titulo":"Identifique o critério pedido", "explicacao":"O enunciado descreve os ângulos; a classificação é quanto aos ângulos.", "expressao":"critério: ângulos", "foco":"ângulos" },
+        { "titulo":"Registre o dado angular", "explicacao":"Os três ângulos internos são menores que 90°.", "expressao":"Â, B̂, Ĉ < 90°", "foco":"< 90°" },
+        { "titulo":"Aplique o dado ao maior ângulo", "explicacao":"Se todos são menores que 90°, o maior também é.", "expressao":"M < 90°", "foco":"M < 90°" },
+        { "titulo":"Descarte o caso reto", "explicacao":"Retângulo exige um ângulo igual a 90°.", "expressao":"retângulo: M = 90° ✗", "foco":"M = 90°" },
+        { "titulo":"Descarte o caso obtuso", "explicacao":"Obtusângulo exige um ângulo maior que 90°.", "expressao":"obtusângulo: M > 90° ✗", "foco":"M > 90°" },
+        { "titulo":"Descarte a classificação pelos lados", "explicacao":"Escaleno compara lados e não informa nada sobre os ângulos.", "expressao":"Escaleno → critério: lados", "foco":"lados" },
+        { "titulo":"Verifique com um exemplo", "explicacao":"Ângulos de 50°, 60° e 70° somam 180° e são todos menores que 90°: o caso existe.", "expressao":"50° + 60° + 70° = 180°", "foco":"180°" },
+        { "titulo":"Conclua com a alternativa", "explicacao":"A alternativa que corresponde ao resultado verificado é a correta.", "expressao":"Alternativa A — Acutângulo", "foco":"Acutângulo", "final":true,"answer":"Acutângulo" },
+      ],
+    },
+    "geo-5": {
+      passosResolucao: [
+        { "titulo":"Identifique o que se pede", "explicacao":"A pergunta pede a soma dos três ângulos internos de um triângulo qualquer.", "expressao":"Â + B̂ + Ĉ = ?", "foco":"Â + B̂ + Ĉ" },
+        { "titulo":"Trace uma paralela pelo vértice A", "explicacao":"Por A, trace a reta r paralela ao lado BC.", "expressao":"r ∥ BC, A ∈ r", "foco":"r ∥ BC" },
+        { "titulo":"Transporte o ângulo B̂", "explicacao":"AB é transversal das paralelas; o ângulo entre r e AB é alterno interno de B̂.", "expressao":"ângulo entre r e AB = B̂", "foco":"B̂" },
+        { "titulo":"Transporte o ângulo Ĉ", "explicacao":"AC também é transversal; o ângulo entre r e AC é alterno interno de Ĉ.", "expressao":"ângulo entre r e AC = Ĉ", "foco":"Ĉ" },
+        { "titulo":"Junte os três ângulos em A", "explicacao":"Sobre a reta r, os ângulos B̂, Â e Ĉ ficam lado a lado e preenchem um lado da reta.", "expressao":"B̂ + Â + Ĉ = ângulo raso", "foco":"ângulo raso" },
+        { "titulo":"Use a medida do ângulo raso", "explicacao":"Um ângulo raso é meia volta: 360° ÷ 2.", "expressao":"ângulo raso = 360° ÷ 2 = 180°", "foco":"360° ÷ 2" },
+        { "titulo":"Verifique com um triângulo conhecido", "explicacao":"No equilátero, cada ângulo mede 60°; a soma confere.", "expressao":"60° + 60° + 60° = 180°", "foco":"60° + 60° + 60°" },
+        { "titulo":"Conclua com a alternativa", "explicacao":"A alternativa que corresponde ao resultado verificado é a correta.", "expressao":"Alternativa B — 180°", "foco":"180°", "final":true,"answer":"180°" },
+      ],
+    },
+    "geo-11": {
+      passosResolucao: [
+        { "titulo":"Escreva a condição de existência", "explicacao":"Com as medidas ordenadas a ≤ b ≤ c, existe triângulo quando o maior lado é menor que a soma dos outros dois.", "expressao":"c < a + b", "foco":"c < a + b" },
+        { "titulo":"Some os menores da alternativa A", "explicacao":"Em 2, 3 e 6, os dois menores são 2 e 3.", "expressao":"2 + 3 = 5", "foco":"2 + 3" },
+        { "titulo":"Compare com o maior de A", "explicacao":"O maior lado, 6, não é menor que 5.", "expressao":"6 > 5 ⇒ não forma", "foco":"6 > 5" },
+        { "titulo":"Some os menores da alternativa B", "explicacao":"Em 4, 4 e 9, os dois menores são 4 e 4.", "expressao":"4 + 4 = 8", "foco":"4 + 4" },
+        { "titulo":"Compare com o maior de B", "explicacao":"O maior lado, 9, não é menor que 8.", "expressao":"9 > 8 ⇒ não forma", "foco":"9 > 8" },
+        { "titulo":"Some os menores da alternativa C", "explicacao":"Em 5, 6 e 8, os dois menores são 5 e 6.", "expressao":"5 + 6 = 11", "foco":"5 + 6" },
+        { "titulo":"Compare com o maior de C", "explicacao":"O maior lado, 8, é menor que 11.", "expressao":"8 < 11 ⇒ forma", "foco":"8 < 11" },
+        { "titulo":"Some os menores da alternativa D", "explicacao":"Em 1, 2 e 4, os dois menores são 1 e 2.", "expressao":"1 + 2 = 3", "foco":"1 + 2" },
+        { "titulo":"Compare com o maior de D", "explicacao":"O maior lado, 4, não é menor que 3.", "expressao":"4 > 3 ⇒ não forma", "foco":"4 > 3" },
+        { "titulo":"Verifique as outras desigualdades de C", "explicacao":"Os lados menores também são menores que a soma dos demais.", "expressao":"5 < 6 + 8 ; 6 < 5 + 8", "foco":"5 < 6 + 8" },
+        { "titulo":"Conclua com a alternativa", "explicacao":"A alternativa que corresponde ao resultado verificado é a correta.", "expressao":"Alternativa C — 5 cm, 6 cm e 8 cm", "foco":"5 cm, 6 cm e 8 cm", "final":true,"answer":"5 cm, 6 cm e 8 cm" },
+      ],
+    },
+    "geo-12": {
+      passosResolucao: [
+        { "titulo":"Identifique o que se pede", "explicacao":"As alternativas combinam uma classificação pelos lados e outra pelos ângulos.", "expressao":"lados + ângulos", "foco":"lados + ângulos" },
+        { "titulo":"Confira que o triângulo existe", "explicacao":"Os três ângulos dados devem somar 180°.", "expressao":"45° + 45° + 90° = 180°", "foco":"180°" },
+        { "titulo":"Encontre os ângulos congruentes", "explicacao":"Dois ângulos medem 45°; o terceiro, 90°, é diferente.", "expressao":"Â = B̂ = 45° ≠ Ĉ", "foco":"Â = B̂" },
+        { "titulo":"Passe dos ângulos para os lados", "explicacao":"Ângulos congruentes ficam opostos a lados congruentes.", "expressao":"Â = B̂ ⇒ a = b", "foco":"a = b" },
+        { "titulo":"Verifique o terceiro lado", "explicacao":"Como Ĉ ≠ Â, o lado c, oposto a Ĉ, é diferente de a.", "expressao":"Ĉ ≠ Â ⇒ c ≠ a", "foco":"c ≠ a" },
+        { "titulo":"Classifique pelos lados", "explicacao":"Há exatamente dois lados iguais.", "expressao":"k = 2", "foco":"k = 2" },
+        { "titulo":"Classifique pelos ângulos", "explicacao":"O maior ângulo é exatamente 90°.", "expressao":"M = 90°", "foco":"M = 90°" },
+        { "titulo":"Elimine as combinações incompatíveis", "explicacao":"Escaleno exige k = 1; equilátero exige três ângulos de 60°; acutângulo exige M < 90°; obtusângulo exige M > 90°.", "expressao":"A ✗ ; C ✗ ; D ✗", "foco":"✗" },
+        { "titulo":"Conclua com a alternativa", "explicacao":"A alternativa que corresponde ao resultado verificado é a correta.", "expressao":"Alternativa B — Isósceles e retângulo", "foco":"Isósceles e retângulo", "final":true,"answer":"Isósceles e retângulo" },
+      ],
+    },
+    "geo-16": {
+      passosResolucao: [
+        { "titulo":"Nomeie os ângulos", "explicacao":"Prolongando BC além de C, o externo ê fica ao lado do interno Ĉ; Â e B̂ são os internos não adjacentes.", "expressao":"ê, Ĉ adjacente; Â, B̂ não adjacentes", "foco":"ê" },
+        { "titulo":"Escreva a relação do vértice", "explicacao":"O externo e o interno adjacente formam um ângulo raso.", "expressao":"ê + Ĉ = 180°", "foco":"ê + Ĉ" },
+        { "titulo":"Escreva a soma dos internos", "explicacao":"Os três ângulos internos também formam um ângulo raso.", "expressao":"Â + B̂ + Ĉ = 180°", "foco":"Â + B̂ + Ĉ" },
+        { "titulo":"Iguale as duas expressões", "explicacao":"As duas somas são iguais a 180°, então são iguais entre si.", "expressao":"ê + Ĉ = Â + B̂ + Ĉ", "foco":"ê + Ĉ = Â + B̂ + Ĉ" },
+        { "titulo":"Retire Ĉ dos dois lados", "explicacao":"Subtraia Ĉ em ambos os membros da igualdade.", "expressao":"ê = Â + B̂", "foco":"ê = Â + B̂" },
+        { "titulo":"Verifique com números", "explicacao":"Com Â = 50°, B̂ = 60° e Ĉ = 70°: ê = 180° − 70° = 110°, e 50° + 60° = 110°.", "expressao":"110° = 50° + 60°", "foco":"110°" },
+        { "titulo":"Elimine as outras alternativas", "explicacao":"No exemplo, a metade do interno vizinho é 35°, o externo não é 90° e a soma dos três internos é 180°; nenhum desses valores é 110°.", "expressao":"35° ≠ 110° ; 90° ≠ 110° ; 180° ≠ 110°", "foco":"≠ 110°" },
+        { "titulo":"Conclua com a alternativa", "explicacao":"A alternativa que corresponde ao resultado verificado é a correta.", "expressao":"Alternativa A — À soma dos dois ângulos internos não adjacentes", "foco":"soma dos dois ângulos internos", "final":true,"answer":"À soma dos dois ângulos internos não adjacentes" },
+      ],
+    },
+    "geo-33": {
+      passosResolucao: [
+        { "titulo":"Escolha um vértice e o lado oposto", "explicacao":"No equilátero ABC, tome o vértice A e o lado BC, com ponto médio M.", "expressao":"BM = MC", "foco":"BM = MC" },
+        { "titulo":"Reconheça a mediana", "explicacao":"O segmento AM liga o vértice A ao ponto médio do lado oposto.", "expressao":"AM = mediana", "foco":"mediana" },
+        { "titulo":"Use a igualdade dos lados", "explicacao":"No equilátero, A é equidistante de B e de C.", "expressao":"AB = AC", "foco":"AB = AC" },
+        { "titulo":"Localize A na mediatriz", "explicacao":"Todo ponto equidistante de B e C pertence à mediatriz de BC.", "expressao":"AB = AC ⇒ A ∈ mediatriz de BC", "foco":"A ∈ mediatriz" },
+        { "titulo":"Identifique a mediatriz com AM", "explicacao":"A mediatriz passa por M e por A; dois pontos determinam uma única reta.", "expressao":"mediatriz de BC = reta AM", "foco":"reta AM" },
+        { "titulo":"Reconheça a altura", "explicacao":"A mediatriz é perpendicular a BC, então AM sai de A perpendicular ao lado oposto.", "expressao":"AM ⟂ BC ⇒ AM = altura", "foco":"AM ⟂ BC" },
+        { "titulo":"Reconheça a bissetriz", "explicacao":"△ABM ≅ △ACM (LLL: AB = AC, BM = MC, AM comum), então os ângulos em A são iguais.", "expressao":"m(∠BAM) = m(∠CAM)", "foco":"∠BAM" },
+        { "titulo":"Repita nos outros vértices", "explicacao":"Como os três lados são iguais, o mesmo raciocínio vale a partir de B e a partir de C.", "expressao":"AB = BC = CA", "foco":"AB = BC = CA" },
+        { "titulo":"Elimine as outras alternativas", "explicacao":"Elas coincidem, então não 'nunca coincidem'; os quatro existem; e as linhas de vértices diferentes se cruzam, logo não são paralelas.", "expressao":"A ✗ ; C ✗ ; D ✗", "foco":"✗" },
+        { "titulo":"Conclua com a alternativa", "explicacao":"A alternativa que corresponde ao resultado verificado é a correta.", "expressao":"Alternativa B — Coincidem em cada direção", "foco":"Coincidem", "final":true,"answer":"Coincidem em cada direção" },
+      ],
+    },
+    "geo-material-1": {
+      guiaGeometria: "item3DesigualdadeCompleta",
+      passosResolucao: [
+        { "titulo":"Identifique o que se pede", "explicacao":"Procura-se uma condição sobre os comprimentos a, b e c que valha para todos os lados.", "expressao":"condição sobre a, b, c", "foco":"a, b, c" },
+        { "titulo":"Compare o lado a com o desvio", "explicacao":"O caminho direto que forma o lado a é mais curto que o desvio pelos outros dois lados.", "expressao":"a < b + c", "foco":"a < b + c" },
+        { "titulo":"Compare o lado b com o desvio", "explicacao":"O mesmo argumento vale tomando b como caminho direto.", "expressao":"b < a + c", "foco":"b < a + c" },
+        { "titulo":"Compare o lado c com o desvio", "explicacao":"E também tomando c como caminho direto.", "expressao":"c < a + b", "foco":"c < a + b" },
+        { "titulo":"Elimine a soma 180", "explicacao":"180° é a soma dos ângulos internos; lados são comprimentos e não têm soma fixa.", "expressao":"D: ângulos ≠ lados", "foco":"ângulos ≠ lados" },
+        { "titulo":"Teste as outras alternativas com 3, 4 e 5", "explicacao":"3, 4 e 5 formam triângulo, mas os lados não são iguais e 5 não é o dobro de 3.", "expressao":"3 ≠ 4 ; 5 ≠ 2 × 3", "foco":"5 ≠ 2 × 3" },
+        { "titulo":"Verifique as três desigualdades", "explicacao":"No triângulo 3, 4 e 5, cada lado é menor que a soma dos outros dois.", "expressao":"5 < 7 ; 4 < 8 ; 3 < 9", "foco":"5 < 7" },
+        { "titulo":"Conclua com a alternativa", "explicacao":"A alternativa que corresponde ao resultado verificado é a correta.", "expressao":"Alternativa A — Cada lado deve ser menor que a soma dos outros dois", "foco":"menor que a soma", "final":true,"answer":"Cada lado deve ser menor que a soma dos outros dois" },
+      ],
+    },
+    "geo-material-2": {
+      guiaGeometria: "item3DesigualdadeCompleta",
+      passosResolucao: [
+        { "titulo":"Identifique o que se pede", "explicacao":"Com b e c conhecidos, procura-se um limite inferior e um superior para a.", "expressao":"? < a < ?", "foco":"a" },
+        { "titulo":"Obtenha o limite superior", "explicacao":"O lado a é mais curto que o desvio pelos outros dois lados.", "expressao":"a < b + c", "foco":"a < b + c" },
+        { "titulo":"Use o lado b como caminho direto", "explicacao":"Escreva a desigualdade para b.", "expressao":"b < a + c", "foco":"b < a + c" },
+        { "titulo":"Isole a nessa desigualdade", "explicacao":"Subtraia c dos dois membros.", "expressao":"a > b − c", "foco":"a > b − c" },
+        { "titulo":"Use o lado c como caminho direto", "explicacao":"Escreva a desigualdade para c.", "expressao":"c < a + b", "foco":"c < a + b" },
+        { "titulo":"Isole a nessa desigualdade", "explicacao":"Subtraia b dos dois membros.", "expressao":"a > c − b", "foco":"a > c − b" },
+        { "titulo":"Junte os dois limites inferiores", "explicacao":"a supera b − c e c − b; o maior desses dois números é a diferença positiva |b − c|.", "expressao":"a > |b − c|", "foco":"|b − c|" },
+        { "titulo":"Verifique com números", "explicacao":"Com b = 7 e c = 12: 5 < a < 19. Para a = 10: 10 < 19, 7 < 22 e 12 < 17.", "expressao":"5 < 10 < 19", "foco":"5 < 10 < 19" },
+        { "titulo":"Elimine as outras alternativas", "explicacao":"a < |b − c| ou a > b + c contrariam os limites; a = b + c não é estrita.", "expressao":"A ✗ ; C ✗ ; D ✗", "foco":"✗" },
+        { "titulo":"Conclua com a alternativa", "explicacao":"A alternativa que corresponde ao resultado verificado é a correta.", "expressao":"Alternativa B — |b − c| < a < b + c", "foco":"|b − c| < a < b + c", "final":true,"answer":"|b − c| < a < b + c" },
+      ],
+    },
+    "geo-material-3": {
+      guiaGeometria: "item3DesigualdadeCompleta",
+      passosResolucao: [
+        { "titulo":"Registre a situação", "explicacao":"Os segmentos medem BA, AC e BC, e o maior é exatamente a soma dos outros dois.", "expressao":"BC = BA + AC", "foco":"BC = BA + AC" },
+        { "titulo":"Lembre a condição de triângulo", "explicacao":"Com A fora da reta BC, o desvio é estritamente maior que o caminho direto.", "expressao":"A ∉ reta BC ⇒ BC < BA + AC", "foco":"BC < BA + AC" },
+        { "titulo":"Compare com o dado", "explicacao":"O dado é uma igualdade, não uma desigualdade estrita; logo A não pode estar fora da reta BC.", "expressao":"BC = BA + AC ⇒ A ∈ reta BC", "foco":"A ∈ reta BC" },
+        { "titulo":"Localize A na reta", "explicacao":"O desvio por A só não aumenta o caminho se A estiver no próprio segmento BC.", "expressao":"A ∈ segmento BC", "foco":"segmento BC" },
+        { "titulo":"Verifique com números", "explicacao":"Com 3, 4 e 7, os segmentos de 3 e 4 colocados em sequência cobrem exatamente o de 7.", "expressao":"3 + 4 = 7", "foco":"3 + 4 = 7" },
+        { "titulo":"Elimine as outras alternativas", "explicacao":"Retângulo, equilátero e isósceles são triângulos, e todo triângulo exige a desigualdade estrita.", "expressao":"A ✗ ; B ✗ ; D ✗", "foco":"✗" },
+        { "titulo":"Conclua com a alternativa", "explicacao":"A alternativa que corresponde ao resultado verificado é a correta.", "expressao":"Alternativa C — Os segmentos ficam alinhados e não formam triângulo", "foco":"alinhados", "final":true,"answer":"Os segmentos ficam alinhados e não formam triângulo" },
+      ],
+    },
+    "geo-material-4": {
+      guiaGeometria: "item3LadoAnguloOposto",
+      passosResolucao: [
+        { "titulo":"Nomeie lados e ângulos opostos", "explicacao":"No triângulo ABC, a, b e c são os lados opostos a Â, B̂ e Ĉ.", "expressao":"a ↔ Â ; b ↔ B̂ ; c ↔ Ĉ", "foco":"a ↔ Â" },
+        { "titulo":"Suponha que a é o maior lado", "explicacao":"Escolha o nome a para o maior lado.", "expressao":"a > b e a > c", "foco":"a > b" },
+        { "titulo":"Compare a com b", "explicacao":"Pela relação entre lados e ângulos opostos, a ordem se mantém.", "expressao":"a > b ⇒ Â > B̂", "foco":"Â > B̂" },
+        { "titulo":"Compare a com c", "explicacao":"A mesma relação aplicada a a e c.", "expressao":"a > c ⇒ Â > Ĉ", "foco":"Â > Ĉ" },
+        { "titulo":"Combine as comparações", "explicacao":"Â supera os outros dois ângulos.", "expressao":"Â > B̂ e Â > Ĉ", "foco":"Â > B̂ e Â > Ĉ" },
+        { "titulo":"Verifique com um exemplo", "explicacao":"No triângulo 3, 4, 5 o maior lado, 5, fica diante do ângulo de 90°, o maior dos três ângulos.", "expressao":"5 ↔ 90°", "foco":"5 ↔ 90°" },
+        { "titulo":"Elimine as outras alternativas", "explicacao":"O menor ângulo fica diante do menor lado; nem todo triângulo tem ângulo de 90°; cada lado fica diante de um único vértice, então não pode estar oposto a dois ângulos.", "expressao":"A ✗ ; C ✗ ; D ✗", "foco":"✗" },
+        { "titulo":"Conclua com a alternativa", "explicacao":"A alternativa que corresponde ao resultado verificado é a correta.", "expressao":"Alternativa B — Ao maior ângulo", "foco":"maior ângulo", "final":true,"answer":"Ao maior ângulo" },
+      ],
+    },
+    "geo-material-5": {
+      guiaGeometria: "item3LadoAnguloOposto",
+      passosResolucao: [
+        { "titulo":"Registre o dado", "explicacao":"Dois ângulos são congruentes; chame-os de Â e B̂, com lados opostos a e b.", "expressao":"Â = B̂", "foco":"Â = B̂" },
+        { "titulo":"Teste a < b", "explicacao":"Se a fosse menor que b, Â seria menor que B̂, o que contradiz o dado.", "expressao":"a < b ⇒ Â < B̂ ✗", "foco":"a < b" },
+        { "titulo":"Teste a > b", "explicacao":"Se a fosse maior que b, Â seria maior que B̂, o que também contradiz o dado.", "expressao":"a > b ⇒ Â > B̂ ✗", "foco":"a > b" },
+        { "titulo":"Conclua a comparação", "explicacao":"Sem ser menor nem maior, resta a igualdade.", "expressao":"a = b", "foco":"a = b" },
+        { "titulo":"Verifique com um exemplo", "explicacao":"No triângulo de ângulos 45°, 45° e 90°, os dois lados opostos aos ângulos de 45° têm a mesma medida.", "expressao":"45° = 45° ⇒ a = b", "foco":"45° = 45°" },
+        { "titulo":"Elimine as outras alternativas", "explicacao":"Os lados a e b se encontram no vértice C, então não são paralelos; só são perpendiculares se Ĉ = 90°; hipotenusa existe só no triângulo retângulo, e é uma só.", "expressao":"A ✗ ; B ✗ ; D ✗", "foco":"✗" },
+        { "titulo":"Conclua com a alternativa", "explicacao":"A alternativa que corresponde ao resultado verificado é a correta.", "expressao":"Alternativa C — Congruentes", "foco":"Congruentes", "final":true,"answer":"Congruentes" },
+      ],
+    },
+    "geo-material-6": {
+      guiaGeometria: "item3ExternosTriangulo",
+      passosResolucao: [
+        { "titulo":"Identifique o que se pede", "explicacao":"Pede-se a soma de três externos, um em cada vértice.", "expressao":"ê₁ + ê₂ + ê₃ = ?", "foco":"ê₁ + ê₂ + ê₃" },
+        { "titulo":"Escreva o par de cada vértice", "explicacao":"Em cada vértice, externo e interno adjacente são suplementares.", "expressao":"ê + i = 180°", "foco":"ê + i" },
+        { "titulo":"Some os três pares", "explicacao":"Há três vértices, logo três pares de 180°.", "expressao":"(ê₁ + i₁) + (ê₂ + i₂) + (ê₃ + i₃) = 3 × 180°", "foco":"3 × 180°" },
+        { "titulo":"Efetue a multiplicação", "explicacao":"Calcule o total dos seis ângulos.", "expressao":"3 × 180° = 540°", "foco":"540°" },
+        { "titulo":"Separe os internos", "explicacao":"Os três internos somam 180°.", "expressao":"i₁ + i₂ + i₃ = 180°", "foco":"i₁ + i₂ + i₃" },
+        { "titulo":"Retire os internos do total", "explicacao":"Subtraia a soma dos internos do total dos seis ângulos.", "expressao":"ê₁ + ê₂ + ê₃ = 540° − 180°", "foco":"540° − 180°" },
+        { "titulo":"Efetue a subtração", "explicacao":"Calcule o resultado.", "expressao":"540° − 180° = 360°", "foco":"360°" },
+        { "titulo":"Verifique no equilátero", "explicacao":"Internos de 60° dão externos de 180° − 60° = 120°; três deles somam o mesmo valor.", "expressao":"120° + 120° + 120° = 360°", "foco":"120°" },
+        { "titulo":"Conclua com a alternativa", "explicacao":"A alternativa que corresponde ao resultado verificado é a correta.", "expressao":"Alternativa D — 360°", "foco":"360°", "final":true,"answer":"360°" },
+      ],
+    },
+    "geo-material-7": {
+      guiaGeometria: "item3ExternosTriangulo",
+      passosResolucao: [
+        { "titulo":"Nomeie os ângulos", "explicacao":"No vértice C, ê é o externo e Ĉ o interno adjacente; Â e B̂ são os internos não adjacentes.", "expressao":"ê, Ĉ adjacente; Â, B̂ não adjacentes", "foco":"ê" },
+        { "titulo":"Escreva o par do vértice C", "explicacao":"Externo e interno adjacente são suplementares.", "expressao":"ê + Ĉ = 180°", "foco":"ê + Ĉ" },
+        { "titulo":"Isole o externo", "explicacao":"Subtraia Ĉ dos dois membros.", "expressao":"ê = 180° − Ĉ", "foco":"180° − Ĉ" },
+        { "titulo":"Isole o que falta na soma interna", "explicacao":"Da soma Â + B̂ + Ĉ = 180°, subtraia Ĉ.", "expressao":"Â + B̂ = 180° − Ĉ", "foco":"Â + B̂" },
+        { "titulo":"Compare as duas expressões", "explicacao":"As duas são iguais a 180° − Ĉ.", "expressao":"ê = Â + B̂", "foco":"ê = Â + B̂" },
+        { "titulo":"Verifique com números", "explicacao":"Com Â = 40°, B̂ = 60° e Ĉ = 80°: ê = 180° − 80° = 100° e 40° + 60° = 100°.", "expressao":"100° = 40° + 60°", "foco":"100°" },
+        { "titulo":"Elimine as outras alternativas", "explicacao":"No exemplo, o interno adjacente é 80°, a metade da soma interna é 90° e o externo não é 120°.", "expressao":"80° ≠ 100° ; 90° ≠ 100° ; 120° ≠ 100°", "foco":"≠ 100°" },
+        { "titulo":"Conclua com a alternativa", "explicacao":"A alternativa que corresponde ao resultado verificado é a correta.", "expressao":"Alternativa A — À soma dos dois internos não adjacentes", "foco":"soma dos dois internos", "final":true,"answer":"À soma dos dois internos não adjacentes" },
+      ],
+    },
+    "geo-material-19": {
+      guiaGeometria: "item3TriangulosEspeciais",
+      passosResolucao: [
+        { "titulo":"Associe cada centro às suas linhas", "explicacao":"Baricentro: medianas; incentro: bissetrizes; circuncentro: mediatrizes; ortocentro: alturas.", "expressao":"G: medianas ; I: bissetrizes ; O: mediatrizes ; H: alturas", "foco":"G: medianas" },
+        { "titulo":"Escolha um vértice e o lado oposto", "explicacao":"No equilátero ABC, tome A e o ponto médio M de BC.", "expressao":"BM = MC", "foco":"BM = MC" },
+        { "titulo":"Divida o triângulo em duas metades", "explicacao":"AB = AC, BM = MC e AM é comum.", "expressao":"△ABM ≅ △ACM (LLL)", "foco":"LLL" },
+        { "titulo":"Leia os ângulos em A", "explicacao":"Ângulos correspondentes: AM divide Â em duas partes iguais.", "expressao":"m(∠BAM) = m(∠CAM)", "foco":"∠BAM" },
+        { "titulo":"Leia os ângulos em M", "explicacao":"∠AMB = ∠AMC e eles somam 180°, então cada um mede 90°.", "expressao":"m(∠AMB) = 180° ÷ 2 = 90°", "foco":"90°" },
+        { "titulo":"Reúna as propriedades de AM", "explicacao":"AM é mediana, bissetriz, altura e, por ser perpendicular a BC em M, mediatriz.", "expressao":"AM: mediana = bissetriz = altura = mediatriz", "foco":"AM" },
+        { "titulo":"Repita nos outros vértices", "explicacao":"Como AB = BC = CA, o argumento vale a partir de B e de C; as quatro famílias são as mesmas três retas.", "expressao":"AB = BC = CA", "foco":"AB = BC = CA" },
+        { "titulo":"Encontre o ponto comum", "explicacao":"As mesmas três retas se cruzam em um único ponto, que é o centro de cada família.", "expressao":"G = I = O = H", "foco":"G = I = O = H" },
+        { "titulo":"Elimine as outras alternativas", "explicacao":"Coincidem os quatro, e não apenas dois ou nenhum.", "expressao":"A ✗ ; B ✗ ; D ✗", "foco":"✗" },
+        { "titulo":"Conclua com a alternativa", "explicacao":"A alternativa que corresponde ao resultado verificado é a correta.", "expressao":"Alternativa C — Baricentro, incentro, circuncentro e ortocentro", "foco":"Baricentro, incentro, circuncentro e ortocentro", "final":true,"answer":"Baricentro, incentro, circuncentro e ortocentro" },
+      ],
+    },
+    "geo-material-20": {
+      guiaGeometria: "item3TriangulosEspeciais",
+      passosResolucao: [
+        { "titulo":"Registre o triângulo isósceles", "explicacao":"Os lados congruentes são AB e AC; a base é BC.", "expressao":"AB = AC", "foco":"AB = AC" },
+        { "titulo":"Marque a mediana relativa à base", "explicacao":"M é o ponto médio de BC, e AM é a mediana.", "expressao":"BM = MC", "foco":"BM = MC" },
+        { "titulo":"Compare as duas metades", "explicacao":"AB = AC, BM = MC e AM é lado comum.", "expressao":"△ABM ≅ △ACM (LLL)", "foco":"LLL" },
+        { "titulo":"Leia os ângulos no vértice A", "explicacao":"∠BAM corresponde a ∠CAM; AM divide o ângulo do vértice em duas partes iguais.", "expressao":"m(∠BAM) = m(∠CAM)", "foco":"∠BAM" },
+        { "titulo":"Leia os ângulos em M", "explicacao":"∠AMB corresponde a ∠AMC.", "expressao":"m(∠AMB) = m(∠AMC)", "foco":"∠AMB" },
+        { "titulo":"Use o ângulo raso em M", "explicacao":"Os dois ângulos em M somam 180° e são iguais.", "expressao":"m(∠AMB) = 180° ÷ 2 = 90°", "foco":"180° ÷ 2" },
+        { "titulo":"Interprete o ângulo reto", "explicacao":"AM sai do vértice A perpendicular à base.", "expressao":"AM ⟂ BC", "foco":"AM ⟂ BC" },
+        { "titulo":"Elimine as outras alternativas", "explicacao":"Triângulo não tem diagonal; AM encontra BC em M, então não é paralela à base; AM liga o vértice A a um ponto do lado BC, logo não é um dos lados do triângulo.", "expressao":"A ✗ ; C ✗ ; D ✗", "foco":"✗" },
+        { "titulo":"Conclua com a alternativa", "explicacao":"A alternativa que corresponde ao resultado verificado é a correta.", "expressao":"Alternativa B — Altura e bissetriz do ângulo do vértice", "foco":"Altura e bissetriz", "final":true,"answer":"Altura e bissetriz do ângulo do vértice" },
+      ],
+    },
+  };
+
+  perguntas.forEach((questao) => {
+    const configuracao = configuracoes[questao.aprenderId];
+    if (configuracao) Object.assign(questao, configuracao);
+  });
+})();
