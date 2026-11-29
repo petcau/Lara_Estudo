@@ -854,6 +854,11 @@ const quadrosVisuaisGeometria = {
 };
 
 function obterGuiaGeometriaFocado(questao) {
+  if (questao.guiaRevisado && guiasGeometriaFocados[questao.guiaRevisado]) {
+    const { guiaRevisado, ...base } = questao;
+    const normal = obterGuiaGeometriaFocado(base);
+    return { ...normal, ...guiasGeometriaFocados[guiaRevisado], visual: normal.visual, quadro: normal.quadro };
+  }
   if (questao.guiaGeometria) {
     const guiaMaterial = guiasGeometriaFocados[questao.guiaGeometria] || guiasGeometria[questao.conteudo];
     const visualMaterial = questao.visualGeometria || "triangulo-angulos";
