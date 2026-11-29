@@ -87,6 +87,29 @@
         {titulo: "Conclua com a alternativa", explicacao: "A alternativa que corresponde ao resultado verificado é a correta.", expressao: "Alternativa C — 8", foco: "8", final: true, answer: "8"},
       ],
     },
+    // Item 9 — Cálculos — razão entre áreas (k²) e entre volumes (k³)
+    "geo-59": {
+      guiaRevisado: "item9FatorArea",
+      passosResolucao: [
+        {titulo: "Identifique o fator pedido", explicacao: "A pergunta não pede a área, e sim por quanto a área original fica multiplicada: a razão entre a área nova A' e a área original A.", expressao: "A' ÷ A = ?", foco: "A' ÷ A"},
+        {titulo: "Registre a diagonal maior", explicacao: "Dado do enunciado, marcado na figura.", expressao: "D = 16 cm", foco: "16 cm"},
+        {titulo: "Registre a diagonal menor", explicacao: "Dado do enunciado, marcado na figura.", expressao: "d = 12 cm", foco: "12 cm"},
+        {titulo: "Escreva a fórmula da área do losango", explicacao: "As diagonais do losango são perpendiculares e o dividem em triângulos retângulos; juntos, eles ocupam metade do retângulo de lados D e d.", expressao: "A = (D · d) ÷ 2", foco: "D · d"},
+        {titulo: "Interprete os símbolos", explicacao: "D e d são as diagonais, em cm; A é a área, em cm², porque cm · cm = cm².", expressao: "D, d em cm → A em cm²", foco: "cm²"},
+        {titulo: "Substitua as diagonais originais", explicacao: "Troque D por 16 e d por 12.", expressao: "A = (16 · 12) ÷ 2", foco: "16 · 12"},
+        {titulo: "Multiplique as diagonais originais", explicacao: "16 · 12 = 160 + 32.", expressao: "A = 192 ÷ 2", foco: "192"},
+        {titulo: "Divida por 2 a área original", explicacao: "Metade de 192, em cm².", expressao: "A = 96 cm²", foco: "96 cm²"},
+        {titulo: "Dobre a diagonal maior", explicacao: "Dobrar é multiplicar por 2.", expressao: "D' = 2 · 16 cm = 32 cm", foco: "32 cm"},
+        {titulo: "Dobre a diagonal menor", explicacao: "A outra diagonal também é multiplicada por 2.", expressao: "d' = 2 · 12 cm = 24 cm", foco: "24 cm"},
+        {titulo: "Substitua as novas diagonais", explicacao: "A fórmula é a mesma; trocam-se só as medidas.", expressao: "A' = (32 · 24) ÷ 2", foco: "32 · 24"},
+        {titulo: "Multiplique as novas diagonais", explicacao: "32 · 24 = 640 + 128.", expressao: "A' = 768 ÷ 2", foco: "768"},
+        {titulo: "Divida por 2 a área nova", explicacao: "Metade de 768, em cm².", expressao: "A' = 384 cm²", foco: "384 cm²"},
+        {titulo: "Monte a razão entre as áreas", explicacao: "Divida a área nova pela original; cm² ÷ cm² se cancela e o fator fica sem unidade.", expressao: "A' ÷ A = 384 cm² ÷ 96 cm²", foco: "384 cm² ÷ 96 cm²"},
+        {titulo: "Efetue a divisão das áreas", explicacao: "96 cabe exatamente 4 vezes em 384, pois 96 · 4 = 384.", expressao: "A' ÷ A = 4", foco: "4"},
+        {titulo: "Verifique com o fator k²", explicacao: "As duas medidas da fórmula foram multiplicadas por k = 2; pela relação A' = k² · A, o fator deve ser 2 · 2.", expressao: "k² = 2 · 2 = 4", foco: "k²"},
+        {titulo: "Conclua com a alternativa", explicacao: "A alternativa que corresponde ao resultado verificado é a correta.", expressao: "Alternativa C — 4", foco: "4", final: true, answer: "4"},
+      ],
+    },
   };
   perguntas.forEach((questao) => {
     const revisao = revisoes[questao.aprenderId];

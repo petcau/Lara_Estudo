@@ -51,4 +51,21 @@ Object.assign(guiasGeometriaFocados, {
     estrategia: "Use o caso de congruência apenas para saber que os ângulos correspondentes são iguais; a conta é feita dentro de um único triângulo. Some primeiro os dois ângulos conhecidos e só depois subtraia de 180°. Confira somando os três ângulos.",
     armadilha: "Erro comum: errar a subtração por não 'pedir emprestado'. No exemplo, 180° − 135°: na casa das unidades, fazer 5 − 0 em vez de 10 − 5 leva a 55° em vez de 45°. Parece plausível porque o resultado fica próximo e 'tem cara' de ângulo. Está errado porque, conferindo, 35° + 100° + 55° = 190°, que não é 180°. O raciocínio correto é fazer a subtração com cuidado e sempre verificar se os três ângulos somam 180°.",
   }),
+  // Item 9 — Cálculos — razão entre áreas (k²) e entre volumes (k³)
+  item9FatorArea: criarGuiaFocado({
+    titulo: "Descubra quanto a área cresce quando as medidas crescem",
+    introducao: "Área é produto de duas medidas lineares; se cada uma é multiplicada por k, a área recebe o fator k duas vezes.",
+    diagrama: ["Ache o fator linear k","Veja quantas medidas mudam","Eleve k ao expoente","Confira pela fórmula"],
+    ideia: "Se todas as medidas lineares de uma figura plana (lados, alturas, diagonais) são multiplicadas pelo mesmo número k, a nova área é A' = k² · A. Para sólidos, com três dimensões, o novo volume é V' = k³ · V. O que a relação calcula: o fator pelo qual a área (ou o volume) fica multiplicada, A'/A = k². Símbolos: k é o fator linear, um número sem unidade (k = medida nova ÷ medida antiga); A e A' são as áreas antiga e nova, em cm², m² etc.; V e V' são volumes, em cm³, m³ etc. Por que funciona: toda fórmula de área multiplica duas medidas lineares (base × altura, diagonal × diagonal...); cada uma ganha um fator k, então o produto ganha k · k = k². Constantes da fórmula, como a divisão por 2, não mudam e se cancelam na razão A'/A. No volume entram três medidas, daí k · k · k = k³. Quando se aplica: quando todas as medidas que entram na fórmula são multiplicadas pelo mesmo k (figuras semelhantes). Se só uma medida muda, o fator da área é apenas k. Exemplo: um retângulo de base 5 cm e altura 2 cm tem área 10 cm²; triplicando as duas medidas (k = 3), fica 15 cm por 6 cm, com área 90 cm² = 9 · 10 cm², e 9 = 3². Erro comum: multiplicar a área só por k, esquecendo que duas medidas mudaram.",
+    relacao: "A' = k² · A   e   V' = k³ · V",
+    microquestao: {
+      pergunta: "Os lados de um quadrado são multiplicados por 5. A área fica multiplicada por:",
+      alternativas: ["5","10","25","125"],
+      correta: 2,
+      feedbackCorreto: "Correto: k = 5 e a área é lado × lado, então o fator é k² = 5 · 5 = 25. Confira: lado 1 cm → área 1 cm²; lado 5 cm → área 25 cm².",
+      feedbackErro: "A área do quadrado multiplica duas medidas que foram aumentadas 5 vezes cada. Multiplique o fator 5 duas vezes; 125 = 5³ seria o fator de um volume.",
+    },
+    estrategia: "Identifique o fator k de cada medida que muda e conte quantas medidas da fórmula receberam esse fator. Multiplique os fatores (k · k para área). Se quiser confirmar, calcule a área antes e depois e divida uma pela outra.",
+    armadilha: "Erro comum: responder com o próprio k ou com k³. No exemplo do retângulo, dizer que a área triplicou (fator 3) ou que ficou 27 vezes maior. Parece plausível porque 'as medidas triplicaram' sugere 'a área triplicou', e k³ aparece na mesma relação. Está errado porque a área multiplica duas medidas, cada uma com fator 3, e k³ vale para volume, que tem três dimensões. O raciocínio correto é contar as medidas lineares da fórmula: duas na área, fator k²; três no volume, fator k³.",
+  }),
 });
