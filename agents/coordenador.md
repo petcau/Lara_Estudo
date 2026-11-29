@@ -41,4 +41,14 @@ Lote é o conjunto de itens pedidos de uma vez. Ao terminar, sempre:
 - Um lote tem no máximo 30 questões. Somam-se os próximos itens livres enquanto o total não passar de 30.
 - Um item com mais de 30 questões forma sozinho um lote, do tamanho do item.
 - Não se divide um item entre lotes.
+
+### Próximo lote disponível
+
+Quando o pedido for "o próximo lote disponível":
+
+1. `git pull`.
+2. Em `ordem-revisao-geometria.md`, pegar, na ordem da tabela, os itens com "IA fazendo" = `—` e "Finalizado" = Não, aplicando o tamanho do lote acima. Itens reservados por outra IA são pulados.
+3. O número do lote é o maior número da coluna Lote + 1.
+4. Reservar: escrever o nome da IA em "IA fazendo" e o número em "Lote" nesses itens, commit e push (`Reserva lote X para <IA>`). Se o push der conflito, `git pull` e recalcular.
+5. Informar ao usuário o lote e os itens antes de começar.
 4. Terminar com a frase exata: **Lote X Terminado** (X = número do lote na coluna Lote).
