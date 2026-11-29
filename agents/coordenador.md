@@ -34,5 +34,11 @@ Lote é o conjunto de itens pedidos de uma vez. Ao terminar, sempre:
 
 1. Atualizar `ordem-revisao-geometria.md` (IA fazendo, Finalizado, Commit e Lote).
 2. Mostrar ao usuário a tabela completa da ordem de revisão, com essas colunas.
-3. Indicar o próximo lote: os próximos itens livres na ordem da tabela, somando até cerca de 100 questões, com a quantidade de cada um. O usuário pode mudar.
+3. Indicar o próximo lote: os próximos itens livres, na ordem da tabela, com a quantidade de cada um.
+
+### Tamanho do lote
+
+- Um lote tem no máximo 30 questões. Somam-se os próximos itens livres enquanto o total não passar de 30.
+- Um item com mais de 30 questões forma sozinho um lote, do tamanho do item.
+- Não se divide um item entre lotes.
 4. Terminar com a frase exata: **Lote X Terminado** (X = número do lote na coluna Lote).
