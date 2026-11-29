@@ -4,40 +4,40 @@ Esta é a ordem oficial de trabalho baseada na classificação atual de Geometri
 
 Os itens seguem a ordem dos capítulos e dos assuntos em `geometria-enem.js`. Dentro de cada assunto, a ordem dos tipos é: Conceitos, Cálculos e Problemas.
 
-| Nº | Tipo — Assunto | Qt. | IA fazendo | Finalizado | Commit |
-|---:|---|---:|---|:---:|---|
-| 1 | Conceitos — Construções geométricas de ângulos: perpendicular, bissetriz e 60° com régua e compasso | 4 | Codex | Sim | 1b9c4db |
-| 2 | Cálculos — Construções geométricas de ângulos: perpendicular, bissetriz e 60° com régua e compasso | 1 | Claude Code | Sim | 5ff91d5 |
-| 3 | Conceitos — Classificação, condição de existência, soma dos ângulos internos, ângulo externo | 19 | Claude Code | Sim | fc93174 |
-| 4 | Cálculos — Classificação, condição de existência, soma dos ângulos internos, ângulo externo | 29 | Claude Code | Sim | d00abf8 |
-| 5 | Conceitos — Congruência de triângulos (LLL, LAL, ALA, LAAo) | 10 | Claude Code | Sim | b964db3 |
-| 6 | Cálculos — Congruência de triângulos (LLL, LAL, ALA, LAAo) | 4 | Claude Code | Sim | e092167 |
-| 7 | Conceitos — Mediana, bissetriz, altura, mediatriz; baricentro, incentro, circuncentro e ortocentro | 19 | Claude Code | Sim | 9ad3455 |
-| 8 | Cálculos — Mediana, bissetriz, altura, mediatriz; baricentro, incentro, circuncentro e ortocentro | 29 | Claude Code | Sim | 7a85da1 |
-| 9 | Cálculos — Razão entre áreas (k²) e entre volumes (k³) | 1 | Claude Code | Sim | 74781fb |
-| 10 | Conceitos — Paralelogramo, retângulo, losango, quadrado, trapézio | 22 | Claude Code | Sim | 2a17d41 |
-| 11 | Cálculos — Paralelogramo, retângulo, losango, quadrado, trapézio | 14 | — | Não | — |
-| 12 | Conceitos — Polígonos regulares: ângulos internos e externos, diagonais | 14 | — | Não | — |
-| 13 | Cálculos — Polígonos regulares: ângulos internos e externos, diagonais | 35 | — | Não | — |
-| 14 | Conceitos — Polígonos inscritos e circunscritos; ladrilhamento (pisos) | 1 | — | Não | — |
-| 15 | Cálculos — Polígonos inscritos e circunscritos; ladrilhamento (pisos) | 1 | — | Não | — |
-| 16 | Conceitos — Comprimento da circunferência; área do círculo, do setor e da coroa | 1 | — | Não | — |
-| 17 | Cálculos — Comprimento da circunferência; área do círculo, do setor e da coroa | 7 | — | Não | — |
-| 18 | Conceitos — Áreas de triângulos, quadriláteros e círculo | 3 | — | Não | — |
-| 19 | Cálculos — Áreas de triângulos, quadriláteros e círculo | 34 | — | Não | — |
-| 20 | Cálculos — Figuras compostas e regiões sombreadas | 2 | — | Não | — |
-| 21 | Problemas — Figuras compostas e regiões sombreadas | 2 | — | Não | — |
-| 22 | Cálculos — Problemas do cotidiano: pisos, terrenos, pintura, custo por m² | 4 | — | Não | — |
-| 23 | Problemas — Problemas do cotidiano: pisos, terrenos, pintura, custo por m² | 4 | — | Não | — |
-| 24 | Conceitos — Unidades de comprimento, área, volume e capacidade; conversões | 3 | — | Não | — |
-| 25 | Cálculos — Unidades de comprimento, área, volume e capacidade; conversões | 2 | — | Não | — |
-| 26 | Problemas — Unidades de comprimento, área, volume e capacidade; conversões | 3 | — | Não | — |
-| 27 | Conceitos — Litro e dm³; massa, tempo e velocidade | 1 | — | Não | — |
-| 28 | Cálculos — Litro e dm³; massa, tempo e velocidade | 5 | — | Não | — |
-| 29 | Problemas — Litro e dm³; massa, tempo e velocidade | 5 | — | Não | — |
-| 30 | Conceitos — Prismas e cubo: área total e volume | 1 | — | Não | — |
-| 31 | Cálculos — Prismas e cubo: área total e volume | 14 | — | Não | — |
-| 32 | Problemas — Prismas e cubo: área total e volume | 7 | — | Não | — |
+| Nº | Tipo — Assunto | Qt. | IA fazendo | Finalizado | Commit | Lote |
+|---:|---|---:|---|:---:|---|:---:|
+| 1 | Conceitos — Construções geométricas de ângulos: perpendicular, bissetriz e 60° com régua e compasso | 4 | Codex | Sim | 1b9c4db | 1 |
+| 2 | Cálculos — Construções geométricas de ângulos: perpendicular, bissetriz e 60° com régua e compasso | 1 | Claude Code | Sim | 5ff91d5 | 3 |
+| 3 | Conceitos — Classificação, condição de existência, soma dos ângulos internos, ângulo externo | 19 | Claude Code | Sim | fc93174 | 2 |
+| 4 | Cálculos — Classificação, condição de existência, soma dos ângulos internos, ângulo externo | 29 | Claude Code | Sim | d00abf8 | 3 |
+| 5 | Conceitos — Congruência de triângulos (LLL, LAL, ALA, LAAo) | 10 | Claude Code | Sim | b964db3 | 3 |
+| 6 | Cálculos — Congruência de triângulos (LLL, LAL, ALA, LAAo) | 4 | Claude Code | Sim | e092167 | 3 |
+| 7 | Conceitos — Mediana, bissetriz, altura, mediatriz; baricentro, incentro, circuncentro e ortocentro | 19 | Claude Code | Sim | 9ad3455 | 3 |
+| 8 | Cálculos — Mediana, bissetriz, altura, mediatriz; baricentro, incentro, circuncentro e ortocentro | 29 | Claude Code | Sim | 7a85da1 | 3 |
+| 9 | Cálculos — Razão entre áreas (k²) e entre volumes (k³) | 1 | Claude Code | Sim | 74781fb | 3 |
+| 10 | Conceitos — Paralelogramo, retângulo, losango, quadrado, trapézio | 22 | Claude Code | Sim | 2a17d41 | 3 |
+| 11 | Cálculos — Paralelogramo, retângulo, losango, quadrado, trapézio | 14 | — | Não | — | — |
+| 12 | Conceitos — Polígonos regulares: ângulos internos e externos, diagonais | 14 | — | Não | — | — |
+| 13 | Cálculos — Polígonos regulares: ângulos internos e externos, diagonais | 35 | — | Não | — | — |
+| 14 | Conceitos — Polígonos inscritos e circunscritos; ladrilhamento (pisos) | 1 | — | Não | — | — |
+| 15 | Cálculos — Polígonos inscritos e circunscritos; ladrilhamento (pisos) | 1 | — | Não | — | — |
+| 16 | Conceitos — Comprimento da circunferência; área do círculo, do setor e da coroa | 1 | — | Não | — | — |
+| 17 | Cálculos — Comprimento da circunferência; área do círculo, do setor e da coroa | 7 | — | Não | — | — |
+| 18 | Conceitos — Áreas de triângulos, quadriláteros e círculo | 3 | — | Não | — | — |
+| 19 | Cálculos — Áreas de triângulos, quadriláteros e círculo | 34 | — | Não | — | — |
+| 20 | Cálculos — Figuras compostas e regiões sombreadas | 2 | — | Não | — | — |
+| 21 | Problemas — Figuras compostas e regiões sombreadas | 2 | — | Não | — | — |
+| 22 | Cálculos — Problemas do cotidiano: pisos, terrenos, pintura, custo por m² | 4 | — | Não | — | — |
+| 23 | Problemas — Problemas do cotidiano: pisos, terrenos, pintura, custo por m² | 4 | — | Não | — | — |
+| 24 | Conceitos — Unidades de comprimento, área, volume e capacidade; conversões | 3 | — | Não | — | — |
+| 25 | Cálculos — Unidades de comprimento, área, volume e capacidade; conversões | 2 | — | Não | — | — |
+| 26 | Problemas — Unidades de comprimento, área, volume e capacidade; conversões | 3 | — | Não | — | — |
+| 27 | Conceitos — Litro e dm³; massa, tempo e velocidade | 1 | — | Não | — | — |
+| 28 | Cálculos — Litro e dm³; massa, tempo e velocidade | 5 | — | Não | — | — |
+| 29 | Problemas — Litro e dm³; massa, tempo e velocidade | 5 | — | Não | — | — |
+| 30 | Conceitos — Prismas e cubo: área total e volume | 1 | — | Não | — | — |
+| 31 | Cálculos — Prismas e cubo: área total e volume | 14 | — | Não | — | — |
+| 32 | Problemas — Prismas e cubo: área total e volume | 7 | — | Não | — | — |
 
 ## Totais e sobreposição
 
@@ -48,6 +48,8 @@ Os itens seguem a ordem dos capítulos e dos assuntos em `geometria-enem.js`. De
 - Problemas é um tipo adicional e se sobrepõe a Conceitos ou Cálculos; por isso, não deve ser somado aos 280 como se fossem questões novas.
 
 ## Regra de uso
+
+- Lote é o conjunto de itens pedidos de uma vez; ao terminar um lote, seguir "Ao terminar um lote" em `agents/coordenador.md`.
 
 - Para pegar, reservar, finalizar ou devolver um item, siga "Como pegar um item" e "Trabalho em paralelo" em `agents/README.md`, e o passo a passo de `agents/especificacao-revisao.md`.
 

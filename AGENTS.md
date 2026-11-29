@@ -53,6 +53,7 @@ Fluxo padrão:
 4. Integrador aplica os itens aprovados e roda `validar-questoes.js`, `contagem-geometria.js` e `capturas-item.js`.
 5. Revisor confere as imagens geradas depois da integração (sobreposição, cortes, rótulos).
 6. Coordenador apresenta o resultado e encerra sem commit ou push, salvo autorização. Um commit por item.
+7. Ao terminar um lote: mostrar a tabela de `agents/ordem-revisao-geometria.md`, indicar o próximo lote e terminar com a frase "Lote X Terminado" (ver `agents/coordenador.md`).
 
 Correção simples apontada pelo usuário vai direto ao Integrador, seguida de `validar-questoes.js`.
 

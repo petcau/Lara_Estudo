@@ -27,3 +27,12 @@ O Coordenador é a própria sessão principal que recebe o pedido do usuário. N
 ## Entrega ao usuário
 
 Resumo curto por item: questões alteradas, pareceres e resultado dos testes.
+
+### Ao terminar um lote (obrigatório)
+
+Lote é o conjunto de itens pedidos de uma vez. Ao terminar, sempre:
+
+1. Atualizar `ordem-revisao-geometria.md` (IA fazendo, Finalizado, Commit e Lote).
+2. Mostrar ao usuário a tabela completa da ordem de revisão, com essas colunas.
+3. Indicar o próximo lote: os próximos itens livres na ordem da tabela, somando até cerca de 100 questões, com a quantidade de cada um. O usuário pode mudar.
+4. Terminar com a frase exata: **Lote X Terminado** (X = número do lote na coluna Lote).
