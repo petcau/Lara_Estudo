@@ -18,7 +18,7 @@ Os itens seguem a ordem dos capítulos e dos assuntos em `geometria-enem.js`. De
 | 10 | Conceitos — Paralelogramo, retângulo, losango, quadrado, trapézio | 22 | Claude Code | Sim | 2a17d41 | 3 |
 | 11 | Cálculos — Paralelogramo, retângulo, losango, quadrado, trapézio | 14 | Codex | Não | — | 4 |
 | 12 | Conceitos — Polígonos regulares: ângulos internos e externos, diagonais | 14 | Codex | Não | — | 4 |
-| 13 | Cálculos — Polígonos regulares: ângulos internos e externos, diagonais | 35 | — | Não | — | — |
+| 13 | Cálculos — Polígonos regulares: ângulos internos e externos, diagonais | 35 | Antigravity | Não | — | 5 |
 | 14 | Conceitos — Polígonos inscritos e circunscritos; ladrilhamento (pisos) | 1 | — | Não | — | — |
 | 15 | Cálculos — Polígonos inscritos e circunscritos; ladrilhamento (pisos) | 1 | — | Não | — | — |
 | 16 | Conceitos — Comprimento da circunferência; área do círculo, do setor e da coroa | 1 | — | Não | — | — |
