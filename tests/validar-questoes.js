@@ -72,7 +72,7 @@ for (const question of questoes) {
     if (norm(trap.texto).length < 80) aviso.push("armadilha curta: deve mostrar o erro, por que parece certo, por que está errado e o correto");
   }
   const first = sections[0];
-  if (first && microSection && !(first.termos || []).some((term) => /[=⇒⟂≅~<>≤≥]/.test(term))) {
+  if (first && microSection && !(first.termos || []).some((term) => /[=⇒⇔∈∥⟂≅~<>≤≥≠]/.test(term))) {
     aviso.push("primeiro card sem relação matemática completa destacada (com =, ⇒ etc.)");
   }
 
