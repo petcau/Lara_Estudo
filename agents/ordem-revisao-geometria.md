@@ -4,40 +4,40 @@ Esta é a ordem oficial de trabalho baseada na classificação atual de Geometri
 
 Os itens seguem a ordem dos capítulos e dos assuntos em `geometria-enem.js`. Dentro de cada assunto, a ordem dos tipos é: Conceitos, Cálculos e Problemas.
 
-| Nº | Tipo — Assunto | Quantidade |
-|---:|---|---:|
-| 1 | Conceitos — Construções geométricas de ângulos: perpendicular, bissetriz e 60° com régua e compasso | 4 |
-| 2 | Cálculos — Construções geométricas de ângulos: perpendicular, bissetriz e 60° com régua e compasso | 1 |
-| 3 | Conceitos — Classificação, condição de existência, soma dos ângulos internos, ângulo externo | 19 |
-| 4 | Cálculos — Classificação, condição de existência, soma dos ângulos internos, ângulo externo | 29 |
-| 5 | Conceitos — Congruência de triângulos (LLL, LAL, ALA, LAAo) | 10 |
-| 6 | Cálculos — Congruência de triângulos (LLL, LAL, ALA, LAAo) | 4 |
-| 7 | Conceitos — Mediana, bissetriz, altura, mediatriz; baricentro, incentro, circuncentro e ortocentro | 19 |
-| 8 | Cálculos — Mediana, bissetriz, altura, mediatriz; baricentro, incentro, circuncentro e ortocentro | 29 |
-| 9 | Cálculos — Razão entre áreas (k²) e entre volumes (k³) | 1 |
-| 10 | Conceitos — Paralelogramo, retângulo, losango, quadrado, trapézio | 22 |
-| 11 | Cálculos — Paralelogramo, retângulo, losango, quadrado, trapézio | 14 |
-| 12 | Conceitos — Polígonos regulares: ângulos internos e externos, diagonais | 14 |
-| 13 | Cálculos — Polígonos regulares: ângulos internos e externos, diagonais | 35 |
-| 14 | Conceitos — Polígonos inscritos e circunscritos; ladrilhamento (pisos) | 1 |
-| 15 | Cálculos — Polígonos inscritos e circunscritos; ladrilhamento (pisos) | 1 |
-| 16 | Conceitos — Comprimento da circunferência; área do círculo, do setor e da coroa | 1 |
-| 17 | Cálculos — Comprimento da circunferência; área do círculo, do setor e da coroa | 7 |
-| 18 | Conceitos — Áreas de triângulos, quadriláteros e círculo | 3 |
-| 19 | Cálculos — Áreas de triângulos, quadriláteros e círculo | 34 |
-| 20 | Cálculos — Figuras compostas e regiões sombreadas | 2 |
-| 21 | Problemas — Figuras compostas e regiões sombreadas | 2 |
-| 22 | Cálculos — Problemas do cotidiano: pisos, terrenos, pintura, custo por m² | 4 |
-| 23 | Problemas — Problemas do cotidiano: pisos, terrenos, pintura, custo por m² | 4 |
-| 24 | Conceitos — Unidades de comprimento, área, volume e capacidade; conversões | 3 |
-| 25 | Cálculos — Unidades de comprimento, área, volume e capacidade; conversões | 2 |
-| 26 | Problemas — Unidades de comprimento, área, volume e capacidade; conversões | 3 |
-| 27 | Conceitos — Litro e dm³; massa, tempo e velocidade | 1 |
-| 28 | Cálculos — Litro e dm³; massa, tempo e velocidade | 5 |
-| 29 | Problemas — Litro e dm³; massa, tempo e velocidade | 5 |
-| 30 | Conceitos — Prismas e cubo: área total e volume | 1 |
-| 31 | Cálculos — Prismas e cubo: área total e volume | 14 |
-| 32 | Problemas — Prismas e cubo: área total e volume | 7 |
+| Nº | Tipo — Assunto | Qt. | IA fazendo | Finalizado |
+|---:|---|---:|---|:---:|
+| 1 | Conceitos — Construções geométricas de ângulos: perpendicular, bissetriz e 60° com régua e compasso | 4 | Codex | Sim |
+| 2 | Cálculos — Construções geométricas de ângulos: perpendicular, bissetriz e 60° com régua e compasso | 1 | Claude Code | Sim |
+| 3 | Conceitos — Classificação, condição de existência, soma dos ângulos internos, ângulo externo | 19 | Claude Code | Sim |
+| 4 | Cálculos — Classificação, condição de existência, soma dos ângulos internos, ângulo externo | 29 | Claude Code | Sim |
+| 5 | Conceitos — Congruência de triângulos (LLL, LAL, ALA, LAAo) | 10 | Claude Code | Sim |
+| 6 | Cálculos — Congruência de triângulos (LLL, LAL, ALA, LAAo) | 4 | Claude Code | Sim |
+| 7 | Conceitos — Mediana, bissetriz, altura, mediatriz; baricentro, incentro, circuncentro e ortocentro | 19 | Claude Code | Sim |
+| 8 | Cálculos — Mediana, bissetriz, altura, mediatriz; baricentro, incentro, circuncentro e ortocentro | 29 | Claude Code | Sim |
+| 9 | Cálculos — Razão entre áreas (k²) e entre volumes (k³) | 1 | Claude Code | Sim |
+| 10 | Conceitos — Paralelogramo, retângulo, losango, quadrado, trapézio | 22 | Claude Code | Sim |
+| 11 | Cálculos — Paralelogramo, retângulo, losango, quadrado, trapézio | 14 | — | Não |
+| 12 | Conceitos — Polígonos regulares: ângulos internos e externos, diagonais | 14 | — | Não |
+| 13 | Cálculos — Polígonos regulares: ângulos internos e externos, diagonais | 35 | — | Não |
+| 14 | Conceitos — Polígonos inscritos e circunscritos; ladrilhamento (pisos) | 1 | — | Não |
+| 15 | Cálculos — Polígonos inscritos e circunscritos; ladrilhamento (pisos) | 1 | — | Não |
+| 16 | Conceitos — Comprimento da circunferência; área do círculo, do setor e da coroa | 1 | — | Não |
+| 17 | Cálculos — Comprimento da circunferência; área do círculo, do setor e da coroa | 7 | — | Não |
+| 18 | Conceitos — Áreas de triângulos, quadriláteros e círculo | 3 | — | Não |
+| 19 | Cálculos — Áreas de triângulos, quadriláteros e círculo | 34 | — | Não |
+| 20 | Cálculos — Figuras compostas e regiões sombreadas | 2 | — | Não |
+| 21 | Problemas — Figuras compostas e regiões sombreadas | 2 | — | Não |
+| 22 | Cálculos — Problemas do cotidiano: pisos, terrenos, pintura, custo por m² | 4 | — | Não |
+| 23 | Problemas — Problemas do cotidiano: pisos, terrenos, pintura, custo por m² | 4 | — | Não |
+| 24 | Conceitos — Unidades de comprimento, área, volume e capacidade; conversões | 3 | — | Não |
+| 25 | Cálculos — Unidades de comprimento, área, volume e capacidade; conversões | 2 | — | Não |
+| 26 | Problemas — Unidades de comprimento, área, volume e capacidade; conversões | 3 | — | Não |
+| 27 | Conceitos — Litro e dm³; massa, tempo e velocidade | 1 | — | Não |
+| 28 | Cálculos — Litro e dm³; massa, tempo e velocidade | 5 | — | Não |
+| 29 | Problemas — Litro e dm³; massa, tempo e velocidade | 5 | — | Não |
+| 30 | Conceitos — Prismas e cubo: área total e volume | 1 | — | Não |
+| 31 | Cálculos — Prismas e cubo: área total e volume | 14 | — | Não |
+| 32 | Problemas — Prismas e cubo: área total e volume | 7 | — | Não |
 
 ## Totais e sobreposição
 
