@@ -24,7 +24,7 @@ Os itens seguem a ordem dos capítulos e dos assuntos em `geometria-enem.js`. De
 | 16 | Conceitos — Comprimento da circunferência; área do círculo, do setor e da coroa | 1 | Copilot | Não | — | 6 |
 | 17 | Cálculos — Comprimento da circunferência; área do círculo, do setor e da coroa | 7 | Copilot | Não | — | 6 |
 | 18 | Conceitos — Áreas de triângulos, quadriláteros e círculo | 3 | Copilot | Não | — | 6 |
-| 19 | Cálculos — Áreas de triângulos, quadriláteros e círculo | 34 | — | Não | — | — |
+| 19 | Cálculos — Áreas de triângulos, quadriláteros e círculo | 34 | Antigravity | Não | — | 7 |
 | 20 | Cálculos — Figuras compostas e regiões sombreadas | 2 | — | Não | — | — |
 | 21 | Problemas — Figuras compostas e regiões sombreadas | 2 | — | Não | — | — |
 | 22 | Cálculos — Problemas do cotidiano: pisos, terrenos, pintura, custo por m² | 4 | — | Não | — | — |
