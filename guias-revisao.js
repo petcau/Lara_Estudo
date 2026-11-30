@@ -758,6 +758,23 @@ Object.assign(guiasGeometriaFocados, {
     estrategia: "Separe superfície de contorno; para a área, eleve o raio ao quadrado e multiplique por π.",
     armadilha: "Erro comum: tratar o comprimento do contorno como se fosse a área. Parece plausível porque as duas medidas envolvem o raio e π. Está errado porque o contorno é uma medida linear; a área mede uma superfície e tem unidade ao quadrado. O raciocínio correto é identificar se a pergunta trata da superfície ou do contorno antes de escolher uma relação.",
   }),
+  // Item 17 — Cálculos — comprimento da circunferência e área do círculo
+  item17AreaCirculo: criarGuiaFocado({
+    titulo: "Calcule a área de um círculo pelo raio",
+    introducao: "Use o raio, o valor de π fornecido e unidades quadradas para medir a superfície do círculo.",
+    diagrama: ["centro e raio", "raio ao quadrado", "multiplicar por π", "área em unidade²"],
+    ideia: "A área A mede a superfície interna do círculo. Se r é a distância do centro à borda, então A = πr²: elevar r ao quadrado representa as duas dimensões da superfície, e multiplicar por π ajusta essa superfície ao formato circular. π é a constante indicada no enunciado; r deve estar em unidade de comprimento e A fica na unidade correspondente ao quadrado. Use a relação para encontrar áreas quando o raio está conhecido. Exemplo: com π = 3,14 e r = 7,5 cm, A = 3,14 × 7,5² = 3,14 × 56,25 = 176,625 cm². Erro comum: usar o raio sem elevá-lo ao quadrado, produzindo uma medida linear em vez de uma área.",
+    relacao: "A = πr²; r = raio, π = constante indicada, A = área; (unidade)² resulta em unidade².",
+    microquestao: {
+      pergunta: "Use π = 3,14. Qual é a área de um círculo de raio 1 cm?",
+      alternativas: ["1 cm²", "3,14 cm²", "6,28 cm²", "9,42 cm²"],
+      correta: 1,
+      feedbackCorreto: "Isso. O quadrado do raio é 1², e 3,14 × 1 = 3,14 cm².",
+      feedbackErro: "Eleve o raio ao quadrado antes de multiplicar por 3,14; lembre-se de expressar a área em cm².",
+    },
+    estrategia: "Identifique o raio e o valor de π; escreva A = πr², substitua, calcule primeiro a potência, depois a multiplicação e registre a unidade quadrada.",
+    armadilha: "Erro comum: usar 2πr, que calcula o comprimento da circunferência, no lugar da área. Parece plausível porque a relação do contorno também contém π e o raio. Está errado porque o contorno mede comprimento e tem unidade linear; a questão pede superfície, cuja unidade é quadrada. O raciocínio correto é elevar o raio ao quadrado e usar a relação de área do círculo.",
+  }),
   // Item 19 — Cálculos — Áreas de triângulos, quadriláteros e círculo
   item19AreaTriangulo: criarGuiaFocado({
     titulo: "Relacione base, altura perpendicular e a metade do paralelogramo",
