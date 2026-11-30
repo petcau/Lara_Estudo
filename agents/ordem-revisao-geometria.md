@@ -19,8 +19,8 @@ Os itens seguem a ordem dos capítulos e dos assuntos em `geometria-enem.js`. De
 | 11 | Cálculos — Paralelogramo, retângulo, losango, quadrado, trapézio | 14 | Codex | Não | — | 4 |
 | 12 | Conceitos — Polígonos regulares: ângulos internos e externos, diagonais | 14 | Codex | Não | — | 4 |
 | 13 | Cálculos — Polígonos regulares: ângulos internos e externos, diagonais | 35 | Antigravity | Sim | e353b88 | 5 |
-| 14 | Conceitos — Polígonos inscritos e circunscritos; ladrilhamento (pisos) | 1 | Copilot | Não | — | 6 |
-| 15 | Cálculos — Polígonos inscritos e circunscritos; ladrilhamento (pisos) | 1 | Copilot | Não | — | 6 |
+| 14 | Conceitos — Polígonos inscritos e circunscritos; ladrilhamento (pisos) | 1 | Copilot | Sim | 1899cd2 | 6 |
+| 15 | Cálculos — Polígonos inscritos e circunscritos; ladrilhamento (pisos) | 1 | Copilot | Sim | 1809c31 | 6 |
 | 16 | Conceitos — Comprimento da circunferência; área do círculo, do setor e da coroa | 1 | Copilot | Não | — | 6 |
 | 17 | Cálculos — Comprimento da circunferência; área do círculo, do setor e da coroa | 7 | Copilot | Não | — | 6 |
 | 18 | Conceitos — Áreas de triângulos, quadriláteros e círculo | 3 | Copilot | Não | — | 6 |
