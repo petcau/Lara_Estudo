@@ -1846,6 +1846,34 @@ function createGeometryWorkedDiagram(visual, index = 0, question = null, isMain 
       <text x="${geometryRound(95 + 92 * Math.cos(radians / 2))}" y="${geometryRound(190 - 92 * Math.sin(radians / 2) + 5)}" text-anchor="middle">${angle}°</text><text x="240" y="222" text-anchor="middle">${angle === 45 ? "90° ÷ 2 = 45°" : angle === 30 ? "60° ÷ 2 = 30°" : `medida exata: ${angle}°`}</text>
     </svg>`;
   }
+  if (!question?.diagrama && visual === "hexagono-inscrito-angulos") {
+    const center = { x: 240, y: 120 };
+    const points = regularPolygonPoints(center.x, center.y, 82, 6);
+    const first = points[0];
+    const second = points[1];
+    const triangle = `M${geometryPoint(center)} L${geometryPoint(first)} L${geometryPoint(second)} Z`;
+    const open = `<svg viewBox="0 0 480 240" role="img" aria-label="Hexágono regular inscrito com ângulos centrais e triângulo central"><rect x="4" y="4" width="472" height="232" rx="20" fill="#fff"/>`;
+    const circle = `<circle cx="${center.x}" cy="${center.y}" r="82" fill="#f8fbff" stroke="#bcd5f4" stroke-width="4"/>`;
+    const hexagon = `<path d="${polygonPath(points)}" fill="#e7f2ff" fill-opacity=".7" stroke="#3278c8" stroke-width="5"/>`;
+    const rays = `<path d="M${geometryPoint(center)} L${geometryPoint(first)} M${geometryPoint(center)} L${geometryPoint(second)}" stroke="#2b9b74" stroke-width="4"/>`;
+    const marker = `<circle cx="${center.x}" cy="${center.y}" r="5" fill="#7157d9"/><text x="226" y="141">O</text>`;
+    if (index === 0) {
+      const radii = points.map((point) => `M${geometryPoint(center)} L${geometryPoint(point)}`).join(" ");
+      return `${open}${circle}${hexagon}<path d="${radii}" stroke="#2b9b74" stroke-width="3"/>${marker}<text x="240" y="228" text-anchor="middle">seis ângulos centrais iguais</text></svg>`;
+    }
+    const highlightedTriangle = `<path d="${triangle}" fill="#fff5d7" fill-opacity=".72" stroke="#df7a30" stroke-width="3"/>`;
+    if (index === 1) {
+      const angle = geometryAngleLabelPoint(center, first, second, 36);
+      return `${open}${circle}${hexagon}${highlightedTriangle}${rays}<path d="${geometryAngleArc(center, first, second, 25)}" fill="none" stroke="#df7a30" stroke-width="4"/>${marker}<text x="${angle.x}" y="${angle.y}">α</text><text x="240" y="228" text-anchor="middle">ângulo central</text></svg>`;
+    }
+    const central = geometryAngleLabelPoint(center, first, second, 36);
+    const firstBase = geometryAngleLabelPoint(first, center, second, 30);
+    const secondBase = geometryAngleLabelPoint(second, center, first, 30);
+    return `${open}${circle}${hexagon}${highlightedTriangle}${rays}
+      <path d="${geometryAngleArc(center, first, second, 25)} ${geometryAngleArc(first, center, second, 21)} ${geometryAngleArc(second, center, first, 21)}" fill="none" stroke="#df7a30" stroke-width="3"/>
+      ${marker}<text x="${central.x}" y="${central.y}">α</text><text x="${firstBase.x}" y="${firstBase.y}">β</text><text x="${secondBase.x}" y="${secondBase.y}">β</text>
+      <text x="240" y="228" text-anchor="middle">α + β + β = 180°</text></svg>`;
+  }
   if (!question?.diagrama && visual === "hexagono-inscrito") {
     const points = regularPolygonPoints(240, 120, 88, 6);
     return `<svg viewBox="0 0 480 240" role="img" aria-label="Hexágono regular inscrito com raio e lado de quatro centímetros">
@@ -2656,6 +2684,24 @@ function createGeometryQuestionDiagram(spec) {
   if (spec.tipo === "paralelogramo") return `${open("Paralelogramo com base e altura indicadas")}
     <path d="M55 190 125 45h280l-70 145Z" fill="#e8f8f1" stroke="#2b9b74" stroke-width="5"/><path d="M125 45v145" stroke="#7157d9" stroke-width="5" stroke-dasharray="8 6"/>${geometryRightAngleMarker({ x: 125, y: 190 }, { x: 125, y: 45 }, { x: 335, y: 190 }, 20)}
     ${label(235, 220, spec.base)}${label(151, 120, spec.altura, "start")}${close}`;
+
+  if (spec.tipo === "hexagono-inscrito") {
+    const center = { x: 220, y: 120 };
+    const points = regularPolygonPoints(center.x, center.y, 76, 6, 0);
+    const radiusVertex = points[0];
+    const sideVertex = points[1];
+    const radiusLabel = spec.raio === "r" ? "r" : `r = ${spec.raio || "r"}`;
+    const sideLabel = spec.lado === "?" ? "lado = ?" : spec.lado || "lado";
+    const angleLabel = geometryAngleLabelPoint(center, radiusVertex, sideVertex, 36);
+    return `${open("Hexágono regular inscrito com centro, raio e lado consecutivo indicados")}
+      <circle cx="${center.x}" cy="${center.y}" r="76" fill="#f8fbff" stroke="#bcd5f4" stroke-width="4"/>
+      <path d="${polygonPath(points)}" fill="#e7f2ff" fill-opacity=".7" stroke="#3278c8" stroke-width="5"/>
+      <path d="M${geometryPoint(center)} L${geometryPoint(radiusVertex)} M${geometryPoint(center)} L${geometryPoint(sideVertex)}" stroke="#2b9b74" stroke-width="4"/>
+      <path d="M${geometryPoint(radiusVertex)} L${geometryPoint(sideVertex)}" stroke="#df7a30" stroke-width="5"/>
+      <path d="${geometryAngleArc(center, radiusVertex, sideVertex, 23)}" fill="none" stroke="#df7a30" stroke-width="3"/>
+      <circle cx="${center.x}" cy="${center.y}" r="5" fill="#7157d9"/>
+      ${label(207, 138, "O")}${label(258, 105, radiusLabel, "start")}${label(318, 165, sideLabel, "start")}${label(angleLabel.x, angleLabel.y, "60°")}${close}`;
+  }
 
   if (spec.tipo === "poligono-calculo") {
     if (spec.ocultarLados) return `${open("Polígono com quantidade desconhecida de lados")}

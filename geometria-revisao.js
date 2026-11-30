@@ -2204,6 +2204,23 @@
         {titulo: "Conclua com a alternativa", explicacao: "O número de lados encontrado corresponde à alternativa D.", expressao: "Alternativa D — 10 lados", foco: "10 lados", final: true, answer: "10 lados"},
       ],
     },
+    // Item 14 — Conceitos — polígonos inscritos e circunscritos; ladrilhamento
+    "geo-68": {
+      guiaRevisado: "item14HexagonoInscrito",
+      passosResolucao: [
+        {titulo: "Identificar a medida pedida", explicacao: "A questão pede a medida de um lado do hexágono regular inscrito.", expressao: "medida de um lado do hexágono", foco: "lado"},
+        {titulo: "Reconhecer os setores da circunferência", explicacao: "A regularidade divide a volta completa em seis ângulos centrais iguais.", expressao: "360° divididos em 6 ângulos iguais", foco: "6"},
+        {titulo: "Determinar um ângulo central", explicacao: "Uma volta completa mede 360°; dividi-la igualmente em seis partes dá o ângulo de cada setor.", expressao: "360° ÷ 6 = 60°", foco: "60°"},
+        {titulo: "Formar o triângulo central", explicacao: "Dois dos lados do triângulo são raios, e o ângulo entre eles é o ângulo central de 60°.", expressao: "dois raios; ângulo incluído = 60°", foco: "60°"},
+        {titulo: "Relacionar raios e ângulos da base", explicacao: "Os dois raios formam lados iguais do triângulo; ângulos opostos a lados iguais têm a mesma medida.", expressao: "raios iguais ⇒ ângulos da base iguais", foco: "ângulos da base"},
+        {titulo: "Encontrar a soma dos ângulos da base", explicacao: "Subtraia o ângulo central da soma dos ângulos internos do triângulo.", expressao: "180° − 60° = 120°", foco: "120°"},
+        {titulo: "Determinar cada ângulo da base", explicacao: "Como os dois ângulos da base são iguais, divida a soma deles por dois.", expressao: "120° ÷ 2 = 60°", foco: "÷ 2"},
+        {titulo: "Verificar a soma dos ângulos", explicacao: "Some as medidas dos três ângulos internos do triângulo.", expressao: "60° + 60° + 60° = 180°", foco: "60° + 60°"},
+        {titulo: "Classificar o triângulo central", explicacao: "Os três ângulos do triângulo têm a mesma medida, portanto ele é equilátero.", expressao: "60° = 60° = 60° ⇒ triângulo equilátero", foco: "triângulo equilátero"},
+        {titulo: "Relacionar os lados do triângulo", explicacao: "O raio e o lado do hexágono são dois lados do triângulo equilátero, portanto têm a mesma medida.", expressao: "lado do hexágono = raio", foco: "raio"},
+        {titulo: "Indicar a alternativa correspondente", explicacao: "A alternativa correta expressa a relação demonstrada entre o lado e o raio.", expressao: "Alternativa B — Ao raio", foco: "Ao raio", final: true, answer: "Ao raio"},
+      ],
+    },
   };
   perguntas.forEach((questao) => {
     const revisao = revisoes[questao.aprenderId];

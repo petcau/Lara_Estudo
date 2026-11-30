@@ -707,4 +707,21 @@ Object.assign(guiasGeometriaFocados, {
     estrategia: "Para achar D dado n, calcule primeiro n − 3, multiplique por n e divida por 2. Para achar n dado D, monte n · (n − 3) ÷ 2 = D, multiplique por 2 para obter n² − 3n − 2D = 0 e encontre a raiz positiva n.",
     armadilha: "Erro comum: calcular n · (n − 3) sem dividir por 2, ou usar (n − 2) no lugar de (n − 3). Parece plausível porque n − 3 realmente representa as diagonais de um vértice e n − 2 aparece na fórmula dos ângulos internos. Está errado porque multiplicar n − 3 por n conta cada diagonal duas vezes (uma de cada extremidade), e um vértice não forma diagonal nem consigo mesmo nem com seus dois vizinhos (3 vértices excluídos); no polígono de 16 lados, 16 · 13 = 208 é o dobro do total real (104). O raciocínio correto é sempre subtrair 3, multiplicar por n e dividir por 2.",
   }),
+  // Item 14 — Conceitos — polígonos inscritos e circunscritos; ladrilhamento
+  item14HexagonoInscrito: criarGuiaFocado({
+    titulo: "Reconheça as medidas no hexágono regular inscrito",
+    introducao: "Use os seis setores centrais e o triângulo formado pelo centro e por dois vértices consecutivos.",
+    diagrama: ["seis setores iguais", "ângulo central", "dois raios", "ângulos do triângulo central"],
+    ideia: "Num hexágono regular inscrito, os seis ângulos centrais iguais completam uma volta. Se α é cada ângulo central, então α = 360° ÷ 6 = 60°; a unidade é grau. No triângulo formado pelo centro e por dois vértices consecutivos, os dois lados que partem do centro são raios iguais, então os ângulos opostos a eles também são iguais. Como os ângulos internos do triângulo somam 180°, cada ângulo da base β = (180° − α) ÷ 2 = 60°. A relação vale para hexágonos regulares inscritos. Exemplo: numa circunferência de raio 4 cm, determine α e β usando apenas as relações angulares. Erro comum: confundir o diâmetro, que liga vértices opostos, com o segmento entre vértices consecutivos; identifique primeiro os ângulos do triângulo central.",
+    relacao: "α = 360° ÷ 6 = 60°; β = (180° − α) ÷ 2 = 60°.",
+    microquestao: {
+      pergunta: "Um hexágono regular divide a circunferência em seis setores centrais iguais. Qual é a medida de cada ângulo central?",
+      alternativas: ["30°", "60°", "90°", "120°"],
+      correta: 1,
+      feedbackCorreto: "Correto. Os seis ângulos centrais iguais completam os 360 graus de uma volta.",
+      feedbackErro: "Divida os 360 graus da volta completa igualmente pelos seis setores.",
+    },
+    estrategia: "Divida 360° pelos seis setores; depois, use os dois raios iguais e a soma angular do triângulo para determinar os ângulos da base.",
+    armadilha: "Erro comum: confundir o diâmetro com o segmento entre vértices consecutivos. Parece plausível porque ambos ligam pontos da circunferência. Está errado porque o diâmetro une vértices opostos, mas o lado do hexágono une vértices vizinhos. O raciocínio correto é identificar o ângulo central correspondente antes de analisar o triângulo formado.",
+  }),
 });

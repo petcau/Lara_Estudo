@@ -31,6 +31,7 @@ function inferirVisualGeometria(capitulo, pergunta) {
   }
 
   if (capitulo.includes("Capítulo 12")) {
+    if (texto.includes("hexagono regular inscrito em uma circunferencia")) return "hexagono-inscrito";
     if (texto.includes("diagonal")) return "poligono-diagonais";
     if (texto.includes("convex")) return "poligono-convexidade";
     if (texto.includes("constru") || texto.includes("regua") || texto.includes("compasso")) return "construcao-angulos";
@@ -51,6 +52,7 @@ function inferirDiagramaGeometria(pergunta) {
   const texto = `${pergunta}`;
   const contem = (trecho) => texto.includes(trecho);
 
+  if (contem("hexágono regular inscrito em uma circunferência")) return { tipo: "hexagono-inscrito", raio: "r", lado: "lado" };
   if (contem("unidade adequada para medir a área de uma sala")) return { tipo: "retangulo", base: "comprimento", altura: "largura", interno: "superfície da sala" };
   if (contem("unidade adequada para o volume de uma caixa")) return { tipo: "bloco", comprimento: "comprimento", largura: "largura", altura: "altura", preenchimento: "espaço ocupado" };
   if (contem("Um litro corresponde a")) return { tipo: "cubo", aresta: "1 dm", interno: "capacidade = ?" };

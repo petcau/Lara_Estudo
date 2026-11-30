@@ -75,13 +75,24 @@ const getJson = (url) => new Promise((resolve, reject) => http.get(url, (respons
   const send = (method, params = {}) => new Promise((resolve) => { const n = ++id; pending.set(n, resolve); ws.send(JSON.stringify({ id: n, method, params })); });
   const evaluate = async (expression) => {
     const result = await send("Runtime.evaluate", { expression, returnByValue: true, awaitPromise: true });
-    if (result.result.exceptionDetails) throw new Error(JSON.stringify(result.result.exceptionDetails).slice(0, 300));
+    if (result.result.exceptionDetails) {
+      const details = result.result.exceptionDetails;
+      throw new Error(details.exception?.description || JSON.stringify(details));
+    }
     return result.result.result.value;
   };
-  const shot = async (file, width, fullPage = true) => {
+  const shot = async (file, width, fullPage = true, selector = null) => {
     await wait(350);
-    const height = fullPage ? Math.min(await evaluate("Math.max(document.documentElement.scrollHeight, innerHeight)"), 6000) : await evaluate("innerHeight");
-    const image = await send("Page.captureScreenshot", { format: "png", captureBeyondViewport: true, clip: { x: 0, y: 0, width, height, scale: 1 } });
+    const captureBox = selector ? await evaluate(`(() => {
+      const card = document.querySelector(${JSON.stringify(selector)}).closest(".learn-sections article");
+      const rect = card.getBoundingClientRect();
+      return { y: Math.max(0, window.scrollY + rect.top - 80), height: Math.ceil(rect.height + 100) };
+    })()`) : null;
+    const height = fullPage
+      ? Math.min(await evaluate("Math.max(document.documentElement.scrollHeight, innerHeight)"), 6000)
+      : captureBox ? captureBox.height : await evaluate("innerHeight");
+    const y = fullPage ? 0 : captureBox ? captureBox.y : await evaluate("window.scrollY || document.documentElement.scrollTop");
+    const image = await send("Page.captureScreenshot", { format: "png", captureBeyondViewport: true, clip: { x: 0, y, width, height, scale: 1 } });
     fs.writeFileSync(path.join(outDir, file), Buffer.from(image.result.data, "base64"));
   };
   await send("Runtime.enable");
@@ -127,11 +138,13 @@ const getJson = (url) => new Promise((resolve, reject) => http.get(url, (respons
             if (feedback.textContent !== m.feedbackErro || !feedback.classList.contains("is-wrong")) problems.push("feedback de erro ausente");
             if (retry.hidden) problems.push("botão Tentar novamente não apareceu após erro");
             if (!buttons().every((button) => button.disabled)) problems.push("alternativas não travaram após responder");
-            group.scrollIntoView({ block: "center" });
+            document.documentElement.style.scrollBehavior = "auto";
+            const card = group.closest(".learn-sections article");
+            window.scrollTo(0, Math.max(0, window.scrollY + card.getBoundingClientRect().top - 80));
             return { problems, storage, wrong, correta: m.correta, feedbackCorreto: m.feedbackCorreto };
           })()`);
           if (micro) {
-            if (withMicroShots) { await shot(`${name}-micro-erro.png`, width, false); files.push(`${name}-micro-erro.png`); }
+            if (withMicroShots) { await shot(`${name}-micro-erro.png`, width, false, '[aria-label="Alternativas da microquestão de fixação"]'); files.push(`${name}-micro-erro.png`); }
             const result = await evaluate(`(() => {
               const group = document.querySelector('[aria-label="Alternativas da microquestão de fixação"]');
               const buttons = () => [...group.querySelectorAll(".answer-button")];
@@ -145,7 +158,7 @@ const getJson = (url) => new Promise((resolve, reject) => http.get(url, (respons
               if (JSON.stringify(Object.entries(localStorage).sort()) !== ${JSON.stringify(micro.storage)}) problems.push("microquestão alterou o armazenamento do navegador");
               return problems;
             })()`);
-            if (withMicroShots) { await shot(`${name}-micro-acerto.png`, width, false); files.push(`${name}-micro-acerto.png`); }
+            if (withMicroShots) { await shot(`${name}-micro-acerto.png`, width, false, '[aria-label="Alternativas da microquestão de fixação"]'); files.push(`${name}-micro-acerto.png`); }
             // Fechar e reabrir o Aprender deve reiniciar a microquestão.
             const reset = await evaluate(`(() => { closeLearnGuide(); learnButton.click();
               const group = document.querySelector('[aria-label="Alternativas da microquestão de fixação"]');
@@ -159,6 +172,7 @@ const getJson = (url) => new Promise((resolve, reject) => http.get(url, (respons
       }
       const solution = "document.querySelector('#solution-button')";
       if (await evaluate(`!${solution}.hidden`)) {
+        await evaluate("scrollTo(0, 0)");
         await evaluate(`${solution}.click()`);
         const count = await evaluate("decolaResolucao.buildSteps(quizQuestions[0]).length");
         // Estado de cada passo: título, texto, contas, figura e contador.

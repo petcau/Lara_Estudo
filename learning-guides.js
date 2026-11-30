@@ -825,6 +825,11 @@ const quadrosVisuaisGeometria = {
     quadroGeometria("Lado igual ao raio", "Cada setor forma um triângulo equilátero; por isso lado e raio têm a mesma medida.", "raio 4 cm → lado 4 cm", "verde"),
     quadroGeometria("Construção", "Mantenha a abertura do raio e marque seis pontos consecutivos na circunferência.", "raio 4 cm → seis aberturas de 4 cm", "azul"),
   ],
+  "hexagono-inscrito-angulos": [
+    quadroGeometria("Volta completa", "Os seis ângulos centrais iguais dividem a volta de 360°.", "α = 360° ÷ 6 = 60°", "roxo"),
+    quadroGeometria("Triângulo central", "Dois lados que partem do centro são raios; os ângulos opostos a eles são iguais.", "α = 60°; soma interna = 180°", "verde"),
+    quadroGeometria("Ângulos da base", "Divida igualmente a medida que resta depois do ângulo central.", "β = (180° − α) ÷ 2 = 60°", "azul"),
+  ],
   unidades: [
     quadroGeometria("Comprimento", "Mede uma dimensão: cm, m, km.", "parede com 5 m de comprimento", "roxo"),
     quadroGeometria("Área", "Mede superfície: cm², m², km².", "piso 5 m × 4 m → 20 m²", "verde"),
@@ -931,7 +936,7 @@ function obterGuiaGeometriaFocado(questao) {
     angulosExternos: "poligono-angulos", anguloInternoRegular: "poligono-angulos", construcoesAngulos: "construcao-angulos",
     construcaoPerpendicular: "construcao-item1", construcaoBissetriz90: "construcao-item1",
     construcaoBissetriz60: "construcao-item1", construcaoEquilatero60: "construcao-item1",
-    hexagonoInscrito: "hexagono-inscrito", convexidade: "poligono-convexidade", unidadesGeometricas: "unidades", conversaoCapacidade: "volume-capacidade",
+    hexagonoInscrito: "hexagono-inscrito-angulos", convexidade: "poligono-convexidade", unidadesGeometricas: "unidades", conversaoCapacidade: "volume-capacidade",
     volumeBloco: "volume-capacidade", areaCirculo: "circulo-area", areaRetangulo: "quadrilatero-area",
     unidadeAreaSala: "quadrilatero-area", unidadeVolumeCaixa: "volume-capacidade", equivalenciaLitro: "volume-capacidade",
     metroCubicoLitros: "volume-capacidade", formulaVolumeBloco: "volume-capacidade", formulaAreaCirculo: "circulo-area",
