@@ -985,90 +985,6 @@ Object.assign(guiasGeometriaFocados, {
     armadilha:
       "Erro comum: somar as três dimensões (a + b + c) ou dobrar o produto de apenas duas delas (2 · a · b). Parece plausível porque a soma reúne as três medidas citadas no bloco e 2 · a · b lembra a base inferior somada à tampa superior. Está errado porque somar comprimentos mede apenas uma extensão em linha reta (unidade linear) e 2 · a · b mede apenas a área de duas faces planas (unidade quadrada), sem preencher as camadas internas: no exemplo de a = 7 m, b = 2 m e c = 5 m, fazer 7 + 2 + 5 = 14 m ou 2 · 7 · 2 = 28 m² fica longe dos 7 · 2 · 5 = 70 cubos de 1 m³ que preenchem o sólido. O raciocínio correto é multiplicar as três dimensões perpendiculares para contar todas as camadas no espaço tridimensional.",
   }),
-  // Item 29 — Problemas — Litro e dm³; massa, tempo e velocidade
-  item29LitroDecimetroCubico: criarGuiaFocado({
-    titulo: "Converta diretamente entre litro e decímetro cúbico na proporção 1 para 1",
-    introducao:
-      "O litro e o decímetro cúbico medem exatamente o mesmo espaço; por isso, passar de uma unidade para a outra troca apenas o nome da unidade, mantendo o valor numérico.",
-    diagrama: [
-      "Leia a medida dada",
-      "Use 1 L = 1 dm³",
-      "Mantenha o número",
-      "Confira com cm³ ou m³",
-    ],
-    ideia:
-      "A equivalência fundamental entre volume e capacidade é 1 L = 1 dm³ (e, como múltiplos e submúltiplos, 1 L = 1 000 cm³ e 1 m³ = 1 000 L). O que a relação calcula: transforma um volume expresso em decímetros cúbicos (dm³) para capacidade em litros (L), ou uma capacidade em litros para volume em dm³. Símbolos: V representa o volume interno (em dm³, cm³ ou m³) e C representa a capacidade (em litros, L). Por que funciona: como 1 dm mede 10 cm, um cubo de aresta 1 dm tem volume igual a 1 dm · 1 dm · 1 dm = 1 dm³ e, em centímetros cúbicos, 10 cm · 10 cm · 10 cm = 1 000 cm³; por definição de capacidade, esse cubo comporta exatamente 1 L, fazendo dm³ e L coincidirem na proporção de 1 para 1 (já em metros cúbicos, 1 m = 10 dm gera 1 m³ = 10 · 10 · 10 = 1 000 dm³ = 1 000 L). Quando se aplica: sempre que for necessário relacionar volume e capacidade entre dm³ e L, ou passar por dm³ ao converter cm³ e m³ para litros. Unidades: de dm³ para L (ou de L para dm³), o número não muda; de cm³ para L, divide-se por 1 000; de m³ para L, multiplica-se por 1 000. Exemplo: um recipiente de 18 dm³ comporta exatamente 18 L, e um galão de 27 L tem volume interno de 27 dm³ (em outras unidades, 27 000 cm³ ÷ 1 000 = 27 L e 2 m³ = 2 · 1 000 = 2 000 L). Erro comum: multiplicar ou dividir por 10, 100 ou 1 000 na conversão direta entre dm³ e L, confundindo dm³ com cm³ ou m³.",
-    relacao: "1 L = 1 dm³   ⇔   V (em dm³) = C (em L)   |   1 L = 1 000 cm³   |   1 m³ = 1 000 L",
-    microquestao: {
-      pergunta: "Um aquário tem volume interno de 26 dm³. Qual é a sua capacidade em litros?",
-      alternativas: ["0,26 L", "2,6 L", "26 L", "260 L"],
-      correta: 2,
-      feedbackCorreto:
-        "Correto: como 1 dm³ equivale exatamente a 1 L, o valor numérico se mantém e 26 dm³ correspondem a 26 L.",
-      feedbackErro:
-        "Não multiplique nem divida por 10 ou 100: a relação entre dm³ e litro é direta de 1 para 1 (1 dm³ = 1 L), então apenas troque a unidade mantendo o número.",
-    },
-    estrategia:
-      "Identifique primeiro se as duas unidades envolvidas são dm³ e L. Sendo essa a conversão pedida, escreva 1 dm³ = 1 L e preserve exatamente o número dado, alterando apenas a unidade para L ou dm³.",
-    armadilha:
-      "Erro comum: multiplicar ou dividir por 10, 100 ou 1 000 ao converter diretamente entre dm³ e L. Parece plausível porque outras conversões de volume usam potências de 10 (como 1 m³ = 1 000 L e 1 000 cm³ = 1 L) e porque 'deci' lembra o fator 10. Está errado porque o fator 10³ = 1 000 já está incluído na passagem de metro para decímetro e de decímetro para centímetro, fazendo 1 dm³ coincidir exatamente com 1 L: um recipiente de 18 dm³ não comporta 1,8 L nem 180 L, e sim 18 L. O raciocínio correto é manter o mesmo valor numérico na troca entre dm³ e L.",
-  }),
-  item29VolumeCapacidadePorcentagem: criarGuiaFocado({
-    titulo: "Calcule o volume em litros antes de aplicar a porcentagem ocupada",
-    introducao:
-      "Quando um bloco retangular tem medidas em centímetros e está parcialmente cheio, primeiro encontre a capacidade total em litros e só depois calcule a fração percentual.",
-    diagrama: [
-      "Calcule V = c · ℓ · h",
-      "Divida por 1 000 para L",
-      "Converta p% em p ÷ 100",
-      "Multiplique pela capacidade",
-    ],
-    ideia:
-      "Para achar o volume em litros de uma parte de um bloco retangular com dimensões em cm, usam-se em sequência V = c · ℓ · h, C = V ÷ 1 000 e Q = (p ÷ 100) · C. O que a relação calcula: V calcula o volume total do bloco retangular; C converte esse volume de centímetros cúbicos para capacidade total em litros; Q calcula quantos litros correspondem à porcentagem p% preenchida. Símbolos: c é o comprimento, ℓ é a largura e h é a altura; V é o volume total em cm³; C é a capacidade total em L; p é o percentual preenchido (de 0 a 100) e Q é a quantidade ocupada em L. Por que funciona: multiplicar as três dimensões conta quantos cubinhos de 1 cm³ cabem no bloco; como 1 dm = 10 cm, em 1 dm³ = 1 L cabem 10 · 10 · 10 = 1 000 cm³, logo dividir V por 1 000 fornece a capacidade total em litros; em seguida, p% significa p partes em cada 100, portanto multiplicar C por p ÷ 100 separa exatamente a porção ocupada. Quando se aplica: sempre que o recipiente tem forma de bloco retangular com medidas em centímetros e o problema pede quantos litros correspondem a uma porcentagem da capacidade total. Unidades: c, ℓ e h em cm produzem V em cm³; dividindo por 1 000 obtém-se C em L; como p ÷ 100 é adimensional, Q também resulta em L. Exemplo: uma caixa de 50 cm × 32 cm × 10 cm com 30% de sua capacidade tem volume V = 50 · 32 · 10 = 16 000 cm³, capacidade total C = 16 000 ÷ 1 000 = 16 L e volume preenchido Q = (30 ÷ 100) · 16 = 0,30 · 16 = 4,8 L. Erro comum: esquecer de dividir por 1 000, dividir por 100 em vez de 1 000, ou aplicar a porcentagem antes de calcular o volume completo.",
-    relacao: "V = c · ℓ · h   ⇒   C = V ÷ 1 000   ⇒   Q = (p ÷ 100) · C",
-    microquestao: {
-      pergunta:
-        "Um aquário em forma de bloco retangular mede 50 cm × 30 cm × 28 cm e está com 50% de sua capacidade preenchida. Quantos litros há nele?",
-      alternativas: ["2,1 L", "21 L", "42 L", "210 L"],
-      correta: 1,
-      feedbackCorreto:
-        "Correto: o volume total é 50 · 30 · 28 = 42 000 cm³, que equivale a 42 000 ÷ 1 000 = 42 L; metade (50% = 0,5) dessa capacidade é 0,5 · 42 = 21 L.",
-      feedbackErro:
-        "Calcule primeiro o volume total em cm³ (50 · 30 · 28 = 42 000 cm³), divida por 1 000 para achar a capacidade em litros (42 L) e só então aplique 50% (0,5 · 42 = 21 L).",
-    },
-    estrategia:
-      "Resolva em três etapas: multiplique as três dimensões em cm para achar o volume total, divida o resultado por 1 000 para obter a capacidade total em litros e, por fim, multiplique essa capacidade pela forma decimal da porcentagem (p ÷ 100).",
-    armadilha:
-      "Erro comum: dividir o volume em cm³ por 100 em vez de 1 000, ou parar na medida em cm³ sem converter para litros. Parece plausível porque 100 aparece tanto na porcentagem quanto na relação linear 1 m = 100 cm. Está errado porque o volume envolve três dimensões multiplicadas entre si, então 1 L = 1 dm³ = 10 · 10 · 10 = 1 000 cm³ (e não 100 cm³): no exemplo da caixa de 16 000 cm³, dividir por 100 daria 160 L (dez vezes maior que a capacidade real de 16 L). O raciocínio correto é dividir o volume total em cm³ por 1 000 antes de multiplicar por p ÷ 100.",
-  }),
-  item29PorcentagemReservatorio: criarGuiaFocado({
-    titulo: "Calcule a fração da capacidade e confira se o pedido é o ocupado ou o que falta",
-    introducao:
-      "Com a capacidade do reservatório já dada em litros, transforme a porcentagem em decimal para achar a parte preenchida e, se o enunciado pedir quanto falta, subtraia essa parte do total.",
-    diagrama: [
-      "Converta p% em p ÷ 100",
-      "Multiplique por C",
-      "Leia se pede Q ou F",
-      "Se falta, faça C − Q",
-    ],
-    ideia:
-      "Em um reservatório de capacidade total C com p% ocupado, a quantidade preenchida é Q = (p ÷ 100) · C e a quantidade que falta para completar é F = C − Q. O que a relação calcula: Q encontra quantos litros correspondem ao percentual ocupado p%; F encontra quantos litros ainda precisam ser colocados para atingir 100% da capacidade. Símbolos: C é a capacidade total do reservatório (em L), p é o percentual preenchido (entre 0 e 100), Q é o volume já ocupado (em L) e F é o volume que falta (em L). Por que funciona: o reservatório cheio representa 100% da capacidade, então 1% vale C ÷ 100 e p% valem (p ÷ 100) · C; como a parte cheia Q somada à parte vazia F completa todo o recipiente (Q + F = C), subtrair Q de C (ou calcular os (100 − p)% complementares) fornece o volume restante. Quando se aplica: sempre que a capacidade total C em litros e a porcentagem p% são conhecidas, seja para achar o volume presente, seja para achar o volume faltante. Unidades: como p ÷ 100 não tem unidade, Q e F saem na mesma unidade de C (litros, L). Exemplo: um reservatório de 200 L com 35% cheio contém Q = (35 ÷ 100) · 200 = 0,35 · 200 = 70 L; se o problema perguntar quanto falta para completar, faz-se F = 200 − 70 = 130 L (conferindo pelo complemento: falta 100% − 35% = 65%, e 0,65 · 200 = 130 L). Erro comum: responder a quantidade ocupada Q quando o enunciado pergunta quanto falta F, ou subtrair o número p diretamente de C sem calcular a porcentagem.",
-    relacao: "Q = (p ÷ 100) · C   ⇒   F = C − Q",
-    microquestao: {
-      pergunta:
-        "Um reservatório com capacidade de 140 L está 30% cheio. Quantos litros faltam para completá-lo?",
-      alternativas: ["30 L", "42 L", "98 L", "110 L"],
-      correta: 2,
-      feedbackCorreto:
-        "Correto: já há 0,30 · 140 = 42 L no reservatório; portanto, faltam 140 − 42 = 98 L para completá-lo.",
-      feedbackErro:
-        "Primeiro calcule 30% de 140 L (0,30 · 140 = 42 L), que é o volume já ocupado. Como a pergunta pede quanto falta para completar, subtraia do total: 140 − 42 = 98 L (não subtraia 30 direto de 140).",
-    },
-    estrategia:
-      "Transforme a porcentagem em decimal (dividindo por 100) e multiplique pela capacidade total para encontrar o volume ocupado. Depois releia a pergunta: se ela pedir quantos litros há no recipiente, pare aí; se pedir quanto falta para completar, subtraia esse valor da capacidade total.",
-    armadilha:
-      "Erro comum: parar no volume ocupado Q quando a pergunta pede o que falta F, ou subtrair o número p diretamente da capacidade total (C − p). Parece plausível porque Q já aparece em litros e porque o sinal % pode passar despercebido em uma subtração rápida. Está errado porque Q mede apenas a parte já preenchida e p é uma taxa por 100, não um volume em litros: em um tanque de 200 L com 35% cheio, 70 L é o que já existe lá dentro e 200 − 35 = 165 mistura litros com porcentagem, enquanto o restante real é 200 − 70 = 130 L. O raciocínio correto é converter p% em fração de C e só então subtrair de C se a pergunta pedir o que falta.",
-  }),
   // Item 31 — Cálculos — Prismas e cubo: área total e volume (cobre também Item 32 — Problemas)
   item31VolumeCubo: criarGuiaFocado({
     titulo: "Eleve a medida da aresta ao cubo para calcular o volume",
@@ -1331,5 +1247,70 @@ Object.assign(guiasGeometriaFocados, {
     },
     estrategia: "Escreva a capacidade em mililitros e troque cada mL por um cubinho de 1 cm³. Imagine esses cubinhos formando um cubo e descubra quantos ficam em cada aresta. Por fim, compare o volume desse cubo com as alternativas. Se as unidades forem diferentes, use os prefixos para escrever os comprimentos na mesma unidade.",
     armadilha: "O erro: achar que um cubo de aresta 5 cm é preenchido por 5 cubinhos de 1 cm³, ou seja, que seu volume é 5 cm³. Parece plausível porque a aresta tem mesmo 5 cm, e o número da medida parece passar direto para o volume. Está errado porque 5 cubinhos formam só uma fileira, e o cubo também tem largura e altura. O raciocínio correto é multiplicar as três dimensões: 5 × 5 × 5 = 125, portanto o volume é 125 cm³.",
+  }),
+  // Item 28 — Cálculos — Litro e dm³; massa, tempo e velocidade
+  item28LitroDecimetroCubico: criarGuiaFocado({
+    titulo: "Troque dm³ por litro, e litro por dm³",
+    introducao: "O decímetro cúbico e o litro representam o mesmo espaço. Por isso, a troca entre essas duas unidades é direta nos dois sentidos.",
+    diagrama: ["Veja a unidade dada", "Veja a unidade pedida", "Use 1 dm³ = 1 L", "Confira na volta"],
+    ideia: "Cada decímetro cúbico de espaço interno comporta exatamente 1 litro: 1 dm³ = 1 L. O que a relação calcula: a capacidade em litros a partir do volume em dm³, ou o volume em dm³ a partir da capacidade em litros. Nos dois sentidos, multiplica-se por 1: C = V × (1 L por dm³) e V = C × (1 dm³ por L). Símbolos: V é o volume interno, em dm³; C é a capacidade, em L, isto é, quanto cabe no recipiente. Por que funciona: um cubo de aresta 1 dm = 10 cm é preenchido por 10 × 10 × 10 = 1.000 cubinhos de 1 cm³. Em cada cubinho cabe 1 mL, e 1.000 mL formam 1 L. Quando se aplica: no espaço interno de recipientes de qualquer formato, desde que o volume esteja em dm³ e a capacidade, em L. Se o volume estiver em outra unidade, como cm³ ou m³, é preciso convertê-lo antes. Unidades: multiplicar por 1 mantém o número; só a unidade muda. Exemplo: 8 dm³ de espaço interno comportam 8 L, pois 8 × 1 = 8; no sentido contrário, 30 L ocupam 30 dm³, pois 30 × 1 = 30. Erro comum: deslocar a vírgula ou acrescentar zeros, como se houvesse fator 10, 100 ou 1.000 entre dm³ e L.",
+    relacao: "1 dm³ = 1 L   ⇒   V em dm³ e C em L têm o mesmo número",
+    microquestao: {
+      pergunta: "Um aquário tem volume interno de 46 dm³. Um tambor tem capacidade de 46 L. Qual comparação está correta?",
+      alternativas: ["No aquário cabe 10 vezes o que cabe no tambor", "Os dois comportam a mesma quantidade de líquido", "No tambor cabe 10 vezes o que cabe no aquário", "No tambor cabe 1.000 vezes o que cabe no aquário"],
+      correta: 1,
+      feedbackCorreto: "Correto: em cada dm³ cabe 1 L. Como 46 × 1 = 46, no aquário cabem 46 L, a mesma capacidade do tambor.",
+      feedbackErro: "Escreva as duas capacidades na mesma unidade antes de comparar. Quantos litros cabem em cada dm³ do aquário? Entre essas duas unidades, não há fator 10 nem 1.000.",
+    },
+    estrategia: "Veja qual unidade foi dada e qual foi pedida. Se forem dm³ e L, escreva a equivalência no sentido necessário, multiplique por 1 e troque a unidade. Para conferir, faça a conversão de volta e veja se o dado inicial reaparece.",
+    armadilha: "O erro: deslocar a vírgula e escrever que 8 dm³ correspondem a 0,8 L ou a 80 L. Parece plausível porque muitas conversões usam fator 10 ou 1.000, como 1 dm = 10 cm e 1 L = 1.000 mL. Está errado porque esses fatores pertencem a outros pares de unidades: cada dm³ corresponde a exatamente 1 L. O raciocínio correto é multiplicar por 1 e trocar só a unidade: 8 × 1 = 8, portanto 8 dm³ = 8 L.",
+  }),
+  item28BlocoParcialmenteCheio: criarGuiaFocado({
+    titulo: "Das medidas do bloco aos litros que estão nele",
+    introducao: "As medidas do bloco dão o volume em cm³. Esse volume vira capacidade em litros, e a porcentagem mostra que parte dessa capacidade está ocupada.",
+    diagrama: ["Multiplique as medidas", "Converta cm³ em L", "Porcentagem em decimal", "Ache a parte ocupada"],
+    ideia: "Para saber quantos litros há em um bloco parcialmente cheio, use três relações. (1) V = a × b × h calcula o volume interno: a é o comprimento, b é a largura e h é a altura, todos em cm; V fica em cm³. Funciona porque a × b conta os cubinhos de 1 cm³ de uma camada, e h conta as camadas. Aplica-se a blocos retangulares com as três medidas na mesma unidade. (2) C = V ÷ 1.000 calcula a capacidade C, em L, quando V está em cm³. O divisor 1.000 representa 1.000 cm³ por litro. Funciona porque cada cm³ comporta 1 mL e 1.000 mL formam 1 L: a divisão conta quantos grupos de 1.000 cm³ há em V. (3) Q = (p ÷ 100) × C calcula a quantidade Q, em L, que há no bloco; p é o número da porcentagem ocupada, e p ÷ 100 não tem unidade. Funciona porque p% são p partes de um total dividido em 100 partes iguais. Aplica-se quando a porcentagem se refere à capacidade total. Exemplo: um bloco de 30 cm × 30 cm × 10 cm tem volume 9.000 cm³. Como 9.000 ÷ 1.000 = 9, sua capacidade é 9 L. Com 70% ocupados, 70 ÷ 100 = 0,70 e 0,70 × 9 L = 6,3 L. Erro comum: parar na capacidade total, que mostra quanto cabe no bloco cheio, sem calcular a parte ocupada.",
+    relacao: "V = a × b × h ;   C = V ÷ 1.000 ;   Q = (p ÷ 100) × C",
+    microquestao: {
+      pergunta: "Uma jardineira em forma de bloco retangular tem medidas internas de 70 cm, 50 cm e 10 cm. A água ocupa 80% de sua capacidade. Quantos litros de água há nela?",
+      alternativas: ["7 L", "28 L", "35 L", "280 L"],
+      correta: 1,
+      feedbackCorreto: "Correto: 70 × 50 × 10 = 35.000, então o volume é 35.000 cm³. Como 35.000 ÷ 1.000 = 35, a capacidade é 35 L. A parte ocupada é 0,80 × 35 L = 28 L.",
+      feedbackErro: "Siga a ordem: multiplique as três medidas, divida o volume em cm³ por 1.000 e multiplique a capacidade pela porcentagem em forma decimal. Confira se você não parou no total, não calculou a parte vazia nem errou a conversão.",
+    },
+    estrategia: "Confira se as medidas estão em cm. Calcule o volume total, converta cm³ em L e escreva a porcentagem como número decimal. Multiplique esse decimal pela capacidade. Para conferir, divida a quantidade encontrada pela capacidade: o resultado deve ser o mesmo decimal. Se a porcentagem for menor que 100%, a quantidade deve ser menor que a capacidade.",
+    armadilha: "O erro: responder com a capacidade total. No bloco de 30 cm × 30 cm × 10 cm com 70% ocupados, seria responder 9 L. Parece plausível porque 9 L já está em litros e aparece depois das contas mais longas, o volume e a conversão. Está errado porque 9 L é quanto caberia no bloco cheio, e só 70% da capacidade está ocupada. O raciocínio correto é calcular a parte ocupada: 0,70 × 9 L = 6,3 L.",
+  }),
+  item28ParteOcupada: criarGuiaFocado({
+    titulo: "Encontre a parte ocupada do reservatório",
+    introducao: "A capacidade corresponde a 100% do reservatório. A porcentagem cheia mostra que parte desse total está ocupada.",
+    diagrama: ["Veja a capacidade", "Divida p por 100", "Multiplique por C", "Confira pela divisão"],
+    ideia: "Se p% de um reservatório está cheio, a quantidade que há nele é Q = (p ÷ 100) × C. O que a relação calcula: a parte ocupada da capacidade total. Símbolos: p é o número da porcentagem cheia; C é a capacidade total, que corresponde a 100%; Q é a quantidade que há no reservatório. Por que funciona: por cento significa 'em cada 100'. Se a capacidade for dividida em 100 partes iguais, cada parte vale C ÷ 100; p dessas partes valem p × (C ÷ 100), que é o mesmo que (p ÷ 100) × C. Quando se aplica: quando a porcentagem se refere à capacidade total e se quer saber quanto há no reservatório. Unidades: p ÷ 100 não tem unidade, e Q fica na mesma unidade de C. Se C está em litros, Q também fica em litros. Exemplo: em um reservatório de 200 L, 35% cheio, 35 ÷ 100 = 0,35 e 0,35 × 200 L = 70 L. Erro comum: usar o número da porcentagem como se já fosse a quantidade de litros.",
+    relacao: "Q = (p ÷ 100) × C",
+    microquestao: {
+      pergunta: "Uma caixa-d'água comporta 300 L e está 90% cheia. Quantos litros de água há nela?",
+      alternativas: ["30 L", "90 L", "210 L", "270 L"],
+      correta: 3,
+      feedbackCorreto: "Correto: 90 ÷ 100 = 0,90 e 0,90 × 300 L = 270 L. A quantidade fica perto da capacidade total, como se espera de uma caixa quase cheia.",
+      feedbackErro: "Escreva a porcentagem como decimal e multiplique pela capacidade. O número da porcentagem não é uma quantidade de litros nem deve ser subtraído da capacidade. Confira também se você calculou a parte cheia, e não a vazia.",
+    },
+    estrategia: "Reconheça a capacidade como 100%, divida o número da porcentagem por 100 e multiplique o decimal pela capacidade. Para conferir, divida a quantidade encontrada pela capacidade: o resultado deve ser o mesmo decimal.",
+    armadilha: "O erro: tratar o número da porcentagem como litros. No reservatório de 200 L, 35% cheio, seria responder 35 L. Parece plausível porque 35 aparece no enunciado e pode ser confundido com a quantidade que há no reservatório. Está errado porque 35% são 35 partes de 100, e o tamanho de cada parte depende da capacidade. O número da porcentagem só coincidiria com o número de litros se a capacidade fosse 100 L. O raciocínio correto é multiplicar o decimal pela capacidade: 0,35 × 200 L = 70 L.",
+  }),
+  item28ParteQueFalta: criarGuiaFocado({
+    titulo: "Descubra quanto falta para completar",
+    introducao: "A parte cheia e a parte que falta formam a capacidade total. Depois de encontrar a parte cheia, uma subtração dá a outra.",
+    diagrama: ["Porcentagem em decimal", "Ache a parte cheia", "Subtraia do total", "Confira o que falta"],
+    ideia: "O que falta para completar um reservatório é a capacidade total menos a quantidade que já há nele. O que as relações calculam: Q = (p ÷ 100) × C dá a parte cheia, e F = C − Q dá a parte que falta. Símbolos: p é o número da porcentagem cheia; C é a capacidade total, que corresponde a 100%; Q é a quantidade que já há no reservatório; F é a quantidade que falta. Por que funciona: p% são p partes de um total dividido em 100 partes iguais; por isso, Q é a fração p ÷ 100 de C. As partes cheia e vazia, juntas, completam o reservatório: Q + F = C. Ao retirar Q do total, resta F. Quando se aplica: quando a porcentagem cheia se refere à capacidade total e se quer saber quanto falta para completar. Unidades: p ÷ 100 não tem unidade; C, Q e F ficam na mesma unidade, como litros. Exemplo: em um reservatório de 90 L, 30% cheio, 30 ÷ 100 = 0,30 e 0,30 × 90 L = 27 L; faltam 90 L − 27 L = 63 L. Para conferir, 63 ÷ 90 = 0,70: faltam 70%, que com os 30% cheios formam 100%. Erro comum: subtrair o número da porcentagem diretamente da capacidade, como em 90 − 30. Nessa conta, 30 indica partes de 100, e não litros.",
+    relacao: "Q = (p ÷ 100) × C ;   F = C − Q",
+    microquestao: {
+      pergunta: "Um tanque comporta 250 L e está 80% cheio. Quantos litros faltam para completá-lo?",
+      alternativas: ["20 L", "50 L", "170 L", "200 L"],
+      correta: 1,
+      feedbackCorreto: "Correto: já há 0,80 × 250 L = 200 L. Faltam 250 L − 200 L = 50 L. Como 50 ÷ 250 = 0,20, faltam 20%, que com os 80% cheios formam 100%.",
+      feedbackErro: "Primeiro calcule quantos litros já há no tanque; depois, subtraia essa quantidade da capacidade. Não trate porcentagem como litros e confira se você não parou na parte cheia.",
+    },
+    estrategia: "Veja se a pergunta pede a parte cheia ou a que falta. Se for a que falta, calcule os litros que já há no reservatório e subtraia-os da capacidade. Para conferir, divida o que falta pela capacidade: essa porcentagem e a porcentagem cheia devem somar 100%.",
+    armadilha: "O erro: parar na parte cheia. No reservatório de 90 L, 30% cheio, seria responder que faltam 27 L. Parece plausível porque 27 L vem de uma conta correta, 0,30 × 90 L. Está errado porque 27 L é a quantidade que já há no reservatório, e não o espaço vazio. O raciocínio correto é subtrair a parte cheia da capacidade total: 90 L − 27 L = 63 L.",
   }),
 });
