@@ -741,6 +741,23 @@ Object.assign(guiasGeometriaFocados, {
     estrategia: "Divida a volta pelos seis setores e use os ângulos iguais e a soma de 180° no triângulo central.",
     armadilha: "Erro comum: usar o diâmetro no lugar do segmento entre vértices consecutivos. Parece plausível porque ambos são cordas. Está errado porque o diâmetro atravessa o centro e liga vértices opostos, enquanto o lado liga vértices vizinhos. O raciocínio correto é identificar o setor central e usar as propriedades do triângulo formado.",
   }),
+  // Item 16 — Conceitos — comprimento da circunferência e área do círculo
+  item16AreaCirculo: criarGuiaFocado({
+    titulo: "Entenda a área do círculo",
+    introducao: "Diferencie a superfície preenchida do contorno e use a relação da área.",
+    diagrama: ["área da superfície", "raio r", "elevar ao quadrado", "A = πr²"],
+    ideia: "A área de um círculo mede a superfície interna e o comprimento da circunferência mede o contorno. Se A é a área e r é o raio, então A = πr²: o raio é elevado ao quadrado porque a área ocupa duas dimensões e π ajusta o valor ao formato circular. O raio deve estar em unidade de comprimento e a área fica em unidade². Aplica-se a qualquer círculo conhecido o raio. Exemplo: para π = 3,14 e r = 3 cm, A = 3,14 × 3² = 28,26 cm². Erro comum: usar 2πr ou πd, que calculam o comprimento do contorno, não a área.",
+    relacao: "A = πr²; r = raio em unidade de comprimento, π = constante indicada no enunciado e A = área em unidade².",
+    microquestao: {
+      pergunta: "Use π = 3,14. Qual é a área de um círculo de raio 2 cm?",
+      alternativas: ["6,28 cm²", "12,56 cm²", "18,84 cm²", "25,12 cm²"],
+      correta: 1,
+      feedbackCorreto: "Certo. O quadrado de 2 cm é 4 cm² e 3,14 × 4 cm² = 12,56 cm².",
+      feedbackErro: "Eleve o raio ao quadrado e use a relação A = πr²; a unidade da resposta é cm².",
+    },
+    estrategia: "Separe superfície de contorno; para a área, eleve o raio ao quadrado e multiplique por π.",
+    armadilha: "Erro comum: tratar o comprimento do contorno como se fosse a área. Parece plausível porque as duas medidas envolvem o raio e π. Está errado porque o contorno é uma medida linear; a área mede uma superfície e tem unidade ao quadrado. O raciocínio correto é identificar se a pergunta trata da superfície ou do contorno antes de escolher uma relação.",
+  }),
   // Item 19 — Cálculos — Áreas de triângulos, quadriláteros e círculo
   item19AreaTriangulo: criarGuiaFocado({
     titulo: "Relacione base, altura perpendicular e a metade do paralelogramo",

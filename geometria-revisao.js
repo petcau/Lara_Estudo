@@ -2238,6 +2238,19 @@
         {titulo: "Indicar a alternativa correspondente", explicacao: "A alternativa B apresenta a medida obtida para cada lado.", expressao: "Alternativa B — 7 cm", foco: "7 cm", final: true, answer: "7 cm"},
       ],
     },
+    // Item 16 — Conceitos — comprimento da circunferência e área do círculo
+    "geo-86": {
+      guiaRevisado: "item16AreaCirculo",
+      passosResolucao: [
+        {titulo: "Identificar o que a expressão deve calcular", explicacao: "A pergunta solicita a medida da superfície interna do círculo.", expressao: "área do círculo", foco: "área"},
+        {titulo: "Distinguir superfície e contorno", explicacao: "Área mede uma superfície; o comprimento da circunferência mede apenas a borda.", expressao: "superfície ≠ contorno", foco: "contorno"},
+        {titulo: "Interpretar o símbolo do raio", explicacao: "r representa a distância do centro à borda, e A representa a área.", expressao: "r = raio; A = área", foco: "raio"},
+        {titulo: "Verificar a unidade correspondente", explicacao: "Uma área é medida em unidades quadradas, diferentemente de um comprimento.", expressao: "unidade de área = unidade²", foco: "unidade²"},
+        {titulo: "Relacionar a área à dimensão do raio", explicacao: "A área cresce com o quadrado do raio; a relação deve representar uma superfície, não uma medida linear.", expressao: "raio elevado ao quadrado", foco: "quadrado"},
+        {titulo: "Escrever a fórmula da área", explicacao: "A área é o produto de π pelo quadrado do raio.", expressao: "A = πr²", foco: "A = πr²"},
+        {titulo: "Selecionar a expressão de área", explicacao: "Entre as opções, a expressão que contém π multiplicando r² é a fórmula da área.", expressao: "Alternativa B — πr²", foco: "πr²", final: true, answer: "πr²"},
+      ],
+    },
     // Item 19 — Cálculos — Áreas de triângulos, quadriláteros e círculo
     "geo-10": {
       guiaRevisado: "item19AreaTriangulo",
