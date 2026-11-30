@@ -1282,4 +1282,37 @@ Object.assign(guiasGeometriaFocados, {
     estrategia: "Na sequência metro, decímetro, centímetro e milímetro, cada unidade de comprimento vale 10 vezes a seguinte. Converta a aresta para a unidade ligada ao litro, imagine cubinhos dessa aresta e conte-os por fileira, por camada e no total. Só então passe para litros.",
     armadilha: "Erro comum: usar o fator do comprimento só uma ou duas vezes. No exemplo de dm³ para mm³, responder 100 mm³ ou 10.000 mm³. Parece plausível porque 1 dm = 100 mm e porque, em uma camada, há mesmo 100 × 100 = 10.000 cubinhos. Está errado porque 100 conta somente uma fileira e 10.000 conta somente uma camada. O raciocínio correto é contar também as camadas: 100 × 100 × 100 = 1.000.000 cubinhos de 1 mm³.",
   }),
+  // Item 25 — Cálculos — Unidades de comprimento, área, volume e capacidade; conversões
+  item25MetroCubicoParaLitro: criarGuiaFocado({
+    titulo: "Passe de metros cúbicos para litros",
+    introducao: "Cada metro cúbico corresponde à mesma quantidade de litros; basta repetir essa quantidade para cada metro cúbico.",
+    diagrama: ["Confira se está em m³","Lembre os litros de 1 m³","Multiplique pelo fator","Confira dividindo"],
+    ideia: "Para passar de metros cúbicos para litros, multiplicamos por 1.000, o número de litros que correspondem a 1 m³. O que a relação calcula: a capacidade em litros de um recipiente cujo volume interno está em m³. Símbolos: V é o volume em m³; C é a capacidade em L; 1.000 L/m³ significa 1.000 litros para cada metro cúbico. Por que funciona: 1 m = 10 dm, e essa troca ocorre nas três dimensões. Assim, 1 m³ = 10 dm × 10 dm × 10 dm = 1.000 dm³. Como 1 dm³ = 1 L, temos 1 m³ = 1.000 L. Quando se aplica: quando o volume está em m³ e a resposta é pedida em litros; o volume também pode ser decimal. Unidades: ao multiplicar m³ por L/m³, m³ se cancela e sobra L. Exemplo: uma piscina infantil com volume interno de 7 m³ comporta 7 m³ × 1.000 L/m³ = 7.000 L. Erro comum: dividir por 1.000. O litro é menor que o metro cúbico; por isso, o número de litros precisa ser maior que o número de metros cúbicos.",
+    relacao: "1 m³ = 1.000 L ⇒ C = V × 1.000 L/m³",
+    microquestao: {
+      pergunta: "O tanque de um caminhão-pipa tem volume interno de 4,5 m³. Qual é sua capacidade em litros?",
+      alternativas: ["45 L","450 L","4.500 L","45.000 L"],
+      correta: 2,
+      feedbackCorreto: "Correto: são 1.000 L para cada metro cúbico. Assim, 4,5 m³ × 1.000 L/m³ = 4.500 L.",
+      feedbackErro: "Use o número de litros de 1 m³ como fator e multiplique por 4,5. Para conferir, divida sua resposta por 1.000: o resultado deve ser 4,5.",
+    },
+    estrategia: "Veja se o volume está em m³. Escreva quantos litros correspondem a 1 m³ e multiplique essa quantidade pelo número de metros cúbicos. Confira com a divisão: ela deve devolver o volume inicial.",
+    armadilha: "Erro comum: trocar o fator 1.000 por 100 ou por 10.000. No exemplo da piscina, responder 700 L ou 70.000 L. Parece plausível porque todos esses fatores são potências de 10 e só muda a quantidade de zeros; além disso, 100 = 10 × 10 aparece na conversão de m² para dm². Está errado porque o volume tem três dimensões: 100 leva em conta só duas, e 10.000 usa um fator 10 a mais. O raciocínio correto é usar o fator 10 uma vez por dimensão: 10 × 10 × 10 = 1.000. Assim, 7 m³ correspondem a 7.000 L.",
+  }),
+  item25CentimetroCubicoParaLitro: criarGuiaFocado({
+    titulo: "Passe de centímetros cúbicos para litros",
+    introducao: "Descubra quantos grupos de 1.000 cm³ existem no volume; cada grupo forma um litro.",
+    diagrama: ["Confira se está em cm³","Lembre os cm³ de 1 L","Divida em grupos","Confira multiplicando"],
+    ideia: "Para passar de centímetros cúbicos para litros, dividimos por 1.000, o número de centímetros cúbicos que formam 1 L. O que a relação calcula: a capacidade em litros que corresponde a um volume em cm³. Símbolos: V é o volume em cm³; C é a capacidade em L; 1.000 cm³/L significa 1.000 centímetros cúbicos para cada litro. Por que funciona: 1 L = 1 dm³ e 1 dm = 10 cm. Nas três dimensões, 1 dm³ = 10 cm × 10 cm × 10 cm = 1.000 cm³. Por isso, cada grupo de 1.000 cm³ forma 1 L, e a divisão conta esses grupos. Quando se aplica: quando o volume está em cm³ e a resposta é pedida em litros; a divisão pode dar um número decimal. Unidades: ao dividir cm³ por cm³/L, cm³ se cancela e sobra L. Exemplo: uma mochila com volume interno de 35.000 cm³ tem capacidade de 35.000 cm³ ÷ (1.000 cm³/L) = 35 L. Erro comum: multiplicar por 1.000. O litro é maior que o centímetro cúbico; por isso, o número de litros precisa ser menor que o número de centímetros cúbicos.",
+    relacao: "1 L = 1.000 cm³ ⇒ C = V ÷ (1.000 cm³/L)",
+    microquestao: {
+      pergunta: "Uma panela tem volume interno de 8.500 cm³. Qual é sua capacidade em litros?",
+      alternativas: ["0,85 L","8,5 L","85 L","850 L"],
+      correta: 1,
+      feedbackCorreto: "Correto: cada 1.000 cm³ formam 1 L. Assim, 8.500 cm³ ÷ (1.000 cm³/L) = 8,5 L.",
+      feedbackErro: "Conte quantos grupos de 1.000 cm³ há em 8.500 cm³; a resposta pode ser decimal. Para conferir, multiplique o número de litros por 1.000: o resultado deve ser 8.500.",
+    },
+    estrategia: "Veja se o volume está em cm³. Escreva quantos centímetros cúbicos formam 1 L e divida o volume em grupos desse tamanho. Confira com a multiplicação: ela deve devolver o volume inicial.",
+    armadilha: "Erro comum: usar 10 ou 100 como divisor. No exemplo da mochila, responder 3.500 L ou 350 L. Parece plausível porque 10 cm = 1 dm e 100 cm² = 1 dm². Está errado porque a primeira igualdade compara comprimentos e a segunda compara áreas; o volume tem três dimensões. O raciocínio correto é usar o fator 10 em cada dimensão: 10 × 10 × 10 = 1.000. Assim, 35.000 cm³ correspondem a 35 L.",
+  }),
 });

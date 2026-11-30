@@ -3611,6 +3611,45 @@
         {titulo: "Conclua com a equivalência em litros", explicacao: "A contagem por camadas e o cálculo do volume levam à mesma capacidade.", expressao: "Alternativa C — 1.000 L", foco: "1.000 L", final: true, answer: "1.000 L"},
       ],
     },
+    // Item 25 — Cálculos — Unidades de comprimento, área, volume e capacidade; conversões
+    "geo-90": {
+      guiaRevisado: "item25MetroCubicoParaLitro",
+      passosResolucao: [
+        {titulo: "Identifique a capacidade pedida", explicacao: "É preciso descobrir quantos litros o reservatório comporta.", expressao: "capacidade = ? L", foco: "? L"},
+        {titulo: "Registre o volume do reservatório", explicacao: "O volume interno, dado no enunciado e na figura, será chamado de V.", expressao: "V = 2 m³", foco: "2 m³"},
+        {titulo: "Relacione decímetro cúbico e litro", explicacao: "Um decímetro cúbico é o volume de um cubo de aresta 1 dm e equivale a um litro.", expressao: "1 dm³ = 1 L", foco: "1 dm³ = 1 L"},
+        {titulo: "Relacione metro e decímetro", explicacao: "Como o litro se relaciona com o dm³, escreva o metro em decímetros.", expressao: "1 m = 10 dm", foco: "10 dm"},
+        {titulo: "Use a conversão nas três dimensões", explicacao: "Um metro cúbico é o volume de um cubo de aresta 1 m. Troque cada uma das três dimensões de 1 m por 10 dm.", expressao: "1 m³ = 10 dm × 10 dm × 10 dm", foco: "10 dm × 10 dm × 10 dm"},
+        {titulo: "Multiplique as duas primeiras dimensões", explicacao: "10 dm × 10 dm = 100 dm². Ainda falta multiplicar pela terceira dimensão.", expressao: "1 m³ = 100 dm² × 10 dm", foco: "100 dm²"},
+        {titulo: "Multiplique pela terceira dimensão", explicacao: "100 × 10 = 1.000, e dm² × dm = dm³.", expressao: "1 m³ = 1.000 dm³", foco: "1.000 dm³"},
+        {titulo: "Troque decímetros cúbicos por litros", explicacao: "Cada dm³ equivale a 1 L. Portanto, o número não muda, só a unidade.", expressao: "1 m³ = 1.000 L", foco: "1.000 L"},
+        {titulo: "Escreva a relação da capacidade", explicacao: "Cada metro cúbico corresponde a 1.000 L. Por isso, multiplicamos o volume por esse fator.", expressao: "C = V × 1.000 L/m³", foco: "1.000 L/m³"},
+        {titulo: "Interprete os símbolos e as unidades", explicacao: "V é o volume em m³, e C é a capacidade em litros. No produto, m³ se cancela e sobra L.", expressao: "m³ × L/m³ = L", foco: "L/m³"},
+        {titulo: "Substitua o volume", explicacao: "Troque V pelo volume do reservatório.", expressao: "C = 2 m³ × 1.000 L/m³", foco: "2 m³"},
+        {titulo: "Multiplique pelo fator de conversão", explicacao: "2 × 1.000 = 2.000, com a unidade litro.", expressao: "C = 2.000 L", foco: "2.000 L"},
+        {titulo: "Confira com a operação inversa", explicacao: "Divida a capacidade pelo número de litros de cada metro cúbico. O resultado é o volume do enunciado.", expressao: "2.000 L ÷ (1.000 L/m³) = 2 m³", foco: "2 m³"},
+        {titulo: "Conclua com a capacidade", explicacao: "A conferência confirma quantos litros o reservatório comporta.", expressao: "Alternativa C — 2.000 L", foco: "2.000 L", final: true, answer: "2.000 L"},
+      ],
+    },
+    "geo-96": {
+      guiaRevisado: "item25CentimetroCubicoParaLitro",
+      passosResolucao: [
+        {titulo: "Identifique a capacidade pedida", explicacao: "É preciso descobrir a quantos litros corresponde o volume dado.", expressao: "capacidade = ? L", foco: "? L"},
+        {titulo: "Registre o volume dado", explicacao: "O volume, dado no enunciado e na figura, será chamado de V.", expressao: "V = 60.000 cm³", foco: "60.000 cm³"},
+        {titulo: "Relacione litro e decímetro cúbico", explicacao: "Um litro equivale a um decímetro cúbico, o volume de um cubo de aresta 1 dm.", expressao: "1 L = 1 dm³", foco: "1 L = 1 dm³"},
+        {titulo: "Relacione decímetro e centímetro", explicacao: "Como o volume está em cm³, escreva o decímetro em centímetros.", expressao: "1 dm = 10 cm", foco: "10 cm"},
+        {titulo: "Use a conversão nas três dimensões", explicacao: "Troque cada uma das três dimensões de 1 dm por 10 cm.", expressao: "1 dm³ = 10 cm × 10 cm × 10 cm", foco: "10 cm × 10 cm × 10 cm"},
+        {titulo: "Multiplique as duas primeiras dimensões", explicacao: "10 cm × 10 cm = 100 cm². Ainda falta multiplicar pela terceira dimensão.", expressao: "1 dm³ = 100 cm² × 10 cm", foco: "100 cm²"},
+        {titulo: "Multiplique pela terceira dimensão", explicacao: "100 × 10 = 1.000, e cm² × cm = cm³.", expressao: "1 dm³ = 1.000 cm³", foco: "1.000 cm³"},
+        {titulo: "Troque o decímetro cúbico por litro", explicacao: "Como 1 dm³ equivale a 1 L, um litro também equivale a 1.000 cm³.", expressao: "1 L = 1.000 cm³", foco: "1.000 cm³"},
+        {titulo: "Escreva a relação da capacidade", explicacao: "Cada grupo de 1.000 cm³ forma 1 L. A divisão conta quantos grupos há no volume.", expressao: "C = V ÷ (1.000 cm³/L)", foco: "1.000 cm³/L"},
+        {titulo: "Interprete os símbolos e as unidades", explicacao: "V é o volume em cm³, e C é a capacidade em litros. Na divisão, cm³ se cancela e sobra L.", expressao: "cm³ ÷ (cm³/L) = L", foco: "cm³/L"},
+        {titulo: "Substitua o volume", explicacao: "Troque V pelo volume dado.", expressao: "C = 60.000 cm³ ÷ (1.000 cm³/L)", foco: "60.000 cm³"},
+        {titulo: "Divida pelo volume de um litro", explicacao: "60.000 ÷ 1.000 = 60, com a unidade litro.", expressao: "C = 60 L", foco: "60 L"},
+        {titulo: "Confira com a operação inversa", explicacao: "Multiplique a capacidade pelo número de centímetros cúbicos de cada litro. O resultado é o volume do enunciado.", expressao: "60 L × 1.000 cm³/L = 60.000 cm³", foco: "60.000 cm³"},
+        {titulo: "Conclua com a capacidade", explicacao: "A conferência confirma quantos litros correspondem ao volume dado.", expressao: "Alternativa B — 60 L", foco: "60 L", final: true, answer: "60 L"},
+      ],
+    },
   };
   perguntas.forEach((questao) => {
     const revisao = revisoes[questao.aprenderId];
