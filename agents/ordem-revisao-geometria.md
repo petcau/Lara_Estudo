@@ -24,7 +24,7 @@ Os itens seguem a ordem dos capítulos e dos assuntos em `geometria-enem.js`. De
 | 16 | Conceitos — Comprimento da circunferência; área do círculo, do setor e da coroa | 1 | Copilot | Não | — | 6 |
 | 17 | Cálculos — Comprimento da circunferência; área do círculo, do setor e da coroa | 7 | Copilot | Não | — | 6 |
 | 18 | Conceitos — Áreas de triângulos, quadriláteros e círculo | 3 | Copilot | Não | — | 6 |
-| 19 | Cálculos — Áreas de triângulos, quadriláteros e círculo | 34 | Antigravity | Não | — | 7 |
+| 19 | Cálculos — Áreas de triângulos, quadriláteros e círculo | 34 | Antigravity | Sim | 1239e8d | 7 |
 | 20 | Cálculos — Figuras compostas e regiões sombreadas | 2 | Claude Code | Não | — | 8 |
 | 21 | Problemas — Figuras compostas e regiões sombreadas | 2 | Claude Code | Não | — | 8 |
 | 22 | Cálculos — Problemas do cotidiano: pisos, terrenos, pintura, custo por m² | 4 | Claude Code | Não | — | 8 |
@@ -34,10 +34,10 @@ Os itens seguem a ordem dos capítulos e dos assuntos em `geometria-enem.js`. De
 | 26 | Problemas — Unidades de comprimento, área, volume e capacidade; conversões | 3 | Claude Code | Não | — | 8 |
 | 27 | Conceitos — Litro e dm³; massa, tempo e velocidade | 1 | Claude Code | Não | — | 8 |
 | 28 | Cálculos — Litro e dm³; massa, tempo e velocidade | 5 | Claude Code | Não | — | 8 |
-| 29 | Problemas — Litro e dm³; massa, tempo e velocidade | 5 | — | Não | — | — |
-| 30 | Conceitos — Prismas e cubo: área total e volume | 1 | — | Não | — | — |
-| 31 | Cálculos — Prismas e cubo: área total e volume | 14 | — | Não | — | — |
-| 32 | Problemas — Prismas e cubo: área total e volume | 7 | — | Não | — | — |
+| 29 | Problemas — Litro e dm³; massa, tempo e velocidade | 5 | Antigravity | Não | — | 9 |
+| 30 | Conceitos — Prismas e cubo: área total e volume | 1 | Antigravity | Não | — | 9 |
+| 31 | Cálculos — Prismas e cubo: área total e volume | 14 | Antigravity | Não | — | 9 |
+| 32 | Problemas — Prismas e cubo: área total e volume | 7 | Antigravity | Não | — | 9 |
 
 ## Totais e sobreposição
 
