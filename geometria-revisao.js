@@ -3650,6 +3650,27 @@
         {titulo: "Conclua com a capacidade", explicacao: "A conferência confirma quantos litros correspondem ao volume dado.", expressao: "Alternativa B — 60 L", foco: "60 L", final: true, answer: "60 L"},
       ],
     },
+    // Item 27 — Conceitos — Litro e dm³; massa, tempo e velocidade
+    "geo-83": {
+      guiaRevisado: "item27CubinhosCapacidade",
+      passosResolucao: [
+        {titulo: "Identifique a equivalência pedida", explicacao: "O litro (L) mede capacidade. A pergunta é qual volume, entre as alternativas, comporta exatamente 1 L. Para descobrir, vamos achar a capacidade do cubo da figura.", expressao: "capacidade = ?", foco: "capacidade = ?"},
+        {titulo: "Registre a aresta do cubo", explicacao: "A figura mostra um cubo com esta medida em cada aresta.", expressao: "a = 1 dm", foco: "1 dm"},
+        {titulo: "Escreva a aresta em centímetros", explicacao: "O decímetro é a décima parte do metro: 100 cm ÷ 10 = 10 cm. Em centímetros, será possível contar cubinhos de 1 cm³.", expressao: "1 dm = 10 cm", foco: "1 dm"},
+        {titulo: "Escreva a fórmula do volume do cubo", explicacao: "O volume é o produto de comprimento, largura e altura. No cubo, as três medidas são iguais à aresta.", expressao: "V = a × a × a", foco: "a × a × a"},
+        {titulo: "Interprete os símbolos", explicacao: "a é a aresta, em cm; V é o volume, em cm³, porque cm × cm × cm = cm³.", expressao: "a em cm → V em cm³", foco: "cm³"},
+        {titulo: "Substitua a aresta na fórmula", explicacao: "Troque cada a por 10 cm.", expressao: "V = 10 cm × 10 cm × 10 cm", foco: "10 cm"},
+        {titulo: "Multiplique as medidas da base", explicacao: "10 × 10 = 100; a área da base fica em cm².", expressao: "V = 100 cm² × 10 cm", foco: "100 cm²"},
+        {titulo: "Multiplique pela altura", explicacao: "100 × 10 = 1.000; o volume fica em cm³.", expressao: "V = 1.000 cm³", foco: "1.000 cm³"},
+        {titulo: "Relembre quanto cabe em um cubinho", explicacao: "Em um cubinho com 1 cm de aresta cabe exatamente 1 mililitro (mL).", expressao: "1 cm³ = 1 mL", foco: "1 mL"},
+        {titulo: "Troque centímetros cúbicos por mililitros", explicacao: "Cada um dos 1.000 cubinhos comporta 1 mL.", expressao: "1.000 cm³ = 1.000 mL", foco: "1.000 mL"},
+        {titulo: "Escreva a capacidade do cubo em litros", explicacao: "Mili é a milésima parte: 1.000 mL formam 1 litro. Então, o cubo da figura comporta exatamente 1 L.", expressao: "capacidade = 1.000 mL = 1 L", foco: "1 L"},
+        {titulo: "Substitua a aresta em decímetros", explicacao: "Volte à fórmula V = a × a × a para escrever o volume do mesmo cubo em outra unidade. Agora, troque cada a pela medida da figura.", expressao: "V = 1 dm × 1 dm × 1 dm", foco: "1 dm"},
+        {titulo: "Multiplique as arestas em decímetros", explicacao: "1 × 1 × 1 = 1; o volume fica em dm³, porque dm × dm × dm = dm³.", expressao: "V = 1 dm³", foco: "1 dm³"},
+        {titulo: "Verifique comparando os quatro volumes", explicacao: "Na alternativa C, o volume é o do cubo da figura: 1.000 cm³, onde cabe 1 L. A e B são menores que 1.000 cm³. D é maior, porque um cubo de aresta 1 m é maior que um cubo de aresta 1 dm. Só C corresponde a 1 L.", expressao: "A: 1 cm³ < B: 10 cm³ < C: 1.000 cm³ < D: 1 m³", foco: "C: 1.000 cm³"},
+        {titulo: "Conclua com a alternativa", explicacao: "O cubo da figura comporta 1 L e tem volume de 1 dm³. Portanto, um litro corresponde a esse volume.", expressao: "Alternativa C — 1 dm³", foco: "1 dm³", final: true, answer: "1 dm³"},
+      ],
+    },
   };
   perguntas.forEach((questao) => {
     const revisao = revisoes[questao.aprenderId];
