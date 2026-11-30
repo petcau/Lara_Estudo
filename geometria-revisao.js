@@ -2221,6 +2221,23 @@
         {titulo: "Indicar a alternativa correspondente", explicacao: "A alternativa correta expressa a relação demonstrada entre o lado e o raio.", expressao: "Alternativa B — Ao raio", foco: "Ao raio", final: true, answer: "Ao raio"},
       ],
     },
+    // Item 15 — Cálculos — polígonos inscritos e circunscritos; ladrilhamento
+    "geo-material-79": {
+      guiaRevisado: "item15HexagonoInscrito",
+      passosResolucao: [
+        {titulo: "Identificar a medida pedida", explicacao: "É preciso encontrar a medida de cada lado do hexágono regular.", expressao: "medida de cada lado", foco: "lado"},
+        {titulo: "Separar os dados da construção", explicacao: "O polígono tem seis lados iguais e está inscrito numa circunferência cujo raio mede 7 cm.", expressao: "hexágono regular; raio = 7 cm", foco: "7 cm"},
+        {titulo: "Relacionar o ângulo central e os setores", explicacao: "Os seis ângulos centrais iguais completam a volta de 360°.", expressao: "360° ÷ 6 = 60°", foco: "60°"},
+        {titulo: "Relacionar raios e ângulos da base", explicacao: "Os dois raios são lados iguais do triângulo; os ângulos opostos a lados iguais também são iguais.", expressao: "raios iguais ⇒ ângulos da base iguais", foco: "ângulos da base"},
+        {titulo: "Encontrar a soma dos ângulos da base", explicacao: "Subtraia o ângulo central da soma dos ângulos internos do triângulo.", expressao: "180° − 60° = 120°", foco: "120°"},
+        {titulo: "Determinar cada ângulo da base", explicacao: "Divida igualmente a soma encontrada entre os dois ângulos da base.", expressao: "120° ÷ 2 = 60°", foco: "÷ 2"},
+        {titulo: "Verificar a soma dos ângulos", explicacao: "Some as medidas dos três ângulos internos do triângulo.", expressao: "60° + 60° + 60° = 180°", foco: "60° + 60°"},
+        {titulo: "Classificar o triângulo central", explicacao: "Os três ângulos do triângulo têm a mesma medida, portanto ele é equilátero.", expressao: "60° = 60° = 60° ⇒ triângulo equilátero", foco: "triângulo equilátero"},
+        {titulo: "Relacionar os lados do triângulo", explicacao: "O raio e o lado do hexágono são lados do triângulo equilátero, portanto têm a mesma medida.", expressao: "lado do hexágono = raio", foco: "raio"},
+        {titulo: "Substituir o raio conhecido", explicacao: "Substitua o raio pelo valor fornecido no enunciado.", expressao: "lado = 7 cm", foco: "7 cm"},
+        {titulo: "Indicar a alternativa correspondente", explicacao: "A alternativa B apresenta a medida obtida para cada lado.", expressao: "Alternativa B — 7 cm", foco: "7 cm", final: true, answer: "7 cm"},
+      ],
+    },
   };
   perguntas.forEach((questao) => {
     const revisao = revisoes[questao.aprenderId];

@@ -724,4 +724,21 @@ Object.assign(guiasGeometriaFocados, {
     estrategia: "Divida 360° pelos seis setores; depois, use os dois raios iguais e a soma angular do triângulo para determinar os ângulos da base.",
     armadilha: "Erro comum: confundir o diâmetro com o segmento entre vértices consecutivos. Parece plausível porque ambos ligam pontos da circunferência. Está errado porque o diâmetro une vértices opostos, mas o lado do hexágono une vértices vizinhos. O raciocínio correto é identificar o ângulo central correspondente antes de analisar o triângulo formado.",
   }),
+  // Item 15 — Cálculos — polígonos inscritos e circunscritos; ladrilhamento
+  item15HexagonoInscrito: criarGuiaFocado({
+    titulo: "Use o raio para compreender o hexágono inscrito",
+    introducao: "Derive os ângulos do triângulo central antes de comparar os segmentos da construção.",
+    diagrama: ["seis partes iguais", "360° na volta", "raios consecutivos", "ângulos do triângulo central"],
+    ideia: "Num hexágono regular inscrito, os seis ângulos centrais iguais completam uma volta. Se α representa cada ângulo central, α = 360° ÷ 6 = 60°. No triângulo formado por dois raios consecutivos, os ângulos opostos aos raios são iguais. Como a soma dos ângulos internos do triângulo é 180°, cada ângulo da base β = (180° − α) ÷ 2 = 60°. As medidas angulares são expressas em graus e as relações aplicam-se ao hexágono regular inscrito. Exemplo: numa circunferência de raio 4,5 cm, determine α e β sem calcular comprimentos. Erro comum: tratar o diâmetro, que liga vértices opostos, como se fosse o segmento que une vértices consecutivos; localize primeiro o setor central.",
+    relacao: "α = 360° ÷ 6 = 60°; β = (180° − α) ÷ 2 = 60°.",
+    microquestao: {
+      pergunta: "Um hexágono regular divide a circunferência em seis setores centrais iguais. Qual é a medida de cada ângulo central?",
+      alternativas: ["30°", "60°", "90°", "120°"],
+      correta: 1,
+      feedbackCorreto: "Correto. Os seis ângulos centrais iguais completam os 360 graus de uma volta.",
+      feedbackErro: "Divida os 360 graus da volta completa igualmente pelos seis setores.",
+    },
+    estrategia: "Divida a volta pelos seis setores e use os ângulos iguais e a soma de 180° no triângulo central.",
+    armadilha: "Erro comum: usar o diâmetro no lugar do segmento entre vértices consecutivos. Parece plausível porque ambos são cordas. Está errado porque o diâmetro atravessa o centro e liga vértices opostos, enquanto o lado liga vértices vizinhos. O raciocínio correto é identificar o setor central e usar as propriedades do triângulo formado.",
+  }),
 });
