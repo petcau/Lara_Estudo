@@ -775,6 +775,39 @@ Object.assign(guiasGeometriaFocados, {
     estrategia: "Identifique o raio e o valor de π; escreva A = πr², substitua, calcule primeiro a potência, depois a multiplicação e registre a unidade quadrada.",
     armadilha: "Erro comum: usar 2πr, que calcula o comprimento da circunferência, no lugar da área. Parece plausível porque a relação do contorno também contém π e o raio. Está errado porque o contorno mede comprimento e tem unidade linear; a questão pede superfície, cuja unidade é quadrada. O raciocínio correto é elevar o raio ao quadrado e usar a relação de área do círculo.",
   }),
+  // Item 18 — Conceitos — áreas de triângulos, quadriláteros e círculo
+  item18AreaTriangulo: criarGuiaFocado({
+    titulo: "Relacione um triângulo com um paralelogramo",
+    introducao: "Use duas cópias congruentes do triângulo e a altura perpendicular para compreender sua área.",
+    diagrama: ["base escolhida", "altura perpendicular", "duas cópias", "paralelogramo formado"],
+    ideia: "Duas cópias congruentes de um triângulo podem ser reunidas para formar um paralelogramo. A base do triângulo corresponde a uma base desse paralelogramo, e a altura é a distância perpendicular entre as bases. Portanto, a área de um triângulo é metade da área do paralelogramo correspondente: A_triângulo = (b × h) ÷ 2, em que b é a base e h é a altura perpendicular. A é área, e áreas usam unidades quadradas; o raciocínio vale para qualquer triângulo quando se toma a altura perpendicular à base escolhida. Exemplo: base 12 cm e altura 5 cm formam um paralelogramo de área 60 cm²; cada uma das duas cópias triangulares ocupa 30 cm². Erro comum: usar um lado inclinado como altura sem confirmar a perpendicularidade.",
+    relacao: "A_triângulo = (base × altura perpendicular) ÷ 2; A_triângulo = área, base = lado escolhido e altura = distância perpendicular à base.",
+    microquestao: {
+      pergunta: "Duas cópias congruentes de um triângulo formam um paralelogramo. Que parte da área desse paralelogramo corresponde a cada triângulo?",
+      alternativas: ["A área inteira.", "Metade da área.", "O dobro da área.", "Um quarto da área."],
+      correta: 1,
+      feedbackCorreto: "Isso. As duas cópias congruentes dividem igualmente a área do paralelogramo.",
+      feedbackErro: "As duas peças são congruentes e, juntas, compõem o paralelogramo; compare a área total entre as duas peças iguais.",
+    },
+    estrategia: "Escolha a base, identifique a distância perpendicular correspondente e pense no paralelogramo formado por duas cópias iguais do triângulo.",
+    armadilha: "Erro comum: tomar um lado inclinado como altura sem verificar que forma 90° com a base. Parece plausível porque o lado inclinado também liga vértices e pode parecer uma dimensão do triângulo. Está errado porque a altura mede a distância perpendicular à base, não necessariamente o comprimento de um lado. O raciocínio correto é usar a altura perpendicular à base escolhida antes de relacionar as áreas.",
+  }),
+  item18AreaParalelogramo: criarGuiaFocado({
+    titulo: "Compare o paralelogramo com um retângulo",
+    introducao: "Uma transformação por recorte e deslocamento permite comparar áreas sem alterar a superfície.",
+    diagrama: ["base", "altura perpendicular", "recortar uma ponta", "deslocar sem perda"],
+    ideia: "Ao recortar uma ponta de um paralelogramo e deslocá-la para o lado oposto, forma-se um retângulo de mesma base e mesma altura perpendicular. Se b é a base e h é a altura perpendicular, então A_retângulo = b × h e, pela conservação da área, A_paralelogramo = b × h. O recorte apenas muda a posição de uma parte, sem retirar nem acrescentar superfície; por isso, as áreas das duas figuras são iguais. A altura é a distância perpendicular entre as bases, e área é medida em unidades quadradas. A ideia vale para retângulos e paralelogramos. Exemplo: um paralelogramo com base 7 cm e altura perpendicular 3 cm pode ser rearranjado num retângulo com essas mesmas dimensões, sem alteração de área. Erro comum: usar o lado inclinado como altura, embora o lado possa não ser perpendicular à base.",
+    relacao: "A_retângulo = base × altura perpendicular; como o paralelogramo pode ser rearranjado em um retângulo de mesma base e altura, A_paralelogramo = base × altura perpendicular.",
+    microquestao: {
+      pergunta: "Ao recortar e deslocar uma ponta de um paralelogramo para formar um retângulo, o que permanece igual?",
+      alternativas: ["A área da figura.", "O comprimento de todos os lados.", "A medida de cada ângulo.", "A inclinação dos lados."],
+      correta: 0,
+      feedbackCorreto: "Correto. O recorte e o deslocamento mudam a forma, mas conservam a área.",
+      feedbackErro: "A peça apenas muda de posição; não se retira nem se acrescenta superfície.",
+    },
+    estrategia: "Marque a base e a distância perpendicular entre as bases; acompanhe o recorte deslocado até completar um retângulo, conservando a área e usando b × h.",
+    armadilha: "Erro comum: usar o lado inclinado do paralelogramo como altura. Parece plausível porque esse lado é visível e pode parecer a dimensão vertical da figura. Está errado porque a altura é a distância perpendicular entre as bases; um lado oblíquo geralmente mede outra distância. O raciocínio correto é identificar a perpendicular à base e comparar com o retângulo de mesma base e altura.",
+  }),
   // Item 19 — Cálculos — Áreas de triângulos, quadriláteros e círculo
   item19AreaTriangulo: criarGuiaFocado({
     titulo: "Relacione base, altura perpendicular e a metade do paralelogramo",

@@ -2350,6 +2350,42 @@
         {titulo: "Indicar a alternativa correspondente", explicacao: "A alternativa D apresenta o valor calculado.", expressao: "Alternativa D — 314 cm²", foco: "314 cm²", final: true, answer: "314 cm²"},
       ],
     },
+    // Item 18 — Conceitos — áreas de triângulos, quadriláteros e círculo
+    "geo-6": {
+      guiaRevisado: "item18AreaTriangulo",
+      passosResolucao: [
+        {titulo: "Identificar a grandeza pedida", explicacao: "A questão pede a expressão da área de um triângulo.", expressao: "área de um triângulo", foco: "área"},
+        {titulo: "Construir o paralelogramo correspondente", explicacao: "Duas cópias congruentes do triângulo podem ser unidas para formar um paralelogramo.", expressao: "duas cópias congruentes → paralelogramo", foco: "paralelogramo"},
+        {titulo: "Relacionar as áreas das figuras", explicacao: "Como o paralelogramo é composto por duas cópias iguais, cada triângulo ocupa metade de sua área.", expressao: "A_triângulo = A_paralelogramo ÷ 2", foco: "÷ 2"},
+        {titulo: "Interpretar base e altura", explicacao: "A base é o lado escolhido e a altura correspondente é a distância perpendicular a essa base.", expressao: "altura ⟂ base", foco: "⟂"},
+        {titulo: "Verificar a unidade resultante", explicacao: "Como a grandeza é área, a unidade deve estar ao quadrado.", expressao: "unidade²", foco: "unidade²"},
+        {titulo: "Escrever a expressão da área", explicacao: "Como a área resulta do produto das dimensões perpendiculares, a expressão procurada é metade do produto base-altura.", expressao: "(base × altura) ÷ 2", foco: "(base × altura)"},
+        {titulo: "Indicar a alternativa correspondente", explicacao: "A alternativa C expressa a relação demonstrada.", expressao: "Alternativa C — base × altura ÷ 2", foco: "base × altura ÷ 2", final: true, answer: "base × altura ÷ 2"},
+      ],
+    },
+    "geo-46": {
+      guiaRevisado: "item18AreaParalelogramo",
+      passosResolucao: [
+        {titulo: "Identificar a grandeza pedida", explicacao: "A questão pede a expressão da área do retângulo.", expressao: "área do retângulo", foco: "área"},
+        {titulo: "Interpretar as dimensões nomeadas", explicacao: "b representa a base e h representa a altura do retângulo.", expressao: "b = base; h = altura", foco: "b = base"},
+        {titulo: "Reconhecer a perpendicularidade", explicacao: "No retângulo, a altura forma 90° com a base.", expressao: "h ⟂ b", foco: "h ⟂ b"},
+        {titulo: "Relacionar dimensões e superfície", explicacao: "A superfície pode ser organizada em fileiras e colunas de unidades quadradas, correspondentes às duas dimensões.", expressao: "fileiras e colunas de unidades quadradas", foco: "unidades quadradas"},
+        {titulo: "Distinguir área de perímetro", explicacao: "A área conta a superfície coberta; somar os lados mediria o contorno.", expressao: "superfície ≠ contorno", foco: "contorno"},
+        {titulo: "Escrever a relação da área", explicacao: "A área é o produto da base pela altura perpendicular.", expressao: "A = b × h", foco: "b × h"},
+        {titulo: "Selecionar a expressão de área", explicacao: "Entre as opções, a expressão que multiplica b por h mede a superfície do retângulo.", expressao: "Alternativa C — b × h", foco: "b × h", final: true, answer: "b × h"},
+      ],
+    },
+    "geo-47": {
+      guiaRevisado: "item18AreaParalelogramo",
+      passosResolucao: [
+        {titulo: "Identificar a grandeza pedida", explicacao: "A pergunta solicita a expressão que calcula a área do paralelogramo.", expressao: "área do paralelogramo", foco: "área"},
+        {titulo: "Identificar a base escolhida", explicacao: "A base é um dos lados paralelos que será usado na comparação.", expressao: "base do paralelogramo", foco: "base"},
+        {titulo: "Identificar a altura correspondente", explicacao: "A altura é a distância perpendicular entre a base escolhida e o lado paralelo oposto.", expressao: "altura ⟂ base", foco: "altura"},
+        {titulo: "Transformar a figura sem alterar a área", explicacao: "Um recorte pode ser deslocado para converter o paralelogramo num retângulo de mesma base e altura; esse retângulo equivalente tem dimensões base × altura.", expressao: "retângulo equivalente: base × altura", foco: "base × altura"},
+        {titulo: "Aplicar a conservação da área", explicacao: "O recorte e o deslocamento conservam a superfície; como o retângulo equivalente tem área base × altura, o paralelogramo tem a mesma relação.", expressao: "A_paralelogramo = base × altura", foco: "A_paralelogramo"},
+        {titulo: "Indicar a alternativa correspondente", explicacao: "A alternativa A apresenta a relação entre as dimensões perpendiculares que mede a área.", expressao: "Alternativa A — base × altura", foco: "base × altura", final: true, answer: "base × altura"},
+      ],
+    },
     // Item 19 — Cálculos — Áreas de triângulos, quadriláteros e círculo
     "geo-10": {
       guiaRevisado: "item19AreaTriangulo",
