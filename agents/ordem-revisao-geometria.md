@@ -34,10 +34,10 @@ Os itens seguem a ordem dos capítulos e dos assuntos em `geometria-enem.js`. De
 | 26 | Problemas — Unidades de comprimento, área, volume e capacidade; conversões | 3 | Claude Code | Não | — | 8 |
 | 27 | Conceitos — Litro e dm³; massa, tempo e velocidade | 1 | Claude Code | Não | — | 8 |
 | 28 | Cálculos — Litro e dm³; massa, tempo e velocidade | 5 | Claude Code | Não | — | 8 |
-| 29 | Problemas — Litro e dm³; massa, tempo e velocidade | 5 | — | Não | — | — |
-| 30 | Conceitos — Prismas e cubo: área total e volume | 1 | — | Não | — | — |
-| 31 | Cálculos — Prismas e cubo: área total e volume | 14 | — | Não | — | — |
-| 32 | Problemas — Prismas e cubo: área total e volume | 7 | — | Não | — | — |
+| 29 | Problemas — Litro e dm³; massa, tempo e velocidade | 5 | Antigravity | Não | — | 9 |
+| 30 | Conceitos — Prismas e cubo: área total e volume | 1 | Antigravity | Não | — | 9 |
+| 31 | Cálculos — Prismas e cubo: área total e volume | 14 | Antigravity | Não | — | 9 |
+| 32 | Problemas — Prismas e cubo: área total e volume | 7 | Antigravity | Não | — | 9 |
 
 ## Totais e sobreposição
 
