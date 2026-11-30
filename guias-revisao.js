@@ -1002,4 +1002,86 @@ Object.assign(guiasGeometriaFocados, {
     armadilha:
       "Erro comum: parar no volume ocupado Q quando a pergunta pede o que falta F, ou subtrair o número p diretamente da capacidade total (C − p). Parece plausível porque Q já aparece em litros e porque o sinal % pode passar despercebido em uma subtração rápida. Está errado porque Q mede apenas a parte já preenchida e p é uma taxa por 100, não um volume em litros: em um tanque de 200 L com 35% cheio, 70 L é o que já existe lá dentro e 200 − 35 = 165 mistura litros com porcentagem, enquanto o restante real é 200 − 70 = 130 L. O raciocínio correto é converter p% em fração de C e só então subtrair de C se a pergunta pedir o que falta.",
   }),
+  // Item 31 — Cálculos — Prismas e cubo: área total e volume (cobre também Item 32 — Problemas)
+  item31VolumeCubo: criarGuiaFocado({
+    titulo: "Eleve a medida da aresta ao cubo para calcular o volume",
+    introducao:
+      "O cubo é um prisma em que comprimento, largura e altura têm exatamente a mesma medida a; por isso, seu volume equivale ao produto de três fatores iguais à aresta.",
+    diagrama: [
+      "Identifique a aresta a",
+      "Escreva V = a³ = a · a · a",
+      "Multiplique em duas etapas",
+      "Registre a unidade cúbica",
+    ],
+    ideia:
+      "O volume de um cubo de aresta a é dado por V = a³ = a · a · a. O que a relação calcula: a quantidade de cubos unitários (como cubinhos de 1 cm de aresta) que preenchem completamente o espaço interno do cubo. Símbolos: V é o volume e a é a medida de cada aresta (todas as 12 arestas do cubo são iguais). Por que funciona: o cubo é um bloco retangular com comprimento, largura e altura iguais a a; sobre os a · a quadrados unitários da base apoia-se uma primeira camada de a · a cubos unitários e, empilhando a camadas iguais até a altura a, obtém-se (a · a) · a = a³ cubos unitários. Quando se aplica: a todo cubo cuja medida da aresta a seja conhecida. Unidades: se a está em cm ou m, o volume V resulta em cm³ ou m³. Exemplo: um cubo de aresta a = 6 cm tem volume V = 6³ = 6 · 6 · 6 = 36 · 6 = 216 cm³ (enquanto 3 · 6 = 18 cm representa apenas a soma de três arestas, 6² = 36 cm² é a área de uma única face e 6 · 36 = 216 cm² seria a área total das seis faces, em unidade quadrada). Erro comum: multiplicar a aresta por 3 (fazendo 3 · a em vez de a · a · a) ou parar na área de uma face (a²).",
+    relacao: "V = a³ = a · a · a",
+    microquestao: {
+      pergunta: "Um cubo possui aresta medindo 5 cm. Qual é o seu volume?",
+      alternativas: ["15 cm³", "25 cm³", "125 cm³", "150 cm³"],
+      correta: 2,
+      feedbackCorreto:
+        "Correto: multiplicando a aresta por ela mesma três vezes, V = 5³ = 5 · 5 · 5 = 25 · 5 = 125 cm³.",
+      feedbackErro:
+        "Em a³, o expoente 3 indica três fatores iguais a a: faça 5 · 5 = 25 e depois 25 · 5. Fazer 3 · 5 = 15 apenas soma três arestas, 25 é a área de uma face e 150 é a área total das seis faces.",
+    },
+    estrategia:
+      "Leia a medida da aresta a e escreva o produto explícito a · a · a para não confundir potência com multiplicação por 3. Multiplique os dois primeiros fatores, multiplique o resultado parcial pelo terceiro fator e registre a unidade elevada ao cubo.",
+    armadilha:
+      "Erro comum: calcular 3 · a (triplo da aresta) ou a² (área de uma face) em vez de a³. Parece plausível porque o expoente 3 traz o algarismo 3 e multiplicar duas vezes já envolve a própria aresta. Está errado porque o volume ocupa três dimensões perpendiculares: um cubo de aresta 6 cm comporta 6 camadas de 6 · 6 = 36 cubinhos de 1 cm³, totalizando 36 · 6 = 216 cm³, muito mais do que 3 · 6 = 18 ou 6 · 6 = 36. O raciocínio correto é multiplicar a por a e depois multiplicar novamente por a.",
+  }),
+  item31VolumeBlocoRetangular: criarGuiaFocado({
+    titulo: "Multiplique as três dimensões na mesma unidade para achar o volume",
+    introducao:
+      "Um bloco retangular (paralelepípedo reto-retângulo) tem três dimensões perpendiculares: comprimento, largura e altura. Seu volume é o produto dessas três medidas.",
+    diagrama: [
+      "Confira se a unidade é igual",
+      "Escreva V = c · ℓ · h",
+      "Multiplique duas dimensões",
+      "Multiplique pela terceira",
+    ],
+    ideia:
+      "O volume de um bloco retangular é dado por V = c · ℓ · h. O que a relação calcula: o espaço tridimensional ocupado pelo bloco ou a quantidade de cubos unitários que cabem em seu interior. Símbolos: V é o volume; c é o comprimento, ℓ é a largura e h é a altura. Por que funciona: o produto c · ℓ determina a área da base (quantos cubos unitários formam a primeira camada), e multiplicar pela altura h repete essa camada h vezes até preencher o sólido inteiro. Quando se aplica: a todo bloco retangular (caixas, aquários, tijolos, reservatórios retos) cujas três dimensões estejam na mesma unidade linear. Unidades: se c, ℓ e h estão em cm (ou em m), o volume V resulta em cm³ (ou em m³). Exemplo: um bloco de 9 cm × 7 cm × 2 cm tem base 9 · 7 = 63 cm² e volume V = 63 · 2 = 126 cm³. Erro comum: multiplicar apenas duas dimensões (obtendo a área de uma face), somar as três medidas (9 + 7 + 2 = 18) em vez de multiplicá-las, ou dobrar o produto final sem motivo.",
+    relacao: "V = c · ℓ · h",
+    microquestao: {
+      pergunta: "Um bloco retangular mede 7 cm de comprimento, 5 cm de largura e 3 cm de altura. Qual é o seu volume?",
+      alternativas: ["15 cm³", "35 cm³", "105 cm³", "210 cm³"],
+      correta: 2,
+      feedbackCorreto:
+        "Correto: multiplicando as três dimensões, V = 7 · 5 · 3 = 35 · 3 = 105 cm³.",
+      feedbackErro:
+        "Multiplique as três dimensões entre si: primeiro 7 · 5 = 35 (que é só a área da base) e depois 35 · 3. Somar 7 + 5 + 3 (15) não mede volume, e 210 é o dobro do volume real.",
+    },
+    estrategia:
+      "Verifique se comprimento, largura e altura estão na mesma unidade. Substitua os três valores em V = c · ℓ · h, efetue o produto em duas etapas (primeiro duas medidas, depois o resultado pela terceira) e confira a ordem de grandeza e a unidade cúbica.",
+    armadilha:
+      "Erro comum: parar após multiplicar duas dimensões, somar as três medidas ou dobrar o produto. Parece plausível porque duas dimensões já formam uma multiplicação e o bloco tem faces opostas em pares. Está errado porque o produto de apenas duas medidas (como 9 · 7 = 63 no exemplo 9 cm × 7 cm × 2 cm) mede apenas uma face em cm², a soma (9 + 7 + 2 = 18) mede comprimento linear e dobrar 126 para 252 conta o bloco duas vezes. O raciocínio correto é multiplicar exatamente as três dimensões uma vez cada.",
+  }),
+  item31VolumeCapacidadeLitros: criarGuiaFocado({
+    titulo: "Calcule o volume na unidade cúbica e converta para litros usando 1.000",
+    introducao:
+      "Problemas de capacidade em litros têm duas etapas fixas: primeiro achar o volume geométrico em cm³ ou m³, depois converter para litros pela equivalência correta.",
+    diagrama: [
+      "Ache V = c · ℓ · h",
+      "Observe se V está em cm³ ou m³",
+      "cm³ ÷ 1.000  ou  m³ × 1.000",
+      "Escreva a capacidade em L",
+    ],
+    ideia:
+      "Calcula-se primeiro o volume V = c · ℓ · h e depois converte-se para litros (L): se V está em cm³, C = V ÷ 1.000; se V está em m³, C = V × 1.000. O que as relações calculam: V mede o volume geométrico do recipiente e C mede sua capacidade em litros. Símbolos: c, ℓ e h são comprimento, largura e altura na mesma unidade; V é o volume (em cm³ ou m³); C é a capacidade em litros (L). Por que funciona: por definição, 1 litro equivale a 1 decímetro cúbico (1 dm³); como 1 dm = 10 cm, temos 1 L = 10 · 10 · 10 = 1.000 cm³ (logo cada grupo de 1.000 cm³ forma 1 L, dividindo por 1.000); e como 1 m = 10 dm, temos 1 m³ = 10 · 10 · 10 = 1.000 dm³ = 1.000 L (logo cada 1 m³ contém 1.000 L, multiplicando por 1.000). Quando se aplica: sempre que um recipiente tem dimensões lineares dadas e o enunciado pede a capacidade em litros. Unidades: dimensões em cm geram cm³ (dividir por 1.000 dá L); dimensões em m geram m³ (multiplicar por 1.000 dá L). Exemplos: uma caixa de 40 cm × 35 cm × 10 cm tem V = 40 · 35 · 10 = 1.400 · 10 = 14.000 cm³, logo C = 14.000 ÷ 1.000 = 14 L; um tanque de 4 m × 2 m × 2 m tem V = 4 · 2 · 2 = 16 m³, logo C = 16 × 1.000 = 16.000 L. Erro comum: dividir por 100 em vez de 1.000, multiplicar cm³ por 1.000 ou errar uma casa decimal na divisão por 1.000.",
+    relacao: "V = c · ℓ · h   ⇒   C(L) = V(cm³) ÷ 1.000   ou   C(L) = V(m³) × 1.000",
+    microquestao: {
+      pergunta: "Uma caixa retangular mede 45 cm de comprimento, 20 cm de largura e 20 cm de altura. Qual é sua capacidade em litros?",
+      alternativas: ["1,8 L", "18 L", "180 L", "1.800 L"],
+      correta: 1,
+      feedbackCorreto:
+        "Correto: o volume é V = 45 · 20 · 20 = 900 · 20 = 18.000 cm³ e, dividindo por 1.000, obtemos 18.000 ÷ 1.000 = 18 L.",
+      feedbackErro:
+        "Calcule primeiro o volume em cm³ (45 · 20 = 900 e 900 · 20 = 18.000 cm³). Como 1 L = 1.000 cm³, divida por 1.000 (corte exatamente três zeros).",
+    },
+    estrategia:
+      "Separe o problema em duas etapas: na etapa 1, multiplique as três dimensões (na mesma unidade) para encontrar V com sua unidade cúbica explícita (cm³ ou m³); na etapa 2, confira qual é a unidade de V para decidir se divide por 1.000 (cm³ → L) ou multiplica por 1.000 (m³ → L).",
+    armadilha:
+      "Erro comum: dividir por 100 ou por 10.000 ao passar de cm³ para litros, ou inverter a operação (dividir m³ por 1.000 em vez de multiplicar). Parece plausível porque 1 m tem 100 cm e os zeros das contas confundem a posição da vírgula. Está errado porque volume varia nas três dimensões (10³ = 1.000): no exemplo de 14.000 cm³, dividir por 100 daria 140 L (dez vezes maior que os 14 L reais) e dividir por 10.000 daria 1,4 L (dez vezes menor). O raciocínio correto é fixar 1 L = 1.000 cm³ (cm³ é unidade pequena → divide por 1.000) e 1 m³ = 1.000 L (m³ é unidade grande → multiplica por 1.000).",
+  }),
 });
