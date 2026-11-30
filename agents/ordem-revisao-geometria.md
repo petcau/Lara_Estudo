@@ -25,14 +25,14 @@ Os itens seguem a ordem dos capítulos e dos assuntos em `geometria-enem.js`. De
 | 17 | Cálculos — Comprimento da circunferência; área do círculo, do setor e da coroa | 7 | Copilot | Sim | abe37ca | 6 |
 | 18 | Conceitos — Áreas de triângulos, quadriláteros e círculo | 3 | Copilot | Sim | a2ce5b1 | 6 |
 | 19 | Cálculos — Áreas de triângulos, quadriláteros e círculo | 34 | Antigravity | Sim | 1239e8d | 7 |
-| 20 | Cálculos — Figuras compostas e regiões sombreadas | 2 | Claude Code | Não | — | 8 |
-| 21 | Problemas — Figuras compostas e regiões sombreadas | 2 | Claude Code | Não | — | 8 |
-| 22 | Cálculos — Problemas do cotidiano: pisos, terrenos, pintura, custo por m² | 4 | Claude Code | Não | — | 8 |
-| 23 | Problemas — Problemas do cotidiano: pisos, terrenos, pintura, custo por m² | 4 | Claude Code | Não | — | 8 |
-| 24 | Conceitos — Unidades de comprimento, área, volume e capacidade; conversões | 3 | Claude Code | Não | — | 8 |
-| 25 | Cálculos — Unidades de comprimento, área, volume e capacidade; conversões | 2 | Claude Code | Não | — | 8 |
-| 26 | Problemas — Unidades de comprimento, área, volume e capacidade; conversões | 3 | Claude Code | Não | — | 8 |
-| 27 | Conceitos — Litro e dm³; massa, tempo e velocidade | 1 | Claude Code | Não | — | 8 |
+| 20 | Cálculos — Figuras compostas e regiões sombreadas | 2 | Claude Code | Sim | 5ce4214 | 8 |
+| 21 | Problemas — Figuras compostas e regiões sombreadas | 2 | Claude Code | Sim | 5ce4214 | 8 |
+| 22 | Cálculos — Problemas do cotidiano: pisos, terrenos, pintura, custo por m² | 4 | Claude Code | Sim | 9f68bbd | 8 |
+| 23 | Problemas — Problemas do cotidiano: pisos, terrenos, pintura, custo por m² | 4 | Claude Code | Sim | 9f68bbd | 8 |
+| 24 | Conceitos — Unidades de comprimento, área, volume e capacidade; conversões | 3 | Claude Code | Sim | 124de2d | 8 |
+| 25 | Cálculos — Unidades de comprimento, área, volume e capacidade; conversões | 2 | Claude Code | Sim | 4a85c37 | 8 |
+| 26 | Problemas — Unidades de comprimento, área, volume e capacidade; conversões | 3 | Claude Code | Sim | 124de2d, 4a85c37 | 8 |
+| 27 | Conceitos — Litro e dm³; massa, tempo e velocidade | 1 | Claude Code | Sim | 81af032 | 8 |
 | 28 | Cálculos — Litro e dm³; massa, tempo e velocidade | 5 | Claude Code | Não | — | 8 |
 | 29 | Problemas — Litro e dm³; massa, tempo e velocidade | 5 | Antigravity | Sim | 99fec68 | 9 |
 | 30 | Conceitos — Prismas e cubo: área total e volume | 1 | Antigravity | Sim | 3158bb6 | 9 |
