@@ -741,6 +741,73 @@ Object.assign(guiasGeometriaFocados, {
     estrategia: "Divida a volta pelos seis setores e use os ângulos iguais e a soma de 180° no triângulo central.",
     armadilha: "Erro comum: usar o diâmetro no lugar do segmento entre vértices consecutivos. Parece plausível porque ambos são cordas. Está errado porque o diâmetro atravessa o centro e liga vértices opostos, enquanto o lado liga vértices vizinhos. O raciocínio correto é identificar o setor central e usar as propriedades do triângulo formado.",
   }),
+  // Item 16 — Conceitos — comprimento da circunferência e área do círculo
+  item16AreaCirculo: criarGuiaFocado({
+    titulo: "Entenda a área do círculo",
+    introducao: "Diferencie a superfície preenchida do contorno e use a relação da área.",
+    diagrama: ["área da superfície", "raio r", "elevar ao quadrado", "A = πr²"],
+    ideia: "A área de um círculo mede a superfície interna e o comprimento da circunferência mede o contorno. Se A é a área e r é o raio, então A = πr²: o raio é elevado ao quadrado porque a área ocupa duas dimensões e π ajusta o valor ao formato circular. O raio deve estar em unidade de comprimento e a área fica em unidade². Aplica-se a qualquer círculo conhecido o raio. Exemplo: para π = 3,14 e r = 3 cm, A = 3,14 × 3² = 28,26 cm². Erro comum: usar 2πr ou πd, que calculam o comprimento do contorno, não a área.",
+    relacao: "A = πr²; r = raio em unidade de comprimento, π = constante indicada no enunciado e A = área em unidade².",
+    microquestao: {
+      pergunta: "Use π = 3,14. Qual é a área de um círculo de raio 2 cm?",
+      alternativas: ["6,28 cm²", "12,56 cm²", "18,84 cm²", "25,12 cm²"],
+      correta: 1,
+      feedbackCorreto: "Certo. O quadrado de 2 cm é 4 cm² e 3,14 × 4 cm² = 12,56 cm².",
+      feedbackErro: "Eleve o raio ao quadrado e use a relação A = πr²; a unidade da resposta é cm².",
+    },
+    estrategia: "Separe superfície de contorno; para a área, eleve o raio ao quadrado e multiplique por π.",
+    armadilha: "Erro comum: tratar o comprimento do contorno como se fosse a área. Parece plausível porque as duas medidas envolvem o raio e π. Está errado porque o contorno é uma medida linear; a área mede uma superfície e tem unidade ao quadrado. O raciocínio correto é identificar se a pergunta trata da superfície ou do contorno antes de escolher uma relação.",
+  }),
+  // Item 17 — Cálculos — comprimento da circunferência e área do círculo
+  item17AreaCirculo: criarGuiaFocado({
+    titulo: "Calcule a área de um círculo pelo raio",
+    introducao: "Use o raio, o valor de π fornecido e unidades quadradas para medir a superfície do círculo.",
+    diagrama: ["centro e raio", "raio ao quadrado", "multiplicar por π", "área em unidade²"],
+    ideia: "A área A mede a superfície interna do círculo. Se r é a distância do centro à borda, então A = πr²: elevar r ao quadrado representa as duas dimensões da superfície, e multiplicar por π ajusta essa superfície ao formato circular. π é a constante indicada no enunciado; r deve estar em unidade de comprimento e A fica na unidade correspondente ao quadrado. Use a relação para encontrar áreas quando o raio está conhecido. Exemplo: com π = 3,14 e r = 7,5 cm, A = 3,14 × 7,5² = 3,14 × 56,25 = 176,625 cm². Erro comum: usar o raio sem elevá-lo ao quadrado, produzindo uma medida linear em vez de uma área.",
+    relacao: "A = πr²; r = raio, π = constante indicada, A = área; (unidade)² resulta em unidade².",
+    microquestao: {
+      pergunta: "Use π = 3,14. Qual é a área de um círculo de raio 1 cm?",
+      alternativas: ["1 cm²", "3,14 cm²", "6,28 cm²", "9,42 cm²"],
+      correta: 1,
+      feedbackCorreto: "Isso. O quadrado do raio é 1², e 3,14 × 1 = 3,14 cm².",
+      feedbackErro: "Eleve o raio ao quadrado antes de multiplicar por 3,14; lembre-se de expressar a área em cm².",
+    },
+    estrategia: "Identifique o raio e o valor de π; escreva A = πr², substitua, calcule primeiro a potência, depois a multiplicação e registre a unidade quadrada.",
+    armadilha: "Erro comum: usar 2πr, que calcula o comprimento da circunferência, no lugar da área. Parece plausível porque a relação do contorno também contém π e o raio. Está errado porque o contorno mede comprimento e tem unidade linear; a questão pede superfície, cuja unidade é quadrada. O raciocínio correto é elevar o raio ao quadrado e usar a relação de área do círculo.",
+  }),
+  // Item 18 — Conceitos — áreas de triângulos, quadriláteros e círculo
+  item18AreaTriangulo: criarGuiaFocado({
+    titulo: "Relacione um triângulo com um paralelogramo",
+    introducao: "Use duas cópias congruentes do triângulo e a altura perpendicular para compreender sua área.",
+    diagrama: ["base escolhida", "altura perpendicular", "duas cópias", "paralelogramo formado"],
+    ideia: "Duas cópias congruentes de um triângulo podem ser reunidas para formar um paralelogramo. A base do triângulo corresponde a uma base desse paralelogramo, e a altura é a distância perpendicular entre as bases. Portanto, a área de um triângulo é metade da área do paralelogramo correspondente: A_triângulo = (b × h) ÷ 2, em que b é a base e h é a altura perpendicular. A é área, e áreas usam unidades quadradas; o raciocínio vale para qualquer triângulo quando se toma a altura perpendicular à base escolhida. Exemplo: base 12 cm e altura 5 cm formam um paralelogramo de área 60 cm²; cada uma das duas cópias triangulares ocupa 30 cm². Erro comum: usar um lado inclinado como altura sem confirmar a perpendicularidade.",
+    relacao: "A_triângulo = (base × altura perpendicular) ÷ 2; A_triângulo = área, base = lado escolhido e altura = distância perpendicular à base.",
+    microquestao: {
+      pergunta: "Duas cópias congruentes de um triângulo formam um paralelogramo. Que parte da área desse paralelogramo corresponde a cada triângulo?",
+      alternativas: ["A área inteira.", "Metade da área.", "O dobro da área.", "Um quarto da área."],
+      correta: 1,
+      feedbackCorreto: "Isso. As duas cópias congruentes dividem igualmente a área do paralelogramo.",
+      feedbackErro: "As duas peças são congruentes e, juntas, compõem o paralelogramo; compare a área total entre as duas peças iguais.",
+    },
+    estrategia: "Escolha a base, identifique a distância perpendicular correspondente e pense no paralelogramo formado por duas cópias iguais do triângulo.",
+    armadilha: "Erro comum: tomar um lado inclinado como altura sem verificar que forma 90° com a base. Parece plausível porque o lado inclinado também liga vértices e pode parecer uma dimensão do triângulo. Está errado porque a altura mede a distância perpendicular à base, não necessariamente o comprimento de um lado. O raciocínio correto é usar a altura perpendicular à base escolhida antes de relacionar as áreas.",
+  }),
+  item18AreaParalelogramo: criarGuiaFocado({
+    titulo: "Compare o paralelogramo com um retângulo",
+    introducao: "Uma transformação por recorte e deslocamento permite comparar áreas sem alterar a superfície.",
+    diagrama: ["base", "altura perpendicular", "recortar uma ponta", "deslocar sem perda"],
+    ideia: "Ao recortar uma ponta de um paralelogramo e deslocá-la para o lado oposto, forma-se um retângulo de mesma base e mesma altura perpendicular. Se b é a base e h é a altura perpendicular, então A_retângulo = b × h e, pela conservação da área, A_paralelogramo = b × h. O recorte apenas muda a posição de uma parte, sem retirar nem acrescentar superfície; por isso, as áreas das duas figuras são iguais. A altura é a distância perpendicular entre as bases, e área é medida em unidades quadradas. A ideia vale para retângulos e paralelogramos. Exemplo: um paralelogramo com base 7 cm e altura perpendicular 3 cm pode ser rearranjado num retângulo com essas mesmas dimensões, sem alteração de área. Erro comum: usar o lado inclinado como altura, embora o lado possa não ser perpendicular à base.",
+    relacao: "A_retângulo = base × altura perpendicular; como o paralelogramo pode ser rearranjado em um retângulo de mesma base e altura, A_paralelogramo = base × altura perpendicular.",
+    microquestao: {
+      pergunta: "Ao recortar e deslocar uma ponta de um paralelogramo para formar um retângulo, o que permanece igual?",
+      alternativas: ["A área da figura.", "O comprimento de todos os lados.", "A medida de cada ângulo.", "A inclinação dos lados."],
+      correta: 0,
+      feedbackCorreto: "Correto. O recorte e o deslocamento mudam a forma, mas conservam a área.",
+      feedbackErro: "A peça apenas muda de posição; não se retira nem se acrescenta superfície.",
+    },
+    estrategia: "Marque a base e a distância perpendicular entre as bases; acompanhe o recorte deslocado até completar um retângulo, conservando a área e usando b × h.",
+    armadilha: "Erro comum: usar o lado inclinado do paralelogramo como altura. Parece plausível porque esse lado é visível e pode parecer a dimensão vertical da figura. Está errado porque a altura é a distância perpendicular entre as bases; um lado oblíquo geralmente mede outra distância. O raciocínio correto é identificar a perpendicular à base e comparar com o retângulo de mesma base e altura.",
+  }),
   // Item 19 — Cálculos — Áreas de triângulos, quadriláteros e círculo
   item19AreaTriangulo: criarGuiaFocado({
     titulo: "Relacione base, altura perpendicular e a metade do paralelogramo",

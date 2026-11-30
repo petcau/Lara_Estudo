@@ -21,9 +21,9 @@ Os itens seguem a ordem dos capítulos e dos assuntos em `geometria-enem.js`. De
 | 13 | Cálculos — Polígonos regulares: ângulos internos e externos, diagonais | 35 | Antigravity | Sim | e353b88 | 5 |
 | 14 | Conceitos — Polígonos inscritos e circunscritos; ladrilhamento (pisos) | 1 | Copilot | Sim | 1899cd2 | 6 |
 | 15 | Cálculos — Polígonos inscritos e circunscritos; ladrilhamento (pisos) | 1 | Copilot | Sim | 1809c31 | 6 |
-| 16 | Conceitos — Comprimento da circunferência; área do círculo, do setor e da coroa | 1 | Copilot | Não | — | 6 |
-| 17 | Cálculos — Comprimento da circunferência; área do círculo, do setor e da coroa | 7 | Copilot | Não | — | 6 |
-| 18 | Conceitos — Áreas de triângulos, quadriláteros e círculo | 3 | Copilot | Não | — | 6 |
+| 16 | Conceitos — Comprimento da circunferência; área do círculo, do setor e da coroa | 1 | Copilot | Sim | 96409bc | 6 |
+| 17 | Cálculos — Comprimento da circunferência; área do círculo, do setor e da coroa | 7 | Copilot | Sim | abe37ca | 6 |
+| 18 | Conceitos — Áreas de triângulos, quadriláteros e círculo | 3 | Copilot | Sim | a2ce5b1 | 6 |
 | 19 | Cálculos — Áreas de triângulos, quadriláteros e círculo | 34 | Antigravity | Sim | 1239e8d | 7 |
 | 20 | Cálculos — Figuras compostas e regiões sombreadas | 2 | Claude Code | Não | — | 8 |
 | 21 | Problemas — Figuras compostas e regiões sombreadas | 2 | Claude Code | Não | — | 8 |
