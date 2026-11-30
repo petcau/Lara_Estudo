@@ -2779,6 +2779,325 @@
         },
       ],
     },
+    // Item 29 — Problemas — Litro e dm³; massa, tempo e velocidade
+    "geo-88": {
+      guiaRevisado: "item29LitroDecimetroCubico",
+      passosResolucao: [
+        {
+          titulo: "Identifique o que se pede",
+          explicacao: "A pergunta pede a capacidade, em litros, correspondente ao volume da caixa.",
+          expressao: "capacidade = ? L",
+          foco: "? L",
+        },
+        {
+          titulo: "Registre o volume informado",
+          explicacao: "O enunciado e a figura informam o volume interno da caixa em decímetros cúbicos.",
+          expressao: "V = 5 dm³",
+          foco: "5 dm³",
+        },
+        {
+          titulo: "Escreva a equivalência entre dm³ e litro",
+          explicacao: "Cada decímetro cúbico equivale exatamente a um litro.",
+          expressao: "1 dm³ = 1 L",
+          foco: "1 dm³ = 1 L",
+        },
+        {
+          titulo: "Interprete a relação e as unidades",
+          explicacao:
+            "Como a proporção entre decímetro cúbico e litro é de 1 para 1, converter de dm³ para L mantém o mesmo número e muda apenas a unidade.",
+          expressao: "V em dm³  →  capacidade em L (mesmo número)",
+          foco: "dm³",
+        },
+        {
+          titulo: "Aplique a equivalência ao volume dado",
+          explicacao: "Multiplique a medida em decímetros cúbicos pelo fator de conversão 1 L por dm³.",
+          expressao: "capacidade = 5 · 1 L",
+          foco: "5",
+        },
+        {
+          titulo: "Efetue a multiplicação e verifique o resultado",
+          explicacao:
+            "Multiplicando 5 por 1 obtém-se a capacidade em litros; conferindo em centímetros cúbicos, 5 dm³ = 5 000 cm³ e 5 000 ÷ 1 000 = 5 L.",
+          expressao: "capacidade = 5 L",
+          foco: "5 L",
+        },
+        {
+          titulo: "Conclua com a alternativa",
+          explicacao: "A capacidade encontrada corresponde à alternativa B.",
+          expressao: "Alternativa B — 5 L",
+          foco: "5 L",
+          final: true,
+          answer: "5 L",
+        },
+      ],
+    },
+    "geo-91": {
+      guiaRevisado: "item29LitroDecimetroCubico",
+      passosResolucao: [
+        {
+          titulo: "Identifique o que se pede",
+          explicacao: "A pergunta pede o volume interno da caixa, em decímetros cúbicos.",
+          expressao: "volume = ? dm³",
+          foco: "? dm³",
+        },
+        {
+          titulo: "Registre a capacidade informada",
+          explicacao: "O enunciado e a figura informam a capacidade total da caixa em litros.",
+          expressao: "capacidade = 12 L",
+          foco: "12 L",
+        },
+        {
+          titulo: "Escreva a equivalência entre litro e dm³",
+          explicacao:
+            "A equivalência entre litro e decímetro cúbico é direta: um litro ocupa exatamente um decímetro cúbico.",
+          expressao: "1 L = 1 dm³",
+          foco: "1 L = 1 dm³",
+        },
+        {
+          titulo: "Interprete a relação e as unidades",
+          explicacao:
+            "Ao passar de litros para decímetros cúbicos, o valor numérico permanece o mesmo e muda apenas a unidade.",
+          expressao: "capacidade em L  →  V em dm³ (mesmo número)",
+          foco: "dm³",
+        },
+        {
+          titulo: "Aplique a equivalência à capacidade dada",
+          explicacao: "Multiplique a capacidade em litros pelo fator de conversão 1 dm³ por litro.",
+          expressao: "V = 12 · 1 dm³",
+          foco: "12",
+        },
+        {
+          titulo: "Efetue a multiplicação e verifique o resultado",
+          explicacao:
+            "Multiplicando 12 por 1 obtém-se o volume em decímetros cúbicos; conferindo em centímetros cúbicos, 12 L = 12 000 cm³ e 12 000 ÷ 1 000 = 12 dm³.",
+          expressao: "V = 12 dm³",
+          foco: "12 dm³",
+        },
+        {
+          titulo: "Conclua com a alternativa",
+          explicacao: "O volume encontrado corresponde à alternativa B.",
+          expressao: "Alternativa B — 12 dm³",
+          foco: "12 dm³",
+          final: true,
+          answer: "12 dm³",
+        },
+      ],
+    },
+    "geo-99": {
+      guiaRevisado: "item29VolumeCapacidadePorcentagem",
+      passosResolucao: [
+        {
+          titulo: "Identifique o que se pede",
+          explicacao:
+            "A pergunta pede quantos litros há na caixa quando ela está com 75% da capacidade total.",
+          expressao: "Q = ? L (75% da capacidade)",
+          foco: "75%",
+        },
+        {
+          titulo: "Registre as dimensões e o preenchimento da figura",
+          explicacao:
+            "A figura mostra as três dimensões do bloco retangular em centímetros e o percentual preenchido.",
+          expressao: "c = 40 cm,   ℓ = 25 cm,   h = 20 cm,   p = 75%",
+          foco: "40 cm",
+        },
+        {
+          titulo: "Escreva a fórmula do volume do bloco retangular",
+          explicacao: "Primeiro calcula-se o volume total da caixa multiplicando comprimento, largura e altura.",
+          expressao: "V = c · ℓ · h",
+          foco: "c · ℓ · h",
+        },
+        {
+          titulo: "Interprete as unidades de volume e capacidade",
+          explicacao:
+            "Com c, ℓ e h em centímetros, V sairá em cm³; depois dividimos por 1 000 para converter em litros, pois 1 L = 1 000 cm³.",
+          expressao: "c, ℓ, h em cm  →  V em cm³  →  C = V ÷ 1 000 (em L)",
+          foco: "1 000",
+        },
+        {
+          titulo: "Substitua as dimensões na fórmula do volume",
+          explicacao: "Troque c por 40, ℓ por 25 e h por 20.",
+          expressao: "V = 40 · 25 · 20",
+          foco: "25",
+        },
+        {
+          titulo: "Multiplique as duas primeiras dimensões",
+          explicacao: "Efetue 40 · 25 antes de multiplicar pela altura.",
+          expressao: "V = 1 000 · 20",
+          foco: "20",
+        },
+        {
+          titulo: "Multiplique pela altura para obter o volume total",
+          explicacao: "Efetue 1 000 · 20 para encontrar o volume total da caixa em centímetros cúbicos.",
+          expressao: "V = 20 000 cm³",
+          foco: "20 000 cm³",
+        },
+        {
+          titulo: "Monte a conversão do volume para litros",
+          explicacao: "Divida o volume em centímetros cúbicos por 1 000, pois cada litro equivale a 1 000 cm³.",
+          expressao: "C = 20 000 ÷ 1 000",
+          foco: "1 000",
+        },
+        {
+          titulo: "Obtenha a capacidade total em litros",
+          explicacao: "Efetuando a divisão, obtém-se quantos litros cabem na caixa cheia.",
+          expressao: "C = 20 L",
+          foco: "20 L",
+        },
+        {
+          titulo: "Transforme a porcentagem em número decimal",
+          explicacao: "Para aplicar 75% à capacidade total, divida 75 por 100.",
+          expressao: "75% = 75 ÷ 100 = 0,75",
+          foco: "75%",
+        },
+        {
+          titulo: "Monte a multiplicação da parte ocupada",
+          explicacao: "Multiplique a forma decimal do percentual pela capacidade total da caixa em litros.",
+          expressao: "Q = 0,75 · 20",
+          foco: "0,75 · 20",
+        },
+        {
+          titulo: "Efetue a multiplicação e verifique o resultado",
+          explicacao:
+            "Calcule 0,75 · 20 para obter os litros na caixa; conferindo por fração, 75% = 3/4 e (3 · 20) ÷ 4 = 60 ÷ 4 = 15 L.",
+          expressao: "Q = 15 L",
+          foco: "15 L",
+        },
+        {
+          titulo: "Conclua com a alternativa",
+          explicacao: "A quantidade de litros encontrada corresponde à alternativa B.",
+          expressao: "Alternativa B — 15 L",
+          foco: "15 L",
+          final: true,
+          answer: "15 L",
+        },
+      ],
+    },
+    "geo-calc-99": {
+      guiaRevisado: "item29PorcentagemReservatorio",
+      passosResolucao: [
+        {
+          titulo: "Identifique o que se pede",
+          explicacao: "A pergunta pede quantos litros estão dentro do reservatório quando ele está 75% cheio.",
+          expressao: "Q = ? L",
+          foco: "Q",
+        },
+        {
+          titulo: "Registre os dados da figura",
+          explicacao: "A figura e o enunciado informam a capacidade total em litros e o percentual ocupado.",
+          expressao: "C = 80 L,   p = 75%",
+          foco: "80 L",
+        },
+        {
+          titulo: "Escreva a relação da fração percentual",
+          explicacao: "A quantidade ocupada é o percentual na forma decimal multiplicado pela capacidade total.",
+          expressao: "Q = (p ÷ 100) · C",
+          foco: "(p ÷ 100) · C",
+        },
+        {
+          titulo: "Interprete os símbolos e as unidades",
+          explicacao: "C está em litros, p ÷ 100 é a fração decimal sem unidade, e Q será obtido em litros.",
+          expressao: "C em L  →  Q em L",
+          foco: "Q em L",
+        },
+        {
+          titulo: "Substitua os valores na relação",
+          explicacao: "Troque p por 75 e C por 80.",
+          expressao: "Q = (75 ÷ 100) · 80",
+          foco: "75",
+        },
+        {
+          titulo: "Escreva a porcentagem na forma decimal",
+          explicacao: "Divida 75 por 100 para converter a porcentagem em número decimal.",
+          expressao: "Q = 0,75 · 80",
+          foco: "0,75",
+        },
+        {
+          titulo: "Efetue a multiplicação e verifique o resultado",
+          explicacao:
+            "Multiplique 0,75 por 80 para achar o volume preenchido; conferindo por fração, 75% = 3/4 e (3 · 80) ÷ 4 = 240 ÷ 4 = 60 L.",
+          expressao: "Q = 60 L",
+          foco: "60 L",
+        },
+        {
+          titulo: "Conclua com a alternativa",
+          explicacao: "A quantidade de litros encontrada corresponde à alternativa C.",
+          expressao: "Alternativa C — 60 L",
+          foco: "60 L",
+          final: true,
+          answer: "60 L",
+        },
+      ],
+    },
+    "geo-calc-100": {
+      guiaRevisado: "item29PorcentagemReservatorio",
+      passosResolucao: [
+        {
+          titulo: "Identifique o que se pede",
+          explicacao:
+            "A pergunta pede quantos litros ainda faltam para completar o reservatório, e não quantos litros já estão dentro dele.",
+          expressao: "F = ? L (volume que falta)",
+          foco: "F",
+        },
+        {
+          titulo: "Registre os dados da figura",
+          explicacao: "A figura e o enunciado informam a capacidade total em litros e o percentual já preenchido.",
+          expressao: "C = 120 L,   p = 40%",
+          foco: "120 L",
+        },
+        {
+          titulo: "Escreva as relações do volume ocupado e do que falta",
+          explicacao:
+            "Primeiro determina-se a quantidade ocupada Q e depois subtrai-se Q da capacidade total C para achar quanto falta.",
+          expressao: "Q = (p ÷ 100) · C   e   F = C − Q",
+          foco: "C − Q",
+        },
+        {
+          titulo: "Interprete os símbolos e as unidades",
+          explicacao: "C, Q e F estão todos em litros (L), enquanto p ÷ 100 é a fração decimal ocupada.",
+          expressao: "C em L  →  Q e F em L",
+          foco: "F em L",
+        },
+        {
+          titulo: "Substitua os valores para achar a parte ocupada",
+          explicacao: "Troque p por 40 e C por 120 na relação da parte ocupada.",
+          expressao: "Q = (40 ÷ 100) · 120",
+          foco: "40",
+        },
+        {
+          titulo: "Escreva a porcentagem na forma decimal",
+          explicacao: "Divida 40 por 100 para transformar a porcentagem em número decimal.",
+          expressao: "Q = 0,4 · 120",
+          foco: "0,4",
+        },
+        {
+          titulo: "Calcule quantos litros já estão no reservatório",
+          explicacao: "Multiplique 0,4 por 120 para descobrir o volume já preenchido.",
+          expressao: "Q = 48 L",
+          foco: "48 L",
+        },
+        {
+          titulo: "Monte a subtração para descobrir quanto falta",
+          explicacao: "Subtraia o volume já ocupado (48 L) da capacidade total (120 L).",
+          expressao: "F = 120 − 48",
+          foco: "120 − 48",
+        },
+        {
+          titulo: "Efetue a subtração e verifique o resultado",
+          explicacao:
+            "Subtraia 48 de 120 para achar o volume que falta; conferindo pelo percentual complementar, falta 100% − 40% = 60% de 120 L, e 0,6 · 120 = 72 L.",
+          expressao: "F = 72 L",
+          foco: "72 L",
+        },
+        {
+          titulo: "Conclua com a alternativa",
+          explicacao: "A quantidade que falta para completar corresponde à alternativa D.",
+          expressao: "Alternativa D — 72 L",
+          foco: "72 L",
+          final: true,
+          answer: "72 L",
+        },
+      ],
+    },
   };
   perguntas.forEach((questao) => {
     const revisao = revisoes[questao.aprenderId];
