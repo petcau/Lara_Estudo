@@ -16,8 +16,8 @@ Os itens seguem a ordem dos capítulos e dos assuntos em `geometria-enem.js`. De
 | 8 | Cálculos — Mediana, bissetriz, altura, mediatriz; baricentro, incentro, circuncentro e ortocentro | 29 | Claude Code | Sim | 7a85da1 | 3 |
 | 9 | Cálculos — Razão entre áreas (k²) e entre volumes (k³) | 1 | Claude Code | Sim | 74781fb | 3 |
 | 10 | Conceitos — Paralelogramo, retângulo, losango, quadrado, trapézio | 22 | Claude Code | Sim | 2a17d41 | 3 |
-| 11 | Cálculos — Paralelogramo, retângulo, losango, quadrado, trapézio | 14 | Codex | Não | — | 4 |
-| 12 | Conceitos — Polígonos regulares: ângulos internos e externos, diagonais | 14 | Codex | Não | — | 4 |
+| 11 | Cálculos — Paralelogramo, retângulo, losango, quadrado, trapézio | 14 | Antigravity | Não | — | 4 |
+| 12 | Conceitos — Polígonos regulares: ângulos internos e externos, diagonais | 14 | Antigravity | Não | — | 4 |
 | 13 | Cálculos — Polígonos regulares: ângulos internos e externos, diagonais | 35 | Antigravity | Sim | e353b88 | 5 |
 | 14 | Conceitos — Polígonos inscritos e circunscritos; ladrilhamento (pisos) | 1 | Copilot | Sim | 1899cd2 | 6 |
 | 15 | Cálculos — Polígonos inscritos e circunscritos; ladrilhamento (pisos) | 1 | Copilot | Sim | 1809c31 | 6 |
