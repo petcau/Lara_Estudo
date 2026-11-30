@@ -889,4 +889,33 @@ Object.assign(guiasGeometriaFocados, {
     estrategia: "Organize a resolução em dois blocos: calcule primeiro a área do círculo (resolvendo r² antes de multiplicar por π) e depois calcule a área do quadrado (ℓ²). Por fim, compare diretamente os dois números obtidos.",
     armadilha: "Erro comum: comparar r com ℓ diretamente, usar 2 · π · r (comprimento da circunferência) em lugar de π · r², ou multiplicar π · r antes de elevar ao quadrado. Parece plausível porque 2 · π · r também usa π e r e porque ℓ > r sugere figura maior. Está errado porque comprimento não mede superfície e a potência r² faz a área do círculo crescer rapidamente: com r = 5 cm e ℓ = 8 cm (π = 3), fazer 2 · 3 · 5 = 30 cm daria comprimento, e (3 · 5)² = 225 exageraria a área, quando o correto é 3 · 5² = 75 cm² contra 8² = 64 cm². O raciocínio correto é resolver r² antes de multiplicar por π e comparar com ℓ².",
   }),
+  // Item 30 — Conceitos — Prismas e cubo: área total e volume
+  item30VolumeBlocoRetangular: criarGuiaFocado({
+    titulo: "Multiplique as três dimensões perpendiculares do bloco",
+    introducao:
+      "O volume de um bloco retangular conta quantos cubos unitários preenchem todo o seu espaço interno, multiplicando a quantidade de cubos da base pelo número de camadas na vertical.",
+    diagrama: [
+      "Identifique as 3 arestas",
+      "Conte cubos na base (a · b)",
+      "Empilhe c camadas",
+      "Multiplique a · b · c",
+    ],
+    ideia:
+      "Em um bloco retangular de arestas perpendiculares a, b e c, o volume é dado por V = a · b · c. O que a relação calcula: a medida do espaço tridimensional ocupado pelo sólido, isto é, quantos cubos unitários (de aresta 1) cabem exatamente em seu interior. Símbolos: V é o volume; a e b são as duas dimensões horizontais perpendiculares que formam o retângulo da base; c é a terceira dimensão perpendicular à base (a elevação vertical entre a base inferior e a face superior). Por que funciona: o retângulo da base tem área a · b, portanto acomoda a · b cubos unitários formando uma primeira camada de altura 1; como o bloco sobe em ângulo reto por c unidades, empilham-se c camadas idênticas umas sobre as outras, totalizando (a · b) · c = a · b · c cubos unitários. Quando se aplica: a todo bloco retangular (paralelepípedo reto-retângulo, com seis faces retangulares e arestas em 90°, incluindo o cubo quando a = b = c). Unidades: a, b e c devem estar na mesma unidade linear (cm, m, dm etc.); o produto de três medidas lineares produz a unidade cúbica correspondente (cm³, m³, dm³ etc., pois m · m · m = m³). Exemplo: um bloco com arestas perpendiculares de a = 7 m, b = 2 m e c = 5 m acomoda 7 · 2 = 14 cubos de 1 m³ na camada da base e possui 5 camadas iguais, logo V = 7 · 2 · 5 = 70 m³. Erro comum: somar as três medidas (a + b + c, que dá apenas um comprimento linear) ou multiplicar apenas duas dimensões (o que calcula a área de uma face, e não o volume).",
+    relacao: "V = a · b · c",
+    microquestao: {
+      pergunta:
+        "Um bloco retangular tem três arestas perpendiculares medindo a = 6 cm, b = 4 cm e c = 3 cm. Qual é o volume desse bloco?",
+      alternativas: ["13 cm³", "24 cm³", "48 cm³", "72 cm³"],
+      correta: 3,
+      feedbackCorreto:
+        "Correto: na base cabem 6 · 4 = 24 cubinhos de 1 cm³ por camada e, com 3 camadas na vertical, o volume é V = 6 · 4 · 3 = 72 cm³.",
+      feedbackErro:
+        "Para contar os cubos unitários em 3D, multiplique as três dimensões perpendiculares (6 · 4 · 3). Somar 6 + 4 + 3 = 13 dá medida linear, 6 · 4 = 24 conta apenas uma camada e 2 · 6 · 4 = 48 considera só duas camadas.",
+    },
+    estrategia:
+      "Localize no enunciado ou na figura as três arestas perpendiculares que partem de um mesmo vértice (duas na base e uma na vertical). Confira se todas estão na mesma unidade linear e multiplique as três dimensões entre si, obtendo uma unidade cúbica. Descarte alternativas que somam dimensões, usam apenas duas medidas ou dividem por 2.",
+    armadilha:
+      "Erro comum: somar as três dimensões (a + b + c) ou dobrar o produto de apenas duas delas (2 · a · b). Parece plausível porque a soma reúne as três medidas citadas no bloco e 2 · a · b lembra a base inferior somada à tampa superior. Está errado porque somar comprimentos mede apenas uma extensão em linha reta (unidade linear) e 2 · a · b mede apenas a área de duas faces planas (unidade quadrada), sem preencher as camadas internas: no exemplo de a = 7 m, b = 2 m e c = 5 m, fazer 7 + 2 + 5 = 14 m ou 2 · 7 · 2 = 28 m² fica longe dos 7 · 2 · 5 = 70 cubos de 1 m³ que preenchem o sólido. O raciocínio correto é multiplicar as três dimensões perpendiculares para contar todas as camadas no espaço tridimensional.",
+  }),
 });

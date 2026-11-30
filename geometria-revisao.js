@@ -2694,6 +2694,91 @@
         {titulo: "Conclua com a alternativa", explicacao: "A medida da base encontrada corresponde à alternativa D.", expressao: "Alternativa D — 18 cm", foco: "18 cm", final: true, answer: "18 cm"},
       ],
     },
+    // Item 30 — Conceitos — Prismas e cubo: área total e volume
+    "geo-85": {
+      guiaRevisado: "item30VolumeBlocoRetangular",
+      passosResolucao: [
+        {
+          titulo: "Identifique o que a pergunta pede",
+          explicacao:
+            "Queremos reconhecer a expressão matemática que calcula o volume de um bloco retangular.",
+          expressao: "volume = ?",
+          foco: "volume = ?",
+        },
+        {
+          titulo: "Leia as três dimensões na figura",
+          explicacao:
+            "O diagrama destaca as três arestas perpendiculares do bloco retangular; vamos representá-las pelos símbolos c, ℓ e h.",
+          expressao: "c = comprimento ; ℓ = largura ; h = altura",
+          foco: "comprimento",
+        },
+        {
+          titulo: "Retome o conceito de volume",
+          explicacao:
+            "Volume mede quanto espaço tridimensional há dentro do sólido, contando quantos cubos unitários (1 × 1 × 1) o preenchem completamente.",
+          expressao: "V = total de cubos unitários no bloco",
+          foco: "V",
+        },
+        {
+          titulo: "Conte os cubos da primeira camada",
+          explicacao:
+            "Na face retangular da base, cabem c fileiras com ℓ cubos unitários em cada uma; logo, uma camada de altura 1 contém o produto c · ℓ cubos.",
+          expressao: "cubos na base = c · ℓ",
+          foco: "c · ℓ",
+        },
+        {
+          titulo: "Multiplique pelo número de camadas",
+          explicacao:
+            "Para preencher toda a elevação vertical h do bloco, empilham-se h camadas iguais à base, multiplicando o total da base por h.",
+          expressao: "V = (c · ℓ) · h = c · ℓ · h",
+          foco: "c · ℓ · h",
+        },
+        {
+          titulo: "Confira a unidade do volume",
+          explicacao:
+            "Com c, ℓ e h em uma mesma unidade linear (como cm ou m), multiplicar as três medidas gera unidade cúbica (cm³ ou m³), própria de volume.",
+          expressao: "cm · cm · cm = cm³",
+          foco: "cm³",
+        },
+        {
+          titulo: "Teste a alternativa A (soma)",
+          explicacao:
+            "Somar c + ℓ + h apenas junta comprimentos em linha reta e produz unidade linear (cm), não a contagem tridimensional em camadas (cm³).",
+          expressao: "A ✗ (c + ℓ + h dá unidade linear)",
+          foco: "A ✗",
+        },
+        {
+          titulo: "Teste a alternativa C (área de triângulo)",
+          explicacao:
+            "Multiplicar só base e altura e dividir por 2 usa apenas duas dimensões e mede a área de um triângulo, em unidade quadrada.",
+          expressao: "C ✗ (base × altura ÷ 2 é área)",
+          foco: "C ✗",
+        },
+        {
+          titulo: "Teste a alternativa D (duas dimensões)",
+          explicacao:
+            "A expressão 2 × c × ℓ envolve apenas duas dimensões (como dobrar a área de uma face), ignorando a terceira dimensão h do bloco.",
+          expressao: "D ✗ (faltou a terceira dimensão h)",
+          foco: "D ✗",
+        },
+        {
+          titulo: "Substitua os símbolos pelos nomes da figura",
+          explicacao:
+            "Trocando c, ℓ e h pelos nomes das três dimensões marcados no diagrama, obtemos a fórmula do volume do bloco retangular.",
+          expressao: "V = comprimento × largura × altura",
+          foco: "largura",
+        },
+        {
+          titulo: "Conclua com a alternativa",
+          explicacao:
+            "A única expressão que multiplica as três dimensões perpendiculares do bloco retangular está na alternativa B.",
+          expressao: "Alternativa B — comprimento × largura × altura",
+          foco: "comprimento × largura × altura",
+          final: true,
+          answer: "comprimento × largura × altura",
+        },
+      ],
+    },
   };
   perguntas.forEach((questao) => {
     const revisao = revisoes[questao.aprenderId];
