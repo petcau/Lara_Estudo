@@ -1151,4 +1151,37 @@ Object.assign(guiasGeometriaFocados, {
     armadilha:
       "Erro comum: dividir por 100 ou por 10.000 ao passar de cm³ para litros, ou inverter a operação (dividir m³ por 1.000 em vez de multiplicar). Parece plausível porque 1 m tem 100 cm e os zeros das contas confundem a posição da vírgula. Está errado porque volume varia nas três dimensões (10³ = 1.000): no exemplo de 14.000 cm³, dividir por 100 daria 140 L (dez vezes maior que os 14 L reais) e dividir por 10.000 daria 1,4 L (dez vezes menor). O raciocínio correto é fixar 1 L = 1.000 cm³ (cm³ é unidade pequena → divide por 1.000) e 1 m³ = 1.000 L (m³ é unidade grande → multiplica por 1.000).",
   }),
+  // Item 20 — Cálculos — Figuras compostas e regiões sombreadas
+  item20SomaDeAreas: criarGuiaFocado({
+    titulo: "Some as áreas das partes de uma figura composta",
+    introducao: "Uma figura formada por peças conhecidas, lado a lado e sem sobreposição, tem área igual à soma das áreas das peças.",
+    diagrama: ["Separe as peças","Escolha cada fórmula","Ache cada área","Some as áreas"],
+    ideia: "Quando um retângulo e um triângulo se juntam sem sobreposição, a área total é A = B × H + (b × h) ÷ 2. O que a relação calcula: a superfície de toda a figura. Símbolos: B e H são a base e a altura do retângulo; b e h são a base do triângulo e a altura perpendicular a essa base; A é a área total. Por que funciona: cada ponto do interior das peças é contado uma única vez, pois elas só se tocam na borda, que não tem área. O produto B × H conta os quadrados unitários que cobrem o retângulo. O triângulo é metade de um paralelogramo de mesma base e mesma altura, por isso o produto b × h é dividido por 2. Quando se aplica: quando as peças formam toda a figura e não se sobrepõem; com outras peças, some a área de cada uma usando a fórmula dela. Unidades: todas as medidas devem estar na mesma unidade; medidas em m dão áreas em m², e só se somam áreas de mesma unidade. Exemplo: a fachada de uma casinha tem um retângulo de base 9 m e altura 5 m e, apoiado sobre ele, um triângulo de base 9 m e altura 2 m. Retângulo: 9 m × 5 m = 45 m². Triângulo: (9 m × 2 m) ÷ 2 = 9 m². Total: 45 m² + 9 m² = 54 m². Erro comum: usar base × altura também no triângulo, sem dividir por 2.",
+    relacao: "A = B × H + (b × h) ÷ 2",
+    microquestao: {
+      pergunta: "Uma etiqueta de papel é formada por um retângulo de 12 cm × 3 cm e um triângulo de base 5 cm e altura 2 cm, unidos sem sobreposição. Qual é a área da etiqueta?",
+      alternativas: ["31 cm²","36 cm²","41 cm²","46 cm²"],
+      correta: 2,
+      feedbackCorreto: "Correto: o retângulo tem 12 cm × 3 cm = 36 cm², o triângulo tem (5 cm × 2 cm) ÷ 2 = 5 cm², e as duas peças somam 36 cm² + 5 cm² = 41 cm².",
+      feedbackErro: "Ache as duas áreas separadamente e some. Confira se você dividiu o produto do triângulo por 2, se incluiu as duas peças e se somou em vez de subtrair.",
+    },
+    estrategia: "Trace a linha que separa as peças e anote quais medidas pertencem a cada uma. Ache a área de cada peça com a fórmula dela, confira se as unidades são iguais e some. No fim, confira se nenhuma região foi esquecida ou contada duas vezes.",
+    armadilha: "Erro comum: esquecer a divisão por 2 no triângulo. Na casinha do exemplo, seria somar 45 m² + 18 m² = 63 m². Parece plausível porque as duas peças usam base e altura, e a conta do retângulo termina na multiplicação. Está errado porque 9 m × 2 m = 18 m² é a área de um retângulo de 9 m por 2 m, e o triângulo ocupa só metade dele. O raciocínio correto é dividir por 2 apenas o produto do triângulo, obtendo 9 m², e depois somar: 45 m² + 9 m² = 54 m².",
+  }),
+  item20AreaComRecorte: criarGuiaFocado({
+    titulo: "Subtraia o recorte da área da peça inteira",
+    introducao: "Quando um pedaço é retirado de uma figura, a área que sobra é a da figura inteira menos a do pedaço.",
+    diagrama: ["Imagine a peça inteira","Ache a área inteira","Ache a área do recorte","Subtraia as áreas"],
+    ideia: "Se um retângulo perde um recorte também retangular, a área restante é A = B × H − b × h. O que a relação calcula: a superfície que sobra depois da retirada. Símbolos: B e H são os lados do retângulo inteiro, medidos antes do corte; b e h são os lados do recorte; A é a área restante. Por que funciona: a peça inteira é formada pela parte que sobra e pelo recorte, sem sobreposição; portanto, área inteira = área restante + área do recorte. Tirando a área do recorte dos dois lados dessa igualdade, fica a área restante. Cada área é o produto de dois lados vizinhos, porque esse produto conta os quadrados unitários que cobrem o retângulo. Quando se aplica: quando o recorte está todo dentro da peça, no meio, na borda ou no canto; a posição não muda a área retirada. Se houver vários recortes sem sobreposição, subtraia todos. Se o recorte tiver outra forma, troque b × h pela fórmula dessa forma. Unidades: use a mesma unidade de comprimento em todas as medidas; medidas em cm dão áreas em cm². Exemplo: de uma folha de papelão de 20 cm por 9 cm, retira-se um retângulo de 5 cm por 3 cm. Folha inteira: 20 cm × 9 cm = 180 cm². Recorte: 5 cm × 3 cm = 15 cm². Sobra: 180 cm² − 15 cm² = 165 cm². Erro comum: parar na área da folha inteira ou somar o recorte.",
+    relacao: "A = B × H − b × h",
+    microquestao: {
+      pergunta: "Um jardim retangular de 30 m por 10 m tem, em seu interior, um lago retangular de 6 m por 5 m. Qual é a área do jardim que não é ocupada pelo lago?",
+      alternativas: ["270 m²","289 m²","300 m²","330 m²"],
+      correta: 0,
+      feedbackCorreto: "Correto: o jardim inteiro tem 30 m × 10 m = 300 m², o lago tem 6 m × 5 m = 30 m², e sobram 300 m² − 30 m² = 270 m².",
+      feedbackErro: "Multiplique os lados do jardim, multiplique os lados do lago e subtraia o segundo resultado do primeiro. Não some os lados do lago, não some as áreas e não pare na área do jardim inteiro.",
+    },
+    estrategia: "Complete mentalmente o contorno para enxergar a peça inteira. Separe as medidas da peça das medidas do recorte, ache as duas áreas e subtraia uma única vez. A área restante deve ser menor que a área inteira; somada ao recorte, deve devolver a área inteira.",
+    armadilha: "Erro comum: somar a área do recorte à área da peça. Na folha de papelão do exemplo, seria fazer 180 cm² + 15 cm² = 195 cm². Parece plausível porque a figura mostra dois retângulos, e em muitas figuras compostas as áreas das partes são somadas. Está errado porque o recorte é uma região retirada: a sobra não pode ser maior que a folha inteira. O raciocínio correto é subtrair o recorte uma única vez: 180 cm² − 15 cm² = 165 cm².",
+  }),
 });
