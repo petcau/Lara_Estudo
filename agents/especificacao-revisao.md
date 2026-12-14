@@ -32,9 +32,11 @@ Enunciado, alternativas, gabarito, figura (`diagrama`, `visualGeometria`), class
 
    Nenhum texto do guia pode conter a resposta de questão do grupo. Em questão de definição, ensinar o princípio sem escrever o nome que é a resposta.
 2. **`passosResolucao` para TODAS as questões** (a manual substitui a automática). Cada passo: `{ titulo, explicacao, expressao, foco }`.
-   - Atômicos: uma ação por passo (fórmula, OU substituição, OU uma operação).
+   - Atômicos: cada passo desenvolve uma ação mental ou matemática completa. Fórmula, substituição e operação ficam separadas quando reuni-las esconder parte do raciocínio; permanecem juntas quando formarem uma única ideia simples e completa.
    - Títulos específicos, nunca "Calcule", "Resolva" ou "Faça".
-   - Cadeia: o que se pede → dados → relação → símbolos → substituição → cada operação → unidade → verificação → conclusão.
+   - Apresentar, na ordem lógica, somente os elementos necessários à questão. Conforme o caso: o que se pede, dados, conceito, propriedade, relação ou fórmula, significado dos símbolos, substituição, operações, unidade, interpretação, verificação e conclusão.
+   - Essa lista não é um modelo obrigatório de passos. Questões conceituais não devem simular todas as etapas de uma questão de cálculo, e questões complexas não devem omitir etapas apenas para reduzir a quantidade de passos.
+   - Cada passo desenvolve uma ação mental ou matemática completa. Atomicidade impede operações escondidas, mas não autoriza dividir uma mesma ideia em etapas artificiais.
    - O valor da resposta só aparece no passo em que é calculado, que deve ser um dos três últimos.
    - Último passo: `final: true`, `answer` = texto EXATO da alternativa correta, `expressao` "Alternativa X — <texto>".
    - `foco` é um trecho curto presente na `expressao`, de preferência um número ou rótulo que aparece na figura.
@@ -64,6 +66,8 @@ Somente leitura. Refazer cada questão e cada microquestão sem confiar no gabar
 - **Matemática:** exatamente uma correta; cada passo decorre do anterior; `answer` final correto.
 - **Não revelação:** nenhum texto do guia revela resposta do grupo; a resposta só aparece nos três últimos passos.
 - **Pedagogia:** fórmulas explicadas; microquestão simples e diferente; armadilha real ou omitida; passos atômicos e sem excesso.
+- **Público:** linguagem adequada a alunos do Ensino Fundamental a partir do 8º ano, sem tecnicismo desnecessário e sem infantilização.
+- **Suficiência:** aplicar os testes de retirada, união, separação e compreensão definidos em `revisor.md`; não avaliar frases ou resoluções por tamanho predeterminado.
 - **Português.**
 - **Achados:** confirmar ou descartar os do Criador.
 
@@ -71,6 +75,12 @@ Parecer por guia e por questão (por `aprenderId`):
 - `APROVADO`;
 - `APROVADO COM AJUSTES`: correção EXATA, campo e texto atual → texto novo;
 - `REPROVADO`: motivo em 1–2 linhas.
+
+Para cada questão, registrar antes do parecer:
+- `Linguagem`: `ADEQUADA`, `TÉCNICA DEMAIS` ou `INFANTILIZADA`;
+- `Explicação`: `INSUFICIENTE`, `SUFICIENTE` ou `EXCESSIVA`;
+- `Quantidade de passos`: `INSUFICIENTE`, `SUFICIENTE` ou `EXCESSIVA`;
+- `Encadeamento`: `CLARO` ou `COM LACUNAS`.
 
 Depois vem a seção "Achados fora do escopo".
 

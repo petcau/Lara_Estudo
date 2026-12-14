@@ -111,6 +111,7 @@
           final: Boolean(step.final),
           answer: step.answer,
           visualState: step.estadoVisual,
+          figureLabel: step.rotuloFigura,
         };
       });
     }
@@ -245,13 +246,15 @@
       if ((step.unknown || step.final) && isUnknown) node.classList.add("is-active");
       else if (tokens.some((token) => token && (content === token || content.includes(token)))) node.classList.add("is-active");
     });
-    if (step.final && step.answer && step.answer.length <= 12) {
+    // rotuloFigura dá o valor do rótulo quando ele não é a resposta; false mantém o rótulo.
+    const value = step.figureLabel ?? step.answer;
+    if (step.final && value && value.length <= 12) {
       labels.forEach((node) => {
         const content = node.textContent.trim();
         if (content === "x" || content === "?") {
           node.dataset.original = content;
-          node.textContent = `${content} = ${step.answer}`;
-          node.classList.add("is-answer");
+          node.textContent = `${content} = ${value}`;
+          if (value === step.answer) node.classList.add("is-answer");
         }
       });
     }

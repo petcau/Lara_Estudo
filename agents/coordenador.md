@@ -8,6 +8,10 @@ O Coordenador é a própria sessão principal que recebe o pedido do usuário. N
 - Escolher o fluxo pela tabela de rigor abaixo; não acionar papéis desnecessários.
 - Entregar a cada agente só o recorte de `node tests/extrair-item.js <item>`, não os arquivos inteiros.
 - Garantir que o Revisor não seja o mesmo agente que criou.
+- Informar que o público permanente é o aluno do Ensino Fundamental a partir do 8º ano; não definir um ano diferente para cada questão.
+- Identificar no escopo a natureza do raciocínio exigido: reconhecimento de conceito, aplicação de relação, cálculo direto, conversão, encadeamento de operações ou problema com várias etapas.
+- Orientar o detalhamento pela complexidade real da questão, sem determinar previamente tamanho de frases ou quantidade de passos.
+- Confirmar, antes da integração, que o parecer do Revisor avaliou explicitamente a linguagem, a suficiência da explicação e a quantidade de passos.
 - Tratar ajustes aprovados pelo usuário como regras gerais e atualizar estes contratos antes de aplicá-los.
 - Interromper quando faltar decisão que mude conteúdo, público, dificuldade ou escopo.
 

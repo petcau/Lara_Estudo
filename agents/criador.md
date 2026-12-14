@@ -28,10 +28,28 @@ Um único agente produz a questão completa: enunciado, figura, Aprender e resol
 - Exemplo parecido com valores diferentes. Nada que revele a resposta da questão.
 
 ### Resolução
-- Passos atômicos: uma ação por passo, com título específico (não "Calcule").
-- Sequência: objetivo, dados, teoria, fórmula, símbolos, substituição, cada operação, unidades, verificação, conclusão.
+- Escrever para alunos do Ensino Fundamental a partir do 8º ano, com linguagem natural, respeitosa, precisa, sem tecnicismo desnecessário e sem infantilização.
+- Cada frase deve comunicar uma ideia completa e ter a extensão necessária para isso. Não buscar frases curtas ou longas como objetivo.
+- Usar os termos matemáticos necessários ao conteúdo. Quando um termo puder não ser familiar ao público, apresentá-lo junto de uma explicação em linguagem comum.
+- Não substituir uma explicação clara por uma expressão excessivamente formal nem retirar o vocabulário matemático que o aluno precisa aprender.
+- Incluir somente os elementos necessários à questão. Conforme o caso, a resolução pode apresentar objetivo, dados, conceito, propriedade, fórmula, significado dos símbolos, substituição, operações, unidade, interpretação, verificação e conclusão.
+- Esses elementos não são uma lista obrigatória de passos. Podem permanecer juntos quando formarem uma única ação mental completa e devem ser separados quando a união esconder uma escolha, justificativa ou operação.
+- Passos atômicos: cada passo desenvolve uma ação mental ou matemática completa, com título específico (não "Calcule"). Atomicidade não autoriza fragmentação artificial.
 - Cada passo indica o que destacar na figura. A resposta só aparece no último passo.
 - Questões de cálculo com resolução automática (`resolucao-calculo.js`): conferir os passos gerados e corrigir a expressão de origem; não escrever roteiro manual em paralelo.
+
+#### Teste de suficiência
+
+Antes de entregar, verificar cada passo:
+
+- acrescenta uma ideia, justificativa ou operação necessária;
+- decorre claramente do passo anterior;
+- contém o necessário para compreender a ação, sem informação que não contribua para resolver ou verificar a questão;
+- não repete uma ideia já explicada;
+- não pode ser retirado sem criar uma lacuna;
+- não pode ser unido ao passo vizinho sem esconder uma ação, justificativa ou operação.
+
+Se retirar um passo não muda a compreensão, ele é excessivo. Se unir dois passos preserva toda a clareza, eles devem ser reunidos. Se a união esconde parte do raciocínio, devem permanecer separados.
 
 ## Antes de entregar
 

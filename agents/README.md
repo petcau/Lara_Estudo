@@ -51,7 +51,7 @@ Várias IAs acrescentam blocos nos mesmos arquivos (`guias-revisao.js`, `geometr
 - Figura ou justificativa de que ela não é necessária
 - Aprender: card 1 com a ideia central, card 2 com microquestão sem persistência, armadilha quando houver erro real
 - Resolução em passos atômicos
-- Parecer do Revisor e saída dos testes
+- Parecer do Revisor com avaliação de linguagem, suficiência da explicação, quantidade de passos e encadeamento, além da saída dos testes
 
 ## Estados
 

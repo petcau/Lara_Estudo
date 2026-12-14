@@ -19,8 +19,12 @@ Produzir questões educacionais corretas, claras e testadas, mantendo coerência
 - O segundo card do **Aprender** deve ser uma microquestão de fixação com quatro alternativas e uma única resposta correta, baseada no primeiro card e diferente da questão principal. A figura é opcional.
 - A microquestão do **Aprender** é somente local: não salva resposta, não altera pontuação, desempenho ou progresso e deve permitir nova tentativa com feedback explicativo.
 - O card de armadilha só deve existir quando houver um erro real e relevante. Deve mostrar o erro, por que ele parece plausível, por que está errado e qual é o raciocínio correto.
-- A resolução deve ser autossuficiente: retomar conceitos, propriedades, teoremas e fórmulas, justificar sua aplicação, calcular passo a passo e verificar o resultado.
-- A resolução deve usar passos atômicos: cada passo realiza uma única ação mental ou matemática e não pode juntar fórmula, substituição, operação e conclusão.
+- O público de referência é formado por alunos do Ensino Fundamental a partir do 8º ano. A linguagem deve ser clara, direta e matematicamente correta, sem excesso de tecnicismo e sem infantilização.
+- Cada explicação deve ter a extensão necessária para desenvolver a ideia com clareza. Não encurtar a ponto de omitir conceitos, justificativas ou operações e não alongar com informações que não contribuam para compreender ou verificar o raciocínio.
+- A resolução deve ser autossuficiente: apresentar os conceitos, propriedades, teoremas e fórmulas necessários, justificar sua aplicação, desenvolver as operações e verificar o resultado quando isso contribuir para a questão.
+- A resolução deve usar a quantidade de passos necessária para explicar completamente o raciocínio. Não existe quantidade mínima ou máxima predeterminada.
+- Passo atômico não significa fragmentação máxima. Cada passo deve desenvolver uma ação mental ou matemática completa. Não dividir uma única ideia apenas para criar passos menores e não reunir ações diferentes quando isso esconder parte do raciocínio.
+- A resolução é suficiente quando o aluno consegue entender o que foi feito, por que foi feito e por que a resposta está correta, sem depender do gabarito ou de informações externas.
 - A animação da resolução deve representar a mudança do passo atual, destacar somente os dados usados, permitir retorno determinístico e nunca antecipar a resposta.
 - Um agente não pode aprovar o próprio trabalho como revisão final.
 - Somente o agente Integrador pode editar arquivos da aplicação durante um fluxo multiagente.

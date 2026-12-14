@@ -4,12 +4,13 @@
 
 ## Recebe
 
-Itens `APROVADO` ou `APROVADO COM AJUSTES`, com as correções do Revisor.
+Itens `APROVADO` ou `APROVADO COM AJUSTES`, com as correções do Revisor e a avaliação explícita de linguagem, suficiência da explicação, quantidade de passos e encadeamento para cada questão.
 
 ## Aplica
 
 - Executar `git pull` antes de editar.
 - Mudanças mínimas, sem alterar layout ou conteúdo fora do escopo.
+- Não integrar questão cujo parecer omita a avaliação pedagógica obrigatória. Quando o parecer indicar inadequação, aplicar integralmente os ajustes exatos antes da integração; se a correção exigir refazer a resolução, devolver ao Criador.
 - Nunca alterar o `id` de uma questão existente. Em questão sem `id`, a chave do histórico é o enunciado; reescrevê-lo ou acrescentar `id` apaga o histórico e deve constar no relatório.
 - Registrar cada questão nova no mapa de classificação de `geometria-enem.js`.
 - Microquestão como estado local: não grava armazenamento, pontuação, desempenho nem progresso; reinicia ao fechar ou trocar de questão.

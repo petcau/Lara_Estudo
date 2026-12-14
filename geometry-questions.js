@@ -587,7 +587,7 @@ perguntas.push(
         {titulo: "Some os pares dos três vértices", explicacao: "Em cada vértice, há um par como esse, e cada par soma 180°. Os três pares juntos reúnem os três externos e os três internos.", expressao: "3 externos + 3 internos = 3 × 180° = 540°", foco: "3 × 180° = 540°"},
         {titulo: "Retire os ângulos internos do total", explicacao: "Queremos só os externos, então precisamos descontar os internos. Em todo triângulo, os três internos somam 180°. O que sobra é a soma dos externos.", expressao: "540° − 180° = 360°", foco: "540° − 180°"},
         {titulo: "Confira com os ângulos da figura", explicacao: "Os internos medem 45°, 65° e 70°. Os externos correspondentes são 180° − 45° = 135°, 180° − 65° = 115° e 180° − 70° = 110°. Somando os três, chegamos ao mesmo resultado.", expressao: "135° + 115° + 110° = 360°", foco: "135° + 115° + 110°"},
-        {titulo: "Conclua para qualquer triângulo", explicacao: "O cálculo não dependeu das medidas de cada ângulo, então vale para todo triângulo: os três externos, um por vértice, somam 360°. Não confunda com 180°, que é a soma dos três internos.", expressao: "Alternativa D — 360°", foco: "360°", final: true, answer: "360°"},
+        {titulo: "Conclua para qualquer triângulo", explicacao: "O cálculo não dependeu das medidas de cada ângulo, então vale para todo triângulo: os três externos, um por vértice, somam 360°. Não confunda com 180°, que é a soma dos três internos.", expressao: "Alternativa D — 360°", foco: "360°", final: true, answer: "360°", rotuloFigura: "110°"},
       ],
     },
     "geo-material-7": {
