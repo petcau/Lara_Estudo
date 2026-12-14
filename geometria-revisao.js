@@ -508,7 +508,7 @@
         {titulo: "Reconheça os dois ângulos iguais", explicacao: "A bissetriz é a linha que sai do vértice de um ângulo e o divide em dois ângulos de mesma medida. Na figura, cada um desses ângulos está indicado por x.", expressao: "partes do ângulo: x e x", foco: "x e x"},
         {titulo: "Relacione as partes com o ângulo inteiro", explicacao: "Lado a lado, os dois ângulos formam o ângulo de 80°: x + x = 80°. Como x + x é o mesmo que 2x, o dobro de x vale 80°.", expressao: "2x = 80°", foco: "80°"},
         {titulo: "Reparta o ângulo ao meio", explicacao: "Duas partes iguais somam 80°; então, cada uma é a metade desse valor. Divida os dois lados da igualdade por 2.", expressao: "x = 80° ÷ 2 = 40°", foco: "80°"},
-        {titulo: "Confira a soma e conclua", explicacao: "Juntando as duas partes, 40° + 40° = 80°, que é o ângulo inteiro. Portanto, cada parte mede 40°.", expressao: "Alternativa B — 40°", foco: "40°", final: true, answer: "40°"},
+        {titulo: "Confira a soma e conclua", explicacao: "Juntando as duas partes, 40° + 40° = 80°, que é o ângulo inteiro. Portanto, cada parte mede 40°.", expressao: "Alternativa B — 40°", foco: "40°", final: true, answer: "40°", rotuloFigura: false},
       ],
     },
     "geo-calc-25": {
@@ -517,7 +517,7 @@
         {titulo: "Reconheça os dois ângulos iguais", explicacao: "A bissetriz sai do vértice e divide o ângulo em dois ângulos de mesma medida. Por isso, a figura indica os dois pela mesma letra, x.", expressao: "partes do ângulo: x e x", foco: "x e x"},
         {titulo: "Relacione as partes com o ângulo inteiro", explicacao: "Os dois ângulos menores, juntos, formam o ângulo de 64°: x + x = 64°. Escrevendo x + x como 2x, vemos que o dobro de x é 64°.", expressao: "2x = 64°", foco: "64°"},
         {titulo: "Reparta o ângulo ao meio", explicacao: "Para encontrar apenas uma das partes, divida os dois lados da igualdade por 2. O ângulo x é a metade de 64°.", expressao: "x = 64° ÷ 2 = 32°", foco: "64°"},
-        {titulo: "Confira a soma e conclua", explicacao: "As duas partes recompõem o ângulo dado: 32° + 32° = 64°. Portanto, x mede 32°.", expressao: "Alternativa A — 32°", foco: "32°", final: true, answer: "32°"},
+        {titulo: "Confira a soma e conclua", explicacao: "As duas partes recompõem o ângulo dado: 32° + 32° = 64°. Portanto, x mede 32°.", expressao: "Alternativa A — 32°", foco: "32°", final: true, answer: "32°", rotuloFigura: false},
       ],
     },
     "geo-calc-26": {
@@ -526,7 +526,7 @@
         {titulo: "Reconheça os dois ângulos iguais", explicacao: "Bissetriz é a linha que parte do vértice e separa o ângulo em duas partes iguais. Se dobrássemos o ângulo por essa linha, uma parte cairia exatamente sobre a outra. Cada uma delas mede x.", expressao: "partes do ângulo: x e x", foco: "x e x"},
         {titulo: "Relacione as partes com o ângulo inteiro", explicacao: "O ângulo inteiro, de 78°, é a soma das duas partes: x + x = 78°. Como x + x = 2x, o dobro de x é 78°.", expressao: "2x = 78°", foco: "78°"},
         {titulo: "Reparta o ângulo ao meio", explicacao: "Os 78° pertencem a dois ângulos iguais. Divida por 2 os dois lados da igualdade para obter a medida de um deles.", expressao: "x = 78° ÷ 2 = 39°", foco: "78°"},
-        {titulo: "Confira a soma e conclua", explicacao: "Somando as partes, 39° + 39° = 78°, a medida do ângulo inteiro. Logo, x mede 39°.", expressao: "Alternativa B — 39°", foco: "39°", final: true, answer: "39°"},
+        {titulo: "Confira a soma e conclua", explicacao: "Somando as partes, 39° + 39° = 78°, a medida do ângulo inteiro. Logo, x mede 39°.", expressao: "Alternativa B — 39°", foco: "39°", final: true, answer: "39°", rotuloFigura: false},
       ],
     },
     "geo-calc-27": {
@@ -535,7 +535,7 @@
         {titulo: "Reconheça os dois ângulos iguais", explicacao: "A linha que sai do vértice na figura é a bissetriz, que divide o ângulo em dois ângulos de mesma medida. É por isso que os dois aparecem com a letra x.", expressao: "partes do ângulo: x e x", foco: "x e x"},
         {titulo: "Relacione as partes com o ângulo inteiro", explicacao: "Uma parte mais a outra completam o ângulo de 96°: x + x = 96°. Os dois x juntos formam 2x.", expressao: "2x = 96°", foco: "96°"},
         {titulo: "Reparta o ângulo ao meio", explicacao: "Se o dobro de x é 96°, então x é a metade de 96°. Divida os dois lados da igualdade por 2.", expressao: "x = 96° ÷ 2 = 48°", foco: "96°"},
-        {titulo: "Confira a soma e conclua", explicacao: "Os dois ângulos juntos medem 48° + 48° = 96°, exatamente o ângulo dado. Assim, x mede 48°.", expressao: "Alternativa C — 48°", foco: "48°", final: true, answer: "48°"},
+        {titulo: "Confira a soma e conclua", explicacao: "Os dois ângulos juntos medem 48° + 48° = 96°, exatamente o ângulo dado. Assim, x mede 48°.", expressao: "Alternativa C — 48°", foco: "48°", final: true, answer: "48°", rotuloFigura: false},
       ],
     },
     "geo-calc-28": {
@@ -544,7 +544,7 @@
         {titulo: "Reconheça os dois ângulos iguais", explicacao: "A bissetriz divide um ângulo em duas partes de mesma medida. Isso vale também quando o ângulo é maior que 90°, como neste caso. As duas partes estão indicadas por x na figura.", expressao: "partes do ângulo: x e x", foco: "x e x"},
         {titulo: "Relacione as partes com o ângulo inteiro", explicacao: "As duas partes, lado a lado, formam o ângulo de 110°: x + x = 110°. Como são duas medidas iguais a x, podemos escrever 2x.", expressao: "2x = 110°", foco: "110°"},
         {titulo: "Reparta o ângulo ao meio", explicacao: "Os 110° são a medida das duas partes juntas, e x é apenas uma delas. Divida os dois lados da igualdade por 2.", expressao: "x = 110° ÷ 2 = 55°", foco: "110°"},
-        {titulo: "Confira a soma e conclua", explicacao: "De fato, 55° + 55° = 110°, que é o ângulo inteiro. Então, x mede 55°.", expressao: "Alternativa D — 55°", foco: "55°", final: true, answer: "55°"},
+        {titulo: "Confira a soma e conclua", explicacao: "De fato, 55° + 55° = 110°, que é o ângulo inteiro. Então, x mede 55°.", expressao: "Alternativa D — 55°", foco: "55°", final: true, answer: "55°", rotuloFigura: false},
       ],
     },
     "geo-37": {
@@ -846,7 +846,7 @@
         {titulo: "Monte a soma dos três ângulos", explicacao: "O ângulo do vértice mede 46° e os da base medem x cada um. Como os ângulos internos de um triângulo somam 180°, temos 46° + x + x = 180°. Os dois x juntos formam 2x.", expressao: "46° + 2x = 180°", foco: "46°"},
         {titulo: "Retire o ângulo do vértice", explicacao: "Subtraia 46° dos dois lados da igualdade. Assim, fica apenas o total dos dois ângulos da base.", expressao: "2x = 180° − 46° = 134°", foco: "180° − 46°"},
         {titulo: "Reparta entre os dois ângulos da base", explicacao: "Esses 134° são a soma de dois ângulos de mesma medida. Dividindo por 2, encontramos um deles.", expressao: "x = 134° ÷ 2 = 67°", foco: "134°"},
-        {titulo: "Confira a soma e conclua", explicacao: "Somando o ângulo do vértice e os dois da base, 46° + 67° + 67° = 180°. O total está correto, então cada ângulo da base mede 67°.", expressao: "Alternativa C — 67°", foco: "67°", final: true, answer: "67°"},
+        {titulo: "Confira a soma e conclua", explicacao: "Somando o ângulo do vértice e os dois da base, 46° + 67° + 67° = 180°. O total está correto, então cada ângulo da base mede 67°.", expressao: "Alternativa C — 67°", foco: "67°", final: true, answer: "67°", rotuloFigura: false},
       ],
     },
     "geo-calc-15": {
@@ -971,7 +971,7 @@
         {titulo: "Encontre o ângulo inteiro do vértice", explicacao: "No triângulo equilátero, os três lados são iguais e os três ângulos também. Como os ângulos internos somam 180°, cada um mede um terço desse total. É o valor que aparece no vértice da figura.", expressao: "180° ÷ 3 = 60°", foco: "60°"},
         {titulo: "Mostre que as duas partes são iguais", explicacao: "A altura forma um ângulo de 90° com a base e separa o triângulo em dois. Cada um deles tem um ângulo de 90° e um ângulo de 60°, que é um dos ângulos da base. Como esses dois ângulos são os mesmos nos dois triângulos, o terceiro também é. Por isso, as duas partes do vértice têm a mesma medida, x.", expressao: "x + x = 60°", foco: "x + x"},
         {titulo: "Divida o ângulo do vértice ao meio", explicacao: "Duas partes iguais a x formam os 60° do vértice. Divida esse ângulo por 2 para encontrar cada parte.", expressao: "x = 60° ÷ 2 = 30°", foco: "60° ÷ 2"},
-        {titulo: "Confira em um dos triângulos e conclua", explicacao: "Cada metade do triângulo tem ângulos que somam 90° + 60° + 30° = 180°, como deve ser. O ângulo inteiro do vértice mede 60°, e cada parte formada pela altura mede 30°.", expressao: "Alternativa B — 30°", foco: "30°", final: true, answer: "30°"},
+        {titulo: "Confira em um dos triângulos e conclua", explicacao: "Cada metade do triângulo tem ângulos que somam 90° + 60° + 30° = 180°, como deve ser. O ângulo inteiro do vértice mede 60°, e cada parte formada pela altura mede 30°.", expressao: "Alternativa B — 30°", foco: "30°", final: true, answer: "30°", rotuloFigura: false},
       ],
     },
     "geo-material-40": {
@@ -1104,7 +1104,7 @@
         {titulo: "Coloque o circuncentro fora do triângulo", explicacao: "Desenhe no caderno um triângulo ABC com O do lado de fora e chame de AB o lado que fica entre O e o vértice C. Os ângulos dos triângulos OAC e OBC somam, juntos, 180° + 180° = 360°. Nessa soma, a aparece duas vezes e b também. O restante são os dois ângulos em O, que, lado a lado, formam o ângulo AÔB.", expressao: "2a + 2b + AÔB = 360°", foco: "AÔB"},
         {titulo: "Compare o ângulo em C com 90°", explicacao: "AÔB é um ângulo do triângulo OAB; por isso, mede menos de 180°. Para completar 360°, 2a + 2b precisa valer mais de 180°. Então, a + b, que é a metade, vale mais de 90°. E a + b é justamente o ângulo do triângulo ABC em C.", expressao: "ângulo em C = a + b > 90°", foco: "a + b > 90°"},
         {titulo: "Teste as outras posições do circuncentro", explicacao: "Se O estivesse no lado AB, os dois ângulos em O formariam meia-volta, 180°. Sobrariam 180° para 2a + 2b, e o ângulo em C mediria 90°. Se O estivesse dentro do triângulo, os dois ângulos em O somariam mais de 180°, e o ângulo em C mediria menos de 90°. Nesse caso, a mesma conta vale para os ângulos em A e em B.", expressao: "no lado: 90°; dentro: menos de 90°", foco: "dentro"},
-        {titulo: "Classifique o triângulo do último caso", explicacao: "O circuncentro só fica fora quando um dos ângulos é maior que 90°. Um ângulo assim é chamado de obtuso, e o triângulo que o possui é obtusângulo. No retângulo, o circuncentro fica em um lado. No acutângulo, que tem os três ângulos menores que 90° e inclui o equilátero, ele fica dentro.", expressao: "Alternativa C — Obtusângulo", foco: "Obtusângulo", final: true, answer: "Obtusângulo"},
+        {titulo: "Classifique o triângulo em que O fica fora", explicacao: "O circuncentro só fica fora quando um dos ângulos é maior que 90°. Um ângulo assim é chamado de obtuso, e o triângulo que o possui é obtusângulo. No retângulo, o circuncentro fica em um lado. No acutângulo, que tem os três ângulos menores que 90° e inclui o equilátero, ele fica dentro.", expressao: "Alternativa C — Obtusângulo", foco: "Obtusângulo", final: true, answer: "Obtusângulo"},
       ],
     },
     "geo-40": {
@@ -1137,7 +1137,7 @@
     "geo-material-17": {
       guiaRevisado: "item7CentrosEquidistantes",
       passosResolucao: [
-        {titulo: "Traduza a palavra equidistante", explicacao: "Equidistante significa \"à mesma distância\". Em um triângulo ABC, desenhado no caderno, o ponto procurado, P, deve cumprir PA = PB = PC. O ponto laranja da figura não é P: ele marca o encontro das medianas. Vamos usar uma igualdade de cada vez para descobrir onde ele está.", expressao: "PA = PB = PC", foco: "PA = PB = PC"},
+        {titulo: "Traduza a palavra equidistante", explicacao: "Equidistante significa \"à mesma distância\". Em um triângulo ABC, desenhado no caderno, o ponto procurado, P, deve cumprir PA = PB = PC. O ponto laranja da figura não é P: ele marca o encontro das medianas. Vamos usar uma igualdade de cada vez para descobrir onde P está.", expressao: "PA = PB = PC", foco: "PA = PB = PC"},
         {titulo: "Use a igualdade entre PA e PC", explicacao: "Chame de N o ponto médio de AC. Se P não for o próprio N, os triângulos PNA e PNC têm PA = PC, NA = NC e o lado PN em comum. Pelo caso LLL, são congruentes, e os ângulos em N são iguais. Como esses ângulos somam 180°, cada um mede 90°. Então, P está na reta que passa pelo meio de AC e é perpendicular a ele, chamada de mediatriz. Se P for o próprio N, também está nessa reta.", expressao: "P está na mediatriz de AC", foco: "mediatriz de AC"},
         {titulo: "Use as outras igualdades", explicacao: "De PA = PB, concluímos do mesmo modo que P está na mediatriz de AB. De PB = PC, concluímos que ele está na mediatriz de BC. O único lugar que atende às três condições é o ponto em que as mediatrizes se encontram.", expressao: "P = encontro das três mediatrizes", foco: "três mediatrizes"},
         {titulo: "Relacione as mediatrizes ao nome do ponto", explicacao: "O encontro das mediatrizes chama-se circuncentro. Como PA = PB = PC, ele é o centro da circunferência que passa pelos três vértices, chamada de circunscrita. O incentro é equidistante dos lados, e não dos vértices; por isso, não atende ao que foi pedido.", expressao: "Alternativa C — Circuncentro", foco: "Circuncentro", final: true, answer: "Circuncentro"},
