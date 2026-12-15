@@ -352,8 +352,8 @@ const guiasGeometriaFocados = {
   construcaoPerpendicular: criarGuiaConstrucao({
     titulo: "Construa um ângulo reto com precisão",
     introducao: "Uma construção geométrica deve garantir a medida pelo traçado, sem depender da aparência do desenho.",
-    ideia: "Duas retas r e s são perpendiculares quando se encontram formando ângulos retos. A relação r ⟂ s ⇒ m(∠(r,s)) = 90° indica que m é a medida do ângulo entre as retas, expressa em graus. Isso funciona porque a perpendicularidade divide uma volta em quatro ângulos congruentes. Por exemplo, se u ⟂ v, cada ângulo no encontro mede 90°.",
-    relacao: "r ⟂ s ⇒ m(∠(r,s)) = 90°",
+    ideia: "Duas retas r e s são perpendiculares quando se cruzam formando um ângulo reto, isto é, de 90°; escreve-se r ⟂ s. No ponto de encontro, as retas formam quatro ângulos que, juntos, completam uma volta de 360°. Dois ângulos vizinhos somam 180°, porque ficam lado a lado sobre uma das retas. Assim, se um deles mede 90°, o vizinho mede 180° − 90° = 90°, e os quatro ficam iguais. A relação serve para decidir se uma construção garante o ângulo reto, com a medida sempre em graus. Por exemplo, se u ⟂ v, cada um dos quatro ângulos no cruzamento mede 90°, e dois vizinhos somam 180°.",
+    relacao: "r ⟂ s: ângulo entre r e s = 90°",
     microquestao: {
       pergunta: "Qual é a soma de três ângulos consecutivos formados por duas retas perpendiculares?",
       alternativas: ["90°", "180°", "270°", "360°"],
@@ -367,7 +367,7 @@ const guiasGeometriaFocados = {
   construcaoBissetriz90: criarGuiaConstrucao({
     titulo: "Divida um ângulo reto em duas partes iguais",
     introducao: "A bissetriz transforma um ângulo em dois ângulos congruentes e permite obter novas medidas exatas.",
-    ideia: "Se um ângulo de medida θ é dividido pela bissetriz, as duas partes α e β são congruentes: α = β = θ ÷ 2. θ é a medida inicial; α e β são as medidas das partes, todas em graus. A divisão por 2 é válida porque as duas partes iguais recompõem o ângulo original. Por exemplo, para θ = 120°, α = β = 120° ÷ 2 = 60°.",
+    ideia: "Traçar a bissetriz de um ângulo é dividi-lo em duas partes congruentes, isto é, de mesma medida. Chamando de θ a medida do ângulo inicial e de α e β as medidas das duas partes, vale α = β = θ ÷ 2, com tudo em graus. A divisão por 2 funciona porque as duas partes são iguais e, somadas, recompõem o ângulo original: α + β = θ. Isso vale para qualquer ângulo, agudo, reto ou obtuso, e permite obter medidas novas e exatas sem transferidor. Por exemplo, para θ = 120°, cada parte mede 120° ÷ 2 = 60°.",
     relacao: "α = β = θ ÷ 2",
     microquestao: {
       pergunta: "Uma bissetriz divide um ângulo de 100°. Quanto mede cada parte?",
@@ -382,7 +382,7 @@ const guiasGeometriaFocados = {
   construcaoBissetriz60: criarGuiaConstrucao({
     titulo: "Use a bissetriz em um ângulo de 60°",
     introducao: "Depois de construir um ângulo conhecido, sua bissetriz fornece exatamente a metade da medida.",
-    ideia: "Para um ângulo inicial θ, a bissetriz produz α = β = θ ÷ 2. θ representa o ângulo inteiro; α e β representam as duas partes congruentes, medidas em graus. A soma α + β deve devolver θ. Em outro exemplo, se θ = 100°, então α = β = 100° ÷ 2 = 50°.",
+    ideia: "A bissetriz de um ângulo é a semirreta que sai do vértice e divide esse ângulo em duas partes de mesma medida. Se o ângulo inteiro mede θ e as duas partes medem α e β, então α = β = θ ÷ 2, tudo em graus. A divisão por 2 funciona porque as duas partes são iguais e, juntas, recompõem o ângulo inicial: α + β = θ. A relação vale para qualquer ângulo que se queira repartir ao meio, inclusive um ângulo que acabou de ser construído. Por exemplo, se θ = 100°, cada parte mede 100° ÷ 2 = 50°, e 50° + 50° = 100°.",
     relacao: "α = β = θ ÷ 2",
     microquestao: {
       pergunta: "Um ângulo de 140° é dividido por sua bissetriz. Quanto mede cada parte?",
@@ -397,8 +397,8 @@ const guiasGeometriaFocados = {
   construcaoEquilatero60: criarGuiaConstrucao({
     titulo: "Construa 60° com arcos de mesmo raio",
     introducao: "Manter a abertura do compasso cria três segmentos congruentes e garante a medida sem usar transferidor.",
-    ideia: "Em uma construção genérica, escolha A como centro do primeiro arco, marque B a uma distância r e trace o segundo arco com centro em B sem mudar a abertura. Se C é a interseção, então AB = AC = BC = r. Três lados congruentes produzem três ângulos congruentes; como a soma interna é 180°, cada um mede 180° ÷ 3 = 60°. As letras nomeiam pontos, r é um comprimento e os ângulos são medidos em graus. Por exemplo, com r = 4 cm, cada lado mede 4 cm.",
-    relacao: "AB = AC = BC = r ⇒ m(∠A) = m(∠B) = m(∠C) = 180° ÷ 3 = 60°",
+    ideia: "Com o compasso aberto na medida r, trace um arco de centro A e marque nele um ponto B; assim, AB = r. Sem mudar a abertura, trace outro arco com centro em B e chame de C o ponto onde os dois arcos se cruzam. Como C está nos dois arcos, AC = r e BC = r. O triângulo ABC fica com três lados iguais e, por isso, com três ângulos iguais. Como os ângulos internos de um triângulo somam 180°, cada um mede 180° ÷ 3 = 60°. As letras nomeiam pontos, r é um comprimento e os ângulos ficam em graus. Por exemplo, com r = 4 cm, os três lados medem 4 cm e os ângulos continuam medindo 60°.",
+    relacao: "AB = AC = BC = r, então Â = B̂ = Ĉ = 180° ÷ 3 = 60°",
     microquestao: {
       pergunta: "Se a abertura mudar no segundo arco, qual igualdade deixa de ser garantida?",
       alternativas: ["AB = AC = BC", "A + B + C = 180°", "AB + BC = AC", "r = 0"],
@@ -480,8 +480,8 @@ const guiasGeometriaFocados = {
     titulo: "Classifique o triângulo contando lados congruentes",
     introducao: "A classificação pelos lados depende só da comparação entre as três medidas, nunca da aparência do desenho ou dos ângulos.",
     diagrama: ["Liste AB, BC e CA","Compare as medidas","Conte k","Associe ao nome"],
-    ideia: "Para classificar pelos lados, compare as medidas AB, BC e CA e conte k, a maior quantidade de lados que têm a mesma medida. O que a relação calcula: um número k ∈ {1, 2, 3} que resume a comparação. Símbolos: AB, BC e CA são comprimentos (em cm, m etc.; a unidade não interfere, desde que seja a mesma nos três). Por que funciona: só existem três situações possíveis — todas as medidas iguais, exatamente duas iguais ou todas diferentes — e cada uma recebe um nome próprio. Os nomes vêm do grego e do latim: aequus = igual e latus = lado; ísos = igual e skélos = perna; skalenós = desigual. Quando se aplica: sempre que a pergunta pede a classificação quanto aos lados. Exemplo: lados 5 cm, 8 cm e 5 cm → AB = CA ≠ BC → k = 2. Erro comum: usar os ângulos (reto, agudo, obtuso) para responder uma classificação de lados. Observação: alguns livros consideram o caso k = 3 um caso particular de k ≥ 2; o nome específico de cada caso é o que descreve a figura de forma completa.",
-    relacao: "k = maior número de lados com a mesma medida, k ∈ {1, 2, 3}",
+    ideia: "Para classificar um triângulo pelos lados, compare as medidas AB, BC e CA e conte k, a maior quantidade de lados que têm a mesma medida. O número k pode valer 1, 2 ou 3: todas as medidas diferentes, exatamente duas iguais ou as três iguais. Ele nunca vale 0, porque cada lado tem a mesma medida que ele próprio. Não existe outra possibilidade, e cada valor de k recebe um nome próprio. A unidade, como cm ou m, não interfere, desde que seja a mesma nos três lados. A contagem usa só comprimentos, nunca ângulos. Por exemplo, se AB = 5 cm, BC = 8 cm e CA = 5 cm, então AB = CA, BC é diferente e k = 2.",
+    relacao: "k = maior número de lados com a mesma medida (k pode valer 1, 2 ou 3)",
     microquestao: {
       pergunta: "Um triângulo tem lados de 7 cm, 4 cm e 7 cm. Qual é o valor de k?",
       alternativas: ["k = 0","k = 1","k = 2","k = 3"],
@@ -496,7 +496,7 @@ const guiasGeometriaFocados = {
     titulo: "Classifique o triângulo pelo maior ângulo",
     introducao: "Para classificar pelos ângulos, basta comparar o maior ângulo interno com 90°.",
     diagrama: ["Ache o maior ângulo M","Compare M com 90°","Escolha o caso","Confira a soma"],
-    ideia: "Seja M a medida do maior ângulo interno do triângulo, em graus. A comparação de M com 90° decide a classificação: M < 90°, M = 90° ou M > 90°. O que calcula: em qual dos três casos o triângulo está. Por que funciona: os três ângulos somam 180°; se um deles tivesse 90° ou mais, os outros dois somariam 90° ou menos, então cada um seria menor que 90°. Logo, no máximo um ângulo é reto ou obtuso, e é sempre o maior. Se até o maior é menor que 90°, todos são. Nomes: acutus = agudo (menor que 90°), rectus = reto (igual a 90°), obtusus = obtuso (maior que 90°). Quando se aplica: perguntas sobre classificação quanto aos ângulos. Exemplo: ângulos 30°, 40° e 110° → M = 110° > 90°, triângulo obtusângulo. Erro comum: olhar apenas um ângulo qualquer, que não seja o maior.",
+    ideia: "Chame de M a medida, em graus, do maior ângulo interno do triângulo. Para classificar o triângulo pelos ângulos, basta comparar M com 90°: ou M < 90°, ou M = 90°, ou M > 90°, e cada caso tem um nome próprio. Um ângulo menor que 90° é agudo, um de 90° é reto e um maior que 90° é obtuso. Basta olhar o maior porque os três ângulos somam 180°. Se um deles medisse 90° ou mais, os outros dois somariam 90° ou menos, e cada um seria menor que 90°. Então no máximo um ângulo é reto ou obtuso, e ele é sempre o maior. Por exemplo, com ângulos de 30°, 40° e 110°, M = 110° > 90°, e o triângulo é obtusângulo.",
     relacao: "M = maior ângulo interno: M < 90°, M = 90° ou M > 90°",
     microquestao: {
       pergunta: "Um triângulo tem ângulos de 25°, 45° e 110°. Qual comparação vale para o maior ângulo M?",
@@ -512,7 +512,7 @@ const guiasGeometriaFocados = {
     titulo: "Descubra por que os ângulos internos têm soma fixa",
     introducao: "Uma reta paralela a um lado transporta os três ângulos internos para um mesmo ponto.",
     diagrama: ["Trace a paralela","Use alternos internos","Junte os ângulos","Reconheça o raso"],
-    ideia: "Em um triângulo ABC, trace por A a reta r paralela a BC. Como r ∥ BC, o ângulo entre r e AB é alterno interno de B̂, e o ângulo entre r e AC é alterno interno de Ĉ; ângulos alternos internos são congruentes. Assim, sobre a reta r, ficam lado a lado três ângulos com medidas B̂, Â e Ĉ, e juntos ocupam um ângulo raso (meia volta). O que a relação calcula: a soma Â + B̂ + Ĉ dos ângulos internos, em graus. Símbolos: Â, B̂ e Ĉ são as medidas dos ângulos internos nos vértices A, B e C. Quando se aplica: em qualquer triângulo, de qualquer formato, porque a paralela sempre pode ser traçada. Exemplo: se dois ângulos de um triângulo são iguais a dois ângulos de outro triângulo, o terceiro ângulo também é igual, pois os dois trios completam o mesmo ângulo raso. Erro comum: confundir o ângulo raso (meia volta) com a volta completa.",
+    ideia: "Num triângulo ABC, trace pelo vértice A a reta r paralela ao lado BC; escreve-se r ∥ BC. O ângulo entre r e AB e o ângulo B̂ ficam em lados opostos de AB, entre as paralelas. Por isso são alternos internos e têm a mesma medida. Do mesmo modo, o ângulo entre r e AC é alterno interno de Ĉ. Assim, sobre a reta r, ficam lado a lado três ângulos com as medidas de B̂, Â e Ĉ, que juntos ocupam um ângulo raso, a meia volta. Isso vale em qualquer triângulo, porque a paralela sempre pode ser traçada, e as medidas ficam em graus. Por exemplo, se dois ângulos de um triângulo são iguais a dois de outro, o terceiro também é igual, pois os dois trios completam o mesmo ângulo raso.",
     relacao: "Â + B̂ + Ĉ = medida de um ângulo raso",
     microquestao: {
       pergunta: "Por A traça-se a reta r paralela a BC. Os ângulos entre r e os lados AB e AC são:",
@@ -528,8 +528,8 @@ const guiasGeometriaFocados = {
     titulo: "Teste o maior lado contra a soma dos outros dois",
     introducao: "Três segmentos só fecham um triângulo se o maior deles for menor que a soma dos outros dois.",
     diagrama: ["Ordene as medidas","Some as duas menores","Compare com a maior","Decida"],
-    ideia: "Ordene as medidas de modo que c seja a maior: a ≤ b ≤ c. Existe triângulo exatamente quando c < a + b. O que a relação decide: se os três segmentos conseguem se fechar. Símbolos: a, b e c são comprimentos na mesma unidade (cm, m...). Por que funciona: o caminho reto entre dois pontos é o mais curto; ir pelos outros dois lados é um desvio e precisa ser mais longo que o lado direto. Quando c é o maior, as desigualdades a < b + c e b < a + c já valem automaticamente, então basta testar o maior lado. Quando se aplica: sempre que for preciso saber se três medidas formam um triângulo. Exemplo: 5, 7 e 10 → 5 + 7 = 12 e 10 < 12, forma triângulo; 2, 4 e 7 → 2 + 4 = 6 e 7 > 6, não forma. Erro comum: aceitar a igualdade c = a + b, que não fecha triângulo.",
-    relacao: "a ≤ b ≤ c: existe triângulo ⇔ c < a + b",
+    ideia: "Ordene as três medidas de modo que c seja a maior: a ≤ b ≤ c. Existe triângulo exatamente quando c < a + b, isto é, quando o maior segmento é menor que a soma dos outros dois. As medidas a, b e c são comprimentos na mesma unidade. A regra funciona porque o caminho reto entre dois pontos é o mais curto, e ir pelos outros dois lados é um desvio mais longo. Quando c é o maior, as comparações a < b + c e b < a + c já valem sozinhas, então basta testar o maior lado. Por exemplo, com 5, 7 e 10, temos 5 + 7 = 12 e 10 < 12, e forma triângulo; com 2, 4 e 7, temos 2 + 4 = 6 e 7 > 6, e não forma.",
+    relacao: "a ≤ b ≤ c: existe triângulo exatamente quando c < a + b",
     microquestao: {
       pergunta: "Qual trio de medidas, em centímetros, forma um triângulo?",
       alternativas: ["3, 5 e 9","2, 2 e 5","4, 6 e 9","1, 3 e 4"],
@@ -544,8 +544,8 @@ const guiasGeometriaFocados = {
     titulo: "Classifique pelos lados e pelos ângulos separadamente",
     introducao: "Quando a pergunta combina duas classificações, cada uma tem seu próprio critério.",
     diagrama: ["Confira a soma 180°","Ângulos iguais → lados","Maior ângulo vs 90°","Combine"],
-    ideia: "Em um triângulo ABC, chame de a, b e c os lados opostos aos ângulos Â, B̂ e Ĉ. Vale: Â = B̂ ⇔ a = b, isto é, ângulos congruentes ficam opostos a lados congruentes. O que a relação permite: passar de informações sobre ângulos para a classificação pelos lados. Símbolos: Â, B̂ em graus; a, b em unidades de comprimento. Por que funciona: se Â = B̂, o triângulo coincide com sua imagem refletida em relação à mediatriz de AB, que troca A com B e, portanto, troca o lado oposto a Â com o lado oposto a B̂. Para os ângulos, use o maior ângulo M comparado com 90°. Quando se aplica: quando são dados os três ângulos e a pergunta pede lados e ângulos ao mesmo tempo. Exemplo: ângulos 50°, 50° e 80° → os lados opostos aos ângulos de 50° são congruentes, o lado oposto a 80° é diferente, e M = 80° < 90°. Erro comum: acertar uma das classificações e escolher uma alternativa errada na outra.",
-    relacao: "Â = B̂ ⇔ a = b (a oposto a Â, b oposto a B̂)",
+    ideia: "Num triângulo ABC, chame de a, b e c os lados opostos aos ângulos Â, B̂ e Ĉ; o lado oposto a um ângulo é o que fica de frente para ele, sem tocar seu vértice. Vale Â = B̂ exatamente quando a = b: ângulos de mesma medida ficam de frente para lados de mesma medida. Funciona porque, se Â = B̂, a dobra pela mediatriz de AB leva A sobre B e, como os ângulos ali são iguais, leva o lado b sobre o lado a. Assim, os ângulos dizem quais lados são iguais; para a classificação pelos ângulos, compare o maior ângulo M com 90°. Por exemplo, com ângulos de 50°, 50° e 80°, os lados opostos aos dois ângulos de 50° são iguais, o oposto a 80° é diferente, e M = 80° < 90°.",
+    relacao: "Â = B̂ exatamente quando a = b (a oposto a Â, b oposto a B̂)",
     microquestao: {
       pergunta: "Um triângulo tem ângulos de 40°, 70° e 70°. Quais lados são congruentes?",
       alternativas: ["Os opostos aos dois ângulos de 70°","Os opostos aos ângulos de 40° e de 70°","Os três lados","Nenhum par de lados"],
@@ -560,7 +560,7 @@ const guiasGeometriaFocados = {
     titulo: "Relacione o ângulo externo ao interno do mesmo vértice",
     introducao: "O ângulo externo nasce do prolongamento de um lado e fica ao lado de um ângulo interno.",
     diagrama: ["Prolongue o lado","Ache o interno adjacente","Some 180°","Compare com a soma interna"],
-    ideia: "Prolongue o lado BC além de C. O ângulo ê, entre o prolongamento e o lado CA, é um ângulo externo do vértice C, e Ĉ é o interno adjacente. Os dois ficam lado a lado sobre a mesma reta, então ê + Ĉ = 180°: são suplementares. O que a relação calcula: o externo a partir do interno vizinho, ou o contrário, em graus. Por que funciona: o prolongamento e o lado BC formam uma reta, e os dois ângulos juntos ocupam o ângulo raso dessa reta. Quando se aplica: em qualquer vértice de qualquer triângulo. Exemplo: se Ĉ = 65°, então ê = 180° − 65° = 115°. Erro comum: tomar o externo como metade ou o dobro do interno vizinho. Combinando essa relação com a soma dos ângulos internos do triângulo, que também resulta em um ângulo raso, obtém-se a relação entre ê e os outros dois internos.",
+    ideia: "Prolongue o lado BC além do vértice C. O ângulo ê, entre esse prolongamento e o lado CA, é um ângulo externo do triângulo no vértice C, e Ĉ é o ângulo interno vizinho a ele. O prolongamento e o lado BC formam uma reta, e os dois ângulos juntos ocupam o ângulo raso dessa reta, então ê + Ĉ = 180°. Por isso se diz que ê e Ĉ são suplementares. A relação vale em qualquer vértice de qualquer triângulo e calcula, em graus, um desses ângulos a partir do outro. Por exemplo, se Ĉ = 72°, então ê = 180° − 72° = 108°. A soma dos três ângulos internos também resulta em um ângulo raso, e comparar as duas somas liga ê aos outros dois internos.",
     relacao: "ê + Ĉ = 180°",
     microquestao: {
       pergunta: "O ângulo interno de um vértice mede 130°. Quanto mede o ângulo externo desse mesmo vértice?",
@@ -576,8 +576,8 @@ const guiasGeometriaFocados = {
     titulo: "Use a mediatriz para ver a simetria do equilátero",
     introducao: "Todo ponto equidistante de B e de C está na mediatriz de BC — e isso vale para o vértice oposto de um equilátero.",
     diagrama: ["Ache PB = PC","Ponto na mediatriz","Mediatriz passa por M","Repita nos vértices"],
-    ideia: "A mediatriz de um segmento BC é a reta perpendicular a BC que passa pelo seu ponto médio M. Vale: P pertence à mediatriz de BC ⇔ PB = PC. O que a relação decide: se um ponto está na mediatriz, comparando duas distâncias, na mesma unidade de comprimento. Por que funciona: se PB = PC, os triângulos PBM e PCM têm PB = PC, BM = MC e PM comum; pelo caso LLL são congruentes, então os ângulos em M são iguais e, por somarem 180°, cada um mede 90°. Quando se aplica: em qualquer segmento; no triângulo, permite saber se um vértice está na mediatriz do lado oposto. Lembre as definições: mediana liga vértice ao ponto médio do lado oposto; altura sai do vértice perpendicular ao lado oposto; bissetriz divide o ângulo do vértice em dois iguais; mediatriz é perpendicular ao lado no ponto médio. Exemplo: se PB = PC = 5 cm e BC = 6 cm, então P está na mediatriz e PM ⟂ BC. Erro comum: pensar que a mediatriz precisa sempre partir de um vértice.",
-    relacao: "P ∈ mediatriz de BC ⇔ PB = PC",
+    ideia: "A mediatriz de um segmento BC é a reta que passa pelo ponto médio M de BC e forma 90° com ele. Um ponto P está na mediatriz de BC exatamente quando PB = PC, isto é, quando fica à mesma distância de B e de C. Se P está na mediatriz, os triângulos PMB e PMC têm PM em comum, MB = MC e ângulos de 90° em M; pelo caso LAL, são congruentes, e então PB = PC. Se PB = PC, os mesmos triângulos são congruentes pelo caso LLL, e os ângulos em M, iguais e com soma 180°, medem 90° cada. Num triângulo, a relação mostra se um vértice está na mediatriz do lado oposto. Por exemplo, se PB = PC = 5 cm e BC = 6 cm, P está na mediatriz de BC.",
+    relacao: "P está na mediatriz de BC exatamente quando PB = PC",
     microquestao: {
       pergunta: "Um ponto P está na mediatriz do segmento BC e PB = 7 cm. Quanto mede PC?",
       alternativas: ["3,5 cm","14 cm","Não é possível determinar","7 cm"],
@@ -592,7 +592,7 @@ const guiasGeometriaFocados = {
     titulo: "O caminho reto é o mais curto",
     introducao: "A condição de existência de um triângulo nasce de uma ideia simples: desviar por um terceiro ponto aumenta o caminho.",
     diagrama: ["Escolha um lado","Compare com o desvio","Repita para cada lado","Junte os limites"],
-    ideia: "Considere o lado BC e o vértice A, fora da reta BC. Ir de B até C diretamente é mais curto do que ir de B até A e depois de A até C: BC < BA + AC. O que a relação compara: o comprimento de um lado com a soma dos outros dois, todos na mesma unidade. Símbolos: BC, BA e AC são as medidas dos lados. Por que funciona: entre dois pontos, o segmento de reta é o menor caminho; qualquer caminho que passe por um ponto fora dessa reta é mais longo. Quando se aplica: em qualquer triângulo, e a mesma comparação pode ser feita escolhendo qualquer um dos três lados como caminho direto. Ao escrever as comparações para os outros lados e isolar a medida de um mesmo lado, aparecem um limite superior e um limite inferior para ela. Exemplo: BC = 5 cm, BA = 3 cm e AC = 4 cm → 3 + 4 = 7 e 5 < 7. Erro comum: confundir esta condição sobre comprimentos com a soma dos ângulos internos.",
+    ideia: "Considere o lado BC e um vértice A fora da reta BC. Ir de B até C em linha reta é mais curto do que passar por A, então BC < BA + AC. Isso funciona porque, entre dois pontos, o segmento de reta é o menor caminho, e qualquer desvio por um ponto fora dele fica mais longo. BC, BA e AC são as medidas dos lados, na mesma unidade. A comparação vale em qualquer triângulo, tomando qualquer lado como caminho direto. Escrevendo as comparações dos outros lados e isolando sempre o mesmo lado, aparecem um limite inferior e um limite superior para ele. Por exemplo, com BC = 5 cm, BA = 3 cm e AC = 4 cm, temos 3 + 4 = 7 e 5 < 7.",
     relacao: "BC < BA + AC (A fora da reta BC)",
     microquestao: {
       pergunta: "De B até C há 10 m em linha reta. Uma pessoa vai de B até C passando por um ponto A fora dessa reta. Qual distância total ela pode ter percorrido?",
@@ -608,8 +608,8 @@ const guiasGeometriaFocados = {
     titulo: "Compare lados pelos ângulos que ficam à sua frente",
     introducao: "Em um triângulo, a ordem dos lados acompanha a ordem dos ângulos opostos.",
     diagrama: ["Ache o oposto","Compare os lados","Compare os ângulos","Use a mesma ordem"],
-    ideia: "Em um triângulo ABC, chame de a, b e c os lados opostos aos ângulos Â, B̂ e Ĉ (a = BC fica à frente de A, e assim por diante). Vale: a < b ⇔ Â < B̂. O que a relação compara: a ordem de dois lados com a ordem dos ângulos opostos a eles. Símbolos: a e b em unidades de comprimento; Â e B̂ em graus. Por que funciona: pense em dois lados fixos ligados por uma dobradiça no vértice; quanto mais se abre o ângulo, mais distantes ficam as extremidades, e maior fica o lado que as une, que é o lado oposto a esse ângulo. Quando se aplica: em qualquer triângulo, para comparar lados e ângulos sem calcular medidas. Para usá-la, ache o oposto: parta do lado e vá até o único vértice que não pertence a ele. Exemplo: lados 5, 7 e 9 → o ângulo oposto ao lado 5 é o menor dos três. Erro comum: comparar um lado com um ângulo adjacente a ele, em vez do oposto.",
-    relacao: "a < b ⇔ Â < B̂ (a oposto a Â, b oposto a B̂)",
+    ideia: "Num triângulo ABC, chame de a, b e c os lados opostos aos ângulos Â, B̂ e Ĉ. Para achar o oposto, parta do lado e vá até o único vértice que não pertence a ele; assim, a = BC fica de frente para A. Vale a < b exatamente quando Â < B̂: a ordem dos lados é a ordem dos ângulos à frente deles. Pense em dois lados presos por uma dobradiça no vértice. Quanto mais o ângulo se abre, mais as pontas se afastam, e maior fica o lado que as une. A relação vale em qualquer triângulo e compara sem calcular medidas, lados com lados e ângulos com ângulos. Por exemplo, com lados de 6 cm, 10 cm e 11 cm, o ângulo oposto ao lado de 6 cm é o menor.",
+    relacao: "a < b exatamente quando Â < B̂ (a oposto a Â, b oposto a B̂)",
     microquestao: {
       pergunta: "No triângulo ABC, BC = 4 cm, AC = 6 cm e AB = 8 cm. Qual é o menor ângulo interno?",
       alternativas: ["Ĉ","B̂","Â","Não é possível saber"],
@@ -624,7 +624,7 @@ const guiasGeometriaFocados = {
     titulo: "Some os pares externo–interno de todos os vértices",
     introducao: "Em cada vértice há um par de ângulos suplementares; somando os três pares, obtêm-se relações globais.",
     diagrama: ["Um externo por vértice","Par soma 180°","Some os três pares","Retire os internos"],
-    ideia: "Em cada vértice do triângulo, tome um ângulo externo ê e o interno adjacente i. Cada par é suplementar, ê + i = 180°. Somando os pares dos três vértices: (ê₁ + i₁) + (ê₂ + i₂) + (ê₃ + i₃) = 3 × 180° = 540°. O que a relação calcula: o total dos seis ângulos, três externos e três internos, em graus. Símbolos: ê₁, ê₂, ê₃ são os externos, um em cada vértice; i₁, i₂, i₃ são os internos correspondentes. Por que funciona: em cada vértice o lado prolongado forma uma reta, e o par ocupa um ângulo raso. Quando se aplica: quando se considera um único externo em cada vértice. Separando a parte interna desse total, cuja soma você já conhece, sobram apenas os externos; isolando um único par, o externo se relaciona com os outros dois internos. Exemplo: no vértice de interno 50°, o externo mede 180° − 50° = 130°, e o par soma 50° + 130° = 180°; com três vértices, os seis ângulos somam 3 × 180° = 540°. Erro comum: contar dois externos no mesmo vértice.",
+    ideia: "Em cada vértice do triângulo, tome um ângulo externo ê e o ângulo interno i do mesmo vértice. O lado prolongado forma uma reta, e o par ocupa o ângulo raso dessa reta, então ê + i = 180°. Numerando os vértices de 1 a 3, os três pares juntos somam (ê₁ + i₁) + (ê₂ + i₂) + (ê₃ + i₃) = 3 × 180° = 540°. Esse total reúne seis ângulos, três externos e três internos, em graus, e vale quando se toma um único externo em cada vértice. Separando dele a parte interna, cuja soma você já conhece, sobram só os externos. Isolando um único par, o externo se relaciona com os outros dois internos. Por exemplo, no vértice de interno 50°, o externo mede 180° − 50° = 130°.",
     relacao: "(ê₁ + i₁) + (ê₂ + i₂) + (ê₃ + i₃) = 3 × 180° = 540°",
     microquestao: {
       pergunta: "Em um triângulo, somam-se os três ângulos internos e os três ângulos externos, um em cada vértice. Qual é o total?",
@@ -640,8 +640,8 @@ const guiasGeometriaFocados = {
     titulo: "Prove a simetria do isósceles por congruência",
     introducao: "Dois lados iguais e o ponto médio da base bastam para dividir o triângulo em duas metades congruentes.",
     diagrama: ["Marque M na base","Compare as metades","Aplique LLL","Leia as correspondências"],
-    ideia: "Em um triângulo ABC com AB = AC, seja M o ponto médio da base BC, de modo que BM = MC. Os triângulos ABM e ACM têm AB = AC, BM = MC e o lado AM em comum; pelo caso LLL, △ABM ≅ △ACM. O que a relação garante: todos os elementos correspondentes das duas metades são congruentes (lados na mesma unidade de comprimento, ângulos em graus). Símbolos: ≅ indica congruência; a ordem das letras indica a correspondência A↔A, B↔C, M↔M. Por que funciona: três lados respectivamente iguais determinam um único triângulo. Quando se aplica: no isósceles, para a linha que vai do vértice ao ponto médio da base; no equilátero, qualquer lado pode ser a base, então vale a partir de cada vértice. Lembre também que cada centro do triângulo é o encontro de uma família de linhas: baricentro (medianas), incentro (bissetrizes), circuncentro (mediatrizes) e ortocentro (alturas). Exemplo: o lado BM de △ABM corresponde ao lado CM de △ACM, o que confere com BM = MC. Erro comum: aplicar a correspondência a uma linha que não parte do vértice entre os lados iguais.",
-    relacao: "AB = AC e BM = MC ⇒ △ABM ≅ △ACM (LLL)",
+    ideia: "Num triângulo ABC com AB = AC, seja M o ponto médio da base BC, de modo que BM = MC. Os triângulos ABM e ACM têm AB = AC, BM = MC e o lado AM em comum. Pelo caso LLL, três lados respectivamente iguais garantem triângulos congruentes: △ABM ≅ △ACM. O símbolo ≅ significa 'é congruente a', isto é, tem a mesma forma e o mesmo tamanho. A ordem das letras mostra quem corresponde a quem: A↔A, B↔C e M↔M. Lados correspondentes têm o mesmo comprimento, e ângulos correspondentes, a mesma medida em graus. No isósceles, isso vale para a linha que sai do vértice entre os lados iguais; no equilátero, qualquer lado serve de base. Por exemplo, o lado AB de △ABM corresponde ao lado AC de △ACM, o que confere com AB = AC.",
+    relacao: "Se AB = AC e BM = MC, então △ABM ≅ △ACM (caso LLL)",
     microquestao: {
       pergunta: "Com AB = AC e M ponto médio de BC, vale △ABM ≅ △ACM. Qual ângulo de △ACM corresponde a ∠ABM?",
       alternativas: ["∠CAM","∠ACM","∠AMC","∠BAC"],
