@@ -1106,8 +1106,8 @@
     "geo-material-75": {
       guiaRevisado: "item13AnguloCentralRegular",
       passosResolucao: [
-        {titulo: "Observe o triângulo do ângulo central", explicacao: "Na figura, o ângulo de 30° fica entre dois segmentos que vão do centro a dois vértices vizinhos. Com o lado do polígono que une esses vértices, eles formam um triângulo. Os três ângulos de um triângulo somam 180°; então, os dois ângulos que ficam junto ao lado do polígono somam 180° menos 30°.", expressao: "dois ângulos: 180° − 30° = 150°", foco: "30°"},
-        {titulo: "Monte o ângulo interno x", explicacao: "Os segmentos que vão do centro aos vértices são iguais, porque o polígono é regular. Por isso, o triângulo é isósceles, isto é, tem dois lados iguais, e os ângulos em frente a esses lados também são iguais: são os dois que ficam junto ao lado do polígono. Ligando o centro a todos os vértices, aparecem vários triângulos com as mesmas medidas desse. Em cada vértice do polígono, encostam dois triângulos vizinhos, e cada um contribui com um desses ângulos. Assim, x é a soma de dois deles, que já calculamos.", expressao: "x = soma dos dois = 150°", foco: "150°"},
+        {titulo: "Relacione o ângulo central ao externo", explicacao: "Em um polígono regular, os ângulos centrais iguais completam uma volta de 360°. Os ângulos externos também são iguais e completam uma volta de 360°. Como há um ângulo de cada tipo para cada lado, o central e o externo têm a mesma medida.", expressao: "ângulo externo = ângulo central = 30°", foco: "30°"},
+        {titulo: "Calcule o ângulo interno", explicacao: "Em cada vértice, o ângulo interno e o externo formam juntos um ângulo raso, de 180°. Portanto, subtraia o ângulo externo de 30° para encontrar o ângulo interno x.", expressao: "x = 180° − 30° = 150°", foco: "180° − 30°"},
         {titulo: "Confira com o número de lados", explicacao: "Como 360° ÷ 30° = 12, o polígono tem 12 lados e se divide em 12 − 2 = 10 triângulos. As somas coincidem: 10 · 180° = 1.800° e 12 · 150° = 1.800°. Cada ângulo interno mede 150°.", expressao: "Alternativa C — 150°", foco: "150°", final: true, answer: "150°"},
       ],
     },
