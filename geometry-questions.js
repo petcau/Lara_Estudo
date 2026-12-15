@@ -564,20 +564,17 @@ perguntas.push(
     "geo-material-4": {
       guiaGeometria: "item3LadoAnguloOposto",
       passosResolucao: [
-        {titulo: "Encontre o ângulo oposto ao maior lado", explicacao: "Um ângulo é oposto a um lado quando fica à frente dele, no vértice que não pertence a esse lado. Na figura, o maior lado é a base, de 9 cm. Chame as pontas dela de A e B e o vértice do alto de C. O ângulo oposto à base é Ĉ.", expressao: "AB = 9 cm, oposto a Ĉ", foco: "9 cm"},
-        {titulo: "Marque o lado AC sobre a base", explicacao: "Para comparar Ĉ com B̂, copie a figura no caderno e marque na base um ponto P de modo que AP tenha a mesma medida de AC. Como a base é maior que AC, o ponto P fica entre A e B. Ligue P a C. O triângulo APC fica com dois lados iguais, então os ângulos opostos a esses lados também são iguais.", expressao: "AP = AC → ∠ACP = ∠APC", foco: "AP = AC"},
-        {titulo: "Compare um desses ângulos com B̂", explicacao: "Olhe agora para o triângulo PBC. O segmento PA prolonga o lado BP, por isso ∠APC é um ângulo externo desse triângulo. Um ângulo externo é igual à soma dos dois internos que não são vizinhos dele: aqui, B̂ e ∠PCB. Como ele é B̂ mais outro ângulo, é maior que B̂.", expressao: "∠APC = B̂ + ∠PCB → ∠APC > B̂", foco: "∠APC > B̂"},
-        {titulo: "Compare Ĉ com B̂ e com Â", explicacao: "O ângulo ∠ACP é só uma parte de Ĉ, porque P está entre A e B. Então Ĉ é maior que ∠ACP, que é igual a ∠APC, que já é maior que B̂. A base também é maior que BC. Por isso, podemos repetir a marcação a partir de B, com um segmento da mesma medida de BC, e o mesmo raciocínio mostra que Ĉ é maior que Â.", expressao: "Ĉ > B̂ ; Ĉ > Â", foco: "Ĉ > B̂ ; Ĉ > Â"},
-        {titulo: "Estenda a conclusão a outros triângulos", explicacao: "A comparação só usou o fato de AB ser maior que os outros lados, por isso vale em qualquer triângulo que tenha um lado maior que os demais: ele fica oposto ao maior ângulo. Esse ângulo não precisa ser de 90°, e os ângulos das pontas do lado são vizinhos dele, não opostos.", expressao: "Alternativa B — Ao maior ângulo", foco: "maior ângulo", final: true, answer: "Ao maior ângulo"},
+        {titulo: "Localize o maior lado", explicacao: "Na figura, a base mede 9 cm e é maior que os outros dois lados. O ângulo oposto a ela fica no vértice que não pertence à base.", expressao: "maior lado: 9 cm", foco: "9 cm"},
+        {titulo: "Use a relação entre lados e ângulos", explicacao: "Em um triângulo, lados maiores ficam em frente a ângulos maiores. Do mesmo modo, o menor lado fica em frente ao menor ângulo.", expressao: "maior lado ↔ maior ângulo", foco: "maior ângulo"},
+        {titulo: "Conclua a posição do ângulo", explicacao: "Como a pergunta parte do maior lado, o ângulo procurado é o que está diretamente à frente dele.", expressao: "Alternativa B — Ao maior ângulo", foco: "maior ângulo", final: true, answer: "Ao maior ângulo"},
       ],
     },
     "geo-material-5": {
       guiaGeometria: "item3LadoAnguloOposto",
       passosResolucao: [
-        {titulo: "Localize os ângulos iguais e os lados opostos", explicacao: "Chame de A e B os vértices da base e de C o vértice do alto, com Â = B̂. O lado oposto a um ângulo é o que fica à frente dele, sem passar pelo seu vértice. Assim, CB é oposto a Â e CA é oposto a B̂.", expressao: "Â = B̂ ; lados opostos: CB e CA", foco: "CB e CA"},
-        {titulo: "Divida o ângulo do alto ao meio", explicacao: "Trace de C uma linha que divida o ângulo Ĉ em duas partes iguais e chame de P o ponto em que ela chega à base. Surgem dois triângulos, cada um com metade de Ĉ. Como Â = B̂ e os três ângulos de cada triângulo somam 180°, os ângulos que restam, em P, também são iguais.", expressao: "∠APC = ∠BPC", foco: "∠APC = ∠BPC"},
-        {titulo: "Compare os dois triângulos formados", explicacao: "Os dois triângulos têm o lado CP em comum e, nas pontas desse lado, ângulos iguais: as metades de Ĉ, em C, e os que acabamos de comparar, em P. Um lado e os dois ângulos das suas pontas determinam o triângulo, então um é a cópia espelhada do outro. Por isso, CA e CB têm a mesma medida, como os dois lados de 7 cm da figura.", expressao: "CA = CB = 7 cm", foco: "7 cm"},
-        {titulo: "Use o nome dado a lados de mesma medida", explicacao: "Lados de mesma medida são chamados de congruentes. Eles não podem ser paralelos, porque se encontram no vértice C, e só seriam perpendiculares se o ângulo em C medisse 90°, o que o enunciado não afirma.", expressao: "Alternativa C — Congruentes", foco: "Congruentes", final: true, answer: "Congruentes"},
+        {titulo: "Localize os lados opostos", explicacao: "Cada ângulo tem um lado diretamente à sua frente. Portanto, os dois ângulos iguais indicados no triângulo possuem dois lados opostos correspondentes.", expressao: "ângulos iguais → lados opostos", foco: "lados opostos"},
+        {titulo: "Use a relação entre ângulos e lados", explicacao: "Em um triângulo, ângulos de mesma medida ficam em frente a lados de mesma medida. Na figura, esses lados medem 7 cm.", expressao: "ângulos iguais → lados iguais", foco: "lados iguais"},
+        {titulo: "Dê o nome aos lados iguais", explicacao: "Segmentos que têm a mesma medida são chamados de congruentes.", expressao: "Alternativa C — Congruentes", foco: "Congruentes", final: true, answer: "Congruentes"},
       ],
     },
     "geo-material-6": {
