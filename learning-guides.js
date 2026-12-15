@@ -330,8 +330,8 @@ const criarGuiaConstrucao = ({ titulo, introducao, ideia, relacao, microquestao,
     ],
   );
 
-const criarGuiaFocado = ({ titulo, introducao, diagrama, ideia, relacao, microquestao, estrategia, armadilha }) =>
-  criarGuiaAprender(
+const criarGuiaFocado = ({ titulo, introducao, diagrama, ideia, relacao, microquestao, estrategia, armadilha, quadro }) => {
+  const guia = criarGuiaAprender(
     titulo,
     introducao,
     diagrama,
@@ -347,6 +347,8 @@ const criarGuiaFocado = ({ titulo, introducao, diagrama, ideia, relacao, microqu
       ...(armadilha ? [{ titulo: "Cuidado com esta armadilha", tom: "amarelo", texto: armadilha }] : []),
     ],
   );
+  return quadro === undefined ? guia : { ...guia, quadro };
+};
 
 const guiasGeometriaFocados = {
   construcaoPerpendicular: criarGuiaConstrucao({
@@ -477,6 +479,7 @@ const guiasGeometriaFocados = {
   compararAreas: criarGuiaGeometriaFocado("Compare áreas calculando na mesma unidade", "Figuras diferentes exigem fórmulas diferentes, mas seus resultados podem ser comparados quando usam a mesma unidade.", "Calcule cada área separadamente, mantenha o mesmo valor de π indicado e compare os números finais.", "Monte duas linhas de cálculo, uma para cada figura, e depois encontre qual valor é maior e por quanto.", "Círculo de raio 5 com π = 3 e quadrado de lado 8 → compare 75 unidades² com 64 unidades²", "Não compare apenas raio e lado; compare as áreas resultantes.", ["Calcule a figura A", "Calcule a figura B", "Compare"], ["mesma unidade", "duas fórmulas"]),
   // Item 3 da revisão de Geometria: guias focados com microquestão.
   item3LadosTriangulo: criarGuiaFocado({
+    quadro: [],
     titulo: "Classifique o triângulo contando lados congruentes",
     introducao: "A classificação pelos lados depende só da comparação entre as três medidas, nunca da aparência do desenho ou dos ângulos.",
     diagrama: ["Liste AB, BC e CA","Compare as medidas","Conte k","Associe ao nome"],
@@ -493,6 +496,7 @@ const guiasGeometriaFocados = {
     armadilha: "Erro comum: escolher retângulo, obtusângulo ou acutângulo. Parece plausível porque são nomes de tipos de triângulo e aparecem ao lado dos outros. Está errado porque esses nomes descrevem os ângulos, e a pergunta informa apenas medidas de lados. O raciocínio correto é contar k e usar somente os nomes da classificação pelos lados.",
   }),
   item3AngulosTriangulo: criarGuiaFocado({
+    quadro: [],
     titulo: "Classifique o triângulo pelo maior ângulo",
     introducao: "Para classificar pelos ângulos, basta comparar o maior ângulo interno com 90°.",
     diagrama: ["Ache o maior ângulo M","Compare M com 90°","Escolha o caso","Confira a soma"],
@@ -541,6 +545,7 @@ const guiasGeometriaFocados = {
     armadilha: "Erro comum: testar um lado pequeno em vez do maior, por exemplo verificar 3 < 4 + 9 e concluir que 3, 4 e 9 formam triângulo. Parece plausível porque a desigualdade testada é verdadeira. Está errado porque a condição precisa valer para todos os lados, e o lado de 9 cm falha: 9 > 3 + 4. O raciocínio correto é sempre testar o maior lado, que é o único que pode falhar.",
   }),
   item3ClassificacaoDupla: criarGuiaFocado({
+    quadro: [],
     titulo: "Classifique pelos lados e pelos ângulos separadamente",
     introducao: "Quando a pergunta combina duas classificações, cada uma tem seu próprio critério.",
     diagrama: ["Confira a soma 180°","Ângulos iguais → lados","Maior ângulo vs 90°","Combine"],
@@ -605,6 +610,7 @@ const guiasGeometriaFocados = {
     armadilha: "Erro comum: dizer que a soma dos lados deve ser 180. Parece plausível porque 180° é a soma conhecida dos ângulos internos do triângulo. Está errado porque essa soma se refere a ângulos, em graus; lados são comprimentos e podem somar qualquer valor positivo. O raciocínio correto é comparar cada lado com a soma dos outros dois.",
   }),
   item3LadoAnguloOposto: criarGuiaFocado({
+    quadro: [],
     titulo: "Compare lados pelos ângulos que ficam à sua frente",
     introducao: "Em um triângulo, a ordem dos lados acompanha a ordem dos ângulos opostos.",
     diagrama: ["Ache o oposto","Compare os lados","Compare os ângulos","Use a mesma ordem"],
@@ -621,6 +627,7 @@ const guiasGeometriaFocados = {
     armadilha: "Erro comum: dizer que o maior lado fica sempre diante de um ângulo de 90°, ou chamar esses lados de hipotenusas. Parece plausível porque, nos triângulos retângulos, a hipotenusa é o maior lado e fica diante do ângulo reto. Está errado porque muitos triângulos não têm ângulo reto e, sem ele, não há hipotenusa. O raciocínio correto é usar a relação geral entre lados e ângulos opostos, válida em qualquer triângulo.",
   }),
   item3ExternosTriangulo: criarGuiaFocado({
+    quadro: [],
     titulo: "Some os pares externo–interno de todos os vértices",
     introducao: "Em cada vértice há um par de ângulos suplementares; somando os três pares, obtêm-se relações globais.",
     diagrama: ["Um externo por vértice","Par soma 180°","Some os três pares","Retire os internos"],
@@ -862,7 +869,8 @@ function obterGuiaGeometriaFocado(questao) {
   if (questao.guiaRevisado && guiasGeometriaFocados[questao.guiaRevisado]) {
     const { guiaRevisado, ...base } = questao;
     const normal = obterGuiaGeometriaFocado(base);
-    return { ...normal, ...guiasGeometriaFocados[guiaRevisado], visual: normal.visual, quadro: normal.quadro };
+    const revisado = guiasGeometriaFocados[guiaRevisado];
+    return { ...normal, ...revisado, visual: normal.visual, quadro: revisado.quadro ?? normal.quadro };
   }
   if (questao.guiaGeometria) {
     const guiaMaterial = guiasGeometriaFocados[questao.guiaGeometria] || guiasGeometria[questao.conteudo];

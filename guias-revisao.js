@@ -151,6 +151,7 @@ Object.assign(guiasGeometriaFocados, {
     armadilha: "Erro comum: responder 180°. Parece plausível porque 180° é a soma mais conhecida, a do triângulo. Está errado porque o quadrilátero tem um vértice a mais e, ao traçar uma diagonal, seus ângulos se distribuem por mais de um triângulo. O raciocínio correto é contar quantos triângulos a diagonal forma e multiplicar essa quantidade por 180°.",
   }),
   item10RequisitosNomes: criarGuiaFocado({
+    quadro: [],
     titulo: "Identifique o quadrilátero pelas exigências da definição",
     introducao: "Cada nome de quadrilátero notável exige uma lista curta de propriedades; o que não está na lista pode acontecer ou não.",
     diagrama: ["Liste os dados","Faça os testes L e R","Compare as exigências","Escolha o nome"],
@@ -167,10 +168,11 @@ Object.assign(guiasGeometriaFocados, {
     armadilha: "Erro comum: achar que uma figura com propriedades extras deixa de pertencer à família mais geral, como dizer que um triângulo de lados 6 cm, 6 cm e 6 cm não é isósceles por ser equilátero. Parece plausível porque, no dia a dia, cada objeto costuma ter um único nome. Está errado porque a definição lista apenas o mínimo obrigatório: quem cumpre essa lista pertence à família, mesmo tendo algo a mais. O raciocínio correto é conferir cada lista de exigências separadamente e aceitar todas as famílias cujas exigências a figura cumpre.",
   }),
   item10ParalelogramoLadosAngulos: criarGuiaFocado({
+    quadro: [],
     titulo: "Use as paralelas para comparar lados e ângulos do paralelogramo",
     introducao: "No paralelogramo, cada lado é transversal de um par de paralelas; isso gera igualdades de ângulos e, com uma diagonal, triângulos de mesmas medidas.",
     diagrama: ["Marque as paralelas","Escolha a transversal","Alternos ou colaterais","Compare os triângulos"],
-    ideia: "Considere duas retas paralelas r e s (escreve-se r ∥ s) cortadas por uma transversal t. Os alternos internos ficam entre as paralelas, em lados opostos de t, e têm a mesma medida: α = β. Os colaterais internos ficam entre as paralelas, do mesmo lado de t, e somam 180°: α + γ = 180°. Isso ocorre porque as paralelas têm a mesma inclinação em relação a t, e β e γ ficam lado a lado sobre s, formando meia volta. No paralelogramo ABCD, cada lado é transversal de um par de lados paralelos. A diagonal AC forma os triângulos ABC e CDA, comparáveis pelo caso ALA: um lado e os dois ângulos junto a ele iguais garantem todas as medidas iguais. Figuras com todas as medidas iguais são congruentes. Por exemplo, se t forma 64° com r, o alterno interno mede 64° e o colateral interno, 180° − 64° = 116°.",
+    ideia: "Considere duas retas paralelas r e s (escreve-se r ∥ s) cortadas por uma transversal t. Os alternos internos ficam entre as paralelas, em lados opostos de t, e têm a mesma medida: α = β. Os colaterais internos ficam entre as paralelas, do mesmo lado de t, e somam 180°: α + γ = 180°. Isso ocorre porque as paralelas têm a mesma inclinação em relação a t, e β e γ ficam lado a lado sobre s, formando meia volta. No paralelogramo ABCD, cada lado é transversal de um par de lados paralelos. A diagonal AC forma os triângulos ABC e CDA, comparáveis pelo caso ALA: um lado e os dois ângulos junto a ele iguais garantem a igualdade das demais medidas correspondentes. Por exemplo, se t forma 64° com r, o alterno interno mede 64° e o colateral interno, 180° − 64° = 116°.",
     relacao: "alternos internos: α = β ;  colaterais internos: α + γ = 180°",
     microquestao: {
       pergunta: "As retas r e s são paralelas e cortadas pela transversal t. Um ângulo colateral interno mede 130°. Quanto mede o outro colateral interno?",
@@ -458,6 +460,7 @@ Object.assign(guiasGeometriaFocados, {
   }),
   // Item 7 — Conceitos — mediana, bissetriz, altura, mediatriz e pontos notáveis
   item7NomeDoSegmento: criarGuiaFocado({
+    quadro: [],
     titulo: "Reconheça o segmento pela sua assinatura",
     introducao: "Cada segmento notável do triângulo é definido por três características: de onde sai, o que divide em duas medidas iguais e se forma ângulo reto com um lado.",
     diagrama: ["De onde sai?","O que divide?","Forma 90°?","Associe ao nome"],
@@ -490,6 +493,7 @@ Object.assign(guiasGeometriaFocados, {
     armadilha: "Erro comum: achar que todo segmento notável parte de um vértice, ou que todo corte em dois é feito no lado. Parece plausível porque mediana, altura e bissetriz saem de vértices, e a mediana divide um lado. Está errado porque a mediatriz é traçada a partir do lado, sem compromisso com vértices, e a bissetriz age sobre o objeto indicado no próprio nome, que é um ângulo. O raciocínio correto é perguntar, para cada nome, qual objeto ele corta e a partir de onde é traçado.",
   }),
   item7EncontroDasFamilias: criarGuiaFocado({
+    quadro: [],
     titulo: "Descubra o nome do ponto pela família que o forma",
     introducao: "Três linhas de uma mesma família sempre passam por um único ponto, e o nome desse ponto lembra a propriedade da família.",
     diagrama: ["Identifique a família","Lembre a propriedade","Veja o encontro","Leia o prefixo"],
@@ -506,6 +510,7 @@ Object.assign(guiasGeometriaFocados, {
     armadilha: "Erro comum: trocar entre si os dois centros de circunferências. Parece plausível porque ambos são centros de circunferências ligadas ao triângulo e têm nomes parecidos. Está errado porque um vem das bissetrizes, que igualam distâncias aos lados, e o outro das mediatrizes, que igualam distâncias aos vértices. O raciocínio correto é perguntar se a circunferência fica dentro, tocando os lados (in- = dentro), ou ao redor, passando pelos vértices (circum = ao redor).",
   }),
   item7CentrosEquidistantes: criarGuiaFocado({
+    quadro: [],
     titulo: "Escolha o centro pela distância que ele iguala",
     introducao: "Igualar distâncias aos vértices ou aos lados leva a duas famílias diferentes de linhas e a dois centros diferentes.",
     diagrama: ["Vértices ou lados?","Escolha a família","Cruze as linhas","Trace a circunferência"],
@@ -687,6 +692,7 @@ Object.assign(guiasGeometriaFocados, {
     armadilha: "Erro comum: calcular 360° ÷ n e responder com esse valor, ou parar na soma total (n − 2) · 180°. Parece plausível porque 360° ÷ n é uma conta rápida que dá um ângulo exato do polígono. Está errado porque 360° ÷ n é o ângulo externo, que fica pequeno quando n cresce, enquanto o ângulo interno é seu suplemento; no eneágono regular (n = 9), 360° ÷ 9 = 40° é o externo, não o interno. O raciocínio correto é completar 180° fazendo 180° − 40° = 140° (ou dividir 1.260° por 9).",
   }),
   item13DiagonaisPoligono: criarGuiaFocado({
+    quadro: [],
     titulo: "Conte as diagonais sem repetir cada segmento duas vezes",
     introducao: "Uma diagonal une dois vértices não consecutivos de um polígono; ao contar quantas saem de cada vértice, cada segmento é percorrido nos dois sentidos e precisa ser dividido por 2.",
     diagrama: [
@@ -709,6 +715,7 @@ Object.assign(guiasGeometriaFocados, {
   }),
   // Item 14 — Conceitos — polígonos inscritos e circunscritos; ladrilhamento
   item14HexagonoInscrito: criarGuiaFocado({
+    quadro: [],
     titulo: "Reconheça as medidas no hexágono regular inscrito",
     introducao: "Use os seis setores centrais e o triângulo formado pelo centro e por dois vértices consecutivos.",
     diagrama: ["seis setores iguais", "ângulo central", "dois raios", "ângulos do triângulo central"],
@@ -760,6 +767,7 @@ Object.assign(guiasGeometriaFocados, {
   }),
   // Item 17 — Cálculos — comprimento da circunferência e área do círculo
   item17AreaCirculo: criarGuiaFocado({
+    quadro: [],
     titulo: "Calcule a área de um círculo pelo raio",
     introducao: "Use o raio, o valor de π fornecido e unidades quadradas para medir a superfície do círculo.",
     diagrama: ["centro e raio", "raio ao quadrado", "multiplicar por π", "área em unidade²"],
@@ -793,6 +801,7 @@ Object.assign(guiasGeometriaFocados, {
     armadilha: "Erro comum: tomar um lado inclinado como altura sem verificar que forma 90° com a base. Parece plausível porque o lado inclinado também liga vértices e pode parecer uma dimensão do triângulo. Está errado porque a altura mede a distância perpendicular à base, não necessariamente o comprimento de um lado. O raciocínio correto é usar a altura perpendicular à base escolhida antes de relacionar as áreas.",
   }),
   item18AreaParalelogramo: criarGuiaFocado({
+    quadro: [],
     titulo: "Compare o paralelogramo com um retângulo",
     introducao: "Uma transformação por recorte e deslocamento permite comparar áreas sem alterar a superfície.",
     diagrama: ["base", "altura perpendicular", "recortar uma ponta", "deslocar sem perda"],
@@ -958,6 +967,7 @@ Object.assign(guiasGeometriaFocados, {
   }),
   // Item 30 — Conceitos — Prismas e cubo: área total e volume
   item30VolumeBlocoRetangular: criarGuiaFocado({
+    quadro: [],
     titulo: "Multiplique as três dimensões perpendiculares do bloco",
     introducao:
       "O volume de um bloco retangular conta quantos cubos unitários preenchem todo o seu espaço interno, multiplicando a quantidade de cubos da base pelo número de camadas na vertical.",
@@ -1315,6 +1325,7 @@ Object.assign(guiasGeometriaFocados, {
   }),
   // Item 12 — Conceitos — Polígonos regulares: ângulos internos e externos, diagonais
   item12PrefixosBasicos: criarGuiaFocado({
+    quadro: [],
     titulo: "Leia o prefixo grego para descobrir o número de lados",
     introducao: "Os nomes dos polígonos básicos juntam um prefixo que indica quantos segmentos formam o contorno fechado a uma terminação de forma geométrica.",
     diagrama: ["Conte os lados", "Isole o prefixo", "Associe ao número", "Junte a terminação"],
@@ -1368,6 +1379,7 @@ Object.assign(guiasGeometriaFocados, {
     armadilha: "Erro comum: concluir que qualquer figura de lados iguais (como um losango) é regular, ou que todo polígono regular precisa ter ângulos retos (90°). Parece plausível porque o quadrado, o regular mais familiar, tem quatro lados iguais e ângulos de 90°. Está errado porque um polígono regular pode ter qualquer ângulo igual em todos os vértices (como 60° no triângulo equilátero ou 120° no hexágono regular), e um losango com ângulos diferentes falha na condição de ser equiângulo. O raciocínio correto é exigir equilátero e equiângulo simultaneamente.",
   }),
   item12DefinicaoDiagonal: criarGuiaFocado({
+    quadro: [],
     titulo: "Diferencie lados do contorno e diagonais pelo vínculo dos vértices",
     introducao: "Todo segmento traçado entre vértices de um polígono ou faz parte da borda fechada ou atravessa a figura ligando vértices afastados.",
     diagrama: ["Escolha um vértice", "Identifique os vizinhos", "Descarte os lados", "Ligue os demais"],
@@ -1400,6 +1412,7 @@ Object.assign(guiasGeometriaFocados, {
     armadilha: "Erro comum: achar que dividimos por 2 porque cada diagonal tem metade do comprimento de um lado, ou porque só metade dos vértices forma diagonais. Parece plausível se o aluno apenas decora o '÷ 2' sem ligar o número aos vértices. Está errado porque todos os n vértices (para n ≥ 4) formam diagonais e o divisor 2 não mede comprimento. O raciocínio correto é enxergar a dupla contagem: o traço PQ e o traço QP são o mesmo segmento.",
   }),
   item12SomaAngulosInternos: criarGuiaFocado({
+    quadro: [],
     titulo: "Decomponha o polígono em triângulos a partir de um vértice",
     introducao: "Traçando todas as diagonais que partem de um único vértice, o polígono se divide em triângulos cujos ângulos internos preenchem exatamente os ângulos do polígono.",
     diagrama: ["Fixe um vértice V", "Trace as diagonais de V", "Conte T triângulos", "Multiplique T por 180°"],
