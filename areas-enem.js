@@ -13,7 +13,7 @@ window.AREAS_ENEM = [
     ["História", "historia", "brown"], ["Geografia", "geografia", "teal"], ["Filosofia", "filosofia", "brown"], ["Sociologia", "sociologia", "teal"],
   ] },
   { nome: "Ciências da Natureza e suas Tecnologias", materias: [
-    ["Ciências", "ciencias", "green"], ["Biologia", "biologia", "green"], ["Química", "quimica", "green"], ["Física", "fisica", "green"],
+    ["Biologia", "biologia", "green"], ["Química", "quimica", "green"], ["Física", "fisica", "green"],
   ] },
   { nome: "Matemática e suas Tecnologias", materias: [
     ["Geometria", "geometria", "orange"], ["Aritmética e proporção", "matematica", "orange"],

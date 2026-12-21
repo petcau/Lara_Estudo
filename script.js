@@ -19,7 +19,6 @@ const difficultyField = document.querySelector("#difficulty-field");
 const difficultyButtons = document.querySelectorAll("[data-difficulty]");
 const typeField = document.querySelector("#type-field");
 const typeButtons = document.querySelectorAll("[data-question-type]");
-const portugueseGuide = document.querySelector("#portuguese-guide");
 const availableCount = document.querySelector("#available-count");
 const amountButtons = document.querySelectorAll("[data-amount]");
 const questionCounter = document.querySelector("#question-counter");
@@ -541,7 +540,6 @@ function updateSubjectExtras(matchingQuestions) {
   const hasDifficulty = selectedSubject !== ALL
     && matchingQuestions.some((question) => Boolean(question.dificuldade));
   difficultyField.hidden = !hasDifficulty;
-  portugueseGuide.hidden = selectedSubject !== "Português — 8º ano";
 
   const hasQuestionType = selectedSubject !== ALL
     && matchingQuestions.some((question) => Boolean(question.tipo));

@@ -17,8 +17,8 @@ window.ESTRUTURA_ENEM = `
 - Organização e progressão textual :: Introdução, desenvolvimento e conclusão; Progressão do tema
 - Papéis sociais e comunicativos dos interlocutores, relação entre usos e propósitos comunicativos, função sociocomunicativa do gênero, aspectos da dimensão espaçotemporal em que se produz o texto :: Autor, leitor e objetivo do texto; Contexto de produção; Estratégias de convencimento
 ## Estudo dos aspectos linguísticos da Língua Portuguesa: usos da língua — norma culta e variação linguística
-- Uso dos recursos linguísticos em relação ao contexto em que o texto é constituído: elementos de referência pessoal, temporal, espacial, registro linguístico, grau de formalidade, seleção lexical, tempos e modos verbais :: Tipos de sujeito (20); Tipos de predicado (20); Transitividade verbal (20); Complementos verbais (20); Vozes verbais (20); Variação linguística; Linguagem formal e informal; Tempos e modos verbais; Pronomes e referência; Escolha das palavras
-- Uso dos recursos linguísticos em processo de coesão textual: elementos de articulação das sequências dos textos ou à construção da microestrutura do texto :: Coordenação e subordinação (20); Orações coordenadas (20); Orações subordinadas substantivas (20); Orações subordinadas adjetivas; Orações subordinadas adverbiais; Conjunções e conectivos; Retomada de termos no texto; Pontuação
+- Uso dos recursos linguísticos em relação ao contexto em que o texto é constituído: elementos de referência pessoal, temporal, espacial, registro linguístico, grau de formalidade, seleção lexical, tempos e modos verbais :: Tipos de sujeito; Tipos de predicado; Transitividade verbal; Complementos verbais; Vozes verbais; Variação linguística; Linguagem formal e informal; Tempos e modos verbais; Pronomes e referência; Escolha das palavras
+- Uso dos recursos linguísticos em processo de coesão textual: elementos de articulação das sequências dos textos ou à construção da microestrutura do texto :: Coordenação e subordinação; Orações coordenadas; Orações subordinadas substantivas; Orações subordinadas adjetivas; Orações subordinadas adverbiais; Conjunções e conectivos; Retomada de termos no texto; Pontuação
 # Literatura
 ## Estudo do texto literário: relações entre produção literária e processo social, concepções artísticas, procedimentos de construção e recepção de textos
 - Produção literária e processo social :: Literatura e contexto histórico; Crítica social na literatura
@@ -32,11 +32,11 @@ window.ESTRUTURA_ENEM = `
 - Relações entre literatura, outras artes e outros saberes :: Intertextualidade; Literatura, música, pintura e cinema
 # Inglês
 ## H5 – Associar vocábulos e expressões de um texto em LEM ao seu tema.
-- Vocabulário e tema * :: Viagens e experiências (23); Arte e criatividade (20); Sentimentos (12); Meio ambiente e problemas globais (10); Phrasal verbs (6); Gostos e opiniões (4); Cognatos e falsos cognatos
+- Vocabulário e tema * :: Viagens e experiências; Arte e criatividade; Sentimentos; Meio ambiente e problemas globais; Phrasal verbs; Gostos e opiniões; Cognatos e falsos cognatos
 ## H6 – Utilizar os conhecimentos da LEM e de seus mecanismos como meio de ampliar as possibilidades de acesso a informações, tecnologias e culturas.
-- Leitura e acesso à informação * :: Textos sobre meio ambiente (33); Textos sobre viagens (32); Diálogos e relatos (16); Tabelas e comparações (14); Arte e invenções (12); Comportamento: FOMO e JOMO (8); Notícias e textos informativos; Anúncios, charges e quadrinhos
+- Leitura e acesso à informação * :: Textos sobre meio ambiente; Textos sobre viagens; Diálogos e relatos; Tabelas e comparações; Arte e invenções; Comportamento: FOMO e JOMO; Notícias e textos informativos; Anúncios, charges e quadrinhos
 ## H7 – Relacionar um texto em LEM, as estruturas linguísticas, sua função e seu uso social.
-- Estruturas da língua e uso * :: Present perfect e simple past (27); Futuro: will e be going to (21); Superlativos (6); Pronomes relativos (4); Perguntas de sujeito e de objeto (4); Presente simples e contínuo; Verbos modais; Condicionais; Conectivos
+- Estruturas da língua e uso * :: Present perfect e simple past; Futuro: will e be going to; Superlativos; Pronomes relativos; Perguntas de sujeito e de objeto; Presente simples e contínuo; Verbos modais; Condicionais; Conectivos
 ## H8 – Reconhecer a importância da produção cultural em LEM como representação da diversidade cultural e linguística.
 - Diversidade cultural * :: Músicas e poemas; Costumes de países de língua inglesa; Variedades do inglês no mundo
 # Espanhol
@@ -433,7 +433,7 @@ window.ESTRUTURA_ENEM = `
 - Tipos de ciclo de vida
 - Evolução e padrões anatômicos e fisiológicos observados nos seres vivos
 - Funções vitais dos seres vivos e sua relação com a adaptação desses organismos a diferentes ambientes
-- Embriologia, anatomia e fisiologia humana :: Sistema digestório (34); Nutrientes (8); Sistemas excretor e urinário (8); Sistema respiratório (40); Sistema cardiovascular (30); Sistema nervoso e sentidos; Sistema endócrino; Sistema reprodutor; Ossos e músculos; Embriologia
+- Embriologia, anatomia e fisiologia humana :: Sistema digestório; Nutrientes; Sistemas excretor e urinário; Sistema respiratório; Sistema cardiovascular; Sistema nervoso e sentidos; Sistema endócrino; Sistema reprodutor; Ossos e músculos; Embriologia
 - Evolução humana
 - Biotecnologia e sistemática
 ## Ecologia e ciências ambientais
