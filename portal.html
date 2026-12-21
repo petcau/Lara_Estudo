@@ -5,10 +5,10 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta
       name="description"
-      content="Portal Educacional do Decola ENEM: escolha a matéria, monte sua prova e acompanhe seu desempenho."
+      content="Plataforma de Voo do Decola ENEM: escolha a matéria, monte sua prova e acompanhe seu desempenho."
     />
     <meta name="theme-color" content="#0a2540" />
-    <title>Portal Educacional — Decola ENEM</title>
+    <title>Plataforma de Voo — Decola ENEM</title>
     <link rel="icon" type="image/png" sizes="32x32" href="assets/web/favicon-32.png" />
     <link rel="icon" type="image/png" sizes="64x64" href="assets/web/favicon-64.png" />
     <link rel="apple-touch-icon" href="assets/web/apple-touch-icon.png" />
@@ -37,7 +37,7 @@
             <a href="index.html#materias" class="nav-link">Matérias</a>
             <a href="index.html#recursos" class="nav-link">Recursos</a>
             <a href="index.html#duvidas" class="nav-link">Dúvidas</a>
-            <a href="portal.html" class="nav-portal" aria-current="page">Portal Educacional</a>
+            <a href="portal.html" class="nav-portal" aria-current="page">Plataforma de Voo</a>
           </nav>
 
           <button id="nav-toggle" class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Abrir menu">
@@ -50,11 +50,11 @@
       <div class="portal-view">
         <div class="portal-bar">
           <div class="container portal-bar-inner">
-            <span class="portal-bar-title">Portal Educacional</span>
-            <div class="portal-tabs" role="tablist" aria-label="Seções do portal">
-              <button type="button" class="portal-tab" data-portal-tab="setup" data-open-setup>Nova prova</button>
-              <button type="button" class="portal-tab" data-portal-tab="provas" data-open-provas>Minhas provas</button>
-              <button type="button" class="portal-tab" data-portal-tab="performance" data-open-performance>Meu desempenho</button>
+            <span class="portal-bar-title">Plataforma de Voo</span>
+            <div class="portal-tabs" role="tablist" aria-label="Seções da plataforma">
+              <button type="button" class="portal-tab" data-portal-tab="setup" data-open-setup>Novo voo</button>
+              <button type="button" class="portal-tab" data-portal-tab="provas" data-open-provas>Meus voos</button>
+              <button type="button" class="portal-tab" data-portal-tab="performance" data-open-performance>Minha altitude</button>
             </div>
           </div>
         </div>
@@ -63,24 +63,24 @@
         <section id="welcome-screen" class="screen welcome-screen is-active" aria-labelledby="welcome-title">
           <div class="hub-head">
             <div>
-              <span class="eyebrow">Portal Educacional</span>
+              <span class="eyebrow">Pronto para decolar?</span>
               <h1 id="welcome-title">Para onde vamos hoje?</h1>
-              <p>Toque em uma matéria para montar sua prova ou misture tudo em um simulado.</p>
+              <p>Escolha uma matéria para montar sua prova ou misture tudo em um simulado.</p>
               <span id="material-status" class="material-status">Material disponível</span>
             </div>
             <div class="hub-actions">
               <button id="resume-quiz-button" class="resume-quiz-button" type="button" hidden>
                 <span class="resume-quiz-text">
-                  <span class="resume-quiz-label">Voltar à prova</span>
+                  <span class="resume-quiz-label">Continuar voo</span>
                   <small class="resume-quiz-detail"></small>
                 </span>
                 <span aria-hidden="true">→</span>
               </button>
               <button id="start-button" class="primary-button" type="button">
-                Nova prova
+                Novo voo
                 <span aria-hidden="true">→</span>
               </button>
-              <button class="secondary-button" data-open-performance type="button">Meu desempenho</button>
+              <button class="secondary-button" data-open-performance type="button">Minha altitude</button>
             </div>
           </div>
 
@@ -100,7 +100,7 @@
 
         <section id="setup-screen" class="screen setup-screen" aria-labelledby="setup-title">
           <div class="setup-heading">
-            <button class="text-button" data-go-home type="button">← Voltar ao portal</button>
+            <button class="text-button" data-go-home type="button">← Voltar à plataforma</button>
             <span class="eyebrow">MONTE SUA PROVA</span>
             <h2 id="setup-title">O que você quer estudar?</h2>
             <p>Escolha a matéria, os capítulos e os conteúdos. Você também pode misturar tudo.</p>
@@ -208,7 +208,7 @@
           <span class="eyebrow">QUASE LÁ</span>
           <h2 id="empty-title">A prova ainda está vazia</h2>
           <p>Assim que o material for adicionado, as perguntas aparecerão aqui.</p>
-          <button class="secondary-button" data-go-home type="button">Voltar ao portal</button>
+          <button class="secondary-button" data-go-home type="button">Voltar à plataforma</button>
         </section>
 
         <section id="quiz-screen" class="screen quiz-screen" aria-labelledby="question-text">
@@ -293,32 +293,32 @@
           <div class="result-actions">
             <button id="restart-button" class="primary-button" type="button">Tentar novamente</button>
             <button class="secondary-button" data-open-performance type="button">Ver desempenho</button>
-            <button class="secondary-button" data-go-home type="button">Voltar ao portal</button>
+            <button class="secondary-button" data-go-home type="button">Voltar à plataforma</button>
           </div>
         </section>
 
         <section id="provas-screen" class="screen provas-screen" aria-labelledby="provas-title">
           <div class="performance-heading">
-            <button class="text-button" data-go-home type="button">← Voltar ao portal</button>
+            <button class="text-button" data-go-home type="button">← Voltar à plataforma</button>
             <span class="eyebrow">HISTÓRICO</span>
-            <h2 id="provas-title">Minhas provas</h2>
+            <h2 id="provas-title">Meus voos</h2>
             <p>Provas que você salvou com nome, com o progresso de cada uma.</p>
           </div>
           <section id="saved-provas" class="saved-provas" aria-label="Provas salvas">
             <div id="saved-provas-list" class="saved-provas-list"></div>
             <div id="saved-provas-empty" class="saved-provas-empty" hidden>
               <strong>Nenhuma prova salva ainda</strong>
-              <p>Em Nova prova, dê um nome e clique em Salvar prova: ela aparece aqui com o progresso.</p>
-              <button class="primary-button" data-open-setup type="button">Nova prova <span aria-hidden="true">→</span></button>
+              <p>Em Novo voo, dê um nome e clique em Salvar prova: ela aparece aqui com o progresso.</p>
+              <button class="primary-button" data-open-setup type="button">Novo voo <span aria-hidden="true">→</span></button>
             </div>
           </section>
         </section>
 
         <section id="performance-screen" class="screen performance-screen" aria-labelledby="performance-title">
           <div class="performance-heading">
-            <button class="text-button" data-go-home type="button">← Voltar ao portal</button>
+            <button class="text-button" data-go-home type="button">← Voltar à plataforma</button>
             <span class="eyebrow">ACOMPANHAMENTO</span>
-            <h2 id="performance-title">Meu desempenho</h2>
+            <h2 id="performance-title">Minha altitude</h2>
             <p>Veja o histórico de cada questão e descubra quais conteúdos precisam de mais revisão.</p>
             <button id="reset-data-button" class="reset-data-button" type="button">Zerar dados</button>
           </div>
@@ -330,7 +330,7 @@
               <small class="performance-prova-meta"></small>
             </div>
             <div class="performance-prova-actions">
-              <button id="performance-prova-back" class="secondary-button" type="button">← Minhas provas</button>
+              <button id="performance-prova-back" class="secondary-button" type="button">← Meus voos</button>
               <button id="performance-prova-clear" class="secondary-button" type="button">Ver todo o desempenho</button>
             </div>
           </div>
@@ -409,10 +409,10 @@
             <a href="index.html#materias">Matérias</a>
             <a href="index.html#duvidas">Dúvidas</a>
           </nav>
-          <nav class="footer-links" aria-label="Portal">
-            <strong>Portal Educacional</strong>
+          <nav class="footer-links" aria-label="Plataforma">
+            <strong>Plataforma de Voo</strong>
             <a href="portal.html">Matérias</a>
-            <a href="portal.html#desempenho">Meu desempenho</a>
+            <a href="portal.html#desempenho">Minha altitude</a>
           </nav>
         </div>
         <div class="container footer-bottom">
@@ -435,7 +435,7 @@
     <script src="guias-revisao.js?v=20261215-1"></script>
     <script src="geometria-enem.js?v=20261128-4"></script>
     <script src="areas-enem.js?v=20261128-1"></script>
-    <script src="script.js?v=20261128-33"></script>
+    <script src="script.js?v=20261128-34"></script>
     <script src="decola.js?v=20261128-10"></script>
 
     <dialog id="reset-dialog" class="reset-dialog" aria-labelledby="reset-dialog-title" aria-describedby="reset-dialog-text">

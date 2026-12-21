@@ -155,7 +155,7 @@ function getQuestionPerformance(question) {
   };
 }
 
-// Desempenho de uma prova específica (aba Meu desempenho aberta pelo botão "Desempenho").
+// Desempenho de uma prova específica (aba Minha altitude aberta pelo botão "Desempenho").
 let performanceProvaId = null;
 
 function getPerformanceProva() {
@@ -389,7 +389,7 @@ function renderPerformance() {
   performanceEmpty.hidden = filtered.length > 0;
 }
 
-// Abre Meu desempenho mostrando só a prova escolhida.
+// Abre Minha altitude mostrando só a prova escolhida.
 function openProvaPerformance(id) {
   performanceProvaId = id;
   performanceContentFilter.value = ALL;
@@ -905,7 +905,7 @@ function clearSavedProgress() {
   }
 }
 
-// Última prova salva ainda em andamento (para o botão "Voltar à prova").
+// Última prova salva ainda em andamento (para o botão "Continuar voo").
 function latestOpenProva() {
   return loadProvas()
     .filter((prova) => prova.status !== "result" && questionsFromIds(prova.questionIds))
@@ -918,7 +918,7 @@ function updateResumeQuizButton() {
   const prova = latestOpenProva();
   resumeQuizButton.hidden = !prova;
   if (!prova) return;
-  resumeQuizButton.querySelector(".resume-quiz-label").textContent = "Voltar à prova";
+  resumeQuizButton.querySelector(".resume-quiz-label").textContent = "Continuar voo";
   resumeQuizButton.querySelector(".resume-quiz-detail").textContent = `${prova.nome} · pergunta ${prova.currentQuestion + 1} de ${prova.questionIds.length}`;
 }
 
@@ -992,7 +992,7 @@ function formatProvaDate(iso) {
     : date.toLocaleDateString("pt-BR", { day: "2-digit", month: "2-digit", year: "numeric" });
 }
 
-// Histórico "Minhas provas" no portal.
+// Histórico "Meus voos" no portal.
 function renderSavedProvas() {
   const list = document.querySelector("#saved-provas-list");
   const empty = document.querySelector("#saved-provas-empty");
@@ -1055,7 +1055,7 @@ function renderSavedProvas() {
   });
 }
 
-// Aba "Minhas provas": histórico das provas salvas.
+// Aba "Meus voos": histórico das provas salvas.
 function openProvas() {
   renderSavedProvas();
   showScreen(provasScreen);
