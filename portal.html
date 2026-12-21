@@ -14,6 +14,7 @@
     <link rel="apple-touch-icon" href="assets/web/apple-touch-icon.png" />
     <meta property="og:title" content="Decola ENEM — Cada questão te leva mais alto" />
     <meta property="og:image" content="assets/web/logo.png" />
+    <link rel="preconnect" href="https://firestore.googleapis.com" crossorigin />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -408,8 +409,9 @@
     <script src="guias-revisao.js?v=20261221-1"></script>
     <script src="geometria-enem.js?v=20261128-4"></script>
     <script src="areas-enem.js?v=20261221-1"></script>
-    <script src="script.js?v=20261221-1"></script>
-    <script src="decola.js?v=20261221-1"></script>
+    <script src="banco.js?v=20261221-1"></script>
+    <script src="script.js?v=20261221-2" type="text/plain" data-depois-do-banco></script>
+    <script src="decola.js?v=20261221-1" type="text/plain" data-depois-do-banco></script>
 
     <dialog id="reset-dialog" class="reset-dialog" aria-labelledby="reset-dialog-title" aria-describedby="reset-dialog-text">
       <form method="dialog">
@@ -447,7 +449,7 @@
         </footer>
       </div>
     </div>
-    <script src="resolucao-calculo.js?v=20261128-2"></script>
-    <script src="resolucao.js?v=20261128-8"></script>
+    <script src="resolucao-calculo.js?v=20261128-2" type="text/plain" data-depois-do-banco></script>
+    <script src="resolucao.js?v=20261128-8" type="text/plain" data-depois-do-banco></script>
   </body>
 </html>

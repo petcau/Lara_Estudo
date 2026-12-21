@@ -111,7 +111,7 @@ function addOption(select, value, label) {
 
 function getQuestionPerformanceId(question) {
   // Usa a classificação original do livro: o histórico salvo continua valendo após a reorganização ENEM.
-  return question.id || [
+  return question.chaves?.desempenho || question.id || [
     question.materia,
     question.capituloLivro || question.capitulo,
     question.conteudoLivro || question.conteudo,
@@ -120,7 +120,8 @@ function getQuestionPerformanceId(question) {
 }
 
 function getQuestionStorageId(question) {
-  return question.id || question.pergunta;
+  // No banco, a questão traz a chave usada nas provas já salvas; ela não muda se o enunciado for corrigido.
+  return question.chaves?.prova || question.id || question.pergunta;
 }
 
 function loadPerformanceData() {
@@ -2051,7 +2052,7 @@ function renderGeometryVisualLesson(guide, question) {
 
 function renderLearnGuide() {
   const question = quizQuestions[currentQuestion];
-  const guide = obterGuiaAprender(question);
+  const guide = window.decolaBanco?.guias.get(question.aprender) || obterGuiaAprender(question);
   if (!guide) return;
 
   const isPortuguese = question.materia === PORTUGUESE_SUBJECT;
@@ -2191,8 +2192,22 @@ function renderLearnGuide() {
 }
 
 function toggleLearnGuide() {
-  if (learnPanel.hidden) renderLearnGuide();
-  else closeLearnGuide();
+  if (!learnPanel.hidden) {
+    closeLearnGuide();
+    return;
+  }
+  const banco = window.decolaBanco;
+  const question = quizQuestions[currentQuestion];
+  if (!banco?.carregarGuia || banco.guias.has(question.aprender)) {
+    renderLearnGuide();
+    return;
+  }
+  // Busca o Aprender no banco; se a pessoa já mudou de questão, não abre.
+  learnButton.setAttribute("aria-busy", "true");
+  banco.carregarGuia(question).then(() => {
+    learnButton.removeAttribute("aria-busy");
+    if (quizQuestions[currentQuestion] === question && learnPanel.hidden) renderLearnGuide();
+  });
 }
 
 function createGeometryQuestionDiagram(spec) {
