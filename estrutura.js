@@ -110,6 +110,10 @@
     search.value = "";
     history.replaceState(null, "", `#${id}`);
     render();
+    // Se a página estava rolada, volta ao início da matéria escolhida (abaixo do cabeçalho fixo).
+    const headerHeight = document.querySelector(".site-header").offsetHeight;
+    const top = result.getBoundingClientRect().top;
+    if (top < headerHeight) window.scrollTo({ top: window.scrollY + top - headerHeight - 20, behavior: "instant" });
   }
 
   function readHash() {
