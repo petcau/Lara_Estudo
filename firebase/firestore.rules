@@ -1,10 +1,11 @@
 rules_version = '2';
 
-// Decola ENEM. Enquanto o site não usa o banco, tudo fica bloqueado.
+// Decola ENEM. Por enquanto o conteúdo é livre: qualquer pessoa lê, sem login.
+// Ninguém grava pelo site; o conteúdo entra por firebase/publicar.js.
 service cloud.firestore {
   match /databases/{database}/documents {
-    match /{document=**} {
-      allow read, write: if false;
-    }
+    match /materias/{materia} { allow read: if true; }
+    match /questoes/{assunto} { allow read: if true; }
+    match /aprender/{aprender} { allow read: if true; }
   }
 }
