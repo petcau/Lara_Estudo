@@ -1409,7 +1409,7 @@ Object.assign(guiasGeometriaFocados, {
       feedbackErro: "Lembre que o segmento AB e o segmento BA são a mesma diagonal: o produto 5 × 2 contou cada traço em dobro.",
     },
     estrategia: "Identifique que n − 3 conta as diagonais que partem de um único vértice e que n · (n − 3) soma essas saídas para todos os n vértices. Pergunte quantas vezes o mesmo segmento PQ aparece nessa lista (uma partindo de P, outra partindo de Q) para justificar a divisão por 2.",
-    armadilha: "Erro comum: achar que dividimos por 2 porque cada diagonal tem metade do comprimento de um lado, ou porque só metade dos vértices forma diagonais. Parece plausível se o aluno apenas decora o '÷ 2' sem ligar o número aos vértices. Está errado porque todos os n vértices (para n ≥ 4) formam diagonais e o divisor 2 não mede comprimento. O raciocínio correto é enxergar a dupla contagem: o traço PQ e o traço QP são o mesmo segmento.",
+    armadilha: "Erro comum: achar que dividimos por 2 porque cada diagonal tem metade do comprimento de um lado, ou porque só metade dos vértices forma diagonais. Parece plausível se o estudante apenas decora o '÷ 2' sem ligar o número aos vértices. Está errado porque todos os n vértices (para n ≥ 4) formam diagonais e o divisor 2 não mede comprimento. O raciocínio correto é enxergar a dupla contagem: o traço PQ e o traço QP são o mesmo segmento.",
   }),
   item12SomaAngulosInternos: criarGuiaFocado({
     quadro: [],
