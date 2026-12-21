@@ -72,16 +72,17 @@
         topics = topics.filter((topic) => plain(topic.nome).includes(term));
         if (!topics.length) return null;
       }
-      return { nome: content.nome, assuntos: topics };
+      return { nome: content.nome, assuntos: topics, questoes: contentCount(content) };
     }).filter(Boolean);
   }
 
   // Conteúdo com assuntos abre e fecha (começa fechado; na busca, abre para mostrar o que foi encontrado).
   function contentMarkup(content, term) {
-    const title = highlight(content.nome, term);
+    const count = `<small${content.questoes ? ' class="tem-questoes"' : ""}>${plural(content.questoes, "questão", "questões")}</small>`;
+    const title = `<span>${highlight(content.nome, term)}</span>${count}`;
     if (!content.assuntos.length) return `<div class="est-conteudo"><p>${title}</p></div>`;
     const topics = content.assuntos.map((topic) => `<li${topic.questoes ? ' class="tem-questoes"' : ""}>${highlight(topic.nome, term)}${topic.questoes ? ` · ${topic.questoes}` : ""}</li>`).join("");
-    return `<details class="est-conteudo"${term ? " open" : ""}><summary><span>${title}</span></summary><ul>${topics}</ul></details>`;
+    return `<details class="est-conteudo"${term ? " open" : ""}><summary>${title}</summary><ul>${topics}</ul></details>`;
   }
 
   function chapterMarkup(chapter, number, list, term) {
