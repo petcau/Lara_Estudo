@@ -6,8 +6,6 @@
 .est-topo p { max-width: 66ch; margin: 0 0 8px; color: rgba(255, 255, 255, 0.84); }
 .est-busca { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 20px; margin-top: 22px; }
 .est-busca input[type="search"] { flex: 1 1 260px; min-width: 0; height: 50px; padding: 0 16px; color: var(--ink); background: #fff; border: 0; border-radius: var(--radius-sm); font: 500 1rem var(--font); }
-.est-busca label { display: flex; align-items: center; gap: 9px; min-height: 44px; font-weight: 600; cursor: pointer; }
-.est-busca input[type="checkbox"] { width: 20px; height: 20px; margin: 0; accent-color: var(--orange); }
 
 .est-corpo { display: grid; grid-template-columns: 280px minmax(0, 1fr); gap: 44px; padding-top: 36px; padding-bottom: 56px; }
 .est-menu { position: sticky; top: calc(var(--header-h) + 16px); max-height: calc(100vh - var(--header-h) - 32px); overflow: auto; }

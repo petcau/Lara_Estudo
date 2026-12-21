@@ -4,7 +4,6 @@
   const menu = document.querySelector("#est-menu");
   const select = document.querySelector("#est-select");
   const search = document.querySelector("#est-busca");
-  const onlyFilled = document.querySelector("#est-so-questoes");
   const result = document.querySelector("#est-resultado");
   const summary = document.querySelector("#est-resumo");
 
@@ -64,15 +63,11 @@
     return `${escape(text.slice(0, index))}<mark>${escape(text.slice(index, end))}</mark>${escape(text.slice(end))}`;
   }
 
-  // Conteúdos do capítulo que atendem à busca e ao filtro.
+  // Conteúdos do capítulo que atendem à busca.
   function visibleContents(chapter, term) {
     const chapterMatches = !term || plain(chapter.nome).includes(term);
     return chapter.conteudos.map((content) => {
       let topics = content.assuntos;
-      if (onlyFilled.checked) {
-        topics = topics.filter((topic) => topic.questoes);
-        if (!topics.length) return null;
-      }
       if (!chapterMatches && !plain(content.nome).includes(term)) {
         topics = topics.filter((topic) => plain(topic.nome).includes(term));
         if (!topics.length) return null;
@@ -96,7 +91,7 @@
       const count = subjectCount(subject);
       return `<section class="est-materia"><h2>${escape(subject.nome)}</h2><p>${escape(subject.area)} · ${plural(subject.capitulos.length, "capítulo", "capítulos")} · ${count ? plural(count, "questão", "questões") : "questões em breve"}</p>${list.map((item) => chapterMarkup(item.chapter, item.contents, term)).join("")}</section>`;
     }).join("");
-    result.innerHTML = markup || `<p class="est-vazio">${term ? "Nada encontrado com esse termo." : "Esta matéria ainda não tem questões. Desmarque o filtro para ver o mapa."}</p>`;
+    result.innerHTML = markup || `<p class="est-vazio">Nada encontrado com esse termo.</p>`;
     menu.querySelectorAll("button").forEach((button) => button.setAttribute("aria-pressed", String(!term && button.dataset.materia === current)));
     select.value = current;
   }
@@ -120,7 +115,6 @@
   });
   select.addEventListener("change", () => choose(select.value));
   search.addEventListener("input", render);
-  onlyFilled.addEventListener("change", render);
   window.addEventListener("hashchange", readHash);
   readHash();
 })();
