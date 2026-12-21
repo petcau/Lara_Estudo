@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Arquitetura de dados do Decola ENEM (página temporária)."
+    />
+    <meta name="theme-color" content="#0a2540" />
+    <title>Arquitetura — Decola ENEM</title>
+    <meta name="robots" content="noindex, nofollow" />
+    <link rel="icon" type="image/png" sizes="32x32" href="assets/web/favicon-32.png" />
+    <link rel="icon" type="image/png" sizes="64x64" href="assets/web/favicon-64.png" />
+    <link rel="apple-touch-icon" href="assets/web/apple-touch-icon.png" />
+    <meta property="og:title" content="Decola ENEM — Cada questão te leva mais alto" />
+    <meta property="og:image" content="assets/web/logo.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Nunito:wght@700;800;900&family=DM+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css?v=20261127-7" />
+    <link rel="stylesheet" href="decola.css?v=20261221-3" />
+    <link rel="stylesheet" href="estrutura.css?v=20261221-5" />
+    <style>
+      /* Página temporária: tudo fica neste arquivo para ser fácil de excluir. */
+      .arq { display: grid; grid-template-columns: 220px minmax(0, 1fr); gap: 48px; padding-top: 36px; padding-bottom: 64px; }
+      .arq-menu { position: sticky; top: calc(var(--header-h) + 16px); align-self: start; }
+      .arq-menu a { display: block; text-decoration: none; padding: 9px 12px; color: var(--ink); border-radius: var(--radius-sm); font-weight: 600; font-size: 0.94rem; }
+      .arq-menu a:hover { background: var(--orange-soft); }
+      .arq section { margin-bottom: 52px; }
+      .arq h2 { margin: 0 0 10px; font-size: 1.7rem; font-weight: 800; line-height: 1.15; }
+      .arq h3 { margin: 26px 0 8px; font-size: 1.08rem; font-weight: 700; }
+      .arq p, .arq li { max-width: 72ch; line-height: 1.6; }
+      .arq p { margin: 0 0 12px; }
+      .arq ul, .arq ol { margin: 0 0 12px; padding-left: 22px; }
+      .arq li { margin-bottom: 6px; }
+      .arq code { font-family: Consolas, Menlo, monospace; font-size: 0.93em; color: var(--orange-ink); overflow-wrap: anywhere; }
+      .arq td code { white-space: nowrap; }
+      .arq pre { margin: 0 0 16px; padding: 18px 20px; overflow-x: auto; color: #fff; background: var(--navy); border-radius: var(--radius); font: 0.88rem/1.65 Consolas, Menlo, monospace; }
+      .arq pre i { color: #a9bdd4; font-style: normal; }
+      .arq pre b { color: #ffa270; font-weight: 700; }
+      .arq-tab { margin: 0 0 16px; overflow-x: auto; }
+      .arq table { width: 100%; border-collapse: collapse; font-size: 0.94rem; }
+      .arq th, .arq td { padding: 10px 14px 10px 0; text-align: left; vertical-align: top; border-bottom: 1px solid var(--line); line-height: 1.5; }
+      .arq th { border-bottom: 2px solid var(--navy); font-weight: 700; }
+      @media (max-width: 960px) {
+        .arq { grid-template-columns: minmax(0, 1fr); gap: 28px; padding-top: 24px; }
+        .arq-menu { position: static; display: flex; flex-wrap: wrap; gap: 4px 8px; }
+        .arq-menu a { padding: 8px 10px; background: var(--navy-soft); }
+        .arq pre { padding: 14px; font-size: 0.8rem; }
+      }
+    </style>
+  </head>
+  <body class="page-estrutura">
+    <div class="page-shell">
+      <header class="site-header">
+        <div class="container header-inner">
+          <a class="brand" href="index.html" aria-label="Decola ENEM — página inicial">
+            <img class="brand-logo" src="assets/web/logo.png" width="442" height="240" alt="Decola ENEM" />
+          </a>
+
+          <nav id="site-nav" class="site-nav" aria-label="Navegação principal">
+            <a href="index.html#inicio" class="nav-link">Início</a>
+            <a href="index.html#como-funciona" class="nav-link">Como funciona</a>
+            <a href="index.html#provas" class="nav-link">Provas</a>
+            <a href="estrutura.html" class="nav-link">Estrutura</a>
+            <a href="index.html#recursos" class="nav-link">Recursos</a>
+            <a href="index.html#duvidas" class="nav-link">Dúvidas</a>
+            <a href="portal.html" class="nav-portal">Plataforma de Voo</a>
+          </nav>
+
+          <button id="nav-toggle" class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Abrir menu">
+            <span></span><span></span><span></span>
+          </button>
+        </div>
+      </header>
+
+      <main>
+        <section class="est-topo" aria-labelledby="arq-titulo">
+          <div class="container">
+            <h1 id="arq-titulo">Arquitetura</h1>
+            <p>O que já definimos para os dados do Decola ENEM no Firebase. Página temporária, atualizada em 21/12/2026.</p>
+          </div>
+        </section>
+        <div class="container arq">
+          <nav class="arq-menu" aria-label="Seções da arquitetura">
+            <a href="#geral">Visão geral</a>
+            <a href="#codigos">Códigos</a>
+            <a href="#materias">materias</a>
+            <a href="#questoes">questoes</a>
+            <a href="#aprender">aprender</a>
+            <a href="#usuarios">usuarios</a>
+            <a href="#provas">provas</a>
+            <a href="#desempenho">desempenho</a>
+            <a href="#acesso">Quem acessa</a>
+            <a href="#pendencias">O que falta</a>
+          </nav>
+          <div>
+<section id="geral" aria-labelledby="t-geral">
+<h2 id="t-geral">Visão geral</h2>
+<p>São 4 coleções no Firestore, e uma delas (<code>usuarios</code>) guarda mais 2 dentro de cada pessoa. Por enquanto tudo está só no papel: nada foi criado no Firebase.</p>
+<pre tabindex="0"><b>materias/{matéria}</b>        <i>← mapa de capítulos, conteúdos e assuntos</i>
+<b>questoes/{assunto}</b>        <i>← questões e textos-base do assunto</i>
+<b>aprender/{aprender}</b>       <i>← cards que ensinam a ideia da questão</i>
+<b>usuarios/{uid}</b>            <i>← estudante ou gestor</i>
+<b>  /provas/{prova}</b>         <i>← provas salvas com nome</i>
+<b>  /desempenho/{matéria}</b>   <i>← acertos e erros por questão</i></pre>
+<h3>Como tudo se liga</h3>
+<p>Matéria → capítulo → conteúdo → assunto → questões → Aprender. As provas e o desempenho apontam para o código da questão.</p>
+<h3>Onde fica cada coisa</h3>
+<div class="arq-tab" tabindex="0"><table><thead><tr><th scope="col">Lugar</th><th scope="col">O que guarda</th></tr></thead><tbody><tr><td>Firestore</td><td>As coleções acima</td></tr><tr><td>Login do Firebase</td><td>A conta usada para entrar, com nome, e-mail e foto</td></tr><tr><td>Storage</td><td>Imagens, áudios e vídeos dos cards. Exige o plano pago; até lá, os vídeos podem ficar no YouTube</td></tr><tr><td>GitHub</td><td>Código do site, desenho das figuras e as versões criadas pelos agentes</td></tr></tbody></table></div>
+</section>
+<section id="codigos" aria-labelledby="t-codigos">
+<h2 id="t-codigos">Códigos</h2>
+<div class="arq-tab" tabindex="0"><table><thead><tr><th scope="col">Item</th><th scope="col">Formato</th><th scope="col">Exemplo</th></tr></thead><tbody><tr><td>Matéria</td><td>3 letras</td><td><code>mat</code></td></tr><tr><td>Assunto</td><td>matéria + 3 dígitos em sequência</td><td><code>mat001</code></td></tr><tr><td>Questão</td><td>assunto + 5 números aleatórios</td><td><code>mat00173528</code></td></tr><tr><td>Capítulo e conteúdo</td><td>matéria + 8 números aleatórios</td><td><code>mat48201937</code></td></tr><tr><td>Texto-base e Aprender</td><td>matéria + 8 números aleatórios</td><td><code>por20684413</code></td></tr></tbody></table></div>
+<h3>Matérias</h3>
+<div class="arq-tab" tabindex="0"><table><thead><tr><th scope="col">Código</th><th scope="col">Matéria</th><th scope="col">Código</th><th scope="col">Matéria</th></tr></thead><tbody><tr><td><code>por</code></td><td>Língua Portuguesa</td><td><code>his</code></td><td>História</td></tr><tr><td><code>lit</code></td><td>Literatura</td><td><code>geo</code></td><td>Geografia</td></tr><tr><td><code>ing</code></td><td>Inglês</td><td><code>fil</code></td><td>Filosofia</td></tr><tr><td><code>esp</code></td><td>Espanhol</td><td><code>soc</code></td><td>Sociologia</td></tr><tr><td><code>art</code></td><td>Artes</td><td><code>mat</code></td><td>Matemática</td></tr><tr><td><code>edf</code></td><td>Educação Física</td><td><code>fis</code></td><td>Física</td></tr><tr><td><code>tic</code></td><td>Tecnologias da Informação</td><td><code>qui</code></td><td>Química</td></tr><tr><td><code>red</code></td><td>Redação</td><td><code>bio</code></td><td>Biologia</td></tr></tbody></table></div>
+<h3>Regras</h3>
+<ul><li>O script gera o código e confere se ele já existe. Ninguém digita.</li><li>O código nunca muda e nunca é reaproveitado, mesmo que o item seja desativado.</li><li>A primeira numeração dos assuntos segue a ordem da página Estrutura. Um assunto novo recebe o próximo número livre.</li><li>Se uma questão mudar de assunto, ela é desativada e criada de novo com outro código. O desempenho antigo não acompanha.</li></ul>
+</section>
+<section id="materias" aria-labelledby="t-materias">
+<h2 id="t-materias">materias</h2>
+<p>Um documento por matéria. Fica no Firestore para o gestor poder alterar pelo painel.</p>
+<pre tabindex="0"><b>materias/{matéria}</b>
+  nome: "Matemática"
+  area: "Matemática e suas Tecnologias"
+  ordem: 1
+  ativo: true
+  matriz: "Inep 2026"
+  itens: {
+    mat48201937: {
+      tipo: "conteudo"    <i>← capitulo, conteudo ou assunto</i>
+      pai: "mat30571842"  <i>← a que item pertence</i>
+      ordem: 2
+      oficial: true       <i>← texto do Inep</i>
+      ativo: true
+      nome: "Circunferências"
+    }
+  }</pre>
+<ul><li>Matérias, capítulos e conteúdos seguem a Matriz de Referência do Inep. Os assuntos são nossos.</li><li>Alterar um item oficial pede confirmação.</li><li>Nada é apagado, só desativado.</li><li>O número do capítulo e a quantidade de questões são calculados, não digitados.</li><li>Conteúdo sem assunto recebe o primeiro assunto só quando for ganhar questões. Hoje são 237 dos 392.</li></ul>
+</section>
+<section id="questoes" aria-labelledby="t-questoes">
+<h2 id="t-questoes">questoes</h2>
+<p>Um documento por assunto, com todas as questões dele.</p>
+<pre tabindex="0"><b>questoes/{assunto}</b>        <i>← ex.: questoes/mat001</i>
+  materia: "mat"
+  textos: {               <i>← textos usados por várias questões</i>
+    mat20684413: { titulo, texto }
+  }
+  questoes: {
+    mat00173528: {
+      status: "publicada" <i>← ou "desativada"</i>
+      versao: 1
+      editadaPor: "agente" <i>← ou "gestor"</i>
+      atualizadaEm
+      nivel: "Médio"
+      tipos: ["Cálculos"] <i>← opcional</i>
+      texto               <i>← código do texto-base, opcional</i>
+      enunciado
+      figura              <i>← opcional</i>
+      alternativas: { A, B, C, D, E }
+      correta: "C"
+      explicacao
+      resolucao: [
+        { titulo, explicacao, expressao,
+          foco, rotuloFigura, estadoVisual }
+      ]
+      aprender: "mat91547206"
+      chavesAntigas: { prova, desempenho }
+    }
+  }</pre>
+<ul><li>As questões são criadas pelos agentes. O gestor pode alterar uma questão específica.</li><li>O script de publicação não sobrescreve uma questão editada pelo gestor.</li><li>A edição do gestor substitui a versão anterior, sem histórico e sem desfazer. O painel pede confirmação antes de salvar.</li><li>A ordem das alternativas não muda, e a figura não é editada pelo painel.</li><li>A resolução é obrigatória em questão nova e opcional nas 532 atuais que não têm.</li><li>Não existe rascunho no Firestore: só entra o que está pronto.</li><li><code>chavesAntigas</code> liga a questão às provas já salvas no navegador.</li></ul>
+</section>
+<section id="aprender" aria-labelledby="t-aprender">
+<h2 id="t-aprender">aprender</h2>
+<p>Uma sequência de cards que passam para os lados, como no Instagram. Um mesmo Aprender pode servir a várias questões.</p>
+<pre tabindex="0"><b>aprender/{aprender}</b>       <i>← ex.: aprender/mat91547206</i>
+  titulo, materia
+  assunto: "mat001"
+  status, versao, editadaPor, atualizadaEm
+  cards: [                <i>← a ordem da lista é a ordem na tela</i>
+    { id: "c1", tipo: "texto", papel: "ideia",
+      titulo, texto, destaque },
+    { id: "c2", tipo: "questao", papel: "pratica",
+      titulo, pergunta, alternativas: { A, B, C, D },
+      correta, feedbackCorreto, feedbackErro }
+  ]</pre>
+<h3>Tipos de card</h3>
+<p>O tipo diz como o card aparece. Podem se repetir no mesmo Aprender.</p>
+<div class="arq-tab" tabindex="0"><table><thead><tr><th scope="col">Tipo</th><th scope="col">Campos próprios</th></tr></thead><tbody><tr><td><code>texto</code></td><td>texto, destaque</td></tr><tr><td><code>imagem</code></td><td>arquivo, descricao, legenda</td></tr><tr><td><code>figura</code></td><td>desenho (tipo, dados), descricao</td></tr><tr><td><code>esquema</code></td><td>modelo (etapas, ciclo, comparacao ou mapa), itens</td></tr><tr><td><code>video</code></td><td>origem (storage ou youtube), endereco, capa, duracao, legendas</td></tr><tr><td><code>audio</code></td><td>arquivo, duracao, transcricao</td></tr><tr><td><code>questao</code></td><td>pergunta, alternativas, correta, feedbackCorreto, feedbackErro</td></tr><tr><td><code>exemplo</code></td><td>enunciado, passos, resposta</td></tr><tr><td><code>cartao</code></td><td>frente, verso</td></tr></tbody></table></div>
+<p>Todo card tem <code>id</code>, <code>tipo</code>, <code>papel</code> e <code>titulo</code>. O campo <code>apoio</code>, com uma imagem ou figura pequena, é opcional.</p>
+<h3>Papéis</h3>
+<p>O papel diz para que o card serve: <code>ideia</code>, <code>explicacao</code>, <code>pratica</code> ou <code>armadilha</code>.</p>
+<ul><li>O primeiro card é a ideia e o segundo é a prática. Os dois são obrigatórios.</li><li>A microquestão tem 4 alternativas e não conta em prova nem em desempenho.</li><li>O recomendado é de 4 a 8 cards. Acima de 10, o painel avisa.</li><li>Imagem tem descrição, vídeo tem legenda e áudio tem transcrição.</li><li>Nenhum card revela a resposta da questão principal.</li></ul>
+</section>
+<section id="usuarios" aria-labelledby="t-usuarios">
+<h2 id="t-usuarios">usuarios</h2>
+<p>Estudante e gestor ficam na mesma coleção. Por causa da LGPD, guardamos o mínimo possível.</p>
+<pre tabindex="0"><b>usuarios/{uid}</b>            <i>← código criado pelo Firebase</i>
+  perfil: "estudante"     <i>← ou "gestor"</i>
+  status: "ativo"         <i>← ou "bloqueado"</i>
+  lingua: "ingles"        <i>← ou "espanhol"</i>
+  faixa: "13-17"          <i>← ou "18+"</i>
+  termos: { versao, aceitoEm }
+  ultimoAcesso: "2026-12" <i>← só ano e mês</i></pre>
+<ul><li>Só entra com conta de terceiros, como Google ou Outlook. Não temos senha própria.</li><li>A idade mínima é 13 anos.</li><li>Nome, e-mail, foto e data de nascimento não ficam no Firestore. O nome aparece na tela a partir do login, sem ser copiado.</li><li>Todo cadastro nasce estudante. O gestor é definido por você, no console do Firebase.</li><li>Por enquanto, o estudante logado tem acesso a tudo.</li><li>Excluir a conta apaga o login, as provas e o desempenho.</li></ul>
+</section>
+<section id="provas" aria-labelledby="t-provas">
+<h2 id="t-provas">provas</h2>
+<p>Fica dentro do usuário. “Meus voos” mostra só as provas salvas com nome.</p>
+<pre tabindex="0"><b>usuarios/{uid}/provas/{prova}</b>
+  nome: "Revisão de áreas"
+  descricao: "Matemática · 2 capítulos · Médio"
+  status: "andamento"     <i>← ou "concluida"</i>
+  criadaEm, atualizadaEm
+  atual: 7                <i>← questão em que parou</i>
+  questoes: ["mat00173528", "mat01420917"]
+  respostas: {
+    mat00173528: { letra: "C", acertou: true }
+  }</pre>
+<ul><li>Prova sem nome não é guardada.</li><li>Acertos, erros e respondidas são contados a partir das respostas.</li><li>Se um gabarito for corrigido depois, as provas antigas não mudam.</li></ul>
+</section>
+<section id="desempenho" aria-labelledby="t-desempenho">
+<h2 id="t-desempenho">desempenho</h2>
+<p>Fica dentro do usuário, com um documento por matéria.</p>
+<pre tabindex="0"><b>usuarios/{uid}/desempenho/{matéria}</b>
+  questoes: {
+    mat00173528: {
+      acertos: 2
+      erros: 1
+      ultima: true        <i>← acertou na última vez</i>
+    }
+  }</pre>
+<ul><li>Só recebe respostas de provas salvas com nome.</li><li>O resultado por capítulo, conteúdo e assunto é calculado na tela.</li></ul>
+<div class="arq-tab" tabindex="0"><table><thead><tr><th scope="col">Ação do aluno</th><th scope="col">Prova</th><th scope="col">Desempenho</th></tr></thead><tbody><tr><td>Confirma uma resposta</td><td>Grava</td><td>Soma</td></tr><tr><td>Refaz a prova</td><td>Zera as respostas</td><td>Mantém e continua somando</td></tr><tr><td>Exclui a prova</td><td>Apaga</td><td>Mantém</td></tr><tr><td>Exclui a conta</td><td>Apaga</td><td>Apaga</td></tr></tbody></table></div>
+</section>
+<section id="acesso" aria-labelledby="t-acesso">
+<h2 id="t-acesso">Quem acessa</h2>
+<div class="arq-tab" tabindex="0"><table><thead><tr><th scope="col">Coleção</th><th scope="col">Lê</th><th scope="col">Altera</th></tr></thead><tbody><tr><td><code>materias</code></td><td>Todos</td><td>Gestor e script de publicação</td></tr><tr><td><code>questoes</code></td><td>Quem está logado</td><td>Gestor e script de publicação</td></tr><tr><td><code>aprender</code></td><td>Quem está logado</td><td>Gestor e script de publicação</td></tr><tr><td><code>usuarios</code></td><td>A própria pessoa</td><td>A própria pessoa, menos <code>perfil</code> e <code>status</code></td></tr><tr><td><code>provas</code></td><td>O próprio aluno</td><td>O próprio aluno</td></tr><tr><td><code>desempenho</code></td><td>O próprio aluno</td><td>O próprio aluno</td></tr></tbody></table></div>
+<p>O gestor não vê o desempenho de um aluno identificado.</p>
+</section>
+<section id="pendencias" aria-labelledby="t-pendencias">
+<h2 id="t-pendencias">O que falta</h2>
+<h3>Sugestões ainda sem a sua confirmação</h3>
+<ul><li>Entrar com Google e Microsoft desde o início; Apple depois.</li><li>Banco na região de São Paulo (<code>southamerica-east1</code>). A região não pode ser trocada depois.</li><li>Apagar contas paradas há 24 meses.</li><li>Levar as provas salvas no navegador para a conta, no primeiro acesso.</li></ul>
+<h3>Ordem de trabalho sugerida</h3>
+<ol><li>Conferir o assunto das 812 questões atuais. Precisa vir antes dos códigos.</li><li>Gerar os códigos de assuntos e questões.</li><li>Criar o projeto no Firebase, separado do outro que você já tem.</li><li>Escrever e testar as regras de acesso.</li><li>Fazer o script de publicação e testar com um único assunto.</li><li>Carregar o restante e ligar o site.</li></ol>
+<h3>Antes de abrir aos alunos</h3>
+<ul><li>Tela de entrada.</li><li>Política de privacidade e termos de uso, com revisão jurídica, porque há menores de idade.</li></ul>
+<h3>Para depois</h3>
+<ul><li>Pagamento, com a coleção <code>assinaturas</code>.</li><li>Quinta alternativa nas questões atuais, que hoje têm 4.</li><li>Números gerais para o gestor, sem identificar alunos.</li></ul>
+<h3>Descartado</h3>
+<ul><li>Coleção <code>alteracoes</code>, com o histórico de edições do gestor.</li><li>Coleção <code>gestores</code>: o perfil fica em <code>usuarios</code>.</li></ul>
+</section>
+          </div>
+        </div>
+      </main>
+
+      <footer class="site-footer">
+        <div class="container footer-grid">
+          <div class="footer-brand">
+            <a class="footer-logo" href="index.html" aria-label="Decola ENEM — página inicial">
+              <img class="brand-logo brand-logo--white" src="assets/web/logo.png" width="442" height="240" alt="Decola ENEM" />
+            </a>
+            <p>Cada questão te leva mais alto.</p>
+          </div>
+          <nav class="footer-links" aria-label="Links do rodapé">
+            <strong>Navegação</strong>
+            <a href="index.html">Início</a>
+            <a href="index.html#como-funciona">Como funciona</a>
+            <a href="index.html#provas">Provas</a>
+            <a href="estrutura.html">Estrutura</a>
+            <a href="index.html#duvidas">Dúvidas</a>
+          </nav>
+          <nav class="footer-links" aria-label="Plataforma">
+            <strong>Plataforma de Voo</strong>
+            <a href="portal.html">Matérias</a>
+            <a href="portal.html#desempenho">Minha altitude</a>
+          </nav>
+        </div>
+        <div class="container footer-bottom">
+          <span>© <span id="footer-year">2026</span> Decola ENEM</span>
+          <span>Feito para quem estuda com propósito.</span>
+        </div>
+      </footer>
+    </div>
+
+
+    <script src="decola.js?v=20261221-1"></script>
+  </body>
+</html>
