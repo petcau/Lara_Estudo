@@ -69,6 +69,12 @@
       .arq .l, .arq .m { fill: none; stroke: var(--orange-ink); stroke-width: 2; }
       .arq .p { fill: var(--orange-ink); }
       @media (max-width: 700px) { .esq-g { display: none; } .esq-p { display: block; } }
+      .arq[hidden] { display: none; }
+      .arq-abas { display: flex; gap: 6px; padding-top: 18px; border-bottom: 1px solid var(--line); }
+      .arq-abas button { padding: 12px 18px; color: var(--muted); background: none; border: 0; border-bottom: 3px solid transparent; font: 700 1rem var(--font); cursor: pointer; }
+      .arq-abas button:hover { color: var(--ink); }
+      .arq-abas button[aria-selected="true"] { color: var(--ink); border-bottom-color: var(--orange); }
+      .arq-abas button:focus-visible { outline: 3px solid var(--orange); outline-offset: -3px; }
     </style>
   </head>
   <body class="page-estrutura">
@@ -99,10 +105,14 @@
         <section class="est-topo" aria-labelledby="arq-titulo">
           <div class="container">
             <h1 id="arq-titulo">Arquitetura</h1>
-            <p>O que já definimos para os dados do Decola ENEM no Firebase. Página temporária, atualizada em 21/12/2026.</p>
+            <p>O que já definimos para os dados do Decola ENEM no Firebase e como os agentes trabalham. Página temporária, atualizada em 21/12/2026.</p>
           </div>
         </section>
-        <div class="container arq">
+        <div class="container arq-abas" role="tablist" aria-label="Partes da arquitetura">
+          <button type="button" role="tab" id="aba-b-banco" aria-controls="aba-banco" aria-selected="true">Banco de dados</button>
+          <button type="button" role="tab" id="aba-b-agentes" aria-controls="aba-agentes" aria-selected="false" tabindex="-1">Agentes</button>
+        </div>
+        <div class="container arq" id="aba-banco" role="tabpanel" aria-labelledby="aba-b-banco">
           <nav class="arq-menu" aria-label="Seções da arquitetura">
             <a href="#esquema">Esquema</a>
             <a href="#geral">Visão geral</a>
@@ -285,6 +295,55 @@
 </section>
           </div>
         </div>
+        <div class="container arq" id="aba-agentes" role="tabpanel" aria-labelledby="aba-b-agentes" hidden>
+          <nav class="arq-menu" aria-label="Seções dos agentes">
+            <a href="#ag-esquema">Esquema</a>
+            <a href="#ag-papeis">Papéis</a>
+            <a href="#ag-fluxos">Fluxos</a>
+            <a href="#ag-parecer">Parecer</a>
+            <a href="#ag-scripts">Scripts</a>
+            <a href="#ag-lotes">Itens e lotes</a>
+            <a href="#ag-mudou">O que deixou de valer</a>
+          </nav>
+          <div>
+<section id="ag-esquema" aria-labelledby="t-ag-esquema">
+<h2 id="t-ag-esquema">Esquema dos agentes</h2>
+<p>Assim os agentes trabalham hoje, segundo <code>AGENTS.md</code> e a pasta <code>agents/</code>. Cada questão passa por quem cria, por quem revisa e por quem aplica, e quem cria nunca aprova o próprio trabalho.</p>
+<svg class="esq-g" viewBox="0 0 802 650" role="img" aria-labelledby="ag-gt"><title id="ag-gt">Esquema dos agentes: você pede ao Coordenador, que passa o item ao Criador; o Revisor confere a proposta e pode reprovar; o Integrador aplica o que foi aprovado e roda os testes; o Revisor confere as imagens; o Coordenador apresenta o resultado e, com sua autorização, faz o commit.</title><defs><marker id="ag-s" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10z" class="p"/></marker></defs><rect x="1" y="58" width="150" height="46" rx="23" class="kc"/><text x="76" y="86" text-anchor="middle" class="u">Você pede</text><path d="M151 81H239" class="l" marker-end="url(#ag-s)"/><rect x="241" y="30" width="320" height="112" rx="10" class="q"/><path d="M241 66v-26a10 10 0 0 1 10-10h300a10 10 0 0 1 10 10v26z" class="cc"/><text x="255" y="54" class="n">Coordenador</text><text x="255" y="90">a sessão principal, não é um agente</text><text x="255" y="111">escolhe o item e o fluxo</text><text x="255" y="132">entrega o recorte a cada agente</text><path d="M561 72H649" class="l" marker-end="url(#ag-s)"/><text x="605" y="62" text-anchor="middle" class="r">autorizado</text><rect x="651" y="50" width="150" height="46" rx="23" class="k"/><text x="726" y="78" text-anchor="middle" class="u">Commit e push</text><path d="M401 142V172H76V216" class="l" marker-end="url(#ag-s)"/><text x="240" y="164" text-anchor="middle" class="r">item</text><rect x="1" y="218" width="150" height="164" rx="10" class="q al"/><path d="M1 254v-26a10 10 0 0 1 10-10h130a10 10 0 0 1 10 10v26z" class="ca"/><text x="15" y="242" class="n">Criador</text><text x="15" y="278">escreve questão,</text><text x="15" y="299">figura, Aprender</text><text x="15" y="320">e resolução</text><text x="15" y="368" class="r">não edita</text><rect x="218" y="218" width="150" height="164" rx="10" class="q al"/><path d="M218 254v-26a10 10 0 0 1 10-10h130a10 10 0 0 1 10 10v26z" class="ca"/><text x="232" y="242" class="n">Revisor 1</text><text x="232" y="278">refaz as contas,</text><text x="232" y="299">confere a</text><text x="232" y="320">linguagem e</text><text x="232" y="341">os passos</text><text x="232" y="368" class="r">somente leitura</text><rect x="435" y="218" width="150" height="164" rx="10" class="q al"/><path d="M435 254v-26a10 10 0 0 1 10-10h130a10 10 0 0 1 10 10v26z" class="ca"/><text x="449" y="242" class="n">Integrador</text><text x="449" y="278">aplica o que</text><text x="449" y="299">foi aprovado e</text><text x="449" y="320">roda os testes</text><text x="449" y="368" class="r">único que edita</text><rect x="652" y="218" width="150" height="164" rx="10" class="q al"/><path d="M652 254v-26a10 10 0 0 1 10-10h130a10 10 0 0 1 10 10v26z" class="ca"/><text x="666" y="242" class="n">Revisor 2</text><text x="666" y="278">olha as capturas:</text><text x="666" y="299">cortes, rótulos,</text><text x="666" y="320">sobreposição</text><text x="666" y="368" class="r">somente leitura</text><path d="M151 300H216" class="l" marker-end="url(#ag-s)"/><text x="184" y="290" text-anchor="middle" class="r">proposta</text><path d="M368 300H433" class="l" marker-end="url(#ag-s)"/><text x="401" y="290" text-anchor="middle" class="r">parecer</text><path d="M585 300H650" class="l" marker-end="url(#ag-s)"/><text x="618" y="290" text-anchor="middle" class="r">capturas</text><path d="M727 216V120H563" class="l" marker-end="url(#ag-s)"/><text x="645" y="112" text-anchor="middle" class="r">resultado</text><path d="M293 216V196H110V216" class="l" marker-end="url(#ag-s)"/><text x="201" y="190" text-anchor="middle" class="r">REPROVADO</text><rect x="1" y="432" width="367" height="66" rx="10" class="kc"/><text x="15" y="458" class="u">Script extrair-item.js</text><text x="15" y="482" class="s">recorte do item para o Criador e o Revisor</text><rect x="435" y="432" width="367" height="66" rx="10" class="kc"/><text x="449" y="458" class="u">Scripts de teste</text><text x="449" y="482" class="s">validar, contagem e capturas; imagens ao Revisor 2</text><path d="M76 432V384" class="m" stroke-dasharray="5 5"/><path d="M293 432V384" class="m" stroke-dasharray="5 5"/><path d="M510 432V384" class="m" stroke-dasharray="5 5"/><path d="M727 432V384" class="m" stroke-dasharray="5 5"/><text x="1" y="548" class="g">Estado da questão</text><rect x="1" y="562" width="150" height="40" rx="20" class="kc"/><text x="76" y="587" text-anchor="middle" class="u">RASCUNHO</text><path d="M151 582H216" class="l" marker-end="url(#ag-s)"/><rect x="218" y="562" width="150" height="40" rx="20" class="kc"/><text x="293" y="587" text-anchor="middle" class="u">APROVADO</text><path d="M368 582H433" class="l" marker-end="url(#ag-s)"/><rect x="435" y="562" width="150" height="40" rx="20" class="kc"/><text x="510" y="587" text-anchor="middle" class="u">INTEGRADO</text><path d="M585 582H650" class="l" marker-end="url(#ag-s)"/><rect x="652" y="562" width="150" height="40" rx="20" class="k"/><text x="727" y="587" text-anchor="middle" class="u">TESTADO</text><text x="1" y="634" class="s">REPROVADO volta ao Criador. APROVADO COM AJUSTES: o Integrador aplica a correção exata, sem voltar ao Criador.</text></svg>
+<svg class="esq-p" viewBox="0 0 330 1092" role="img" aria-labelledby="ag-pt"><title id="ag-pt">Esquema dos agentes, de cima para baixo: você, Coordenador, Criador, Revisor 1, Integrador, Revisor 2, de volta ao Coordenador e commit.</title><defs><marker id="ag-p" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10z" class="p"/></marker></defs><rect x="1" y="0" width="300" height="44" rx="22" class="kc"/><text x="151" y="27" text-anchor="middle" class="u">Você pede</text><path d="M151 44V78" class="l" marker-end="url(#ag-p)"/><rect x="1" y="80" width="300" height="126" rx="10" class="q"/><path d="M1 116v-26a10 10 0 0 1 10-10h280a10 10 0 0 1 10 10v26z" class="cc"/><text x="15" y="104" class="n">Coordenador</text><text x="15" y="140">a sessão principal, não é um agente</text><text x="15" y="161">escolhe o item e o fluxo</text><text x="15" y="182">entrega o recorte a cada agente</text><path d="M151 206V240" class="l" marker-end="url(#ag-p)"/><text x="160" y="228" text-anchor="start" class="r">item</text><rect x="1" y="242" width="300" height="150" rx="10" class="q al"/><path d="M1 278v-26a10 10 0 0 1 10-10h280a10 10 0 0 1 10 10v26z" class="ca"/><text x="15" y="266" class="n">Criador</text><text x="15" y="302">escreve questão, figura,</text><text x="15" y="323">Aprender e resolução</text><text x="15" y="344">usa: extrair-item.js</text><text x="15" y="378" class="r">não edita: entrega proposta</text><path d="M151 392V426" class="l" marker-end="url(#ag-p)"/><text x="160" y="414" text-anchor="start" class="r">proposta</text><rect x="1" y="428" width="300" height="150" rx="10" class="q al"/><path d="M1 464v-26a10 10 0 0 1 10-10h280a10 10 0 0 1 10 10v26z" class="ca"/><text x="15" y="452" class="n">Revisor 1</text><text x="15" y="488">refaz as contas sem o gabarito,</text><text x="15" y="509">confere linguagem e passos</text><text x="15" y="530">usa: extrair-item.js, validar</text><text x="15" y="564" class="r">somente leitura</text><path d="M301 503H318V317H303" class="l" marker-end="url(#ag-p)"/><text x="324" y="410" class="r" text-anchor="middle" transform="rotate(-90 324 410)">REPROVADO</text><path d="M151 578V612" class="l" marker-end="url(#ag-p)"/><text x="160" y="600" text-anchor="start" class="r">parecer</text><rect x="1" y="614" width="300" height="150" rx="10" class="q al"/><path d="M1 650v-26a10 10 0 0 1 10-10h280a10 10 0 0 1 10 10v26z" class="ca"/><text x="15" y="638" class="n">Integrador</text><text x="15" y="674">aplica o que foi aprovado</text><text x="15" y="695">roda validar, contagem</text><text x="15" y="716">e capturas</text><text x="15" y="750" class="r">único que edita</text><path d="M151 764V798" class="l" marker-end="url(#ag-p)"/><text x="160" y="786" text-anchor="start" class="r">capturas</text><rect x="1" y="800" width="300" height="130" rx="10" class="q al"/><path d="M1 836v-26a10 10 0 0 1 10-10h280a10 10 0 0 1 10 10v26z" class="ca"/><text x="15" y="824" class="n">Revisor 2</text><text x="15" y="860">olha as imagens: cortes,</text><text x="15" y="881">rótulos e sobreposição</text><text x="15" y="916" class="r">somente leitura</text><path d="M151 930V964" class="l" marker-end="url(#ag-p)"/><text x="160" y="952" text-anchor="start" class="r">resultado</text><rect x="1" y="966" width="300" height="44" rx="22" class="kc"/><text x="151" y="993" text-anchor="middle" class="u">Coordenador apresenta</text><path d="M151 1010V1044" class="l" marker-end="url(#ag-p)"/><text x="160" y="1032" text-anchor="start" class="r">autorizado</text><rect x="1" y="1046" width="300" height="44" rx="22" class="k"/><text x="151" y="1073" text-anchor="middle" class="u">Commit e push</text></svg>
+<ul><li>O Coordenador é a conversa em que você faz o pedido. Ele não escreve questões: escolhe o item, decide quais agentes entram e junta o resultado.</li><li>O Revisor aparece duas vezes. Primeiro confere o conteúdo da proposta e, depois da integração, as imagens geradas.</li><li>Nada vai para o GitHub sem a sua autorização, e cada item vira um commit.</li></ul>
+</section>
+<section id="ag-papeis" aria-labelledby="t-ag-papeis">
+<h2 id="t-ag-papeis">Papéis</h2>
+<div class="arq-tab" tabindex="0"><table><thead><tr><th scope="col">Papel</th><th scope="col">O que faz</th><th scope="col">Edita?</th></tr></thead><tbody><tr><td>Coordenador</td><td>É a própria conversa principal. Escolhe o item ou o lote, decide o fluxo pela tabela de rigor, entrega a cada agente só o recorte do item e confere que o parecer avaliou linguagem, explicação e passos.</td><td>Não</td></tr><tr><td>Criador</td><td>Produz a questão completa: enunciado, 4 alternativas, figura, Aprender (ideia central, microquestão e armadilha quando houver erro real) e resolução em passos. Usa o modelo mais capaz disponível.</td><td>Não: entrega uma proposta</td></tr><tr><td>Revisor</td><td>Outro agente, nunca quem criou. Refaz a questão e a microquestão sem olhar o gabarito, confere a matemática, a linguagem para o 8º ano e a quantidade de passos. Depois da integração, olha as capturas de tela.</td><td>Não: somente leitura</td></tr><tr><td>Integrador</td><td>Aplica só o que foi aprovado, com as correções do Revisor, e roda os testes. Pode usar um modelo mais simples.</td><td>Sim: é o único</td></tr></tbody></table></div>
+</section>
+<section id="ag-fluxos" aria-labelledby="t-ag-fluxos">
+<h2 id="t-ag-fluxos">Fluxos</h2>
+<p>O rigor acompanha o tamanho da mudança, para não acionar agentes sem necessidade.</p>
+<div class="arq-tab" tabindex="0"><table><thead><tr><th scope="col">Mudança</th><th scope="col">Caminho</th></tr></thead><tbody><tr><td>Questão nova ou figura nova ou alterada</td><td>Criador → Revisor 1 → Integrador → Revisor 2 (todas as imagens) → commit</td></tr><tr><td>Texto, Aprender ou resolução</td><td>Criador → Revisor 1 → Integrador → Revisor 2 (imagens por amostragem) → commit</td></tr><tr><td>Digitação ou valor errado apontado por você</td><td>Integrador → <code>validar-questoes.js</code></td></tr></tbody></table></div>
+</section>
+<section id="ag-parecer" aria-labelledby="t-ag-parecer">
+<h2 id="t-ag-parecer">Parecer do Revisor</h2>
+<div class="arq-tab" tabindex="0"><table><thead><tr><th scope="col">Parecer</th><th scope="col">O que acontece</th></tr></thead><tbody><tr><td><code>APROVADO</code></td><td>Vai para o Integrador como está.</td></tr><tr><td><code>APROVADO COM AJUSTES</code></td><td>O Revisor escreve a correção exata, e o Integrador aplica sem voltar ao Criador.</td></tr><tr><td><code>REPROVADO</code></td><td>Volta ao Criador: gabarito errado, mais de uma resposta, dado faltando, figura enganosa ou explicação que precisa ser refeita.</td></tr></tbody></table></div>
+<p>Cada questão também recebe quatro notas. Se qualquer uma indicar problema, a questão não pode ser <code>APROVADO</code>.</p>
+<div class="arq-tab" tabindex="0"><table><thead><tr><th scope="col">Critério</th><th scope="col">Valores</th></tr></thead><tbody><tr><td>Linguagem</td><td>ADEQUADA, TÉCNICA DEMAIS ou INFANTILIZADA</td></tr><tr><td>Explicação</td><td>INSUFICIENTE, SUFICIENTE ou EXCESSIVA</td></tr><tr><td>Quantidade de passos</td><td>INSUFICIENTE, SUFICIENTE ou EXCESSIVA</td></tr><tr><td>Encadeamento</td><td>CLARO ou COM LACUNAS</td></tr></tbody></table></div>
+</section>
+<section id="ag-scripts" aria-labelledby="t-ag-scripts">
+<h2 id="t-ag-scripts">Scripts</h2>
+<p>O que é mecânico fica com scripts, não com agentes. Desde 21/12/2026 todos leem o conteúdo do banco.</p>
+<div class="arq-tab" tabindex="0"><table><thead><tr><th scope="col">Script</th><th scope="col">Para que serve</th></tr></thead><tbody><tr><td><code>tests/extrair-item.js</code></td><td>Imprime só o material de um item (questão, Aprender e resolução) para entregar aos agentes.</td></tr><tr><td><code>tests/validar-questoes.js</code></td><td>Regras fixas: 4 alternativas, gabarito, microquestão, passos, assunto no mapa. Precisa terminar com 0 erro.</td></tr><tr><td><code>tests/contagem-geometria.js</code></td><td>Reconta as questões por capítulo, conteúdo, assunto e tipo e confere códigos repetidos.</td></tr><tr><td><code>tests/capturas-item.js</code></td><td>Tira capturas em 390, 1024 e 1500 px e testa sozinho o avançar e voltar da resolução e a microquestão.</td></tr><tr><td><code>firebase/publicar.js</code></td><td>Grava no banco só o que mudou e não sobrescreve o que o gestor editou.</td></tr></tbody></table></div>
+</section>
+<section id="ag-lotes" aria-labelledby="t-ag-lotes">
+<h2 id="t-ag-lotes">Itens e lotes</h2>
+<ul><li>A revisão de Geometria segue uma lista numerada de itens. Cada item junta as questões de um assunto e de um tipo (Conceitos, Cálculos ou Problemas).</li><li>Várias IAs podem trabalhar ao mesmo tempo. Antes de começar, cada uma reserva o item escrevendo o próprio nome na lista e fazendo push.</li><li>Um lote tem até 30 questões, sem dividir um item. Ao terminar, a IA mostra a tabela, indica o próximo lote e encerra com a frase "Lote X Terminado".</li><li>Pela lista atual, 30 dos 32 itens foram finalizados, em 9 lotes, por Claude Code, Codex, Copilot e Antigravity. Os itens 11 e 12 estão reservados para o Antigravity e não foram concluídos.</li></ul>
+</section>
+<section id="ag-mudou" aria-labelledby="t-ag-mudou">
+<h2 id="t-ag-mudou">O que deixou de valer</h2>
+<p>Os contratos foram escritos quando as questões ficavam em arquivos. Com o banco como única fonte, estes pontos precisam ser refeitos na reformulação. Até lá, os agentes não devem ser usados.</p>
+<div class="arq-tab" tabindex="0"><table><thead><tr><th scope="col">Hoje os contratos dizem</th><th scope="col">O que mudou</th></tr></thead><tbody><tr><td>O Integrador acrescenta blocos em <code>guias-revisao.js</code> e <code>geometria-revisao.js</code> e sobe o <code>?v=</code> das páginas</td><td>Esses arquivos não existem. A questão precisa ser gravada no banco, e falta definir como o Integrador prepara o que <code>publicar.js</code> envia.</td></tr><tr><td>Classificação pelos nomes de <code>geometria-enem.js</code></td><td>O mapa fica na coleção <code>materias</code>, e a questão pertence a um assunto pelo código.</td></tr><tr><td>Questão nova ganha um <code>id</code>; questão sem <code>id</code> guarda o histórico pelo enunciado</td><td>Toda questão tem código do banco (assunto + 5 dígitos). O histórico antigo fica em <code>chavesAntigas</code>.</td></tr><tr><td>Resolução automática por <code>resolucao-calculo.js</code></td><td>Foi removida. Questão sem passos escritos fica sem o botão Resolução.</td></tr><tr><td>Rascunhos em <code>tmp-revisao/</code> e linha de base pelos arquivos</td><td>A pasta foi apagada. A comparação de antes e depois precisa ler o banco.</td></tr><tr><td>Numeração de <code>ordem-revisao-geometria.md</code> (32 itens, pelos nomes antigos dos assuntos)</td><td>Os scripts agora numeram pela ordem do banco: também 32 itens, mas em outra ordem e com outros nomes. O item 1 virou "Cálculos — Porcentagem".</td></tr><tr><td>Questões com 4 alternativas</td><td>A página inicial já anuncia 5. A quinta alternativa ficou para depois.</td></tr></tbody></table></div>
+</section>
+          </div>
+        </div>
       </main>
 
       <footer class="site-footer">
@@ -318,5 +377,37 @@
 
 
     <script src="decola.js?v=20261221-2"></script>
+    <script>
+      // Abas: o endereço guarda a aba aberta (#agentes ou uma seção dela).
+      (() => {
+        const tabs = [...document.querySelectorAll('.arq-abas [role="tab"]')];
+        function show(tab, focus) {
+          tabs.forEach((item) => {
+            const active = item === tab;
+            item.setAttribute("aria-selected", String(active));
+            item.tabIndex = active ? 0 : -1;
+            document.getElementById(item.getAttribute("aria-controls")).hidden = !active;
+          });
+          if (focus) tab.focus();
+        }
+        tabs.forEach((tab, index) => {
+          tab.addEventListener("click", () => {
+            show(tab);
+            history.replaceState(null, "", tab.id === "aba-b-agentes" ? "#agentes" : location.pathname);
+          });
+          tab.addEventListener("keydown", (event) => {
+            const step = { ArrowRight: 1, ArrowLeft: -1 }[event.key];
+            if (step) show(tabs[(index + step + tabs.length) % tabs.length], true);
+          });
+        });
+        function fromHash() {
+          const id = location.hash.slice(1);
+          const panel = id === "agentes" ? document.getElementById("aba-agentes") : document.getElementById(id)?.closest('[role="tabpanel"]');
+          if (panel) show(tabs.find((tab) => tab.getAttribute("aria-controls") === panel.id));
+        }
+        window.addEventListener("hashchange", fromHash);
+        fromHash();
+      })();
+    </script>
   </body>
 </html>
