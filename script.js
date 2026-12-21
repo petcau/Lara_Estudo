@@ -66,7 +66,7 @@ const performanceEmpty = document.querySelector("#performance-empty");
 
 const ALL = "__all";
 const PORTUGUESE_SUBJECT = "Português — 8º ano";
-const GEOMETRY_SUBJECT = "Geometria — 8º ano";
+const GEOMETRY_SUBJECT = "Matemática";
 const STORAGE_KEY = "estuda-plus-quiz-progress-v1";
 const PERFORMANCE_STORAGE_KEY = "estuda-plus-question-performance-v1";
 let selectedSubject = ALL;
@@ -244,8 +244,8 @@ function populatePerformanceContents() {
   const questions = getPerformanceQuestions();
   const previousValue = performanceContentFilter.value || ALL;
   performanceContentFilter.replaceChildren();
-  addOption(performanceContentFilter, ALL, "Todos os conteúdos");
-  unique(questions.map((question) => question.conteudo)).forEach((content) => {
+  addOption(performanceContentFilter, ALL, "Todos os assuntos");
+  unique(questions.map((question) => question.assunto)).forEach((content) => {
     addOption(performanceContentFilter, content, content);
   });
   performanceContentFilter.value = [...performanceContentFilter.options]
@@ -274,7 +274,7 @@ function createPerformanceQuestionCard(question) {
   top.className = "performance-question-top";
   const taxonomy = document.createElement("div");
   taxonomy.className = "performance-question-taxonomy";
-  [question.capitulo, question.conteudo].forEach((text) => {
+  [question.capitulo, question.assunto].forEach((text) => {
     const span = document.createElement("span");
     span.textContent = text;
     taxonomy.appendChild(span);
@@ -375,11 +375,11 @@ function renderPerformance() {
     const stats = getStatsFor(question);
     const status = getPerformanceStatus(stats);
     const contentMatches = performanceContentFilter.value === ALL
-      || question.conteudo === performanceContentFilter.value;
+      || question.assunto === performanceContentFilter.value;
     const statusMatches = performanceStatusFilter.value === ALL
       || (performanceStatusFilter.value === "answered" && stats.attempts > 0)
       || status === performanceStatusFilter.value;
-    const searchableText = `${question.pergunta} ${question.conteudo} ${question.capitulo}`
+    const searchableText = `${question.pergunta} ${question.assunto} ${question.conteudo} ${question.capitulo}`
       .toLocaleLowerCase("pt-BR");
     return contentMatches && statusMatches && searchableText.includes(normalizedSearch);
   });
@@ -508,8 +508,8 @@ function populateChapters() {
   const chapterField = document.querySelector("#chapter-field");
   if (chapterField) chapterField.hidden = selectedSubject === ALL;
   const matchingQuestions = perguntas.filter((question) => selectedSubjects.has(question.materia));
-  // Geometria segue a estrutura ENEM, inclusive os capítulos que ainda não têm questões.
-  const structure = selectedSubject === GEOMETRY_SUBJECT ? window.estruturaGeometriaEnem : null;
+  // O mapa do banco traz todos os capítulos do ENEM, inclusive os que ainda não têm questões.
+  const structure = window.decolaBanco.mapas[selectedSubject];
   const chapters = structure
     ? structure.map((chapter) => chapter.nome)
     : unique(matchingQuestions.map((question) => question.capitulo));
@@ -518,19 +518,16 @@ function populateChapters() {
 
   selectedContentKeys = new Set(matchingQuestions.map((question) => getContentKey(question)));
   chapterOptions.replaceChildren();
-  chapterOptions.appendChild(createChapterChoice(ALL, "Todos os capítulos e conteúdos", true, true));
+  chapterOptions.appendChild(createChapterChoice(ALL, "Todos os capítulos e assuntos", true, true));
 
   const list = document.createElement("div");
   list.className = "chapter-list";
   chapters.forEach((chapter, index) => {
     const chapterQuestions = matchingQuestions.filter((question) => question.capitulo === chapter);
-    const pending = structure
-      ? structure[index].assuntos.map((subject) => subject.nome)
-        .filter((name) => !chapterQuestions.some((question) => question.conteudo === name))
-      : [];
+    const contents = structure ? structure[index].conteudos : [];
     list.appendChild(chapterQuestions.length
-      ? createChapterGroup(chapter, chapterQuestions, index, pending)
-      : createPendingChapter(chapter, pending, index));
+      ? createChapterGroup(chapter, chapterQuestions, index, contents)
+      : createPendingChapter(chapter, contents, index));
   });
   chapterOptions.appendChild(list);
 
@@ -565,7 +562,7 @@ function updateSubjectExtras(matchingQuestions) {
 }
 
 function getContentKey(question) {
-  return `${question.capitulo}|||${question.conteudo}`;
+  return `${question.capitulo}|||${question.assunto}`;
 }
 
 function formatQuestionCount(count) {
@@ -597,9 +594,25 @@ function createChapterChoice(value, label, checked, isAll = false) {
   return choice;
 }
 
-// Capítulo com seus conteúdos: a seta expande e retrai a lista de conteúdos.
+// Nome do conteúdo oficial, acima dos seus assuntos.
+function createContentHeading(name) {
+  const heading = document.createElement("strong");
+  heading.className = "content-heading";
+  heading.textContent = name;
+  return heading;
+}
+
+// Assunto que ainda não tem questões: aparece esmaecido, sem seleção.
+function createPendingSubject(name) {
+  const item = document.createElement("div");
+  item.className = "content-choice is-pending";
+  item.innerHTML = "<span></span><small>0 questões</small>";
+  item.querySelector("span").textContent = name;
+  return item;
+}
+
 // Capítulo da estrutura que ainda não tem questões: aparece esmaecido, sem seleção.
-function createPendingChapter(chapter, subjects, index) {
+function createPendingChapter(chapter, structure, index) {
   const group = document.createElement("div");
   group.className = "chapter-group is-pending";
   const row = document.createElement("div");
@@ -621,12 +634,8 @@ function createPendingChapter(chapter, subjects, index) {
   contents.className = "chapter-contents";
   contents.id = listId;
   contents.hidden = true;
-  subjects.forEach((subject) => {
-    const item = document.createElement("div");
-    item.className = "content-choice is-pending";
-    item.innerHTML = "<span></span><small>0 questões</small>";
-    item.querySelector("span").textContent = subject;
-    contents.appendChild(item);
+  structure.forEach((content) => {
+    contents.append(createContentHeading(content.nome), ...content.assuntos.map((subject) => createPendingSubject(subject.nome)));
   });
   toggle.addEventListener("click", () => {
     const open = contents.hidden;
@@ -638,7 +647,8 @@ function createPendingChapter(chapter, subjects, index) {
   return group;
 }
 
-function createChapterGroup(chapter, chapterQuestions, index, pendingSubjects = []) {
+// Capítulo com seus conteúdos e assuntos: a seta expande e retrai a lista.
+function createChapterGroup(chapter, chapterQuestions, index, structure) {
   const group = document.createElement("div");
   group.className = "chapter-group";
   const row = document.createElement("div");
@@ -650,7 +660,7 @@ function createChapterGroup(chapter, chapterQuestions, index, pendingSubjects = 
   toggle.className = "chapter-toggle";
   toggle.setAttribute("aria-expanded", "false");
   toggle.setAttribute("aria-controls", listId);
-  toggle.setAttribute("aria-label", `Mostrar conteúdos de ${chapter}`);
+  toggle.setAttribute("aria-label", `Mostrar assuntos de ${chapter}`);
   toggle.innerHTML = `<span class="chapter-count"></span><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 7.5 10 12.5 15 7.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
   toggle.querySelector(".chapter-count").textContent = formatQuestionCount(chapterQuestions.length);
 
@@ -660,11 +670,9 @@ function createChapterGroup(chapter, chapterQuestions, index, pendingSubjects = 
   contents.className = "chapter-contents";
   contents.id = listId;
   contents.hidden = true;
-  // Na estrutura ENEM, os assuntos seguem a ordem definida para o capítulo.
-  const order = (window.estruturaGeometriaEnem || []).find((item) => item.nome === chapter)?.assuntos.map((subject) => subject.nome) || [];
-  const rank = (content) => (order.includes(content) ? order.indexOf(content) : order.length);
-  unique(chapterQuestions.map((question) => question.conteudo)).sort((a, b) => rank(a) - rank(b)).forEach((content) => {
-    const total = chapterQuestions.filter((question) => question.conteudo === content).length;
+  const createSubjectChoice = (subject) => {
+    const total = chapterQuestions.filter((question) => question.assunto === subject).length;
+    if (!total) return createPendingSubject(subject);
     const choice = document.createElement("label");
     const checkbox = document.createElement("input");
     const text = document.createElement("span");
@@ -672,33 +680,23 @@ function createChapterGroup(chapter, chapterQuestions, index, pendingSubjects = 
     choice.className = "content-choice";
     checkbox.type = "checkbox";
     checkbox.checked = true;
-    checkbox.dataset.contentKey = `${chapter}|||${content}`;
-    text.textContent = content;
+    checkbox.dataset.contentKey = `${chapter}|||${subject}`;
+    text.textContent = subject;
     count.textContent = formatQuestionCount(total);
     choice.append(checkbox, text, count);
     checkbox.addEventListener("change", syncSelectedChapters);
-    contents.appendChild(choice);
+    return choice;
+  };
+  structure.forEach((content) => {
+    contents.append(createContentHeading(content.nome), ...content.assuntos.map((subject) => createSubjectChoice(subject.nome)));
   });
-
-  pendingSubjects.forEach((subject) => {
-    const item = document.createElement("div");
-    item.className = "content-choice is-pending";
-    item.innerHTML = `<span></span><small>0 questões</small>`;
-    item.querySelector("span").textContent = subject;
-    contents.appendChild(item);
-  });
-
-  // Assuntos com e sem questões ficam na ordem da estrutura.
-  [...contents.children]
-    .sort((first, second) => rank(first.querySelector("span").textContent) - rank(second.querySelector("span").textContent))
-    .forEach((item) => contents.appendChild(item));
 
   toggle.addEventListener("click", () => {
     const open = contents.hidden;
     contents.hidden = !open;
     group.classList.toggle("is-open", open);
     toggle.setAttribute("aria-expanded", String(open));
-    toggle.setAttribute("aria-label", `${open ? "Ocultar" : "Mostrar"} conteúdos de ${chapter}`);
+    toggle.setAttribute("aria-label", `${open ? "Ocultar" : "Mostrar"} assuntos de ${chapter}`);
   });
 
   group.append(row, contents);
@@ -2050,10 +2048,25 @@ function renderGeometryVisualLesson(guide, question) {
   learnIllustration.appendChild(reference);
 }
 
+// O Aprender não veio do banco: avisa e deixa tentar de novo pelo mesmo botão.
+function showLearnUnavailable() {
+  learnKicker.textContent = "APRENDER";
+  learnTitle.textContent = "Não foi possível abrir agora";
+  learnIntro.textContent = "Confira sua conexão, feche este quadro e toque em Aprender de novo.";
+  learnIllustration.replaceChildren();
+  learnSections.replaceChildren();
+  learnPanel.hidden = false;
+  learnButton.setAttribute("aria-expanded", "true");
+  learnButton.classList.add("is-open");
+}
+
 function renderLearnGuide() {
   const question = quizQuestions[currentQuestion];
-  const guide = window.decolaBanco?.guias.get(question.aprender) || obterGuiaAprender(question);
-  if (!guide) return;
+  const guide = window.decolaBanco.guias.get(question.aprender);
+  if (!guide) {
+    showLearnUnavailable();
+    return;
+  }
 
   const isPortuguese = question.materia === PORTUGUESE_SUBJECT;
   const isGeometry = question.materia === GEOMETRY_SUBJECT;
@@ -2198,7 +2211,7 @@ function toggleLearnGuide() {
   }
   const banco = window.decolaBanco;
   const question = quizQuestions[currentQuestion];
-  if (!banco?.carregarGuia || banco.guias.has(question.aprender)) {
+  if (banco.guias.has(question.aprender)) {
     renderLearnGuide();
     return;
   }
@@ -2954,7 +2967,7 @@ function createGeometryQuestionDiagram(spec) {
 }
 
 function validateGeometryQuestionDiagrams() {
-  const geometryQuestions = perguntas.filter((question) => question.materia === "Geometria — 8º ano");
+  const geometryQuestions = perguntas.filter((question) => question.materia === GEOMETRY_SUBJECT);
   const invalid = [];
 
   geometryQuestions.forEach((question, index) => {
@@ -3008,10 +3021,7 @@ function renderQuestion() {
     questionType.dataset.type = question.tipo || "";
   }
   questionChapter.textContent = question.capitulo;
-  const sourceReference = question.pagina === "Prova Final"
-    ? question.pagina
-    : `pág. ${question.pagina}`;
-  questionContent.textContent = `${question.conteudo} · ${sourceReference}`;
+  questionContent.textContent = question.assunto;
   const hasSourceText = Boolean(question.textoBase?.trim());
   sourceText.hidden = !hasSourceText;
   sourceTextContent.textContent = hasSourceText ? question.textoBase : "";

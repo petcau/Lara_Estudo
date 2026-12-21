@@ -9,8 +9,7 @@ const root = path.join(__dirname, "..");
 const read = (file) => fs.readFileSync(path.join(root, file), "utf8");
 const codigos = JSON.parse(read("firebase/codigos-mat.json"));
 
-const sources = [...read("portal.html").matchAll(/<script src="([^"?]+)/g)].map((m) => m[1])
-  .filter((file) => !/^(script|decola|resolucao|resolucao-calculo)\.js$/.test(file));
+const sources = require("../tests/lib/fontes.js");
 const noop = () => {};
 const context = {
   console,
@@ -93,6 +92,9 @@ for (const q of questions) {
     aprender, chavesAntigas: { prova: chaveProva(q), desempenho: chaveDesempenho(q) },
   });
 }
+
+module.exports = docs;
+if (require.main !== module) return;
 
 fs.mkdirSync(path.join(root, "tmp-revisao"), { recursive: true });
 fs.writeFileSync(path.join(root, "tmp-revisao/firestore.json"), JSON.stringify(docs));

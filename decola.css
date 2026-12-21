@@ -2003,3 +2003,9 @@ body.solution-open { overflow: hidden; }
   .performance-prova-actions { width: 100%; }
   .performance-prova-actions .secondary-button { flex: 1; }
 }
+
+/* Montar prova: conteúdo oficial acima dos assuntos; aviso quando o banco não responde. */
+.content-heading { display: block; margin: 12px 0 2px; padding: 0 10px; color: var(--ink); font-size: 0.88rem; font-weight: 700; line-height: 1.35; }
+.content-heading:first-child { margin-top: 4px; }
+.banco-aviso { padding: 28px; background: var(--surface); border: 1px solid var(--line-strong); border-radius: var(--radius); }
+.banco-aviso p { margin: 6px 0 16px; color: var(--muted); }

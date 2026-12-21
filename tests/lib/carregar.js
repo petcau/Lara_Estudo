@@ -27,10 +27,7 @@ function fakeElement() {
 }
 
 function load() {
-  const html = fs.readFileSync(path.join(root, "portal.html"), "utf8");
-  const sources = [...html.matchAll(/<script src="([^"?]+)/g)]
-    .map((match) => match[1])
-    .filter((file) => !/(^|\/)(script|decola)\.js$/.test(file));
+  const sources = [...require("./fontes.js"), "resolucao-calculo.js", "resolucao.js"];
 
   const noop = () => {};
   const context = {

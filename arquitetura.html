@@ -22,7 +22,7 @@
       rel="stylesheet"
     />
     <link rel="stylesheet" href="style.css?v=20261127-7" />
-    <link rel="stylesheet" href="decola.css?v=20261221-3" />
+    <link rel="stylesheet" href="decola.css?v=20261221-4" />
     <link rel="stylesheet" href="estrutura.css?v=20261221-5" />
     <style>
       /* Página temporária: tudo fica neste arquivo para ser fácil de excluir. */
@@ -126,7 +126,7 @@
 </section>
 <section id="geral" aria-labelledby="t-geral">
 <h2 id="t-geral">Visão geral</h2>
-<p>São 4 coleções no Firestore, e uma delas (<code>usuarios</code>) guarda mais 2 dentro de cada pessoa. O projeto <code>decola-enem</code> e o banco já existem no Firebase, em São Paulo (<code>southamerica-east1</code>). O banco já tem o mapa de Matemática, as 280 questões de Geometria, em 15 assuntos, e os 116 conjuntos do Aprender. Por enquanto a leitura é livre, sem login, e só o script de publicação grava. A Plataforma de Voo já lê o banco e usa os arquivos do site como reserva.</p>
+<p>São 4 coleções no Firestore, e uma delas (<code>usuarios</code>) guarda mais 2 dentro de cada pessoa. O projeto <code>decola-enem</code> e o banco já existem no Firebase, em São Paulo (<code>southamerica-east1</code>). O banco já tem o mapa de Matemática, as 280 questões de Geometria, em 15 assuntos, e os 116 conjuntos do Aprender. Por enquanto a leitura é livre, sem login, e só o script de publicação grava. O banco é a única fonte da Plataforma de Voo: se ele não responder, vale a última cópia guardada no navegador ou aparece um aviso para tentar de novo. Os arquivos de questões e do Aprender ficam no GitHub só como material de trabalho.</p>
 <pre tabindex="0"><b>materias/{matéria}</b>        <i>← mapa de capítulos, conteúdos e assuntos</i>
 <b>questoes/{assunto}</b>        <i>← questões e textos-base do assunto</i>
 <b>aprender/{aprender}</b>       <i>← cards que ensinam a ideia da questão</i>
@@ -273,7 +273,7 @@
 <h3>Sugestões ainda sem a sua confirmação</h3>
 <ul><li>Entrar também com Microsoft desde o início; Apple depois. O login com Google já está ativado no Firebase.</li><li>Apagar contas paradas há 24 meses.</li><li>Levar as provas salvas no navegador para a conta, no primeiro acesso.</li></ul>
 <h3>Atualizar o banco</h3>
-<p>Depois de mudar questões ou Aprender nos arquivos, é preciso rodar <code>node firebase/gerar.js</code> e <code>node firebase/publicar.js</code>. Só o que mudou é enviado, e o que o gestor editou fica como está.</p>
+<p>O site não lê os arquivos de trabalho. Depois de mudar questões ou Aprender neles, é preciso rodar <code>node firebase/gerar.js</code> e <code>node firebase/publicar.js</code>. Só o que mudou é enviado, e o que o gestor editou fica como está.</p>
 <h3>Ordem de trabalho sugerida</h3>
 <ol><li>Quando houver login, criar a tela de entrada e as regras de acesso definitivas.</li></ol>
 <h3>Antes de abrir aos estudantes</h3>

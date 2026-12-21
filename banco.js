@@ -1,23 +1,18 @@
-/* Decola ENEM — liga a Plataforma de Voo ao Firestore (projeto decola-enem).
-   No site publicado, as questões e o Aprender vêm do banco. Se ele não responder, valem os arquivos do site.
-   Aberto no computador (arquivo ou localhost), usa os arquivos, para testar antes de publicar no banco.
-   Para escolher: portal.html?dados=banco ou portal.html?dados=arquivos.
+/* Decola ENEM — a Plataforma de Voo lê tudo do Firestore (projeto decola-enem):
+   mapa de matérias, questões e Aprender. O site não carrega arquivos de questões.
+   A última cópia baixada fica no navegador: vale por 10 minutos e serve de reserva se o banco não responder.
+   Os testes (tests/capturas-item.js) entregam os documentos prontos em window.DECOLA_DOCS.
    Os scripts marcados com data-depois-do-banco só começam quando as questões estão prontas. */
-(() => {
-  if (typeof location === "undefined" || typeof perguntas === "undefined") return;
-
+var perguntas = [];
+window.decolaBanco = (() => {
   const BASE = "https://firestore.googleapis.com/v1/projects/decola-enem/databases/(default)/documents";
   const LETRAS = ["A", "B", "C", "D", "E"];
-  const MATERIA = "Geometria — 8º ano";
-  const CACHE = "decola-banco-v1";
+  const NIVEIS = ["Fácil", "Médio", "Difícil"];
+  const COPIA = "decola-banco-v2";
   const VALIDADE = 10 * 60 * 1000;
-  const ESPERA = 5000;
+  const ESPERA = 10000;
   const TEXTO_MICRO = "Resolva esta microquestão. Ela serve apenas para treinar e não altera sua pontuação ou seu progresso.";
-
-  const pedido = new URLSearchParams(location.search).get("dados");
-  const local = location.protocol === "file:" || ["localhost", "127.0.0.1"].includes(location.hostname);
-  const usarBanco = pedido ? pedido === "banco" : !local;
-  const estado = window.decolaBanco = { origem: "arquivos", guias: new Map(), carregarGuia: null };
+  const estado = { mapas: {}, guias: new Map(), carregarGuia };
 
   const simples = (valor) => {
     if (valor.mapValue) return campos(valor.mapValue.fields);
@@ -39,41 +34,66 @@
     }
   }
 
-  function lerCache() {
-    try {
-      const guardado = JSON.parse(sessionStorage.getItem(CACHE));
-      return guardado && Date.now() - guardado.em < VALIDADE ? guardado.docs : null;
-    } catch { return null; }
-  }
-
-  async function buscarQuestoes() {
-    const guardado = lerCache();
-    if (guardado) return guardado;
+  async function buscarColecao(nome) {
     const docs = {};
     let pagina = "";
     do {
-      const parte = await buscar(`questoes?pageSize=100${pagina && `&pageToken=${encodeURIComponent(pagina)}`}`);
+      const parte = await buscar(`${nome}?pageSize=100${pagina && `&pageToken=${encodeURIComponent(pagina)}`}`);
       (parte.documents || []).forEach((doc) => { docs[doc.name.split("/").pop()] = campos(doc.fields); });
       pagina = parte.nextPageToken || "";
     } while (pagina);
-    try { sessionStorage.setItem(CACHE, JSON.stringify({ em: Date.now(), docs })); } catch { /* sem espaço: busca de novo na próxima página */ }
     return docs;
   }
 
-  // Passa a questão do banco para o formato que a Plataforma já usa.
-  function converter(codigo, dados, textos, atual, vizinha) {
+  async function buscarConteudo() {
+    if (window.DECOLA_DOCS) {
+      const separar = (nome) => Object.fromEntries(Object.entries(window.DECOLA_DOCS)
+        .filter(([caminho]) => caminho.startsWith(`${nome}/`)).map(([caminho, doc]) => [caminho.split("/")[1], doc]));
+      return { materias: separar("materias"), questoes: separar("questoes") };
+    }
+    let copia = null;
+    try { copia = JSON.parse(localStorage.getItem(COPIA)); } catch { /* cópia inválida: busca de novo */ }
+    if (copia && Date.now() - copia.em < VALIDADE) return copia;
+    try {
+      const [materias, questoes] = await Promise.all([buscarColecao("materias"), buscarColecao("questoes")]);
+      if (!Object.keys(questoes).length) throw new Error("Banco sem questões");
+      const novo = { em: Date.now(), materias, questoes };
+      try { localStorage.setItem(COPIA, JSON.stringify(novo)); } catch { /* sem espaço: segue sem cópia */ }
+      return novo;
+    } catch (erro) {
+      if (!copia) throw erro;
+      console.warn("Banco indisponível: usando a última cópia.", erro.message);
+      return copia;
+    }
+  }
+
+  // Capítulos → conteúdos → assuntos, na ordem definida no banco.
+  function montarMapa(materia) {
+    const itens = Object.entries(materia.itens || {}).filter(([, item]) => item.ativo);
+    const filhos = (pai, tipo) => itens.filter(([, item]) => item.pai === pai && item.tipo === tipo)
+      .sort(([, a], [, b]) => a.ordem - b.ordem);
+    return (raiz) => filhos(raiz, "capitulo").map(([capitulo, { nome }]) => ({
+      nome,
+      conteudos: filhos(capitulo, "conteudo").map(([conteudo, item]) => ({
+        nome: item.nome,
+        assuntos: filhos(conteudo, "assunto").map(([codigo, assunto]) => ({ codigo, nome: assunto.nome })),
+      })),
+    }));
+  }
+
+  function converterQuestao(codigo, dados, textos, lugar) {
     const alternativas = LETRAS.filter((letra) => letra in dados.alternativas).map((letra) => dados.alternativas[letra]);
     const correta = LETRAS.indexOf(dados.correta);
     const passos = (dados.resolucao || []).map((passo) => ({ ...passo }));
     if (passos.length) Object.assign(passos[passos.length - 1], { final: true, answer: alternativas[correta] });
     const questao = {
-      ...(atual || { id: codigo, materia: MATERIA, capitulo: vizinha?.capitulo || "Matemática", conteudo: vizinha?.conteudo || "Outros conteúdos", pagina: "Prova Final" }),
-      codigo,
+      id: codigo,
+      ...lugar,
       aprender: dados.aprender,
       chaves: dados.chavesAntigas,
       dificuldade: dados.nivel,
       tipos: dados.tipos || [],
-      tipo: (dados.tipos || []).find((tipo) => tipo === "Conceitos" || tipo === "Cálculos") || atual?.tipo,
+      tipo: (dados.tipos || []).find((tipo) => tipo === "Conceitos" || tipo === "Cálculos"),
       pergunta: dados.enunciado,
       alternativas,
       correta,
@@ -82,33 +102,27 @@
     };
     if (dados.texto && textos?.[dados.texto]) questao.textoBase = textos[dados.texto].texto;
     if (dados.figura?.origem === "questao") questao.diagrama = { tipo: dados.figura.tipo, ...dados.figura.dados };
-    else {
-      delete questao.diagrama;
-      if (dados.figura) questao.visualGeometria = dados.figura.tipo;
-      else delete questao.visualGeometria;
-    }
+    else if (dados.figura) questao.visualGeometria = dados.figura.tipo;
     return questao;
   }
 
-  function aplicar(docs) {
-    const atuais = new Map(perguntas.map((questao, ordem) => [questao.id || questao.pergunta, { questao, ordem }]));
-    const lista = [];
-    Object.values(docs).forEach((doc) => {
-      const publicadas = Object.entries(doc.questoes || {}).filter(([, dados]) => dados.status === "publicada");
-      const achar = (dados) => atuais.get(dados.chavesAntigas?.prova);
-      const vizinha = publicadas.map(([, dados]) => achar(dados)?.questao).find(Boolean);
-      publicadas.forEach(([codigo, dados]) => {
-        const atual = achar(dados);
-        lista.push({ ordem: atual?.ordem ?? Infinity, questao: converter(codigo, dados, doc.textos, atual?.questao, vizinha) });
-      });
+  function aplicar({ materias, questoes }) {
+    Object.entries(materias).filter(([, materia]) => materia.ativo).sort(([, a], [, b]) => a.ordem - b.ordem).forEach(([sigla, materia]) => {
+      const mapa = montarMapa(materia)(sigla);
+      estado.mapas[materia.nome] = mapa;
+      mapa.forEach((capitulo) => capitulo.conteudos.forEach((conteudo) => conteudo.assuntos.forEach((assunto) => {
+        const doc = questoes[assunto.codigo];
+        const lugar = { materia: materia.nome, capitulo: capitulo.nome, conteudo: conteudo.nome, assunto: assunto.nome };
+        perguntas.push(...Object.entries(doc?.questoes || {})
+          .filter(([, dados]) => dados.status === "publicada")
+          .sort(([a, x], [b, y]) => NIVEIS.indexOf(x.nivel) - NIVEIS.indexOf(y.nivel) || a.localeCompare(b))
+          .map(([codigo, dados]) => converterQuestao(codigo, dados, doc.textos, lugar)));
+      })));
     });
-    if (!lista.length) throw new Error("Banco sem questões");
-    lista.sort((a, b) => (a.ordem === b.ordem ? 0 : a.ordem - b.ordem));
-    perguntas.splice(0, perguntas.length, ...lista.map((item) => item.questao));
   }
 
   // Passa os cards do Aprender para as seções que a tela atual mostra.
-  function converterGuia(doc, atual) {
+  function converterGuia(doc) {
     const cards = doc.cards || [];
     const caminho = cards.find((card) => card.tipo === "esquema" && card.modelo === "etapas");
     const quadro = cards.find((card) => card.tipo === "esquema" && card.modelo === "comparacao");
@@ -134,44 +148,61 @@
       diagrama: (caminho?.itens || []).map((item) => item.titulo),
       secoes,
       conceitos: [],
-      visual: cards[0]?.apoio?.figura?.tipo || atual?.visual,
-      quadro: (quadro?.itens || []).map((item, i) => ({ ...item, ...(atual?.quadro?.[i]?.tom ? { tom: atual.quadro[i].tom } : {}) })),
+      visual: cards[0]?.apoio?.figura?.tipo,
+      quadro: quadro?.itens || [],
     };
   }
 
-  // Cada Aprender é buscado só quando o estudante abre. Se falhar, vale o do site.
+  // Cada Aprender é buscado só quando o estudante abre. Sem resposta do banco, o guia fica de fora do mapa.
   async function carregarGuia(questao) {
     if (!questao.aprender || estado.guias.has(questao.aprender)) return;
     try {
       const doc = campos((await buscar(`aprender/${questao.aprender}`)).fields);
-      if (doc.status === "publicada") estado.guias.set(questao.aprender, converterGuia(doc, obterGuiaAprender(questao)));
+      if (doc.status === "publicada") estado.guias.set(questao.aprender, converterGuia(doc));
     } catch (erro) {
-      console.warn("Aprender: usando o arquivo do site.", erro.message);
+      console.warn("Aprender indisponível.", erro.message);
     }
   }
 
   function iniciarPlataforma() {
-    document.querySelectorAll("script[data-depois-do-banco]").forEach((marcado) => {
+    return Promise.all([...document.querySelectorAll("script[data-depois-do-banco]")].map((marcado) => new Promise((pronto) => {
       const script = document.createElement("script");
       script.src = marcado.getAttribute("src");
       script.async = false;
+      script.onload = script.onerror = pronto;
       document.body.appendChild(script);
-    });
+    })));
+  }
+
+  function avisarFalha() {
+    const aviso = document.createElement("div");
+    aviso.className = "banco-aviso";
+    aviso.setAttribute("role", "alert");
+    aviso.innerHTML = "<strong>Não foi possível carregar as questões.</strong><p>Confira sua conexão e tente de novo. Suas provas salvas continuam neste navegador.</p><button type=\"button\" class=\"primary-button\">Tentar de novo</button>";
+    aviso.querySelector("button").addEventListener("click", () => location.reload());
+    document.querySelector("#portal-subjects")?.replaceChildren(aviso);
+    const situacao = document.querySelector("#material-status");
+    if (situacao) situacao.textContent = "Questões indisponíveis agora";
   }
 
   async function preparar() {
-    if (!usarBanco) return;
+    let falhou = false;
     try {
-      aplicar(await buscarQuestoes());
-      estado.origem = "banco";
-      estado.carregarGuia = carregarGuia;
+      aplicar(await buscarConteudo());
+      if (window.DECOLA_DOCS) {
+        Object.entries(window.DECOLA_DOCS).filter(([caminho]) => caminho.startsWith("aprender/"))
+          .forEach(([caminho, doc]) => estado.guias.set(caminho.split("/")[1], converterGuia(doc)));
+      }
     } catch (erro) {
-      console.warn("Questões: usando os arquivos do site.", erro.message);
+      falhou = true;
+      console.warn("Questões indisponíveis.", erro.message);
     }
+    if (document.readyState === "loading") await new Promise((ok) => document.addEventListener("DOMContentLoaded", ok, { once: true }));
+    await iniciarPlataforma();
+    if (falhou) avisarFalha();
+    estado.pronto = true;
   }
 
-  const pronto = document.readyState === "loading"
-    ? new Promise((ok) => document.addEventListener("DOMContentLoaded", ok, { once: true }))
-    : Promise.resolve();
-  Promise.all([preparar(), pronto]).then(iniciarPlataforma);
+  preparar();
+  return estado;
 })();

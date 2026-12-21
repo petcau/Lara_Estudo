@@ -1,7 +1,7 @@
 /* Matérias do ENEM por área (Matriz de Referência do INEP).
    Lista única usada pelo portal (cartões) e pela tela Montar prova (botões de matéria).
-   Cada matéria: [nome exibido, ícone, cor]. Matérias com questões são reconhecidas
-   pelo nome, sem a série ("Geometria — 8º ano" → "Geometria"). */
+   Cada matéria: [nome exibido, ícone, cor]. O nome é o mesmo
+   da coleção materias do Firestore. */
 window.AREAS_ENEM = [
   { nome: "Linguagens, Códigos e suas Tecnologias", materias: [
     ["Português", "portugues", "violet"], ["Literatura", "literatura", "violet"], ["Inglês", "ingles", "blue"],
@@ -16,7 +16,6 @@ window.AREAS_ENEM = [
     ["Biologia", "biologia", "green"], ["Química", "quimica", "green"], ["Física", "fisica", "green"],
   ] },
   { nome: "Matemática e suas Tecnologias", materias: [
-    ["Geometria", "geometria", "orange"], ["Aritmética e proporção", "matematica", "orange"],
-    ["Álgebra e funções", "algebra", "orange"], ["Estatística e probabilidade", "estatistica", "orange"],
+    ["Matemática", "matematica", "orange"],
   ] },
 ];

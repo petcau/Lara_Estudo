@@ -22,7 +22,7 @@
       rel="stylesheet"
     />
     <link rel="stylesheet" href="style.css?v=20261127-7" />
-    <link rel="stylesheet" href="decola.css?v=20261221-3" />
+    <link rel="stylesheet" href="decola.css?v=20261221-4" />
   </head>
   <body class="page-portal">
     <div class="page-shell">
@@ -68,7 +68,7 @@
               <span class="eyebrow">Pronto para decolar?</span>
               <h1 id="welcome-title">Para onde vamos hoje?</h1>
               <p>Escolha uma matéria para montar sua prova ou misture todas em uma só.</p>
-              <span id="material-status" class="material-status">Material disponível</span>
+              <span id="material-status" class="material-status">Carregando questões…</span>
             </div>
             <div class="hub-actions">
               <button id="resume-quiz-button" class="resume-quiz-button" type="button" hidden>
@@ -105,7 +105,7 @@
             <button class="text-button" data-go-home type="button">← Voltar à plataforma</button>
             <span class="eyebrow">MONTE SUA PROVA</span>
             <h2 id="setup-title">O que você quer estudar?</h2>
-            <p>Escolha a matéria, os capítulos e os conteúdos. Você também pode misturar tudo.</p>
+            <p>Escolha a matéria, os capítulos e os assuntos. Você também pode misturar tudo.</p>
           </div>
 
           <div class="study-path" aria-label="Organização do material">
@@ -121,8 +121,8 @@
             <div id="chapter-field" class="filter-field chapter-field">
               <span class="filter-number">2</span>
               <span class="filter-copy">
-                <strong>Capítulos e conteúdos</strong>
-                <small>Abra um capítulo para escolher os conteúdos</small>
+                <strong>Capítulos e assuntos</strong>
+                <small>Abra um capítulo para escolher os assuntos</small>
               </span>
               <div class="chapter-filters">
                 <div id="difficulty-field" class="filter-inline" hidden>
@@ -145,7 +145,7 @@
                   </div>
                 </div>
               </div>
-              <div id="chapter-options" class="chapter-options" role="group" aria-label="Escolha capítulos e conteúdos"></div>
+              <div id="chapter-options" class="chapter-options" role="group" aria-label="Escolha capítulos e assuntos"></div>
             </div>
           </div>
 
@@ -206,7 +206,7 @@
 
           <article class="question-card">
             <div class="question-taxonomy" aria-label="Classificação da questão">
-              <span id="question-subject" class="subject-tag">Geometria</span>
+              <span id="question-subject" class="subject-tag">Matemática</span>
               <span id="question-difficulty" class="difficulty-tag" hidden></span>
               <span id="question-type" class="type-tag" hidden></span>
               <span aria-hidden="true">›</span>
@@ -339,8 +339,8 @@
 
           <div class="performance-filters" aria-label="Filtros do desempenho">
             <label>
-              <span>Conteúdo</span>
-              <select id="performance-content-filter" aria-label="Filtrar por conteúdo"></select>
+              <span>Assunto</span>
+              <select id="performance-content-filter" aria-label="Filtrar por assunto"></select>
             </label>
             <label>
               <span>Situação</span>
@@ -401,16 +401,9 @@
     </div>
 
 
-    <script src="questions.js?v=20261221-1"></script>
-    <script src="geometry-questions.js?v=20261128-14"></script>
-    <script src="geometry-calculation-questions.js?v=20261128-4"></script>
-    <script src="geometria-revisao.js?v=20261129-31"></script>
-    <script src="learning-guides.js?v=20261221-1"></script>
-    <script src="guias-revisao.js?v=20261221-1"></script>
-    <script src="geometria-enem.js?v=20261128-4"></script>
-    <script src="areas-enem.js?v=20261221-1"></script>
-    <script src="banco.js?v=20261221-1"></script>
-    <script src="script.js?v=20261221-2" type="text/plain" data-depois-do-banco></script>
+    <script src="areas-enem.js?v=20261221-2"></script>
+    <script src="banco.js?v=20261221-2"></script>
+    <script src="script.js?v=20261221-3" type="text/plain" data-depois-do-banco></script>
     <script src="decola.js?v=20261221-1" type="text/plain" data-depois-do-banco></script>
 
     <dialog id="reset-dialog" class="reset-dialog" aria-labelledby="reset-dialog-title" aria-describedby="reset-dialog-text">

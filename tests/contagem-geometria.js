@@ -6,11 +6,7 @@ const path = require("path");
 const vm = require("vm");
 
 const root = path.join(__dirname, "..");
-const html = fs.readFileSync(path.join(root, "portal.html"), "utf8");
-// Carrega os arquivos de dados na ordem do portal, sem a lógica de tela.
-const sources = [...html.matchAll(/<script src="([^"?]+)/g)]
-  .map((match) => match[1])
-  .filter((file) => !/(^|\/)(script|decola|resolucao|resolucao-calculo)\.js$/.test(file));
+const sources = require("./lib/fontes.js");
 
 const noop = () => {};
 const context = {

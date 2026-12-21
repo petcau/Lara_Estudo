@@ -97,6 +97,9 @@ const getJson = (url) => new Promise((resolve, reject) => http.get(url, (respons
   };
   await send("Runtime.enable");
   const url = pathToFileURL(path.join(root, "portal.html")).href;
+  // O site lê o banco; aqui a página recebe os documentos gerados dos arquivos de trabalho, ainda não publicados.
+  await send("Page.enable");
+  await send("Page.addScriptToEvaluateOnNewDocument", { source: `window.DECOLA_DOCS = ${JSON.stringify(require("../firebase/gerar.js"))};` });
   const files = [];
   const behaviorErrors = [];
   const checked = { resolucao: 0, micro: 0 };
@@ -109,7 +112,7 @@ const getJson = (url) => new Promise((resolve, reject) => http.get(url, (respons
       const key = JSON.stringify(data.storageKey(question));
       const name = `${String(index + 1).padStart(2, "0")}-${width}`;
       await evaluate(`(() => {
-        const q = perguntas.find((item) => (item.id || item.pergunta) === ${key});
+        const q = perguntas.find((item) => getQuestionStorageId(item) === ${key});
         quizQuestions = [q]; currentQuestion = 0; score = 0; wrongAnswers = 0;
         showScreen(quizScreen); renderQuestion(); scrollTo(0, 0);
       })()`);
@@ -126,7 +129,7 @@ const getJson = (url) => new Promise((resolve, reject) => http.get(url, (respons
           const micro = await evaluate(`(() => {
             const group = document.querySelector('[aria-label="Alternativas da microquestão de fixação"]');
             if (!group) return null;
-            const section = (obterGuiaAprender(quizQuestions[0]).secoes || []).find((item) => item.microquestao);
+            const section = (decolaBanco.guias.get(quizQuestions[0].aprender).secoes || []).find((item) => item.microquestao);
             const m = section.microquestao;
             const buttons = () => [...group.querySelectorAll(".answer-button")];
             const feedback = group.nextElementSibling;
