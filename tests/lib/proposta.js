@@ -82,7 +82,9 @@ function conferir(docs, proposta, { forcar = false } = {}) {
     if (!NIVEIS.includes(q.nivel)) erros.push(`${onde}: nível deve ser ${NIVEIS.join(", ")}`);
     if (!Array.isArray(q.tipos) || !q.tipos.every((tipo) => TIPOS.includes(tipo))) erros.push(`${onde}: tipos inválidos`);
     const letras = Object.keys(q.alternativas || {}).sort();
-    if (letras.join("") !== LETRAS.slice(0, letras.length).join("")) erros.push(`${onde}: alternativas devem ter as letras A, B, C, D, sem lacunas`);
+    if (letras.join("") !== LETRAS.slice(0, letras.length).join("")) erros.push(`${onde}: alternativas devem ter as letras A, B, C, D, E, sem lacunas`);
+    const tinha = Object.keys(docs[`questoes/${assunto}`]?.questoes[codigo]?.alternativas || {}).length;
+    if (letras.length !== 5 && !(letras.length === 4 && tinha === 4)) erros.push(`${onde}: a questão precisa de 5 alternativas, A a E (tem ${letras.length})`);
     if (!letras.includes(q.correta)) erros.push(`${onde}: correta deve ser a letra de uma alternativa`);
     if (!juntos[`aprender/${q.aprender}`]) erros.push(`${onde}: o Aprender ${q.aprender} não existe no banco nem na proposta`);
     if (q.texto && !juntos[`questoes/${assunto}`].textos[q.texto]) erros.push(`${onde}: o texto-base ${q.texto} não existe`);

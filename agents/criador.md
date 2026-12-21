@@ -12,7 +12,7 @@ Um único agente produz a questão completa: enunciado, figura, Aprender e resol
 Uma proposta, `propostas/<item>.json`, no formato de `especificacao.md`. Questões e Aprender que entram na proposta substituem por inteiro o que está no banco.
 
 ### Questão
-- Enunciado claro, completo e sem ambiguidade; 4 alternativas, uma única correta, distratores ligados a erros reais.
+- Enunciado claro, completo e sem ambiguidade; 5 alternativas (A a E), uma única correta, distratores ligados a erros reais. Questão existente com 4 alternativas ganha a quinta na revisão.
 - Classificação pelo assunto do mapa do banco: o código da questão começa pelo código do assunto. Tipos e dificuldade (`nivel`).
 - Código novo para questão nova, de `node firebase/novo-codigo.js questao <assunto>`. Nunca alterar o código de questão existente; mudar o que a questão pede exige questão nova (ver `AGENTS.md`).
 
@@ -57,7 +57,7 @@ Se retirar um passo não muda a compreensão, ele é excessivo. Se unir dois pas
 
 ## Antes de entregar
 
-- Conferir cada regra acima e rodar `node tests/validar-questoes.js --proposta propostas/<item>.json`: deve terminar com 0 erro. As verificações mecânicas (4 alternativas, gabarito, microquestão, classificação, códigos, formato da proposta) são repetidas na integração.
+- Conferir cada regra acima e rodar `node tests/validar-questoes.js --proposta propostas/<item>.json`: deve terminar com 0 erro. As verificações mecânicas (5 alternativas, gabarito, microquestão, classificação, códigos, formato da proposta) são repetidas na integração.
 - Reprovar o próprio rascunho se houver mais de uma resposta possível, dado ausente ou dependência de suposição.
 
 ## Entrega

@@ -44,7 +44,8 @@ Produzir questões educacionais corretas, claras e testadas, mantendo coerência
 - A questão pertence a um assunto pelo código: os 6 primeiros caracteres do código da questão são o código do assunto (`mat044` → `mat04484068`).
 - Assunto novo só entra quando for receber questões; vai na proposta, em `itens`, com código gerado por `node firebase/novo-codigo.js assunto <sigla>`. Capítulo e conteúdo novos só com pedido do usuário. Renomear item existente é feito direto no banco.
 - Tipos possíveis: `Conceitos`, `Cálculos`, `Problemas` e `Formato ENEM`. `Problemas` e `Formato ENEM` são tipos adicionais e se somam a Conceitos ou Cálculos.
-- Não aplicar critérios de adequação ao ENEM (Matriz de Referência, habilidades H1–H30, formato de prova, quantidade de alternativas) salvo pedido explícito do usuário. As questões mantêm 4 alternativas.
+- Não aplicar critérios de adequação ao ENEM (Matriz de Referência, habilidades H1–H30, formato de prova, quantidade de alternativas) salvo pedido explícito do usuário. 
+- As questões têm **5 alternativas** (A a E), com uma única correta (decisão do usuário em 21/12/2026). As que ainda têm 4 recebem a quinta quando forem revisadas. A microquestão do Aprender continua com 4.
 
 ## Arquivos do repositório
 

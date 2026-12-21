@@ -938,7 +938,7 @@ function openProva(id) {
     return true;
   }
 
-  const savedAnswer = Number.isInteger(prova.selectedAnswer) && prova.selectedAnswer >= 0 && prova.selectedAnswer < 4
+  const savedAnswer = Number.isInteger(prova.selectedAnswer) && prova.selectedAnswer >= 0 && prova.selectedAnswer < 5
     ? prova.selectedAnswer
     : null;
   showScreen(quizScreen);

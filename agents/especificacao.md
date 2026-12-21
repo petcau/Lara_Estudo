@@ -87,7 +87,7 @@ Por questão, antes do parecer: `Linguagem`, `Explicação`, `Quantidade de pass
       "texto": "mat12345678",
       "enunciado": "…",
       "figura": { "origem": "questao", "tipo": "losango-calculo", "dados": { "diagonalMaior": "16 cm", "diagonalMenor": "12 cm" } },
-      "alternativas": { "A": "…", "B": "…", "C": "…", "D": "…" },
+      "alternativas": { "A": "…", "B": "…", "C": "…", "D": "…", "E": "…" },
       "correta": "C",
       "explicacao": "Resumo da solução em uma ou duas frases.",
       "resolucao": [

@@ -13,7 +13,7 @@ A revisão tem duas etapas: (1) conteúdo, sobre a proposta, antes da integraç�
 ## Verifica
 
 ### Matemática
-- Refazer a questão e a microquestão sem confiar no gabarito: exatamente uma alternativa correta em cada.
+- Refazer a questão e a microquestão sem confiar no gabarito: exatamente uma alternativa correta em cada (5 alternativas na questão, 4 na microquestão).
 - Fórmulas, hipóteses, cálculos, unidades e exemplos corretos, inclusive no card de armadilha.
 - Cada passo da resolução decorre do anterior, sem operação escondida nem resposta antecipada.
 - Figura coerente com o enunciado, sem informação falsa.

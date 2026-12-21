@@ -44,8 +44,10 @@ for (const question of questoes) {
 
   // Questão
   if (!norm(question.pergunta)) erro.push("enunciado vazio");
-  if (!Array.isArray(question.alternativas) || question.alternativas.length !== 4) erro.push(`precisa de 4 alternativas (tem ${question.alternativas?.length ?? 0})`);
-  else if (new Set(question.alternativas.map(same)).size !== 4) erro.push("alternativas repetidas");
+  const nAlt = Array.isArray(question.alternativas) ? question.alternativas.length : 0;
+  if (nAlt !== 5 && nAlt !== 4) erro.push(`precisa de 5 alternativas (tem ${nAlt})`);
+  else if (new Set(question.alternativas.map(same)).size !== nAlt) erro.push("alternativas repetidas");
+  if (nAlt === 4) aviso.push("tem 4 alternativas: a revisão deve acrescentar a quinta");
   if (!Number.isInteger(question.correta) || answer === undefined) erro.push(`gabarito inválido (${question.correta})`);
   if (!norm(question.explicacao) && !question.passosResolucao?.length) erro.push("sem explicação nem resolução");
   if (keyCount.get(key) > 1) erro.push("código repetido");
