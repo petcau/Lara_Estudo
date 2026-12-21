@@ -1,0 +1,52 @@
+/* Decola ENEM — página Estrutura (estrutura.html). Usa as cores e fontes de decola.css. */
+/* style.css põe o main em flex; aqui as seções ficam empilhadas. */
+.page-estrutura main { display: block; }
+.est-topo { padding: 48px 0 40px; color: #fff; background: var(--navy); }
+.est-topo h1 { margin: 0 0 12px; color: #fff; font-size: clamp(2rem, 5vw, 3rem); font-weight: 800; line-height: 1.08; }
+.est-topo p { max-width: 66ch; margin: 0 0 8px; color: rgba(255, 255, 255, 0.84); }
+.est-busca { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 20px; margin-top: 22px; }
+.est-busca input[type="search"] { flex: 1 1 260px; min-width: 0; height: 50px; padding: 0 16px; color: var(--ink); background: #fff; border: 0; border-radius: var(--radius-sm); font: 500 1rem var(--font); }
+.est-busca label { display: flex; align-items: center; gap: 9px; min-height: 44px; font-weight: 600; cursor: pointer; }
+.est-busca input[type="checkbox"] { width: 20px; height: 20px; margin: 0; accent-color: var(--orange); }
+
+.est-corpo { display: grid; grid-template-columns: 280px minmax(0, 1fr); gap: 44px; padding-top: 36px; padding-bottom: 56px; }
+.est-menu { position: sticky; top: calc(var(--header-h) + 16px); max-height: calc(100vh - var(--header-h) - 32px); overflow: auto; }
+.est-menu h2 { margin: 18px 0 6px; color: var(--muted); font-size: 0.84rem; font-weight: 600; line-height: 1.3; }
+.est-menu h2:first-child { margin-top: 0; }
+.est-menu button { display: flex; align-items: center; justify-content: space-between; gap: 8px; width: 100%; min-height: 42px; padding: 6px 12px; color: var(--ink); background: transparent; border: 0; border-radius: var(--radius-sm); font: 600 0.94rem/1.25 var(--font); text-align: left; cursor: pointer; }
+.est-menu button span { color: inherit; font-size: 0.84rem; font-weight: 500; }
+.est-menu button:hover { background: var(--orange-soft); }
+.est-menu button[aria-pressed="true"] { color: #fff; background: var(--navy); }
+.est-select { display: none; }
+
+.est-materia { margin-bottom: 52px; }
+.est-materia > h2 { margin: 0 0 4px; font-size: 1.9rem; font-weight: 800; line-height: 1.12; }
+.est-materia > p { margin: 0 0 18px; color: var(--muted); }
+.est-materia details { margin-bottom: 14px; padding: 0 22px; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); }
+.est-materia details[open] { padding-bottom: 10px; }
+.est-materia summary { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: baseline; gap: 4px 16px; padding: 18px 0; list-style: none; cursor: pointer; }
+.est-materia summary::-webkit-details-marker { display: none; }
+.est-materia summary h3 { margin: 0; font-size: 1.1rem; font-weight: 700; line-height: 1.35; }
+.est-materia summary span { color: var(--muted); font-size: 0.86rem; white-space: nowrap; }
+.est-conteudo { padding: 13px 0; border-top: 1px solid var(--line); }
+.est-conteudo p { margin: 0; font-weight: 600; overflow-wrap: anywhere; }
+.est-conteudo ul { display: flex; flex-wrap: wrap; gap: 7px; margin: 9px 0 0; padding: 0; list-style: none; }
+.est-conteudo li { padding: 4px 10px; border: 1px solid var(--line-strong); border-radius: 7px; font-size: 0.86rem; }
+.est-conteudo li.tem-questoes { color: var(--orange-ink); background: var(--orange-soft); border-color: transparent; font-weight: 700; }
+.est-corpo mark { color: var(--ink); background: #ffd23f; }
+.est-vazio { font-size: 1.05rem; }
+.est-notas { padding: 28px 0 44px; color: var(--muted); border-top: 1px solid var(--line); font-size: 0.92rem; }
+.est-notas p { max-width: 80ch; margin: 0 0 8px; }
+.est-notas a { color: var(--orange-ink); font-weight: 600; }
+
+@media (max-width: 960px) {
+  .est-topo { padding: 32px 0 28px; }
+  .est-corpo { grid-template-columns: minmax(0, 1fr); gap: 22px; padding-top: 22px; }
+  .est-menu { display: none; }
+  .est-select { display: block; width: 100%; height: 50px; padding: 0 12px; color: var(--ink); background: #fff; border: 2px solid var(--navy); border-radius: var(--radius-sm); font: 600 1rem var(--font); }
+  .est-materia details { padding: 0 16px; }
+}
+
+@media (max-width: 600px) {
+  .est-materia summary { grid-template-columns: minmax(0, 1fr); }
+}
