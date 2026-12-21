@@ -1,7 +1,7 @@
 /* Decola ENEM — a Plataforma de Voo e a página Estrutura leem tudo do Firestore (projeto decola-enem):
    mapa de matérias, questões e Aprender. O site não carrega arquivos de questões.
    A última cópia baixada fica no navegador: vale por 10 minutos e serve de reserva se o banco não responder.
-   Os testes (tests/capturas-item.js) entregam os documentos prontos em window.DECOLA_DOCS.
+   Os testes (tests/) entregam os documentos prontos em window.DECOLA_DOCS; aí tudo é montado na hora, sem esperar.
    Os scripts marcados com data-depois-do-banco só começam quando as questões estão prontas. */
 var perguntas = [];
 window.decolaBanco = (() => {
@@ -45,12 +45,14 @@ window.decolaBanco = (() => {
     return docs;
   }
 
+  // Documentos entregues pelos testes, no formato { "questoes/mat044": {...} }.
+  function docsDeTeste() {
+    const separar = (nome) => Object.fromEntries(Object.entries(window.DECOLA_DOCS)
+      .filter(([caminho]) => caminho.startsWith(`${nome}/`)).map(([caminho, doc]) => [caminho.split("/")[1], doc]));
+    return { materias: separar("materias"), questoes: separar("questoes") };
+  }
+
   async function buscarConteudo() {
-    if (window.DECOLA_DOCS) {
-      const separar = (nome) => Object.fromEntries(Object.entries(window.DECOLA_DOCS)
-        .filter(([caminho]) => caminho.startsWith(`${nome}/`)).map(([caminho, doc]) => [caminho.split("/")[1], doc]));
-      return { materias: separar("materias"), questoes: separar("questoes") };
-    }
     let copia = null;
     try { localStorage.removeItem("decola-banco-v2"); } catch { /* sem acesso ao navegador: segue */ }
     try { copia = JSON.parse(localStorage.getItem(COPIA)); } catch { /* cópia inválida: busca de novo */ }
@@ -191,7 +193,7 @@ window.decolaBanco = (() => {
   async function preparar() {
     let falhou = false;
     try {
-      aplicar(await buscarConteudo());
+      aplicar(window.DECOLA_DOCS ? docsDeTeste() : await buscarConteudo());
       if (window.DECOLA_DOCS) {
         Object.entries(window.DECOLA_DOCS).filter(([caminho]) => caminho.startsWith("aprender/"))
           .forEach(([caminho, doc]) => estado.guias.set(caminho.split("/")[1], converterGuia(doc)));

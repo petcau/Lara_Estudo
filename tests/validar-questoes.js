@@ -1,8 +1,8 @@
 // Verifica automaticamente as regras mecânicas dos contratos dos agentes.
 // Uso:
-//   node tests/validar-questoes.js           → todas as questões de Geometria
+//   node tests/validar-questoes.js           → todas as questões do banco
 //   node tests/validar-questoes.js 3         → item 3 da ordem de revisão
-//   node tests/validar-questoes.js <id>      → uma questão (id ou, sem id, o enunciado)
+//   node tests/validar-questoes.js <código>  → uma questão (código do banco ou chave antiga)
 // Termina com código 1 se houver ERRO. AVISO aponta o que ainda não segue os contratos,
 // mas não bloqueia (por exemplo, Aprender ainda sem microquestão).
 const { load, select } = require("./lib/carregar.js");
@@ -13,7 +13,7 @@ const norm = (text) => String(text ?? "").normalize("NFC").replace(/\s+/g, " ").
 const bare = (text) => norm(text).replace(/[\s.,:;]/g, "").toLowerCase();
 const same = (text) => norm(text).toLowerCase();
 const validTypes = new Set(data.TYPES);
-const contentNames = new Set(data.chapters.flatMap((chapter) => (chapter.conteudos || chapter.assuntos || []).map(data.contentName)));
+const topicNames = new Set(data.topics.map((topic) => topic.nome));
 
 // Chaves repetidas no site inteiro, não só no recorte.
 const keyCount = new Map();
@@ -36,12 +36,12 @@ for (const question of questoes) {
   else if (new Set(question.alternativas.map(same)).size !== 4) erro.push("alternativas repetidas");
   if (!Number.isInteger(question.correta) || answer === undefined) erro.push(`gabarito inválido (${question.correta})`);
   if (!norm(question.explicacao) && !question.passosResolucao?.length) erro.push("sem explicação nem resolução");
-  if (keyCount.get(key) > 1) erro.push("chave de histórico repetida (id ou enunciado igual a outra questão)");
+  if (keyCount.get(key) > 1) erro.push("código repetido");
   if (!question.dificuldade) aviso.push("sem dificuldade");
 
   // Classificação
-  if (/Geometria/.test(question.materia)) {
-    if (!contentNames.has(question.conteudo)) erro.push(`conteúdo fora de geometria-enem.js: "${question.conteudo}"`);
+  {
+    if (!topicNames.has(question.assunto)) erro.push(`assunto fora do mapa da matéria: "${question.assunto}"`);
     const types = data.typesOf(question);
     const unknown = types.filter((type) => !validTypes.has(type));
     if (unknown.length) erro.push(`tipo desconhecido: ${unknown.join(", ")}`);
@@ -51,7 +51,7 @@ for (const question of questoes) {
   // Aprender
   let guide;
   try { guide = data.guide(question); } catch (error) { erro.push(`Aprender quebrou: ${error.message}`); }
-  if (!guide && /Geometria/.test(question.materia)) erro.push("sem Aprender");
+  if (!guide) erro.push("sem Aprender");
   const sections = guide?.secoes || [];
   const microSection = sections.find((section) => section.microquestao);
   if (microSection) {

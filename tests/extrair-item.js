@@ -1,17 +1,17 @@
 // Imprime só o material de um item (ou de uma questão) para entregar a um agente,
-// em vez de ele ler script.js, learning-guides.js e os arquivos de questões inteiros.
+// a partir do banco, em vez de ele ler o banco inteiro.
 // Uso:
 //   node tests/extrair-item.js 3                 → item 3 completo
 //   node tests/extrair-item.js 3 --sem-aprender  → sem o Aprender
 //   node tests/extrair-item.js 3 --sem-resolucao → sem a resolução
-//   node tests/extrair-item.js <id>              → uma questão
+//   node tests/extrair-item.js <código>          → uma questão
 //   node tests/extrair-item.js --lista           → lista os itens com quantidade
 const { load, select } = require("./lib/carregar.js");
 
 const args = process.argv.slice(2);
 const data = load();
 if (args.includes("--lista") || !args.length) {
-  data.items.forEach((item) => console.log(`${String(item.numero).padStart(2)}. ${item.tipo} — ${item.conteudo} (${item.questoes.length})`));
+  data.items.forEach((item) => console.log(`${String(item.numero).padStart(2)}. ${item.tipo} — ${item.assunto} (${item.questoes.length})`));
   process.exit(0);
 }
 const target = args.find((arg) => !arg.startsWith("--"));
@@ -23,11 +23,9 @@ const clean = (text) => String(text ?? "").replace(/\s+/g, " ").trim();
 const out = [`# ${titulo}`, `${questoes.length} questão(ões)`];
 
 questoes.forEach((question, index) => {
-  out.push("", `## ${index + 1}. ${question.id ? `id ${question.id}` : "sem id (histórico preso ao enunciado)"}`);
-  out.push(`Classificação: ${question.capitulo} › ${question.conteudo} | ${data.typesOf(question).join(", ")} | ${question.dificuldade || "sem dificuldade"}`);
-  if (question.capituloLivro) out.push(`Livro: ${question.capituloLivro} › ${question.conteudoLivro}`);
-  const origin = [question.aprenderId && `aprenderId ${question.aprenderId}`, question.guiaGeometria && `guia ${question.guiaGeometria}`, question.visualGeometria && `figura ${question.visualGeometria}`].filter(Boolean);
-  if (origin.length) out.push(`Origem: ${origin.join(" | ")}`);
+  out.push("", `## ${index + 1}. código ${question.id} | Aprender ${question.aprender}`);
+  out.push(`Classificação: ${question.capitulo} › ${question.conteudo} › ${question.assunto} | ${data.typesOf(question).join(", ")} | ${question.dificuldade || "sem dificuldade"}`);
+  if (question.visualGeometria) out.push(`Figura de modelo: ${question.visualGeometria}`);
   out.push(`Enunciado: ${clean(question.pergunta)}`);
   (question.alternativas || []).forEach((alternative, alt) => out.push(`  ${letters[alt]}) ${clean(alternative)}${alt === question.correta ? "  ✓" : ""}`));
   if (question.explicacao) out.push(`Explicação: ${clean(question.explicacao)}`);

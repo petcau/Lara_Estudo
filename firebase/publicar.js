@@ -1,7 +1,8 @@
-// Envia ao Firestore os documentos gerados por gerar.js: cria os que faltam e atualiza só o que mudou.
+// Envia ao Firestore os documentos de tmp-revisao/firestore.json (formato { "questoes/mat044": {...} }):
+// cria os que faltam e atualiza só o que mudou.
 // O que o gestor editou (editadaPor: "gestor") nunca é sobrescrito, nada é apagado e materias só é criada.
 // Uso: node firebase/publicar.js [filtro]      ex.: node firebase/publicar.js questoes/mat044
-//      node firebase/publicar.js --conferir    compara o banco com os documentos gerados, sem gravar
+//      node firebase/publicar.js --conferir    compara o banco com os documentos do arquivo, sem gravar
 // Usa a conta já conectada no programa do Firebase (firebase login). Nenhuma chave fica no projeto.
 const { spawn, execSync } = require("child_process");
 const { isDeepStrictEqual } = require("util");
