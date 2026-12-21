@@ -51,8 +51,7 @@ questoes.forEach((question, index) => {
 
   if (withSolution && data.hasResolution(question)) {
     const steps = data.steps(question);
-    const kind = question.passosResolucao?.length ? "escrita à mão" : "automática (resolucao-calculo.js)";
-    out.push(`Resolução ${kind}, ${steps.length} passos:`);
+    out.push(`Resolução, ${steps.length} passos:`);
     steps.forEach((step, number) => {
       const line = (step.lines || []).slice(-1)[0];
       out.push(`  ${number + 1}. ${clean(step.title)} — ${clean(step.narrative)}${line && step.newLine ? `  ⟶  ${clean(line)}` : ""}`);

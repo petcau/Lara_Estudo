@@ -1,5 +1,5 @@
 // Carrega o conteúdo do banco no Node, sem navegador, do mesmo jeito que o site: banco.js monta
-// questões, mapa e Aprender a partir dos documentos baixados (lib/banco.js); resolucao*.js montam os passos.
+// questões, mapa e Aprender a partir dos documentos baixados (lib/banco.js); resolucao.js monta os passos.
 // Também calcula os itens da ordem de revisão (agents/ordem-revisao-geometria.md).
 const fs = require("fs");
 const path = require("path");
@@ -27,7 +27,7 @@ function fakeElement() {
 }
 
 function load() {
-  const sources = ["banco.js", "resolucao-calculo.js", "resolucao.js"];
+  const sources = ["banco.js", "resolucao.js"];
 
   const noop = () => {};
   const context = {
@@ -72,7 +72,7 @@ function load() {
     TYPES,
     guide: (question) => context.decolaBanco.guias.get(question.aprender),
     steps: (question) => (context.decolaResolucao ? context.decolaResolucao.buildSteps(question) : []),
-    hasResolution: (question) => Boolean(question.passosResolucao?.length || question.resolucao || question.tipo === "Cálculos" || question.calculo),
+    hasResolution: (question) => Boolean(question.passosResolucao?.length),
   };
 }
 

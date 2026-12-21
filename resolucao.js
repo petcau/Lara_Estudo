@@ -1,5 +1,5 @@
-/* Decola ENEM — resolução passo a passo das questões de cálculo.
-   Monta os passos a partir da explicação da questão e anima a figura:
+/* Decola ENEM — resolução passo a passo.
+   Mostra os passos escritos da questão e anima a figura:
    os valores usados em cada passo são destacados no desenho. */
 (() => {
   const button = document.querySelector("#solution-button");
@@ -23,187 +23,26 @@
   const currentQuestion_ = () => (typeof quizQuestions !== "undefined" && typeof currentQuestion !== "undefined"
     ? quizQuestions[currentQuestion]
     : null);
-  const hasResolution = (question) => Boolean(question && (question.passosResolucao?.length || question.resolucao || question.tipo === "Cálculos" || question.calculo));
+  const hasResolution = (question) => Boolean(question?.passosResolucao?.length);
 
-  /* ---------- Montagem dos passos ---------- */
-  function splitSentences(explanation) {
-    return String(explanation || "")
-      .split(/(?<=[.!?])\s+(?=[A-ZÀ-Ú0-9(−-])/)
-      .map((sentence) => sentence.trim().replace(/\.$/, ""))
-      .filter(Boolean);
-  }
-
-  // Separa a frase em parte narrativa e expressão matemática.
-  function splitNarrativeAndMath(sentence) {
-    if (!sentence.includes("=")) return { narrative: sentence, expression: "" };
-    const colon = sentence.indexOf(":");
-    if (colon > 0 && colon < sentence.indexOf("=")) {
-      return { narrative: sentence.slice(0, colon).trim(), expression: sentence.slice(colon + 1).trim() };
-    }
-    // Onde começa a conta: número, parêntese, função como n(n…) ou variável seguida de operador.
-    const mathStart = (words) => words.findIndex((word, index) => {
-      const clean = word.replace(/[,;]$/, "");
-      if (/^[(\d]/.test(clean)) return true;
-      if (/^[A-Za-z]{1,3}\(/.test(clean)) return true;
-      return /^[A-Za-z]{1,3}$/.test(clean) && /^[=+−×÷·\-]$/.test(words[index + 1] || "");
-    });
-    const words = sentence.split(/\s+/);
-    const start = mathStart(words);
-    // "Volume = 50 × 30 × 20 …" → texto "Volume" e conta "50 × 30 × 20 …"
-    let narrative = start <= 0 ? "" : words.slice(0, start).join(" ").replace(/[,]$/, "").replace(/\s*=$/, "");
-    let expression = start <= 0 ? sentence : words.slice(start).join(" ");
-    // "n = 10: 10 × 7 ÷ 2 = 35" → a substituição vai para o texto e a conta fica na linha.
-    const substitution = expression.match(/^([^:]+=[^:]+):\s*(.+)$/);
-    if (substitution) {
-      narrative = `${narrative} ${substitution[1]}`.trim();
-      expression = substitution[2];
-    }
-    // "Como o total é 360°, falta 360° − 270° = 90°" → texto "Como o total é 360°, falta" e conta "360° − 270° = 90°".
-    const leading = expression.match(/^([^=,]+),\s+(.+=.+)$/);
-    if (leading) {
-      const rest = leading[2].split(/\s+/);
-      const restStart = Math.max(mathStart(rest), 0);
-      narrative = `${narrative} ${leading[1]}, ${rest.slice(0, restStart).join(" ")}`.trim();
-      expression = rest.slice(restStart).join(" ");
-    }
-    // Conectivo sozinho ("Se", "Como") volta para dentro da conta: "Como 1 dm³ = 1 L, então …".
-    if (/^(se|como)$/i.test(narrative)) {
-      expression = `${narrative} ${expression}`;
-      narrative = "Raciocine:";
-    }
-    return { narrative, expression };
-  }
-
-  // Texto padrão do primeiro passo de uma conta, conforme o tipo de linha.
-  function defaultNarrative(partial) {
-    const hasNumber = /\d/.test(partial.replace(/\/2|÷ 2|²|³/g, ""));
-    const isFormula = /base|altura|lado|aresta|π|Dd|D × d|\(B \+ b\)|\(n − [23]\)|n\(n/.test(partial);
-    if (/(^|[^a-z])\d*x\b/i.test(partial) && /\d/.test(partial)) return "Monte a equação:";
-    if (isFormula) return "Escreva a fórmula:";
-    if (!hasNumber) return "Escreva a relação:";
-    if (/^[A-Z]\s=/.test(partial)) return "Substitua na fórmula:";
-    // Igualdade sem operação ("1 L = 1.000 cm³", "75% = 0,75") é uma equivalência a lembrar.
-    if (!/[+−×÷]|\s\/\s/.test(partial)) return "Lembre que:";
-    return "Calcule:";
-  }
-
-  // Uma igualdade encadeada vira vários passos: cada "=" aparece em um passo.
-  function progressiveParts(expression) {
-    if (/\s(e|ou)\s|,\s|;/.test(expression)) return [expression];
-    const parts = expression.split(/\s=\s/);
-    if (parts.length < 3) return [expression];
-    const result = [];
-    for (let end = 2; end <= parts.length; end += 1) result.push(parts.slice(0, end).join(" = "));
-    return result;
-  }
-
+  /* ---------- Passos ---------- */
+  // Cada passo escrito da questão (resolucao no banco) vira uma tela; as contas se acumulam.
   function buildSteps(question) {
-    if (Array.isArray(question.passosResolucao) && question.passosResolucao.length) {
-      const accumulated = [];
-      return question.passosResolucao.map((step) => {
-        if (step.expressao) accumulated.push(step.expressao);
-        return {
-          title: step.titulo,
-          narrative: step.explicacao,
-          lines: [...accumulated],
-          focus: step.foco || step.expressao || step.explicacao,
-          newLine: Boolean(step.expressao),
-          final: Boolean(step.final),
-          answer: step.answer,
-          visualState: step.estadoVisual,
-          figureLabel: step.rotuloFigura,
-        };
-      });
-    }
-    const answer = question.alternativas[question.correta];
-    const built = [{
-      title: "Entenda o que é pedido",
-      narrative: question.pergunta,
-      lines: [],
-      focus: question.pergunta,
-      unknown: true,
-    }];
-    const lines = [];
-    const solved = {};
-    const context = { last: NaN, values: [], deg: false };
-    const engine = window.decolaCalculo;
-    // Frase que continua a conta em palavras ("Dividindo por 1.000, obtemos 30 L") vira passo de cálculo.
-    const tryFollowUp = (text, intro) => {
-      const next = engine ? engine.followUp(text, context) : null;
-      if (!next) return false;
-      const group = [];
-      next.steps.forEach((step, index) => {
-        group.push(step.expr);
-        built.push({ title: "Calcule", narrative: index === 0 && intro ? `${intro} ${step.narrative}` : step.narrative, lines: [...lines, ...group], focus: step.expr, newLine: true });
-      });
-      lines.push(group[group.length - 1]);
-      context.last = next.value;
-      context.values.push(next.value);
-      return true;
-    };
-    splitSentences(question.resolucao || question.explicacao).forEach((sentence) => {
-      const { narrative, expression } = splitNarrativeAndMath(sentence);
-      if (!expression) {
-        if (tryFollowUp(sentence, null)) return;
-        built.push({ title: "A ideia que resolve", narrative: sentence, lines: [...lines], focus: sentence });
-        return;
-      }
-      // Conta mostrada operação por operação (equações e contas numéricas).
-      const expanded = engine ? engine.expandMath(expression, solved, narrative) : null;
-      if (expanded && expanded.skip) return;
-      if (!(expanded && expanded.steps && expanded.steps.length) && tryFollowUp(expression, narrative ? `${narrative.replace(/[:.,]$/, "")}:` : null)) return;
-      if (expanded && expanded.steps && expanded.steps.length) {
-        if (expanded.solved) solved[expanded.solved.v] = expanded.solved.value;
-        if (Number.isFinite(expanded.value)) {
-          context.last = expanded.value;
-          context.values.push(expanded.value);
-          context.deg = Boolean(expanded.deg);
-        }
-        const title = expanded.solved && !expanded.arithmetic ? "Resolva a equação" : built.length === 1 ? "Monte o cálculo" : "Calcule";
-        const group = [];
-        const intro = narrative && narrative !== "Raciocine:" ? `${narrative.replace(/[:.,]$/, "")}:` : null;
-        if (expanded.start) {
-          group.push(expanded.start);
-          built.push({ title, narrative: intro || (expanded.arithmetic ? "Calcule:" : expanded.solved ? "Monte a equação:" : defaultNarrative(expanded.start)), lines: [...lines, ...group], focus: expanded.start, newLine: true });
-        }
-        expanded.steps.forEach((step, index) => {
-          group.push(step.expr);
-          built.push({
-            title,
-            narrative: index === 0 && !expanded.start && intro ? `${intro} ${step.narrative}` : step.narrative,
-            lines: [...lines, ...group],
-            focus: step.expr,
-            newLine: true,
-          });
-        });
-        lines.push(group[group.length - 1]);
-        return;
-      }
-      progressiveParts(expression).forEach((partial, index, all) => {
-        const current = [...lines, partial];
-        built.push({
-          title: built.length === 1 ? "Monte o cálculo" : "Calcule",
-          narrative: index === 0
-            ? (narrative ? `${narrative.replace(/[:.,]$/, "")}:` : defaultNarrative(partial))
-            : "Continue a conta:",
-          lines: current,
-          focus: partial,
-          newLine: true,
-          growing: index > 0,
-        });
-        if (index === all.length - 1) lines.push(partial);
-      });
+    const accumulated = [];
+    return (question.passosResolucao || []).map((step) => {
+      if (step.expressao) accumulated.push(step.expressao);
+      return {
+        title: step.titulo,
+        narrative: step.explicacao,
+        lines: [...accumulated],
+        focus: step.foco || step.expressao || step.explicacao,
+        newLine: Boolean(step.expressao),
+        final: Boolean(step.final),
+        answer: step.answer,
+        visualState: step.estadoVisual,
+        figureLabel: step.rotuloFigura,
+      };
     });
-    built.push({
-      title: "Resposta",
-      narrative: "Confira o resultado com as alternativas.",
-      lines: [...lines, `Resposta: ${answer}`],
-      focus: answer,
-      newLine: true,
-      final: true,
-      answer,
-    });
-    return built;
   }
 
   /* ---------- Figura com destaques ---------- */
