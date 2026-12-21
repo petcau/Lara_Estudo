@@ -60,7 +60,7 @@
   function buildSubjectCard(subject, items, compact) {
     const isAll = subject === ALL_SUBJECTS;
     const theme = isAll ? { icon: "todas", tone: "navy" } : subjectTheme(subject);
-    const { name, detail } = isAll ? { name: "Simulado misto", detail: "Todas as matérias" } : splitName(subject);
+    const { name, detail } = isAll ? { name: "Prova mista", detail: "Todas as matérias" } : splitName(subject);
     const levels = ["Fácil", "Médio", "Difícil"].map((level) => items.filter((q) => q.dificuldade === level).length);
     const chapters = unique(items.map((q) => q.capitulo)).length;
     const typeCounts = ["Conceitos", "Cálculos"].map((type) => [type, items.filter((q) => q.tipo === type).length]);
@@ -128,7 +128,7 @@
     // Matérias com questões que não estão na lista do ENEM continuam aparecendo.
     const others = subjects.filter((subject) => !used.has(subject));
     if (others.length) groups.push(["Outras matérias", others.map((subject) => buildSubjectCard(subject, questions.filter((q) => q.materia === subject), false))]);
-    groups.push(["Simulado", [buildSubjectCard(ALL_SUBJECTS, questions, false)]]);
+    groups.push(["Todas as matérias juntas", [buildSubjectCard(ALL_SUBJECTS, questions, false)]]);
 
     container.classList.add("is-areas");
     container.replaceChildren(...groups.map(([title, cards]) => {
@@ -141,7 +141,7 @@
       const count = document.createElement("span");
       count.className = "area-count";
       count.textContent = `${available} de ${cards.length} ${cards.length === 1 ? "matéria disponível" : "matérias disponíveis"}`;
-      if (title !== "Simulado") heading.appendChild(count);
+      if (title !== "Todas as matérias juntas") heading.appendChild(count);
       // Disponíveis em cartões grandes; as ainda sem questões numa faixa compacta logo abaixo.
       section.appendChild(heading);
       const ready = cards.filter((card) => !card.classList.contains("subject-card--soon"));
