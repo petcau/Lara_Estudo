@@ -1,6 +1,6 @@
 # Especificação de um item
 
-Vale para qualquer IA (Claude Code, Codex, Antigravity, Copilot ou outra) e para qualquer matéria. Complementa os contratos `criador.md`, `revisor.md` e `integrador.md` e as regras de `AGENTS.md`.
+Vale para qualquer IA (Claude Code, Codex, Antigravity, Copilot ou outra) e para qualquer matéria. Complementa os contratos `criador.md`, `revisor.md` e `corretor.md` e as regras de `AGENTS.md`.
 
 Um item é um grupo de questões: na revisão, um item de `ordem-revisao.md` (por exemplo, `mat-8`); na criação, um assunto de `plano-criacao.md`. O trabalho do item é um arquivo de proposta, `propostas/<item>.json`, que fica no Git até ser publicado.
 
@@ -57,7 +57,7 @@ Por questão, antes do parecer: `Linguagem`, `Explicação`, `Quantidade de pass
 
 ### Quando o Revisor reprova
 
-Ninguém precisa decidir: o fluxo resolve sozinho, contando as tentativas de cada questão no parecer. O lote só segue para o Integrador quando cada questão estiver aprovada ou encerrada.
+Ninguém precisa decidir: o fluxo resolve sozinho, contando as tentativas de cada questão no parecer. O lote só segue para o Corretor quando cada questão estiver aprovada ou encerrada.
 
 1. **1ª reprovação:** o Criador refaz a questão a partir do motivo, e ela volta ao Revisor 1.
 2. **2ª reprovação:** o Criador recomeça a questão do zero, com outros números ou outro contexto, sem mudar o que ela pede (assunto, tipo e conceito), levando os dois motivos. Volta ao Revisor 1.
@@ -68,7 +68,7 @@ Ninguém precisa decidir: o fluxo resolve sozinho, contando as tentativas de cad
 
 O relatório do lote lista as questões encerradas, com o motivo.
 
-## 4. Integrador
+## 4. Corretor
 
 1. `git pull` e conferir que o item continua reservado para você.
 2. Aplicar na proposta os ajustes do parecer. Questão encerrada na 3ª reprovação sai da proposta ou vai para `desativar` (ver "Quando o Revisor reprova").

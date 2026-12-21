@@ -57,7 +57,7 @@ Se retirar um passo não muda a compreensão, ele é excessivo. Se unir dois pas
 
 ## Antes de entregar
 
-- Conferir cada regra acima e rodar `node tests/validar-questoes.js --proposta propostas/<item>.json`: deve terminar com 0 erro. As verificações mecânicas (5 alternativas, gabarito, microquestão, classificação, códigos, formato da proposta) são repetidas na integração.
+- Conferir cada regra acima e rodar `node tests/validar-questoes.js --proposta propostas/<item>.json`: deve terminar com 0 erro. As verificações mecânicas (5 alternativas, gabarito, microquestão, classificação, códigos, formato da proposta) são repetidas na correção.
 - Reprovar o próprio rascunho se houver mais de uma resposta possível, dado ausente ou dependência de suposição.
 
 ## Questão reprovada

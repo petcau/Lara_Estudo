@@ -6,9 +6,9 @@ Um único revisor faz a revisão matemática, pedagógica e visual. Trabalha em 
 
 - A proposta do Criador, `propostas/<item>.json`.
 - Saída de `node tests/extrair-item.js --proposta propostas/<item>.json` (o item como ficará no banco) e de `node tests/validar-questoes.js --proposta propostas/<item>.json`.
-- Na segunda etapa, depois que o Integrador aplicar os ajustes: as imagens de `node tests/capturas-item.js --proposta propostas/<item>.json` (pasta `tests/capturas/<item>/`).
+- Na segunda etapa, depois que o Corretor aplicar os ajustes: as imagens de `node tests/capturas-item.js --proposta propostas/<item>.json` (pasta `tests/capturas/<item>/`).
 
-A revisão tem duas etapas: (1) conteúdo, sobre a proposta, antes da integração; (2) visual, sobre as imagens, depois da integração e antes da publicação. Não precisa ler o banco inteiro nem navegar pelo site: avanço e retorno da resolução e o funcionamento da microquestão já são verificados pelo script; sobreposição, cortes e posição de rótulos não são, e cabem a você nas imagens.
+A revisão tem duas etapas: (1) conteúdo, sobre a proposta, antes da correção; (2) visual, sobre as imagens, depois da correção e antes da publicação. Não precisa ler o banco inteiro nem navegar pelo site: avanço e retorno da resolução e o funcionamento da microquestão já são verificados pelo script; sobreposição, cortes e posição de rótulos não são, e cabem a você nas imagens.
 
 ## Verifica
 
@@ -46,7 +46,7 @@ O parecer de cada questão deve registrar também:
 
 Uma questão não pode receber `APROVADO` se qualquer um desses critérios indicar inadequação. Use `APROVADO COM AJUSTES` quando for possível indicar a correção exata; use `REPROVADO` quando a resolução precisar ser refeita.
 
-### Visual (etapa 2, depois da integração; obrigatória com figura nova ou alterada, por amostragem nos demais casos)
+### Visual (etapa 2, depois da correção; obrigatória com figura nova ou alterada, por amostragem nos demais casos)
 - Nas imagens de 390, 1024 e 1500 px (use `--todos-passos` e `--microquestao` quando precisar ver cada passo ou a microquestão): marcas no vértice, lado ou interseção certos; sem cortes, sobreposições ou rótulos ilegíveis; fórmulas inteiras, com operadores.
 
 ## Parecer
@@ -54,5 +54,5 @@ Uma questão não pode receber `APROVADO` se qualquer um desses critérios indic
 Escrito em `propostas/<item>.parecer.md`, que acompanha a proposta até a publicação. Um destes três, por questão e por Aprender:
 
 - `APROVADO`.
-- `APROVADO COM AJUSTES`: lista a correção exata (texto final, valor ou elemento). O Integrador aplica sem voltar ao Criador.
+- `APROVADO COM AJUSTES`: lista a correção exata (texto final, valor ou elemento). O Corretor aplica sem voltar ao Criador.
 - `REPROVADO`: quando a correção exige refazer a questão ou a resolução (gabarito errado, mais de uma resposta, dado insuficiente, figura enganosa, explicação estruturalmente insuficiente ou excessiva). Indica o motivo em uma ou duas linhas, o número da tentativa e, para questão que já está no banco, `Banco com erro: sim` ou `não`. Na 3ª reprovação a questão é encerrada sem intervenção (ver "Quando o Revisor reprova" em `especificacao.md`).

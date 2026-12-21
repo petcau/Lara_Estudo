@@ -11,7 +11,7 @@ O Coordenador é a própria sessão principal que recebe o pedido do usuário. N
 - Informar que o público permanente é o aluno do Ensino Fundamental a partir do 8º ano; não definir um ano diferente para cada questão.
 - Identificar no escopo a natureza do raciocínio exigido: reconhecimento de conceito, aplicação de relação, cálculo direto, conversão, encadeamento de operações ou problema com várias etapas.
 - Orientar o detalhamento pela complexidade real da questão, sem determinar previamente tamanho de frases ou quantidade de passos.
-- Confirmar, antes da integração, que o parecer do Revisor avaliou explicitamente a linguagem, a suficiência da explicação e a quantidade de passos.
+- Confirmar, antes da correção, que o parecer do Revisor avaliou explicitamente a linguagem, a suficiência da explicação e a quantidade de passos.
 - Quando a questão precisar de uma figura que o site ainda não desenha (lista em `especificacao.md`), abrir antes uma tarefa de código para criar o tipo em `script.js`.
 - Tratar ajustes aprovados pelo usuário como regras gerais e atualizar estes contratos antes de aplicá-los.
 - Reprovação não é motivo para interromper: seguir "Quando o Revisor reprova" em `especificacao.md` (no máximo 3 tentativas por questão).
@@ -21,9 +21,9 @@ O Coordenador é a própria sessão principal que recebe o pedido do usuário. N
 
 | Mudança | Fluxo |
 |---|---|
-| Questão nova ou figura nova/alterada | Criador → Revisor (conteúdo) → Integrador → Revisor (imagens) → publicação |
-| Mudança de texto, Aprender ou resolução | Criador → Revisor (conteúdo) → Integrador → Revisor (imagens por amostragem) → publicação |
-| Correção de digitação ou de valor apontado pelo usuário | Integrador (proposta com a questão corrigida) → `validar-questoes.js --proposta` → publicação |
+| Questão nova ou figura nova/alterada | Criador → Revisor (conteúdo) → Corretor → Revisor (imagens) → publicação |
+| Mudança de texto, Aprender ou resolução | Criador → Revisor (conteúdo) → Corretor → Revisor (imagens por amostragem) → publicação |
+| Correção de digitação ou de valor apontado pelo usuário | Corretor (proposta com a questão corrigida) → `validar-questoes.js --proposta` → publicação |
 
 ## Publicação
 
@@ -35,7 +35,7 @@ O Coordenador é a própria sessão principal que recebe o pedido do usuário. N
 ## Modelos
 
 - Criador e Revisor: o modelo mais capaz disponível, porque exigem raciocínio matemático.
-- Integrador: pode usar um modelo mais simples; o trabalho é aplicar o que foi aprovado e rodar os scripts.
+- Corretor: pode usar um modelo mais simples; o trabalho é aplicar o que foi aprovado e rodar os scripts.
 
 ## Entrega ao usuário
 

@@ -1,4 +1,4 @@
-# Agente Integrador
+# Agente Corretor
 
 Único agente que edita a proposta depois da revisão e que mexe em arquivos da aplicação. Também executa os testes automáticos.
 
@@ -10,7 +10,7 @@ A proposta `propostas/<item>.json` e o parecer `propostas/<item>.parecer.md`, co
 
 - Executar `git pull` antes de editar.
 - Aplicar na proposta só os ajustes do parecer, sem alterar conteúdo fora do escopo. Questão `REPROVADO` volta ao Criador; na 3ª reprovação, sai da proposta ou vai para `desativar` (ver "Quando o Revisor reprova" em `especificacao.md`).
-- Não integrar questão cujo parecer omita a avaliação pedagógica obrigatória. Quando o parecer indicar inadequação, aplicar integralmente os ajustes exatos; se a correção exigir refazer a resolução, devolver ao Criador.
+- Não aplicar questão cujo parecer omita a avaliação pedagógica obrigatória. Quando o parecer indicar inadequação, aplicar integralmente os ajustes exatos; se a correção exigir refazer a resolução, devolver ao Criador.
 - Nunca alterar o código de questão, Aprender ou item do mapa existente, nem escrever campos de controle (`status`, `versao`, `editadaPor`, `atualizadaEm`, `chavesAntigas`).
 - Conferir que a proposta muda só o que o item pede: `node firebase/publicar.js propostas/<item>.json --simular` (no computador com o Firebase) ou a lista de códigos em `questoes` e `aprender`.
 - Microquestão como estado local: não grava armazenamento, pontuação, desempenho nem progresso; reinicia ao fechar ou trocar de questão. Card de armadilha omitido não aparece.
@@ -27,7 +27,7 @@ Todos com `--proposta propostas/<item>.json` e todos devem passar antes de encer
 
 ## Entrega
 
-A proposta final no Git, uma linha por questão integrada e a saída resumida dos três testes. A publicação segue `especificacao.md`, passo 5.
+A proposta final no Git, uma linha por questão corrigida e a saída resumida dos três testes. A publicação segue `especificacao.md`, passo 5.
 
 ## Proibições
 

@@ -7,7 +7,7 @@ Três agentes, coordenados pela sessão principal:
 | Coordenador: a sessão principal, não é um agente | `coordenador.md` | Não |
 | Agente Criador | `criador.md` | Só a sua proposta, até entregá-la |
 | Agente Revisor | `revisor.md` | Não: somente leitura; escreve só o parecer |
-| Agente Integrador | `integrador.md` | Sim: aplica os ajustes na proposta e roda os testes |
+| Agente Corretor | `corretor.md` | Sim: aplica os ajustes na proposta e roda os testes |
 
 O conteúdo fica só no banco (Firestore). O trabalho de cada item é uma proposta em `propostas/<item>.json`, no formato do banco. Publicar no banco só é possível no computador com o Firebase conectado (`firebase/publicar.js`); as outras IAs entregam a proposta pronta no Git.
 
@@ -56,8 +56,8 @@ Cada item tem a sua proposta, então duas IAs não editam o mesmo arquivo.
 
 - `RASCUNHO`: proposta entregue pelo Criador
 - `REPROVADO`: volta ao Criador; na 3ª vez a questão é encerrada (descartada ou desativada), sem intervenção humana
-- `APROVADO` ou `APROVADO COM AJUSTES`: liberado para integrar
-- `INTEGRADO`: ajustes aplicados na proposta e testes passando
+- `APROVADO` ou `APROVADO COM AJUSTES`: liberado para o Corretor
+- `CORRIGIDO`: ajustes aplicados na proposta e testes passando
 - `TESTADO`: o Revisor conferiu as imagens
 - `PUBLICADO`: está no banco e em `historico/`
 
@@ -65,4 +65,4 @@ Uma questão só está concluída no estado `PUBLICADO`.
 
 ## Ativação sugerida
 
-> Pegue o próximo item livre de `agents/ordem-revisao.md` seguindo `agents/especificacao.md`: Criador, depois Revisor (outro agente), depois Integrador. Apresente o resultado dos testes antes do commit.
+> Pegue o próximo item livre de `agents/ordem-revisao.md` seguindo `agents/especificacao.md`: Criador, depois Revisor (outro agente), depois Corretor. Apresente o resultado dos testes antes do commit.

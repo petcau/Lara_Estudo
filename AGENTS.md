@@ -35,7 +35,7 @@ Produzir questões educacionais corretas, claras e testadas, mantendo coerência
 - A resolução é suficiente quando o aluno consegue entender o que foi feito, por que foi feito e por que a resposta está correta, sem depender do gabarito ou de informações externas.
 - A animação da resolução deve representar a mudança do passo atual, destacar somente os dados usados, permitir retorno determinístico e nunca antecipar a resposta.
 - Um agente não pode aprovar o próprio trabalho como revisão final.
-- Somente o Integrador edita a proposta depois da revisão e somente ele mexe em arquivos da aplicação durante um fluxo multiagente.
+- Somente o Corretor edita a proposta depois da revisão e somente ele mexe em arquivos da aplicação durante um fluxo multiagente.
 - O Revisor trabalha em modo somente leitura e entrega evidências objetivas.
 
 ## Classificação
@@ -65,12 +65,12 @@ Fluxo padrão:
 1. Coordenador (a sessão principal) define o escopo e escolhe o fluxo pela tabela de rigor de `agents/coordenador.md`.
 2. Criador produz a proposta (questão, figura, Aprender e resolução), partindo de `node tests/extrair-item.js <item> --json` quando o item já existe.
 3. Revisor, outro agente, faz a revisão matemática e pedagógica: `APROVADO`, `APROVADO COM AJUSTES` ou `REPROVADO`. Reprovada, a questão volta ao Criador; na 3ª reprovação é encerrada automaticamente (ver "Quando o Revisor reprova" em `agents/especificacao.md`).
-4. Integrador aplica os ajustes na proposta e roda `validar-questoes.js`, `contagem.js` e `capturas-item.js` com `--proposta`.
+4. Corretor aplica os ajustes na proposta e roda `validar-questoes.js`, `contagem.js` e `capturas-item.js` com `--proposta`.
 5. Revisor confere as imagens geradas (sobreposição, cortes, rótulos).
 6. Coordenador apresenta o resultado. Com autorização do usuário: commit da proposta e push; no computador com o Firebase, `firebase/publicar.js` grava no banco, regrava `historico/` e faz o commit da publicação.
 7. Ao terminar um lote: mostrar a tabela de `agents/ordem-revisao.md`, indicar o próximo lote e terminar com a frase "Lote X Terminado" (ver `agents/coordenador.md`).
 
-Correção simples apontada pelo usuário vai direto ao Integrador: proposta com a questão corrigida, `validar-questoes.js --proposta` e publicação.
+Correção simples apontada pelo usuário vai direto ao Corretor: proposta com a questão corrigida, `validar-questoes.js --proposta` e publicação.
 
 Evite agentes editando a mesma proposta em paralelo. Quando houver dependência entre tarefas, execute-as sequencialmente.
 
@@ -79,7 +79,7 @@ Evite agentes editando a mesma proposta em paralelo. Quando houver dependência 
 - `agents/coordenador.md`
 - `agents/criador.md`
 - `agents/revisor.md`
-- `agents/integrador.md`
+- `agents/corretor.md`
 
 ## Planos e ferramentas
 
