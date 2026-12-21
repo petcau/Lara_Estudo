@@ -76,20 +76,20 @@
     }).filter(Boolean);
   }
 
-  function chapterMarkup(chapter, list, term) {
+  function chapterMarkup(chapter, number, list, term) {
     const count = chapterCount(chapter);
-    return `<details open><summary><h3>${highlight(chapter.nome, term)}</h3><span>${count ? plural(count, "questão", "questões") : "em breve"}</span></summary>${list.map((content) => `<div class="est-conteudo"><p>${highlight(content.nome, term)}</p>${content.assuntos.length ? `<ul>${content.assuntos.map((topic) => `<li${topic.questoes ? ' class="tem-questoes"' : ""}>${highlight(topic.nome, term)}${topic.questoes ? ` · ${topic.questoes}` : ""}</li>`).join("")}</ul>` : ""}</div>`).join("")}</details>`;
+    return `<details open><summary><h3><b>Capítulo ${number}</b> ${highlight(chapter.nome, term)}</h3><span>${count ? plural(count, "questão", "questões") : "em breve"}</span></summary>${list.map((content) => `<div class="est-conteudo"><p>${highlight(content.nome, term)}</p>${content.assuntos.length ? `<ul>${content.assuntos.map((topic) => `<li${topic.questoes ? ' class="tem-questoes"' : ""}>${highlight(topic.nome, term)}${topic.questoes ? ` · ${topic.questoes}` : ""}</li>`).join("")}</ul>` : ""}</div>`).join("")}</details>`;
   }
 
   function render() {
     const term = plain(search.value.trim());
     const markup = subjects.filter((subject) => term || current === subject.id).map((subject) => {
       const list = subject.capitulos
-        .map((chapter) => ({ chapter, contents: visibleContents(chapter, term) }))
+        .map((chapter, index) => ({ chapter, number: index + 1, contents: visibleContents(chapter, term) }))
         .filter((item) => item.contents.length);
       if (!list.length) return "";
       const count = subjectCount(subject);
-      return `<section class="est-materia"><h2>${escape(subject.nome)}</h2><p>${escape(subject.area)} · ${plural(subject.capitulos.length, "capítulo", "capítulos")} · ${count ? plural(count, "questão", "questões") : "questões em breve"}</p>${list.map((item) => chapterMarkup(item.chapter, item.contents, term)).join("")}</section>`;
+      return `<section class="est-materia"><h2>${escape(subject.nome)}</h2><p>${escape(subject.area)} · ${plural(subject.capitulos.length, "capítulo", "capítulos")} · ${count ? plural(count, "questão", "questões") : "questões em breve"}</p>${list.map((item) => chapterMarkup(item.chapter, item.number, item.contents, term)).join("")}</section>`;
     }).join("");
     result.innerHTML = markup || `<p class="est-vazio">Nada encontrado com esse termo.</p>`;
     menu.querySelectorAll("button").forEach((button) => button.setAttribute("aria-pressed", String(!term && button.dataset.materia === current)));
