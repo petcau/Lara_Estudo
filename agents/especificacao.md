@@ -53,12 +53,25 @@ Somente leitura. Lê `node tests/extrair-item.js --proposta propostas/<item>.jso
 - **Português.**
 - **Achados:** confirmar ou descartar os do Criador.
 
-Por questão, antes do parecer: `Linguagem`, `Explicação`, `Quantidade de passos` e `Encadeamento` (valores em `revisor.md`). Parecer por Aprender e por questão (pelo código): `APROVADO`; `APROVADO COM AJUSTES` com a correção exata (campo, texto atual → texto novo); `REPROVADO` com o motivo em 1–2 linhas.
+Por questão, antes do parecer: `Linguagem`, `Explicação`, `Quantidade de passos` e `Encadeamento` (valores em `revisor.md`). Parecer por Aprender e por questão (pelo código): `APROVADO`; `APROVADO COM AJUSTES` com a correção exata (campo, texto atual → texto novo); `REPROVADO` com o motivo em 1–2 linhas, o número da tentativa e, para questão que já está no banco, `Banco com erro: sim` ou `não` (se a versão publicada também tem o erro).
+
+### Quando o Revisor reprova
+
+Ninguém precisa decidir: o fluxo resolve sozinho, contando as tentativas de cada questão no parecer. O lote só segue para o Integrador quando cada questão estiver aprovada ou encerrada.
+
+1. **1ª reprovação:** o Criador refaz a questão a partir do motivo, e ela volta ao Revisor 1.
+2. **2ª reprovação:** o Criador recomeça a questão do zero, com outros números ou outro contexto, sem mudar o que ela pede (assunto, tipo e conceito), levando os dois motivos. Volta ao Revisor 1.
+3. **3ª reprovação:** a questão é encerrada, sem esperar ninguém:
+   - questão nova: é descartada. O assunto continua abaixo da meta em `contagem.js` e entra num próximo lote de criação;
+   - questão do banco com `Banco com erro: sim`: vai para `desativar` na proposta e sai do site (o código e o histórico ficam);
+   - questão do banco com `Banco com erro: não`: a versão publicada continua como está.
+
+O relatório do lote lista as questões encerradas, com o motivo.
 
 ## 4. Integrador
 
 1. `git pull` e conferir que o item continua reservado para você.
-2. Aplicar na proposta os ajustes do parecer. Questão `REPROVADO` sai da proposta e volta ao Criador.
+2. Aplicar na proposta os ajustes do parecer. Questão encerrada na 3ª reprovação sai da proposta ou vai para `desativar` (ver "Quando o Revisor reprova").
 3. `node firebase/publicar.js propostas/<item>.json --simular` (no computador com o Firebase) ou conferir a lista de códigos da proposta: deve mudar só o que o item pede.
 4. Testes, todos com `--proposta propostas/<item>.json`:
    - `node tests/validar-questoes.js` → 0 erro;
@@ -97,6 +110,7 @@ Por questão, antes do parecer: `Linguagem`, `Explicação`, `Quantidade de pass
       "aprender": "mat98562244"
     }
   },
+  "desativar": [],
   "aprender": {
     "mat98562244": { "titulo": "…", "materia": "mat", "assunto": "mat044", "cards": [ "… veja abaixo …" ] }
   },

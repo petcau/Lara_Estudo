@@ -55,4 +55,4 @@ Escrito em `propostas/<item>.parecer.md`, que acompanha a proposta até a public
 
 - `APROVADO`.
 - `APROVADO COM AJUSTES`: lista a correção exata (texto final, valor ou elemento). O Integrador aplica sem voltar ao Criador.
-- `REPROVADO`: quando a correção exige refazer a questão ou a resolução (gabarito errado, mais de uma resposta, dado insuficiente, figura enganosa, explicação estruturalmente insuficiente ou excessiva). Indica o motivo em uma ou duas linhas.
+- `REPROVADO`: quando a correção exige refazer a questão ou a resolução (gabarito errado, mais de uma resposta, dado insuficiente, figura enganosa, explicação estruturalmente insuficiente ou excessiva). Indica o motivo em uma ou duas linhas, o número da tentativa e, para questão que já está no banco, `Banco com erro: sim` ou `não`. Na 3ª reprovação a questão é encerrada sem intervenção (ver "Quando o Revisor reprova" em `especificacao.md`).

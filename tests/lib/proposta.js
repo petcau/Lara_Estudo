@@ -6,7 +6,8 @@
 //   "itens":    { "mat": { "mat090": { "tipo": "assunto", "pai": "mat58132998", "ordem": 4, "nome": "..." } } },
 //   "textos":   { "mat044": { "mat12345678": { "texto": "..." } } },
 //   "questoes": { "mat04412345": { "nivel", "tipos", "enunciado", "figura", "alternativas", "correta", "explicacao", "resolucao", "aprender", "texto" } },
-//   "aprender": { "mat98562244": { "titulo", "materia", "assunto", "cards": [ ... ] } }
+//   "aprender": { "mat98562244": { "titulo", "materia", "assunto", "cards": [ ... ] } },
+//   "desativar": [ "mat04484068" ]   (questões do banco que saem do site; o código e o histórico ficam)
 // }
 // Questão ou Aprender que já existe é substituído por inteiro; o controle (versão, histórico antigo) é mantido.
 const fs = require("fs");
@@ -20,6 +21,7 @@ const CONTROLE = ["status", "versao", "editadaPor", "atualizadaEm", "chavesAntig
 function ler(arquivo) {
   const proposta = JSON.parse(fs.readFileSync(path.resolve(arquivo), "utf8"));
   for (const parte of ["itens", "textos", "questoes", "aprender"]) proposta[parte] ||= {};
+  proposta.desativar ||= [];
   return proposta;
 }
 
@@ -52,6 +54,12 @@ function aplicar(docs, proposta, agora = new Date().toISOString()) {
     const antigo = saida[`aprender/${codigo}`];
     saida[`aprender/${codigo}`] = { ...(antigo ? manterControle(antigo) : novoControle()), ...aprender };
     tocados.add(`aprender/${codigo}`);
+  }
+  for (const codigo of proposta.desativar) {
+    const doc = saida[`questoes/${codigo.slice(0, 6)}`];
+    if (!doc?.questoes[codigo]) continue;
+    doc.questoes[codigo] = { ...doc.questoes[codigo], status: "desativada" };
+    tocados.add(`questoes/${codigo.slice(0, 6)}`);
   }
   return { docs: saida, tocados: [...tocados] };
 }
@@ -100,6 +108,13 @@ function conferir(docs, proposta, { forcar = false } = {}) {
     for (const campo of Object.keys(a)) if (CONTROLE.includes(campo)) erros.push(`Aprender ${codigo}: o campo ${campo} é do controle e não vai na proposta`);
     if (!a.titulo || !Array.isArray(a.cards) || !a.cards.length) erros.push(`Aprender ${codigo}: precisa de título e cards`);
     if (docs[`aprender/${codigo}`]?.editadaPor === "gestor" && !forcar) erros.push(`Aprender ${codigo}: foi editado pelo gestor; só publicar com --forcar e autorização do usuário`);
+  }
+  if (!Array.isArray(proposta.desativar)) erros.push("desativar deve ser uma lista de códigos de questão");
+  else for (const codigo of proposta.desativar) {
+    const q = docs[`questoes/${codigo.slice(0, 6)}`]?.questoes[codigo];
+    if (!q) erros.push(`desativar ${codigo}: a questão não existe no banco`);
+    else if (q.editadaPor === "gestor" && !forcar) erros.push(`desativar ${codigo}: foi editada pelo gestor; só com --forcar e autorização do usuário`);
+    if (proposta.questoes[codigo]) erros.push(`desativar ${codigo}: a questão não pode estar ao mesmo tempo em questoes e em desativar`);
   }
   return erros;
 }

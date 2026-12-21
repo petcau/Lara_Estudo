@@ -63,6 +63,12 @@ for (const caminho of tocados) {
     for (const codigo of Object.keys(lida.questoes).filter((c) => caminho === `questoes/${c.slice(0, 6)}`)) {
       depois[caminho].questoes[codigo] = marcar(depois[caminho].questoes[codigo], antes[caminho]?.questoes[codigo], `questão ${codigo}`);
     }
+    for (const codigo of lida.desativar.filter((c) => caminho === `questoes/${c.slice(0, 6)}`)) {
+      const antiga = antes[caminho].questoes[codigo];
+      if (antiga.status === "desativada") { depois[caminho].questoes[codigo] = antiga; continue; }
+      resumo.push(`desativada: questão ${codigo} (versão ${antiga.versao + 1})`);
+      depois[caminho].questoes[codigo] = { ...antiga, status: "desativada", versao: antiga.versao + 1, editadaPor: "agente", atualizadaEm: agora };
+    }
   } else if (caminho.startsWith("aprender/")) {
     depois[caminho] = marcar(depois[caminho], antes[caminho], `Aprender ${caminho.split("/")[1]}`);
   } else if (!igual(depois[caminho], antes[caminho])) {

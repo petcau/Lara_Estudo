@@ -64,7 +64,7 @@ Fluxo padrão:
 
 1. Coordenador (a sessão principal) define o escopo e escolhe o fluxo pela tabela de rigor de `agents/coordenador.md`.
 2. Criador produz a proposta (questão, figura, Aprender e resolução), partindo de `node tests/extrair-item.js <item> --json` quando o item já existe.
-3. Revisor, outro agente, faz a revisão matemática e pedagógica: `APROVADO`, `APROVADO COM AJUSTES` ou `REPROVADO`.
+3. Revisor, outro agente, faz a revisão matemática e pedagógica: `APROVADO`, `APROVADO COM AJUSTES` ou `REPROVADO`. Reprovada, a questão volta ao Criador; na 3ª reprovação é encerrada automaticamente (ver "Quando o Revisor reprova" em `agents/especificacao.md`).
 4. Integrador aplica os ajustes na proposta e roda `validar-questoes.js`, `contagem.js` e `capturas-item.js` com `--proposta`.
 5. Revisor confere as imagens geradas (sobreposição, cortes, rótulos).
 6. Coordenador apresenta o resultado. Com autorização do usuário: commit da proposta e push; no computador com o Firebase, `firebase/publicar.js` grava no banco, regrava `historico/` e faz o commit da publicação.

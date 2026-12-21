@@ -60,6 +60,12 @@ Se retirar um passo não muda a compreensão, ele é excessivo. Se unir dois pas
 - Conferir cada regra acima e rodar `node tests/validar-questoes.js --proposta propostas/<item>.json`: deve terminar com 0 erro. As verificações mecânicas (5 alternativas, gabarito, microquestão, classificação, códigos, formato da proposta) são repetidas na integração.
 - Reprovar o próprio rascunho se houver mais de uma resposta possível, dado ausente ou dependência de suposição.
 
+## Questão reprovada
+
+- 1ª reprovação: refazer a partir do motivo do parecer.
+- 2ª reprovação: recomeçar do zero, com outros números ou outro contexto, sem mudar o que a questão pede.
+- Não há 4ª tentativa: na 3ª reprovação a questão é encerrada (ver `especificacao.md`).
+
 ## Entrega
 
 A proposta no Git (commit e push, mensagem `Proposta <item>`) e, para cada questão, uma linha dizendo o que mudou e por quê. Sem relatórios longos.

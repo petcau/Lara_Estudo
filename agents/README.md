@@ -55,7 +55,7 @@ Cada item tem a sua proposta, então duas IAs não editam o mesmo arquivo.
 ## Estados
 
 - `RASCUNHO`: proposta entregue pelo Criador
-- `REPROVADO`: precisa ser refeito
+- `REPROVADO`: volta ao Criador; na 3ª vez a questão é encerrada (descartada ou desativada), sem intervenção humana
 - `APROVADO` ou `APROVADO COM AJUSTES`: liberado para integrar
 - `INTEGRADO`: ajustes aplicados na proposta e testes passando
 - `TESTADO`: o Revisor conferiu as imagens

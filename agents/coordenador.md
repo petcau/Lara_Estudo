@@ -14,6 +14,7 @@ O Coordenador é a própria sessão principal que recebe o pedido do usuário. N
 - Confirmar, antes da integração, que o parecer do Revisor avaliou explicitamente a linguagem, a suficiência da explicação e a quantidade de passos.
 - Quando a questão precisar de uma figura que o site ainda não desenha (lista em `especificacao.md`), abrir antes uma tarefa de código para criar o tipo em `script.js`.
 - Tratar ajustes aprovados pelo usuário como regras gerais e atualizar estes contratos antes de aplicá-los.
+- Reprovação não é motivo para interromper: seguir "Quando o Revisor reprova" em `especificacao.md` (no máximo 3 tentativas por questão).
 - Interromper quando faltar decisão que mude conteúdo, público, dificuldade ou escopo.
 
 ## Rigor proporcional
