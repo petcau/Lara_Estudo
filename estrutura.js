@@ -1,4 +1,4 @@
-/* Decola ENEM — página Estrutura: mostra o mapa de estrutura-enem.js
+/* Decola ENEM — página Estrutura: mostra o mapa lido do Firestore por banco.js
    (matéria → capítulo → conteúdo → assunto). Não altera questões nem o quiz. */
 (() => {
   const menu = document.querySelector("#est-menu");
@@ -13,41 +13,40 @@
   const plural = (count, one, many) => `${count} ${count === 1 ? one : many}`;
   const sum = (list, fn) => list.reduce((total, item) => total + fn(item), 0);
 
-  // Lê o texto do mapa: "@" área, "#" matéria, "##" capítulo, "-" conteúdo ":: assunto; assunto (questões)".
-  function parse(text) {
-    const areas = [];
-    let subject;
-    let chapter;
-    text.split(/\r?\n/).forEach((line) => {
-      if (line.startsWith("@ ")) areas.push({ nome: line.slice(2), materias: [] });
-      else if (line.startsWith("# ")) {
-        const nome = line.slice(2);
-        const area = areas[areas.length - 1];
-        subject = { nome, id: slug(nome), area: area.nome, capitulos: [] };
-        area.materias.push(subject);
-      } else if (line.startsWith("## ")) {
-        chapter = { nome: line.slice(3), conteudos: [] };
-        subject.capitulos.push(chapter);
-      } else if (line.startsWith("- ")) {
-        const [nome, topics] = line.slice(2).replace(" * ::", " ::").split(" :: ");
-        chapter.conteudos.push({
-          nome,
-          assuntos: (topics ? topics.split("; ") : []).map((topic) => {
-            const match = topic.match(/^(.*) \((\d+)\)$/);
-            return match ? { nome: match[1], questoes: Number(match[2]) } : { nome: topic, questoes: 0 };
-          }),
-        });
-      }
-    });
-    return areas;
-  }
+  // Sem resposta do banco: banco.js mostra o aviso no lugar do mapa.
+  const { materias } = window.decolaBanco;
+  if (!materias.length) return;
 
-  const areas = parse(window.ESTRUTURA_ENEM);
+  // O código da questão começa pelo código do assunto (mat044 + 5 dígitos).
+  const totals = {};
+  perguntas.forEach((question) => {
+    const topic = question.id.slice(0, 6);
+    totals[topic] = (totals[topic] || 0) + 1;
+  });
+  const areas = [];
+  materias.forEach(({ nome, area, capitulos }) => {
+    let group = areas.find((item) => item.nome === area);
+    if (!group) areas.push(group = { nome: area, materias: [] });
+    group.materias.push({
+      nome,
+      area,
+      id: slug(nome),
+      capitulos: capitulos.map((chapter) => ({
+        nome: chapter.nome,
+        conteudos: chapter.conteudos.map((content) => ({
+          nome: content.nome,
+          assuntos: content.assuntos.map((topic) => ({ nome: topic.nome, questoes: totals[topic.codigo] || 0 })),
+        })),
+      })),
+    });
+  });
   const subjects = areas.flatMap((area) => area.materias);
   const contentCount = (content) => sum(content.assuntos, (topic) => topic.questoes);
   const chapterCount = (chapter) => sum(chapter.conteudos, contentCount);
   const subjectCount = (subject) => sum(subject.capitulos, chapterCount);
   let current = "matematica";
+  document.querySelector(".est-corpo").classList.remove("is-carregando");
+  search.disabled = false;
 
   const chapters = subjects.flatMap((subject) => subject.capitulos);
   const contents = chapters.flatMap((chapter) => chapter.conteudos);

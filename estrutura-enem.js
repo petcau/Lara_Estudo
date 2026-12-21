@@ -1,7 +1,8 @@
-/* Mapa de conteúdos do Decola ENEM.
+/* Mapa de conteúdos do Decola ENEM. Arquivo de trabalho: o site não o carrega, lê a coleção materias do Firestore.
+   Item novo precisa de código em firebase/codigos-<matéria>.json antes de rodar firebase/gerar.js.
    Fonte: Inep, Matrizes de Referência, abril de 2026 (anexo "Objetos de conhecimento"):
    https://download.inep.gov.br/enem/outros_documentos/enem_matriz_de_referencia_v1.pdf
-   Formato: "@" área, "#" matéria, "##" capítulo, "-" conteúdo ":: assunto; assunto (questões atuais)".
+   Formato: "@" área, "#" matéria, "##" capítulo, "-" conteúdo ":: assunto; assunto".
    Capítulos e conteúdos são o texto oficial. Os assuntos são detalhamento do Decola ENEM, assim como
    os conteúdos marcados com " *" (Inglês e Espanhol: o Inep só define as habilidades H5 a H8). */
 window.ESTRUTURA_ENEM = `
@@ -158,19 +159,19 @@ window.ESTRUTURA_ENEM = `
 # Matemática
 ## Conhecimentos numéricos
 - Operações em conjuntos numéricos (naturais, inteiros, racionais e reais) :: Números naturais e inteiros; Frações e decimais; Potências e raízes; Números reais
-- Desigualdades, divisibilidade, fatoração, razões e proporções, porcentagem e juros :: Múltiplos, divisores, MMC e MDC; Razão e proporção; Regra de três; Porcentagem (2); Juros simples e compostos
+- Desigualdades, divisibilidade, fatoração, razões e proporções, porcentagem e juros :: Múltiplos, divisores, MMC e MDC; Razão e proporção; Regra de três; Porcentagem; Juros simples e compostos
 - Relações de dependência entre grandezas, sequências e progressões, princípios de contagem :: Grandezas direta e inversamente proporcionais; Sequências; Progressão aritmética; Progressão geométrica; Princípio multiplicativo; Permutação, arranjo e combinação
 ## Conhecimentos geométricos
-- Características das figuras geométricas planas e espaciais :: Triângulos: classificação e ângulos (44); Triângulos: mediana, bissetriz, altura e mediatriz (52); Quadriláteros (36); Polígonos: ângulos e diagonais (49); Polígonos inscritos e circunscritos (2); Poliedros e relação de Euler; Planificações; Vistas e projeções
-- Grandezas, unidades de medida e escalas :: Unidades e conversões (2); Litro, massa, tempo e velocidade (6); Escalas; Precisão e arredondamento
-- Comprimentos, áreas e volumes :: Áreas de figuras planas (39); Figuras compostas (4); Prismas e cubo (16); Pirâmides; Cilindro, cone e esfera; Troncos e sólidos compostos
-- Ângulos :: Construção com régua e compasso (6); Classificação dos ângulos; Complementares, suplementares e opostos pelo vértice
+- Características das figuras geométricas planas e espaciais :: Triângulos: classificação e ângulos; Triângulos: mediana, bissetriz, altura e mediatriz; Quadriláteros; Polígonos: ângulos e diagonais; Polígonos inscritos e circunscritos; Poliedros e relação de Euler; Planificações; Vistas e projeções
+- Grandezas, unidades de medida e escalas :: Unidades e conversões; Litro, massa, tempo e velocidade; Escalas; Precisão e arredondamento
+- Comprimentos, áreas e volumes :: Áreas de figuras planas; Figuras compostas; Prismas e cubo; Pirâmides; Cilindro, cone e esfera; Troncos e sólidos compostos
+- Ângulos :: Construção com régua e compasso; Classificação dos ângulos; Complementares, suplementares e opostos pelo vértice
 - Posições de retas :: Paralelas, perpendiculares e concorrentes; Paralelas cortadas por transversal
 - Simetrias de figuras planas ou espaciais :: Reflexão; Rotação; Translação
-- Congruência e semelhança de triângulos :: Congruência (13); Semelhança; Razão entre áreas e volumes (1)
+- Congruência e semelhança de triângulos :: Congruência; Semelhança; Razão entre áreas e volumes
 - Teorema de Tales :: Feixe de retas paralelas
 - Relações métricas nos triângulos :: Teorema de Pitágoras; Relações métricas no triângulo retângulo; Leis dos senos e dos cossenos
-- Circunferências :: Comprimento e área do círculo (8); Elementos da circunferência; Ângulo central e inscrito
+- Circunferências :: Comprimento e área do círculo; Elementos da circunferência; Ângulo central e inscrito
 - Trigonometria do ângulo agudo :: Seno, cosseno e tangente; Ângulos notáveis
 ## Conhecimentos de estatística e probabilidade
 - Representação e análise de dados :: Tabelas; Gráficos de barras, linhas e setores; Histogramas; Infográficos

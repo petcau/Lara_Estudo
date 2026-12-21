@@ -16,6 +16,7 @@
 .est-menu button:hover { background: var(--orange-soft); }
 .est-menu button[aria-pressed="true"] { color: #fff; background: var(--navy); }
 .est-select { display: none; }
+.est-corpo.is-carregando .est-select { visibility: hidden; }
 
 .est-materia { margin-bottom: 52px; }
 .est-materia > h2 { margin: 0 0 4px; font-size: 1.9rem; font-weight: 800; line-height: 1.12; }

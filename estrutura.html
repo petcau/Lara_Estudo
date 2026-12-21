@@ -22,7 +22,7 @@
     />
     <link rel="stylesheet" href="style.css?v=20261127-7" />
     <link rel="stylesheet" href="decola.css?v=20261221-4" />
-    <link rel="stylesheet" href="estrutura.css?v=20261221-5" />
+    <link rel="stylesheet" href="estrutura.css?v=20261221-6" />
   </head>
   <body class="page-estrutura">
     <div class="page-shell">
@@ -55,17 +55,17 @@
             <p>Todas as matérias do ENEM, com capítulos e conteúdos da Matriz de Referência do Inep.</p>
             <p id="est-resumo"></p>
             <div class="est-busca">
-              <input id="est-busca" type="search" placeholder="Buscar em todas as matérias" aria-label="Buscar em todas as matérias" autocomplete="off" />
+              <input id="est-busca" type="search" placeholder="Buscar em todas as matérias" aria-label="Buscar em todas as matérias" autocomplete="off" disabled />
             </div>
           </div>
         </section>
 
-        <div class="container est-corpo">
+        <div class="container est-corpo is-carregando">
           <div>
             <nav id="est-menu" class="est-menu" aria-label="Matérias"></nav>
             <select id="est-select" class="est-select" aria-label="Escolher matéria"></select>
           </div>
-          <div id="est-resultado"></div>
+          <div id="est-resultado"><p class="est-vazio" role="status">Carregando a estrutura…</p></div>
         </div>
 
         <section class="est-notas" aria-label="Sobre este mapa">
@@ -106,8 +106,8 @@
     </div>
 
 
-    <script src="estrutura-enem.js?v=20261221-3"></script>
-    <script src="estrutura.js?v=20261221-8"></script>
+    <script src="banco.js?v=20261221-3"></script>
+    <script src="estrutura.js?v=20261221-9" type="text/plain" data-depois-do-banco></script>
     <script src="decola.js?v=20261221-1"></script>
   </body>
 </html>

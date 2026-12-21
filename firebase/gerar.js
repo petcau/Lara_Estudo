@@ -1,6 +1,6 @@
-// Gera os documentos do Firestore (matéria Matemática, questões de Geometria) a partir dos arquivos do site.
+// Gera os documentos do Firestore (mapa de todas as matérias, questões de Geometria) a partir dos arquivos de trabalho.
 // Uso: node firebase/gerar.js        → grava em tmp-revisao/firestore.json (fora do git)
-// Os códigos ficam em firebase/codigos-mat.json e nunca mudam. Questão nova precisa ganhar código lá antes.
+// Os códigos ficam em firebase/codigos-<matéria>.json e nunca mudam. Questão nova precisa ganhar código lá antes.
 const fs = require("fs");
 const path = require("path");
 const vm = require("vm");
@@ -29,29 +29,53 @@ const controle = () => ({ status: "publicada", versao: 1, editadaPor: "agente", 
 const semVazios = (o) => Object.fromEntries(Object.entries(o).filter(([, v]) => v !== undefined));
 const exigir = (valor, aviso) => { if (!valor) throw new Error(aviso); return valor; };
 
-// materias/mat
-const itens = {};
-let ativa = false, ordemMateria = 0, posicao = 0, capitulo, nCap = 0, nCon = 0;
+// materias/{matéria}: o mapa de estrutura-enem.js. O asterisco marca conteúdo que não é texto oficial.
+const SIGLAS = {
+  "Língua Portuguesa": "por",
+  Literatura: "lit",
+  Inglês: "ing",
+  Espanhol: "esp",
+  Artes: "art",
+  "Educação Física": "edf",
+  "Tecnologias da Informação e Comunicação": "tic",
+  Redação: "red",
+  História: "his",
+  Geografia: "geo",
+  Filosofia: "fil",
+  Sociologia: "soc",
+  Matemática: "mat",
+  Física: "fis",
+  Química: "qui",
+  Biologia: "bio"
+};
+const docs = {};
+let area, sigla, mapa, capitulo, nMateria = 0, nCap = 0, nCon = 0;
 for (const linha of read("estrutura-enem.js").split(/\r?\n/)) {
-  if (linha.startsWith("@")) { ativa = false; continue; }
-  if (linha.startsWith("# ")) { posicao += 1; ativa = linha === "# Matemática"; if (ativa) ordemMateria = posicao; continue; }
-  if (!ativa) continue;
-  if (linha.startsWith("## ")) {
+  if (linha.startsWith("@ ")) area = linha.slice(2).trim();
+  else if (linha.startsWith("# ")) {
+    const nome = linha.slice(2).trim();
+    sigla = exigir(SIGLAS[nome], `Matéria sem sigla: ${nome}`);
+    mapa = JSON.parse(read(`firebase/codigos-${sigla}.json`));
+    docs[`materias/${sigla}`] = { nome, area, ordem: ++nMateria, ativo: true, matriz: "Inep 2026", itens: {} };
+    nCap = 0;
+  } else if (linha.startsWith("## ")) {
     capitulo = linha.slice(3).trim();
-    itens[exigir(codigos.capitulos[capitulo], `Capítulo sem código: ${capitulo}`)] = { tipo: "capitulo", pai: "mat", ordem: ++nCap, oficial: true, ativo: true, nome: capitulo };
+    docs[`materias/${sigla}`].itens[exigir(mapa.capitulos[capitulo], `Capítulo sem código: ${capitulo}`)] = { tipo: "capitulo", pai: sigla, ordem: ++nCap, oficial: true, ativo: true, nome: capitulo };
     nCon = 0;
   } else if (linha.startsWith("- ")) {
-    const [nome, assuntos = ""] = linha.slice(2).split(" :: ").map((t) => t.trim());
+    const { itens } = docs[`materias/${sigla}`];
+    const [titulo, assuntos = ""] = linha.slice(2).split(" :: ").map((t) => t.trim());
+    const nome = titulo.replace(/ \*$/, "");
     const caminho = `${capitulo} > ${nome}`;
-    const conteudo = exigir(codigos.conteudos[caminho], `Conteúdo sem código: ${caminho}`);
-    itens[conteudo] = { tipo: "conteudo", pai: codigos.capitulos[capitulo], ordem: ++nCon, oficial: true, ativo: true, nome };
+    const conteudo = exigir(mapa.conteudos[caminho], `Conteúdo sem código: ${caminho}`);
+    itens[conteudo] = { tipo: "conteudo", pai: mapa.capitulos[capitulo], ordem: ++nCon, oficial: nome === titulo, ativo: true, nome };
     assuntos.split(";").filter(Boolean).forEach((texto, i) => {
-      const assunto = texto.trim().replace(/ \(\d+\)$/, "");
-      itens[exigir(codigos.assuntos[`${caminho} > ${assunto}`], `Assunto sem código: ${assunto}`)] = { tipo: "assunto", pai: conteudo, ordem: i + 1, oficial: false, ativo: true, nome: assunto };
+      const assunto = texto.trim();
+      itens[exigir(mapa.assuntos[`${caminho} > ${assunto}`], `Assunto sem código: ${assunto}`)] = { tipo: "assunto", pai: conteudo, ordem: i + 1, oficial: false, ativo: true, nome: assunto };
     });
   }
 }
-const docs = { "materias/mat": { nome: "Matemática", area: "Matemática e suas Tecnologias", ordem: ordemMateria, ativo: true, matriz: "Inep 2026", itens } };
+const { itens } = docs["materias/mat"];
 
 // aprender/{aprender}: os quatro blocos atuais, o caminho e o quadro viram cards.
 const cardsDoGuia = (guia) => {
@@ -100,5 +124,5 @@ fs.mkdirSync(path.join(root, "tmp-revisao"), { recursive: true });
 fs.writeFileSync(path.join(root, "tmp-revisao/firestore.json"), JSON.stringify(docs));
 const contar = (c) => Object.keys(docs).filter((k) => k.startsWith(c + "/")).length;
 const maior = Object.entries(docs).map(([k, v]) => [k, Buffer.byteLength(JSON.stringify(v))]).sort((a, b) => b[1] - a[1])[0];
-console.log(`materias ${contar("materias")}, itens ${Object.keys(itens).length}, questoes ${contar("questoes")} documentos com ${questions.length} questões, aprender ${contar("aprender")}`);
+console.log(`materias ${contar("materias")}, itens ${Object.keys(docs).filter((k) => k.startsWith("materias/")).reduce((n, k) => n + Object.keys(docs[k].itens).length, 0)}, questoes ${contar("questoes")} documentos com ${questions.length} questões, aprender ${contar("aprender")}`);
 console.log(`Maior documento: ${maior[0]}, ${Math.round(maior[1] / 1024)} KB`);

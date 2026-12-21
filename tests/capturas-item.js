@@ -107,7 +107,11 @@ const getJson = (url) => new Promise((resolve, reject) => http.get(url, (respons
   for (const width of widths) {
     await send("Emulation.setDeviceMetricsOverride", { width, height: 900, deviceScaleFactor: 1, mobile: width < 600 });
     await send("Page.navigate", { url });
-    await wait(1500);
+    const limite = Date.now() + 20000;
+    do {
+      await wait(200);
+      if (Date.now() > limite) throw new Error("A página não ficou pronta em 20 s");
+    } while (!await evaluate("Boolean(window.decolaBanco?.pronto) && document.readyState === \"complete\""));
     for (const [index, question] of questoes.entries()) {
       const key = JSON.stringify(data.storageKey(question));
       const name = `${String(index + 1).padStart(2, "0")}-${width}`;

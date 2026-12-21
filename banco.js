@@ -1,4 +1,4 @@
-/* Decola ENEM — a Plataforma de Voo lê tudo do Firestore (projeto decola-enem):
+/* Decola ENEM — a Plataforma de Voo e a página Estrutura leem tudo do Firestore (projeto decola-enem):
    mapa de matérias, questões e Aprender. O site não carrega arquivos de questões.
    A última cópia baixada fica no navegador: vale por 10 minutos e serve de reserva se o banco não responder.
    Os testes (tests/capturas-item.js) entregam os documentos prontos em window.DECOLA_DOCS.
@@ -8,11 +8,11 @@ window.decolaBanco = (() => {
   const BASE = "https://firestore.googleapis.com/v1/projects/decola-enem/databases/(default)/documents";
   const LETRAS = ["A", "B", "C", "D", "E"];
   const NIVEIS = ["Fácil", "Médio", "Difícil"];
-  const COPIA = "decola-banco-v2";
+  const COPIA = "decola-banco-v3";
   const VALIDADE = 10 * 60 * 1000;
   const ESPERA = 10000;
   const TEXTO_MICRO = "Resolva esta microquestão. Ela serve apenas para treinar e não altera sua pontuação ou seu progresso.";
-  const estado = { mapas: {}, guias: new Map(), carregarGuia };
+  const estado = { materias: [], mapas: {}, guias: new Map(), carregarGuia };
 
   const simples = (valor) => {
     if (valor.mapValue) return campos(valor.mapValue.fields);
@@ -52,6 +52,7 @@ window.decolaBanco = (() => {
       return { materias: separar("materias"), questoes: separar("questoes") };
     }
     let copia = null;
+    try { localStorage.removeItem("decola-banco-v2"); } catch { /* sem acesso ao navegador: segue */ }
     try { copia = JSON.parse(localStorage.getItem(COPIA)); } catch { /* cópia inválida: busca de novo */ }
     if (copia && Date.now() - copia.em < VALIDADE) return copia;
     try {
@@ -110,6 +111,7 @@ window.decolaBanco = (() => {
     Object.entries(materias).filter(([, materia]) => materia.ativo).sort(([, a], [, b]) => a.ordem - b.ordem).forEach(([sigla, materia]) => {
       const mapa = montarMapa(materia)(sigla);
       estado.mapas[materia.nome] = mapa;
+      estado.materias.push({ nome: materia.nome, area: materia.area, capitulos: mapa });
       mapa.forEach((capitulo) => capitulo.conteudos.forEach((conteudo) => conteudo.assuntos.forEach((assunto) => {
         const doc = questoes[assunto.codigo];
         const lugar = { materia: materia.nome, capitulo: capitulo.nome, conteudo: conteudo.nome, assunto: assunto.nome };
@@ -175,12 +177,13 @@ window.decolaBanco = (() => {
   }
 
   function avisarFalha() {
+    const naEstrutura = document.querySelector("#est-resultado");
     const aviso = document.createElement("div");
     aviso.className = "banco-aviso";
     aviso.setAttribute("role", "alert");
-    aviso.innerHTML = "<strong>Não foi possível carregar as questões.</strong><p>Confira sua conexão e tente de novo. Suas provas salvas continuam neste navegador.</p><button type=\"button\" class=\"primary-button\">Tentar de novo</button>";
+    aviso.innerHTML = `<strong>Não foi possível carregar ${naEstrutura ? "a estrutura" : "as questões"}.</strong><p>Confira sua conexão e tente de novo.${naEstrutura ? "" : " Suas provas salvas continuam neste navegador."}</p><button type="button" class="primary-button">Tentar de novo</button>`;
     aviso.querySelector("button").addEventListener("click", () => location.reload());
-    document.querySelector("#portal-subjects")?.replaceChildren(aviso);
+    (naEstrutura || document.querySelector("#portal-subjects"))?.replaceChildren(aviso);
     const situacao = document.querySelector("#material-status");
     if (situacao) situacao.textContent = "Questões indisponíveis agora";
   }
