@@ -76,9 +76,17 @@
     }).filter(Boolean);
   }
 
+  // Conteúdo com assuntos abre e fecha (começa fechado; na busca, abre para mostrar o que foi encontrado).
+  function contentMarkup(content, term) {
+    const title = highlight(content.nome, term);
+    if (!content.assuntos.length) return `<div class="est-conteudo"><p>${title}</p></div>`;
+    const topics = content.assuntos.map((topic) => `<li${topic.questoes ? ' class="tem-questoes"' : ""}>${highlight(topic.nome, term)}${topic.questoes ? ` · ${topic.questoes}` : ""}</li>`).join("");
+    return `<details class="est-conteudo"${term ? " open" : ""}><summary><span>${title}</span></summary><ul>${topics}</ul></details>`;
+  }
+
   function chapterMarkup(chapter, number, list, term) {
     const count = chapterCount(chapter);
-    return `<details open><summary><h3><b>Capítulo ${number}</b> ${highlight(chapter.nome, term)}</h3>${count ? `<span>${plural(count, "questão", "questões")}</span>` : ""}</summary>${list.map((content) => `<div class="est-conteudo"><p>${highlight(content.nome, term)}</p>${content.assuntos.length ? `<ul>${content.assuntos.map((topic) => `<li${topic.questoes ? ' class="tem-questoes"' : ""}>${highlight(topic.nome, term)}${topic.questoes ? ` · ${topic.questoes}` : ""}</li>`).join("")}</ul>` : ""}</div>`).join("")}</details>`;
+    return `<details open><summary><h3><b>Capítulo ${number}</b> ${highlight(chapter.nome, term)}</h3>${count ? `<span>${plural(count, "questão", "questões")}</span>` : ""}</summary>${list.map((content) => contentMarkup(content, term)).join("")}</details>`;
   }
 
   function render() {

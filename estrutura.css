@@ -20,18 +20,25 @@
 .est-materia { margin-bottom: 52px; }
 .est-materia > h2 { margin: 0 0 4px; font-size: 1.9rem; font-weight: 800; line-height: 1.12; }
 .est-materia > p { margin: 0 0 18px; color: var(--muted); }
-.est-materia details { margin-bottom: 20px; overflow: hidden; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); }
-.est-materia details[open] { padding-bottom: 8px; }
-.est-materia summary { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: end; gap: 6px 16px; padding: 16px 22px; color: #fff; background: var(--navy); list-style: none; cursor: pointer; }
-.est-materia summary::-webkit-details-marker { display: none; }
-.est-materia summary h3 { margin: 0; color: #fff; font-size: 1.2rem; font-weight: 700; line-height: 1.35; }
-.est-materia summary h3 b { display: block; margin-bottom: 2px; color: var(--orange-hover); font-size: 0.95rem; font-weight: 800; }
-.est-materia summary:focus-visible { outline: 3px solid var(--orange); outline-offset: -3px; }
-.est-materia summary span { color: rgba(255, 255, 255, 0.8); font-size: 0.86rem; white-space: nowrap; }
+.est-materia > details { margin-bottom: 20px; overflow: hidden; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); }
+.est-materia > details[open] { padding-bottom: 8px; }
+.est-materia > details > summary { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: end; gap: 6px 16px; padding: 16px 22px; color: #fff; background: var(--navy); list-style: none; cursor: pointer; }
+.est-materia > details > summary::-webkit-details-marker { display: none; }
+.est-materia > details > summary h3 { margin: 0; color: #fff; font-size: 1.2rem; font-weight: 700; line-height: 1.35; }
+.est-materia > details > summary h3 b { display: block; margin-bottom: 2px; color: var(--orange-hover); font-size: 0.95rem; font-weight: 800; }
+.est-materia > details > summary:focus-visible { outline: 3px solid var(--orange); outline-offset: -3px; }
+.est-materia > details > summary span { color: rgba(255, 255, 255, 0.8); font-size: 0.86rem; white-space: nowrap; }
 .est-conteudo { margin: 0 22px; padding: 14px 0; border-top: 1px solid var(--line); }
-.est-materia summary + .est-conteudo { border-top: 0; }
-.est-conteudo p { margin: 0; font-weight: 600; overflow-wrap: anywhere; }
-.est-conteudo ul { display: flex; flex-wrap: wrap; gap: 7px; margin: 9px 0 0; padding: 0; list-style: none; }
+.est-materia > details > summary + .est-conteudo { border-top: 0; }
+.est-conteudo p, .est-conteudo summary { margin: 0; font-weight: 600; overflow-wrap: anywhere; }
+.est-materia > details > .est-conteudo { padding: 0; }
+.est-conteudo p, .est-conteudo summary { padding: 14px 0; }
+.est-conteudo summary { display: flex; align-items: center; justify-content: space-between; gap: 16px; list-style: none; cursor: pointer; }
+.est-conteudo summary::-webkit-details-marker { display: none; }
+.est-conteudo summary::after { content: ""; flex: none; width: 9px; height: 9px; margin: 0 6px 4px 0; border: solid var(--orange-ink); border-width: 0 2.5px 2.5px 0; transform: rotate(45deg); transition: transform 0.15s; }
+.est-conteudo[open] summary::after { margin-bottom: -4px; transform: rotate(225deg); }
+.est-conteudo summary:hover { color: var(--orange-ink); }
+.est-conteudo ul { display: flex; flex-wrap: wrap; gap: 7px; margin: 0; padding: 0 0 16px; list-style: none; }
 .est-conteudo li { padding: 4px 10px; border: 1px solid var(--line-strong); border-radius: 7px; font-size: 0.86rem; }
 .est-conteudo li.tem-questoes { color: var(--orange-ink); background: var(--orange-soft); border-color: transparent; font-weight: 700; }
 .est-corpo mark { color: var(--ink); background: #ffd23f; }
@@ -45,10 +52,10 @@
   .est-corpo { grid-template-columns: minmax(0, 1fr); gap: 22px; padding-top: 22px; }
   .est-menu { display: none; }
   .est-select { display: block; width: 100%; height: 50px; padding: 0 12px; color: var(--ink); background: #fff; border: 2px solid var(--navy); border-radius: var(--radius-sm); font: 600 1rem var(--font); }
-  .est-materia summary { padding: 14px 16px; }
+  .est-materia > details > summary { padding: 14px 16px; }
   .est-conteudo { margin: 0 16px; }
 }
 
 @media (max-width: 600px) {
-  .est-materia summary { grid-template-columns: minmax(0, 1fr); }
+  .est-materia > details > summary { grid-template-columns: minmax(0, 1fr); }
 }
