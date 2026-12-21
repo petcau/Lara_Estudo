@@ -1,0 +1,96 @@
+{
+  "assunto": "mat016",
+  "atualizadaEm": "2026-12-21T18:45:06.121Z",
+  "cards": [
+    {
+      "apoio": {
+        "figura": {
+          "origem": "modelo",
+          "tipo": "triangulo-perimetro"
+        }
+      },
+      "destaque": "P = b + 2x, então x = (P − b) ÷ 2",
+      "id": "c1",
+      "papel": "ideia",
+      "texto": "O perímetro P de um triângulo é a soma dos seus três lados, ou seja, o comprimento do contorno. No isósceles, chame de x cada um dos dois lados iguais e de b a base, que é o lado diferente. Então P = b + x + x = b + 2x. Retirando a base do perímetro, sobra o comprimento dos dois lados iguais juntos, que se reparte em duas partes iguais: x = (P − b) ÷ 2. A relação calcula cada lado igual quando o perímetro e a base são conhecidos, com P, b e x na mesma unidade de comprimento. Por exemplo, com P = 41 cm e b = 9 cm, temos 41 − 9 = 32 cm e x = 32 ÷ 2 = 16 cm; conferindo, 9 + 16 + 16 = 41 cm.",
+      "tipo": "texto",
+      "titulo": "A ideia que você precisa"
+    },
+    {
+      "alternativas": {
+        "A": "9 cm",
+        "B": "10 cm",
+        "C": "13,5 cm",
+        "D": "20 cm"
+      },
+      "correta": "B",
+      "feedbackCorreto": "Correto: 27 − 7 = 20 cm para os dois lados iguais, e 20 ÷ 2 = 10 cm. Conferindo: 7 + 10 + 10 = 27 cm.",
+      "feedbackErro": "Retire a base do perímetro e divida o restante por 2. 20 cm são os dois lados juntos; 13,5 cm e 9 cm dividem o perímetro sem retirar a base.",
+      "id": "c2",
+      "papel": "pratica",
+      "pergunta": "Um triângulo isósceles tem perímetro de 27 cm e base de 7 cm. Quanto mede cada lado congruente?",
+      "tipo": "questao",
+      "titulo": "Teste a ideia"
+    },
+    {
+      "id": "c3",
+      "itens": [
+        {
+          "titulo": "Escreva P = b + 2x"
+        },
+        {
+          "titulo": "Retire a base"
+        },
+        {
+          "titulo": "Divida por 2"
+        },
+        {
+          "titulo": "Confira P"
+        }
+      ],
+      "modelo": "etapas",
+      "papel": "explicacao",
+      "texto": "O perímetro do isósceles é a base mais dois lados iguais; retirada a base, o restante se divide por dois.",
+      "tipo": "esquema",
+      "titulo": "Caminho do raciocínio"
+    },
+    {
+      "id": "c4",
+      "papel": "explicacao",
+      "texto": "Escreva P = b + 2x com os dados da figura, subtraia a base do perímetro e divida o resultado por 2. Some os três lados no final para conferir o perímetro.",
+      "tipo": "texto",
+      "titulo": "Estratégia"
+    },
+    {
+      "id": "c5",
+      "itens": [
+        {
+          "exemplo": "P = b + x + x = b + 2x",
+          "texto": "É a soma dos três lados. No isósceles, pode ser escrito como base + 2 × lado congruente.",
+          "titulo": "Perímetro"
+        },
+        {
+          "exemplo": "x = (30 − 8) ÷ 2 = 11 cm",
+          "texto": "Retire a base do perímetro e divida o restante por dois.",
+          "titulo": "Descobrir os lados iguais"
+        }
+      ],
+      "modelo": "comparacao",
+      "papel": "explicacao",
+      "tipo": "esquema",
+      "titulo": "Quadro de consulta"
+    },
+    {
+      "id": "c6",
+      "papel": "armadilha",
+      "texto": "Erro comum: dividir o perímetro por 2. Parece plausível porque há 'dois lados iguais' e a divisão por 2 aparece na conta correta. Está errado porque o perímetro também contém a base, que não é igual aos outros lados. O raciocínio correto é retirar primeiro a base, P − b, e só então dividir por 2.",
+      "tipo": "texto",
+      "titulo": "Cuidado com esta armadilha"
+    }
+  ],
+  "editadaPor": "agente",
+  "materia": "mat",
+  "status": "publicada",
+  "titulo": "Separe a base do perímetro do isósceles",
+  "versao": 1
+}

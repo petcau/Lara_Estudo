@@ -1,0 +1,101 @@
+{
+  "assunto": "mat029",
+  "atualizadaEm": "2026-12-21T18:45:06.132Z",
+  "cards": [
+    {
+      "apoio": {
+        "figura": {
+          "origem": "modelo",
+          "tipo": "area-composta"
+        }
+      },
+      "destaque": "A = B × H − b × h",
+      "id": "c1",
+      "papel": "ideia",
+      "texto": "Quando um recorte retangular é retirado de uma peça retangular, a área que sobra é A = B × H − b × h. B e H são os lados da peça inteira, medidos antes do corte, e b e h são os lados do recorte. Isso funciona porque a peça inteira é formada pela sobra mais o recorte, sem sobreposição; tirando o recorte, fica a sobra. A posição do recorte não muda a conta, e com vários recortes subtrai-se cada um. Com medidas em cm, as áreas saem em cm². Por exemplo, de uma folha de papelão de 20 cm por 9 cm retira-se um retângulo de 5 cm por 3 cm. Sobram 20 × 9 − 5 × 3 = 180 − 15 = 165 cm².",
+      "tipo": "texto",
+      "titulo": "A ideia que você precisa"
+    },
+    {
+      "alternativas": {
+        "A": "270 m²",
+        "B": "289 m²",
+        "C": "300 m²",
+        "D": "330 m²"
+      },
+      "correta": "A",
+      "feedbackCorreto": "Correto: o jardim inteiro tem 30 m × 10 m = 300 m², o lago tem 6 m × 5 m = 30 m², e sobram 300 m² − 30 m² = 270 m².",
+      "feedbackErro": "Multiplique os lados do jardim, multiplique os lados do lago e subtraia o segundo resultado do primeiro. Não some os lados do lago, não some as áreas e não pare na área do jardim inteiro.",
+      "id": "c2",
+      "papel": "pratica",
+      "pergunta": "Um jardim retangular de 30 m por 10 m tem, em seu interior, um lago retangular de 6 m por 5 m. Qual é a área do jardim que não é ocupada pelo lago?",
+      "tipo": "questao",
+      "titulo": "Teste a ideia"
+    },
+    {
+      "id": "c3",
+      "itens": [
+        {
+          "titulo": "Imagine a peça inteira"
+        },
+        {
+          "titulo": "Ache a área inteira"
+        },
+        {
+          "titulo": "Ache a área do recorte"
+        },
+        {
+          "titulo": "Subtraia as áreas"
+        }
+      ],
+      "modelo": "etapas",
+      "papel": "explicacao",
+      "texto": "Quando um pedaço é retirado de uma figura, a área que sobra é a da figura inteira menos a do pedaço.",
+      "tipo": "esquema",
+      "titulo": "Caminho do raciocínio"
+    },
+    {
+      "id": "c4",
+      "papel": "explicacao",
+      "texto": "Complete mentalmente o contorno para enxergar a peça inteira. Separe as medidas da peça das medidas do recorte, ache as duas áreas e subtraia uma única vez. A área restante deve ser menor que a área inteira; somada ao recorte, deve devolver a área inteira.",
+      "tipo": "texto",
+      "titulo": "Estratégia"
+    },
+    {
+      "id": "c5",
+      "itens": [
+        {
+          "exemplo": "14 × 8 menos o recorte 4 × 2",
+          "texto": "Divida a figura em retângulos, triângulos, círculos ou outras formas conhecidas.",
+          "titulo": "Decompor"
+        },
+        {
+          "exemplo": "10 × 6 + 4 × 3 → 72 cm²",
+          "texto": "Some áreas quando as partes se juntam sem sobreposição.",
+          "titulo": "Somar"
+        },
+        {
+          "exemplo": "parede 8 × 4 menos janela 2,5 × 2 → 27 m²",
+          "texto": "Retire áreas de portas, janelas, recortes ou regiões vazias.",
+          "titulo": "Subtrair"
+        }
+      ],
+      "modelo": "comparacao",
+      "papel": "explicacao",
+      "tipo": "esquema",
+      "titulo": "Quadro de consulta"
+    },
+    {
+      "id": "c6",
+      "papel": "armadilha",
+      "texto": "Erro comum: somar a área do recorte à área da peça. Na folha de papelão do exemplo, seria fazer 180 cm² + 15 cm² = 195 cm². Parece plausível porque a figura mostra dois retângulos, e em muitas figuras compostas as áreas das partes são somadas. Está errado porque o recorte é uma região retirada: a sobra não pode ser maior que a folha inteira. O raciocínio correto é subtrair o recorte uma única vez: 180 cm² − 15 cm² = 165 cm².",
+      "tipo": "texto",
+      "titulo": "Cuidado com esta armadilha"
+    }
+  ],
+  "editadaPor": "agente",
+  "materia": "mat",
+  "status": "publicada",
+  "titulo": "Subtraia o recorte da área da peça inteira",
+  "versao": 1
+}

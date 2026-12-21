@@ -4,11 +4,11 @@ Um único revisor faz a revisão matemática, pedagógica e visual. Trabalha em 
 
 ## Recebe
 
-- A entrega do Criador.
-- Saída de `node tests/extrair-item.js <item>` e de `node tests/validar-questoes.js <item>`.
-- Na segunda etapa, depois que o Integrador aplicar o item: as imagens de `node tests/capturas-item.js <item>` (pasta `tests/capturas/item-N/`).
+- A proposta do Criador, `propostas/<item>.json`.
+- Saída de `node tests/extrair-item.js --proposta propostas/<item>.json` (o item como ficará no banco) e de `node tests/validar-questoes.js --proposta propostas/<item>.json`.
+- Na segunda etapa, depois que o Integrador aplicar os ajustes: as imagens de `node tests/capturas-item.js --proposta propostas/<item>.json` (pasta `tests/capturas/<item>/`).
 
-A revisão tem duas etapas: (1) conteúdo, sobre a proposta, antes da integração; (2) visual, sobre as imagens, depois da integração e antes do commit. Não precisa reler arquivos inteiros nem navegar pelo site: avanço e retorno da resolução e o funcionamento da microquestão já são verificados pelo script; sobreposição, cortes e posição de rótulos não são, e cabem a você nas imagens.
+A revisão tem duas etapas: (1) conteúdo, sobre a proposta, antes da integração; (2) visual, sobre as imagens, depois da integração e antes da publicação. Não precisa ler o banco inteiro nem navegar pelo site: avanço e retorno da resolução e o funcionamento da microquestão já são verificados pelo script; sobreposição, cortes e posição de rótulos não são, e cabem a você nas imagens.
 
 ## Verifica
 
@@ -51,7 +51,7 @@ Uma questão não pode receber `APROVADO` se qualquer um desses critérios indic
 
 ## Parecer
 
-Um destes três, por questão:
+Escrito em `propostas/<item>.parecer.md`, que acompanha a proposta até a publicação. Um destes três, por questão e por Aprender:
 
 - `APROVADO`.
 - `APROVADO COM AJUSTES`: lista a correção exata (texto final, valor ou elemento). O Integrador aplica sem voltar ao Criador.

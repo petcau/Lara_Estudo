@@ -1,0 +1,77 @@
+{
+  "assunto": "mat034",
+  "atualizadaEm": "2026-12-21T18:45:06.123Z",
+  "cards": [
+    {
+      "apoio": {
+        "figura": {
+          "origem": "modelo",
+          "tipo": "construcao-item1"
+        }
+      },
+      "destaque": "α = β = θ ÷ 2",
+      "id": "c1",
+      "papel": "ideia",
+      "texto": "A bissetriz de um ângulo é a semirreta que sai do vértice e divide esse ângulo em duas partes de mesma medida. Se o ângulo inteiro mede θ e as duas partes medem α e β, então α = β = θ ÷ 2, tudo em graus. A divisão por 2 funciona porque as duas partes são iguais e, juntas, recompõem o ângulo inicial: α + β = θ. A relação vale para qualquer ângulo que se queira repartir ao meio, inclusive um ângulo que acabou de ser construído. Por exemplo, se θ = 100°, cada parte mede 100° ÷ 2 = 50°, e 50° + 50° = 100°.",
+      "tipo": "texto",
+      "titulo": "A ideia que você precisa"
+    },
+    {
+      "alternativas": {
+        "A": "35°",
+        "B": "60°",
+        "C": "70°",
+        "D": "140°"
+      },
+      "correta": "C",
+      "feedbackCorreto": "Correto: 140° ÷ 2 = 70°, e 70° + 70° = 140°.",
+      "feedbackErro": "Use a relação α = β = θ ÷ 2. Para θ = 140°, divida a medida por duas partes iguais.",
+      "id": "c2",
+      "papel": "pratica",
+      "pergunta": "Um ângulo de 140° é dividido por sua bissetriz. Quanto mede cada parte?",
+      "tipo": "questao",
+      "titulo": "Teste a ideia"
+    },
+    {
+      "id": "c3",
+      "itens": [
+        {
+          "titulo": "Leia a construção"
+        },
+        {
+          "titulo": "Identifique a propriedade"
+        },
+        {
+          "titulo": "Aplique a relação"
+        },
+        {
+          "titulo": "Verifique"
+        }
+      ],
+      "modelo": "etapas",
+      "papel": "explicacao",
+      "texto": "Depois de construir um ângulo conhecido, sua bissetriz fornece exatamente a metade da medida.",
+      "tipo": "esquema",
+      "titulo": "Caminho do raciocínio"
+    },
+    {
+      "id": "c4",
+      "papel": "explicacao",
+      "texto": "Separe a construção em duas decisões: identifique o ângulo inicial e, somente depois, trace a linha que o divide igualmente. Calcule a metade e verifique a soma das duas partes.",
+      "tipo": "texto",
+      "titulo": "Estratégia para a construção"
+    },
+    {
+      "id": "c5",
+      "papel": "armadilha",
+      "texto": "Erro comum: dobrar a medida inicial, usando θ × 2. Dobrar parece plausível por haver duas partes, mas essa é a operação inversa: ela serve para recuperar o total quando uma metade é conhecida. Para encontrar cada metade a partir do total, o correto é θ ÷ 2; depois, confira 2 × α = θ.",
+      "tipo": "texto",
+      "titulo": "Cuidado com esta armadilha"
+    }
+  ],
+  "editadaPor": "agente",
+  "materia": "mat",
+  "status": "publicada",
+  "titulo": "Use a bissetriz em um ângulo de 60°",
+  "versao": 1
+}

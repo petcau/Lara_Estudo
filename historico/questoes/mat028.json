@@ -1,0 +1,2231 @@
+{
+  "materia": "mat",
+  "questoes": {
+    "mat02810195": {
+      "alternativas": {
+        "A": "36 cm²",
+        "B": "12 cm²",
+        "C": "24 cm²",
+        "D": "42 cm²"
+      },
+      "aprender": "mat19080116",
+      "atualizadaEm": "2026-12-21T18:45:06.131Z",
+      "chavesAntigas": {
+        "desempenho": "geometry-calculation-45",
+        "prova": "geometry-calculation-45"
+      },
+      "correta": "A",
+      "editadaPor": "agente",
+      "enunciado": "Calcule a área do quadrado.",
+      "explicacao": "A = lado² = 6 × 6 = 36 cm².",
+      "figura": {
+        "dados": {
+          "lado": "6 cm"
+        },
+        "origem": "questao",
+        "tipo": "quadrado"
+      },
+      "nivel": "Fácil",
+      "resolucao": [
+        {
+          "explicacao": "Os quatro ângulos do quadrado são retos (90°), como indica o quadradinho no canto, e os quatro lados medem o mesmo, ℓ. Logo, ele é um retângulo de base ℓ e altura ℓ. Contando os quadradinhos de 1 cm² em fileiras, há ℓ fileiras de ℓ quadradinhos. Esse produto, ℓ · ℓ, também se escreve ℓ² (ℓ ao quadrado).",
+          "expressao": "A = ℓ · ℓ = ℓ²",
+          "foco": "ℓ · ℓ",
+          "titulo": "Veja o quadrado como um retângulo"
+        },
+        {
+          "explicacao": "Cada lado mede 6 cm: 6 fileiras com 6 quadradinhos cada. O 2 de ℓ² indica o lado multiplicado por ele mesmo, não por 2. Então, 6 · 6 = 36.",
+          "expressao": "A = 6 · 6 = 36 cm²",
+          "foco": "6 · 6",
+          "titulo": "Multiplique o lado por ele mesmo"
+        },
+        {
+          "explicacao": "O valor 12 é 2 · 6, o lado vezes 2, e 24 é 4 · 6, a medida do contorno em cm. Nenhum deles conta a superfície. O quadrado tem área de 36 cm².",
+          "expressao": "Alternativa A — 36 cm²",
+          "foco": "36 cm²",
+          "titulo": "Afaste as confusões e conclua"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Cálculos"
+      ],
+      "versao": 1
+    },
+    "mat02810951": {
+      "alternativas": {
+        "A": "34 cm²",
+        "B": "280 cm²",
+        "C": "154 cm²",
+        "D": "140 cm²"
+      },
+      "aprender": "mat45356566",
+      "atualizadaEm": "2026-12-21T18:45:06.132Z",
+      "chavesAntigas": {
+        "desempenho": "geometry-calculation-56",
+        "prova": "geometry-calculation-56"
+      },
+      "correta": "D",
+      "editadaPor": "agente",
+      "enunciado": "Calcule a área do losango pelas diagonais.",
+      "explicacao": "A = D × d ÷ 2 = 20 × 14 ÷ 2 = 140 cm².",
+      "figura": {
+        "dados": {
+          "diagonalMaior": "20 cm",
+          "diagonalMenor": "14 cm"
+        },
+        "origem": "questao",
+        "tipo": "losango-calculo"
+      },
+      "nivel": "Médio",
+      "resolucao": [
+        {
+          "explicacao": "As diagonais, tracejadas, ligam vértices opostos do losango e se cruzam formando ângulo reto (90°), marcado pelo quadradinho. Imagine um retângulo em volta do losango, de lados paralelos às diagonais e passando pelos vértices: ele mede D, a diagonal maior, por d, a menor, e tem área D · d. As diagonais o dividem em 4 retângulos menores, e cada lado do losango corta um deles em dois triângulos iguais, um dentro e um fora. Portanto, o losango ocupa metade do retângulo.",
+          "expressao": "A = (D · d) ÷ 2",
+          "foco": "D · d",
+          "titulo": "Entenda por que o losango é metade de D · d"
+        },
+        {
+          "explicacao": "A diagonal maior, na horizontal, mede 20 cm; a menor, na vertical, mede 14 cm. Troque D por 20 e d por 14.",
+          "expressao": "A = (20 · 14) ÷ 2",
+          "foco": "20 · 14",
+          "titulo": "Identifique as diagonais e substitua"
+        },
+        {
+          "explicacao": "O produto 20 · 14 = 280 é a área do retângulo em volta do losango. O losango é metade: 280 ÷ 2 = 140. Centímetros vezes centímetros dão cm².",
+          "expressao": "A = 280 ÷ 2 = 140 cm²",
+          "foco": "140 cm²",
+          "titulo": "Multiplique e tome a metade"
+        },
+        {
+          "explicacao": "Tomando antes a metade da diagonal maior, 10 · 14 = 140, o resultado é o mesmo. A alternativa de 280 cm² é o retângulo inteiro. O losango tem 140 cm².",
+          "expressao": "Alternativa D — 140 cm²",
+          "foco": "140 cm²",
+          "titulo": "Confira e conclua"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Cálculos"
+      ],
+      "versao": 1
+    },
+    "mat02811220": {
+      "alternativas": {
+        "A": "48 cm²",
+        "B": "20 cm²",
+        "C": "96 cm²",
+        "D": "56 cm²"
+      },
+      "aprender": "mat45356566",
+      "atualizadaEm": "2026-12-21T18:45:06.132Z",
+      "chavesAntigas": {
+        "desempenho": "geometry-calculation-53",
+        "prova": "geometry-calculation-53"
+      },
+      "correta": "A",
+      "editadaPor": "agente",
+      "enunciado": "Calcule a área do losango pelas diagonais.",
+      "explicacao": "A = D × d ÷ 2 = 12 × 8 ÷ 2 = 48 cm².",
+      "figura": {
+        "dados": {
+          "diagonalMaior": "12 cm",
+          "diagonalMenor": "8 cm"
+        },
+        "origem": "questao",
+        "tipo": "losango-calculo"
+      },
+      "nivel": "Médio",
+      "resolucao": [
+        {
+          "explicacao": "As diagonais são os segmentos tracejados que ligam vértices opostos do losango e se cruzam em ângulo reto (90°), como indica o quadradinho. Desenhe mentalmente um retângulo em volta do losango, com lados paralelos às diagonais e passando pelos vértices: ele mede D (diagonal maior) por d (diagonal menor), com área D · d. As diagonais repartem esse retângulo em 4 retângulos menores, e cada lado do losango corta um deles em dois triângulos iguais, um dentro e um fora. Assim, o losango é metade do retângulo.",
+          "expressao": "A = (D · d) ÷ 2",
+          "foco": "D · d",
+          "titulo": "Entenda por que o losango é metade de D · d"
+        },
+        {
+          "explicacao": "Na figura, a diagonal maior, horizontal, mede 12 cm, e a menor, vertical, mede 8 cm. Troque D por 12 e d por 8.",
+          "expressao": "A = (12 · 8) ÷ 2",
+          "foco": "12 · 8",
+          "titulo": "Identifique as diagonais e substitua"
+        },
+        {
+          "explicacao": "Primeiro, 12 · 8 = 96, a área do retângulo em volta do losango. Metade dele é o losango: 96 ÷ 2 = 48. A área fica em cm².",
+          "expressao": "A = 96 ÷ 2 = 48 cm²",
+          "foco": "48 cm²",
+          "titulo": "Multiplique e tome a metade"
+        },
+        {
+          "explicacao": "Com a metade da diagonal menor, 12 · 4 = 48, chegamos ao mesmo valor. A alternativa de 96 cm² esquece a divisão por 2. A área do losango é 48 cm².",
+          "expressao": "Alternativa A — 48 cm²",
+          "foco": "48 cm²",
+          "titulo": "Confira e conclua"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Cálculos"
+      ],
+      "versao": 1
+    },
+    "mat02812122": {
+      "alternativas": {
+        "A": "13 cm²",
+        "B": "26 cm²",
+        "C": "40 cm²",
+        "D": "80 cm²"
+      },
+      "aprender": "mat96095452",
+      "atualizadaEm": "2026-12-21T18:45:06.122Z",
+      "chavesAntigas": {
+        "desempenho": "Geometria — 8º ano|||Capítulo 10 — Quadriláteros|||Quadriláteros: propriedades, classificação e áreas|||Um retângulo mede 8 cm por 5 cm. Qual é sua área?",
+        "prova": "Um retângulo mede 8 cm por 5 cm. Qual é sua área?"
+      },
+      "correta": "C",
+      "editadaPor": "agente",
+      "enunciado": "Um retângulo mede 8 cm por 5 cm. Qual é sua área?",
+      "explicacao": "A = 8 × 5 = 40 cm².",
+      "figura": {
+        "dados": {
+          "altura": "5 cm",
+          "base": "8 cm"
+        },
+        "origem": "questao",
+        "tipo": "retangulo"
+      },
+      "nivel": "Médio",
+      "resolucao": [
+        {
+          "explicacao": "A área diz quantos quadradinhos de 1 cm de lado cabem dentro da figura; cada um vale 1 cm², um centímetro quadrado. No retângulo, eles se arrumam em fileiras: cada fileira tem tantos quadradinhos quanto a base mede, e há tantas fileiras quanto a altura mede. Por isso, a área é a base vezes a altura.",
+          "expressao": "A = b · h",
+          "foco": "b · h",
+          "titulo": "Entenda a área como contagem de quadrados"
+        },
+        {
+          "explicacao": "A base mede 8 cm, então cada fileira tem 8 quadradinhos. Como os cantos do retângulo são retos, a altura é o próprio lado vertical, de 5 cm: são 5 fileiras. Cinco fileiras de 8 dão 8 · 5 = 40.",
+          "expressao": "A = 8 · 5 = 40 cm²",
+          "foco": "8 · 5",
+          "titulo": "Multiplique as duas medidas"
+        },
+        {
+          "explicacao": "As alternativas 13 e 26 vêm de somar lados: 8 + 5 = 13, e 2 · 13 = 26 é o perímetro, o comprimento do contorno. A área conta a superfície de dentro, por isso multiplica as medidas. O retângulo tem 40 cm².",
+          "expressao": "Alternativa C — 40 cm²",
+          "foco": "40 cm²",
+          "titulo": "Diferencie área de perímetro e conclua"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Cálculos"
+      ],
+      "versao": 1
+    },
+    "mat02812407": {
+      "alternativas": {
+        "A": "17 cm²",
+        "B": "72 cm²",
+        "C": "56 cm²",
+        "D": "36 cm²"
+      },
+      "aprender": "mat33631527",
+      "atualizadaEm": "2026-12-21T18:45:06.129Z",
+      "chavesAntigas": {
+        "desempenho": "geometry-calculation-8",
+        "prova": "geometry-calculation-8"
+      },
+      "correta": "D",
+      "editadaPor": "agente",
+      "enunciado": "Qual é a área do triângulo representado?",
+      "explicacao": "Use A = base × altura ÷ 2. A = 9 × 8 ÷ 2 = 36 cm².",
+      "figura": {
+        "dados": {
+          "altura": "8 cm",
+          "base": "9 cm"
+        },
+        "origem": "questao",
+        "tipo": "triangulo-area"
+      },
+      "nivel": "Fácil",
+      "resolucao": [
+        {
+          "explicacao": "Duas cópias iguais do triângulo, uma girada meia volta (180°) e encaixada ao lado da outra, formam um paralelogramo, quadrilátero de lados opostos paralelos, com a mesma base b e a mesma altura h. Recortado e remontado como retângulo b por h, ele tem área b · h. Um triângulo é metade dessa área.",
+          "expressao": "A = (b · h) ÷ 2",
+          "foco": "b · h",
+          "titulo": "Entenda por que o triângulo é metade de b · h"
+        },
+        {
+          "explicacao": "A base é o lado de baixo, de 9 cm. A altura é o segmento tracejado de 8 cm, perpendicular à base, isto é, forma com ela um ângulo reto (90°), marcado pelo quadradinho. Troque b por 9 e h por 8.",
+          "expressao": "A = (9 · 8) ÷ 2",
+          "foco": "9 · 8",
+          "titulo": "Leia a base e a altura na figura"
+        },
+        {
+          "explicacao": "Primeiro, 9 · 8 = 72, a área do paralelogramo formado pelas duas cópias. O triângulo é metade: 72 ÷ 2 = 36. Como as medidas estão em cm, a área fica em cm².",
+          "expressao": "A = 72 ÷ 2 = 36 cm²",
+          "foco": "36 cm²",
+          "titulo": "Multiplique e tome a metade"
+        },
+        {
+          "explicacao": "Tomando antes a metade da altura, 9 · 4 = 36, o valor se repete. A alternativa de 72 cm² esquece de dividir por 2. A área do triângulo é 36 cm².",
+          "expressao": "Alternativa D — 36 cm²",
+          "foco": "36 cm²",
+          "titulo": "Confira e conclua"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Cálculos"
+      ],
+      "versao": 1
+    },
+    "mat02816970": {
+      "alternativas": {
+        "A": "O círculo, com 48 m²",
+        "B": "O quadrado, com 49 m²",
+        "C": "São iguais",
+        "D": "Não é possível calcular"
+      },
+      "aprender": "mat92630631",
+      "atualizadaEm": "2026-12-21T18:45:06.125Z",
+      "chavesAntigas": {
+        "desempenho": "Geometria — 8º ano|||Revisão complementar — Áreas, capacidade e volume|||Áreas, capacidade e volume|||Um círculo de raio 4 m e um quadrado de lado 7 m têm áreas aproximadas. Use π = 3. Qual figura tem maior área?",
+        "prova": "Um círculo de raio 4 m e um quadrado de lado 7 m têm áreas aproximadas. Use π = 3. Qual figura tem maior área?"
+      },
+      "correta": "B",
+      "editadaPor": "agente",
+      "enunciado": "Um círculo de raio 4 m e um quadrado de lado 7 m têm áreas aproximadas. Use π = 3. Qual figura tem maior área?",
+      "explicacao": "Círculo: 3 × 4² = 48 m². Quadrado: 7² = 49 m². O quadrado é maior por 1 m².",
+      "figura": {
+        "dados": {
+          "lado": "7 m",
+          "raio": "4 m"
+        },
+        "origem": "questao",
+        "tipo": "circulo-quadrado"
+      },
+      "nivel": "Difícil",
+      "resolucao": [
+        {
+          "explicacao": "A área do círculo é π · r², em que r é o raio, a distância do centro até a borda, e π é um número um pouco maior que 3: o círculo cobre pouco mais de 3 quadrados de lado r. O enunciado manda usar π = 3. O raio mede 4 m, e r² é 4 · 4 = 16, não 4 · 2. Então, 3 · 16 = 48.",
+          "expressao": "círculo: 3 · 4 · 4 = 48 m²",
+          "foco": "4 · 4",
+          "titulo": "Calcule a área do círculo"
+        },
+        {
+          "explicacao": "A área do quadrado é o lado vezes ele mesmo: são 7 fileiras de 7 quadradinhos de 1 m². Assim, 7 · 7 = 49.",
+          "expressao": "quadrado: 7 · 7 = 49 m²",
+          "foco": "7 · 7",
+          "titulo": "Calcule a área do quadrado"
+        },
+        {
+          "explicacao": "Com π = 3, como pede o enunciado, 49 m² é maior que 48 m²: o quadrado tem 1 m² a mais. A diferença é pequena e vem da aproximação: com π ≈ 3,14, o círculo passaria de 50 m². Nas condições do enunciado, a maior área é a do quadrado.",
+          "expressao": "Alternativa B — O quadrado, com 49 m²",
+          "foco": "O quadrado, com 49 m²",
+          "titulo": "Compare e conclua"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Cálculos"
+      ],
+      "versao": 1
+    },
+    "mat02818324": {
+      "alternativas": {
+        "A": "18 cm²",
+        "B": "81 cm²",
+        "C": "36 cm²",
+        "D": "90 cm²"
+      },
+      "aprender": "mat19080116",
+      "atualizadaEm": "2026-12-21T18:45:06.131Z",
+      "chavesAntigas": {
+        "desempenho": "geometry-calculation-46",
+        "prova": "geometry-calculation-46"
+      },
+      "correta": "B",
+      "editadaPor": "agente",
+      "enunciado": "Calcule a área do quadrado.",
+      "explicacao": "A = lado² = 9 × 9 = 81 cm².",
+      "figura": {
+        "dados": {
+          "lado": "9 cm"
+        },
+        "origem": "questao",
+        "tipo": "quadrado"
+      },
+      "nivel": "Fácil",
+      "resolucao": [
+        {
+          "explicacao": "O quadrado tem quatro ângulos retos (90°), marcados pelo quadradinho no canto, e quatro lados de mesma medida ℓ. Por isso, é um retângulo em que base e altura valem ℓ. Os quadradinhos de 1 cm² se arrumam em ℓ fileiras de ℓ, e a área é ℓ · ℓ, que se escreve ℓ² (ℓ ao quadrado).",
+          "expressao": "A = ℓ · ℓ = ℓ²",
+          "foco": "ℓ · ℓ",
+          "titulo": "Veja o quadrado como um retângulo"
+        },
+        {
+          "explicacao": "O lado mede 9 cm: 9 fileiras de 9 quadradinhos. O expoente 2 pede o lado multiplicado por ele mesmo, e não por 2. Assim, 9 · 9 = 81.",
+          "expressao": "A = 9 · 9 = 81 cm²",
+          "foco": "9 · 9",
+          "titulo": "Multiplique o lado por ele mesmo"
+        },
+        {
+          "explicacao": "A alternativa de 18 cm² é 2 · 9, o lado vezes 2, e a de 36 cm² é 4 · 9, o perímetro em cm. Elas não contam a superfície. A área do quadrado é 81 cm².",
+          "expressao": "Alternativa B — 81 cm²",
+          "foco": "81 cm²",
+          "titulo": "Afaste as confusões e conclua"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Cálculos"
+      ],
+      "versao": 1
+    },
+    "mat02818677": {
+      "alternativas": {
+        "A": "A do retângulo é maior",
+        "B": "A do paralelogramo é maior",
+        "C": "São iguais: 36 cm²",
+        "D": "Não é possível comparar"
+      },
+      "aprender": "mat96095452",
+      "atualizadaEm": "2026-12-21T18:45:06.123Z",
+      "chavesAntigas": {
+        "desempenho": "Geometria — 8º ano|||Capítulo 10 — Quadriláteros|||Quadriláteros: propriedades, classificação e áreas|||Um paralelogramo e um retângulo possuem base 9 cm e altura 4 cm. Compare suas áreas.",
+        "prova": "Um paralelogramo e um retângulo possuem base 9 cm e altura 4 cm. Compare suas áreas."
+      },
+      "correta": "C",
+      "editadaPor": "agente",
+      "enunciado": "Um paralelogramo e um retângulo possuem base 9 cm e altura 4 cm. Compare suas áreas.",
+      "explicacao": "Ambos usam A = b × h. Assim, 9 × 4 = 36 cm² para cada figura.",
+      "figura": {
+        "dados": {
+          "altura": "4 cm",
+          "base": "9 cm"
+        },
+        "origem": "questao",
+        "tipo": "paralelogramo"
+      },
+      "nivel": "Difícil",
+      "resolucao": [
+        {
+          "explicacao": "A figura mostra só o paralelogramo; o retângulo tem a mesma base, 9 cm, e a mesma altura, 4 cm. A área conta quadradinhos de 1 cm de lado (1 cm² cada): no retângulo, são 4 fileiras de 9, ou seja, base vezes altura.",
+          "expressao": "retângulo: 9 · 4 = 36 cm²",
+          "foco": "9 · 4",
+          "titulo": "Calcule a área do retângulo"
+        },
+        {
+          "explicacao": "No paralelogramo, a altura de 4 cm é o segmento tracejado, que forma ângulo reto (90°) com a base, como marca o quadradinho. Recorte o triângulo que fica à esquerda dele e encaixe-o na outra ponta: forma-se um retângulo de base 9 cm e altura 4 cm. Nada foi acrescentado nem retirado, então a área não muda.",
+          "expressao": "paralelogramo: 9 · 4 = 36 cm²",
+          "foco": "9 · 4",
+          "titulo": "Transforme o paralelogramo em retângulo"
+        },
+        {
+          "explicacao": "Os lados inclinados do paralelogramo são mais compridos que 4 cm, mas não entram na área: o que conta é a altura. Com a mesma base e a mesma altura, as duas figuras ocupam a mesma superfície.",
+          "expressao": "Alternativa C — São iguais: 36 cm²",
+          "foco": "São iguais: 36 cm²",
+          "titulo": "Compare e conclua"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Cálculos"
+      ],
+      "versao": 1
+    },
+    "mat02819414": {
+      "alternativas": {
+        "A": "16 cm²",
+        "B": "48 cm²",
+        "C": "32 cm²",
+        "D": "96 cm²"
+      },
+      "aprender": "mat96095452",
+      "atualizadaEm": "2026-12-21T18:45:06.131Z",
+      "chavesAntigas": {
+        "desempenho": "geometry-calculation-42",
+        "prova": "geometry-calculation-42"
+      },
+      "correta": "B",
+      "editadaPor": "agente",
+      "enunciado": "Calcule a área do retângulo.",
+      "explicacao": "A = base × altura = 12 × 4 = 48 cm².",
+      "figura": {
+        "dados": {
+          "altura": "4 cm",
+          "base": "12 cm"
+        },
+        "origem": "questao",
+        "tipo": "retangulo"
+      },
+      "nivel": "Fácil",
+      "resolucao": [
+        {
+          "explicacao": "A área conta quantos quadradinhos de 1 cm de lado (1 cm² cada) cabem dentro da figura. No retângulo, eles ficam em fileiras: a base diz quantos há em cada fileira, e a altura diz quantas fileiras existem. Logo, a área é a base vezes a altura.",
+          "expressao": "A = b · h",
+          "foco": "b · h",
+          "titulo": "Entenda a área como contagem de quadrados"
+        },
+        {
+          "explicacao": "A base mede 12 cm: 12 quadradinhos por fileira. Os cantos retos fazem da altura o lado vertical, de 4 cm: 4 fileiras. Ao todo, 12 · 4 = 48.",
+          "expressao": "A = 12 · 4 = 48 cm²",
+          "foco": "12 · 4",
+          "titulo": "Multiplique as duas medidas"
+        },
+        {
+          "explicacao": "As alternativas 16 e 32 somam lados: 12 + 4 = 16, e 2 · 16 = 32 é o perímetro, o comprimento do contorno. A área mede a superfície de dentro. O retângulo tem 48 cm².",
+          "expressao": "Alternativa B — 48 cm²",
+          "foco": "48 cm²",
+          "titulo": "Diferencie área de perímetro e conclua"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Cálculos"
+      ],
+      "versao": 1
+    },
+    "mat02820955": {
+      "alternativas": {
+        "A": "55 cm²",
+        "B": "70 cm²",
+        "C": "40 cm²",
+        "D": "110 cm²"
+      },
+      "aprender": "mat22434074",
+      "atualizadaEm": "2026-12-21T18:45:06.131Z",
+      "chavesAntigas": {
+        "desempenho": "geometry-calculation-49",
+        "prova": "geometry-calculation-49"
+      },
+      "correta": "A",
+      "editadaPor": "agente",
+      "enunciado": "Calcule a área do trapézio.",
+      "explicacao": "A = (14 + 8) × 5 ÷ 2 = 55 cm².",
+      "figura": {
+        "dados": {
+          "altura": "5 cm",
+          "baseMaior": "14 cm",
+          "baseMenor": "8 cm"
+        },
+        "origem": "questao",
+        "tipo": "trapezio-calculo"
+      },
+      "nivel": "Médio",
+      "resolucao": [
+        {
+          "explicacao": "As bases do trapézio são os dois lados paralelos, a maior B e a menor b, e a altura h é a distância entre elas, medida em ângulo reto (90°). Encaixe ao lado do trapézio uma cópia igual, virada de cabeça para baixo. Os dois formam um paralelogramo de altura h, com base B + b, já que em cima e embaixo uma base maior se emenda a uma menor. Esse paralelogramo, remontado como retângulo, tem área (B + b) · h; o trapézio ocupa a metade.",
+          "expressao": "A = (B + b) · h ÷ 2",
+          "foco": "(B + b) · h",
+          "titulo": "Entenda por que o trapézio é metade de um paralelogramo"
+        },
+        {
+          "explicacao": "Na figura, a base menor, em cima, mede 8 cm, e a base maior, embaixo, mede 14 cm. A altura é o segmento tracejado de 5 cm, perpendicular às bases, como indica o quadradinho; os lados inclinados não são usados. Troque B por 14, b por 8 e h por 5.",
+          "expressao": "A = (14 + 8) · 5 ÷ 2",
+          "foco": "(14 + 8) · 5",
+          "titulo": "Localize as medidas e substitua"
+        },
+        {
+          "explicacao": "Nos parênteses, 14 + 8 = 22, a base do paralelogramo. Em seguida, 22 · 5 = 110, a área do paralelogramo. O trapézio é metade: 110 ÷ 2 = 55. A área fica em cm².",
+          "expressao": "A = 22 · 5 ÷ 2 = 55 cm²",
+          "foco": "55 cm²",
+          "titulo": "Some, multiplique e tome a metade"
+        },
+        {
+          "explicacao": "A média das bases é (14 + 8) ÷ 2 = 11 cm, e 11 · 5 = 55, a área de um retângulo de 11 cm por 5 cm. A alternativa de 110 cm² esquece a divisão por 2. A área do trapézio é 55 cm².",
+          "expressao": "Alternativa A — 55 cm²",
+          "foco": "55 cm²",
+          "titulo": "Confira pela base média e conclua"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Cálculos"
+      ],
+      "versao": 1
+    },
+    "mat02825280": {
+      "alternativas": {
+        "A": "20 cm",
+        "B": "32 cm",
+        "C": "40 cm",
+        "D": "48 cm"
+      },
+      "aprender": "mat46948145",
+      "atualizadaEm": "2026-12-21T18:45:06.122Z",
+      "chavesAntigas": {
+        "desempenho": "Geometria — 8º ano|||Capítulo 10 — Quadriláteros|||Quadriláteros: propriedades, classificação e áreas|||Um retângulo tem área de 96 cm² e base de 12 cm. Qual é seu perímetro?",
+        "prova": "Um retângulo tem área de 96 cm² e base de 12 cm. Qual é seu perímetro?"
+      },
+      "correta": "C",
+      "editadaPor": "agente",
+      "enunciado": "Um retângulo tem área de 96 cm² e base de 12 cm. Qual é seu perímetro?",
+      "explicacao": "A altura é 96 ÷ 12 = 8 cm. O perímetro é 2 × (12 + 8) = 40 cm.",
+      "figura": {
+        "dados": {
+          "altura": "h = ?",
+          "base": "12 cm",
+          "interno": "A = 96 cm²"
+        },
+        "origem": "questao",
+        "tipo": "retangulo"
+      },
+      "nivel": "Difícil",
+      "resolucao": [
+        {
+          "explicacao": "O perímetro é a soma dos quatro lados. O retângulo tem dois lados de 12 cm, as bases, e dois lados iguais à altura h, que não foi dada. A área ajuda a encontrá-la: ela conta quadradinhos de 1 cm² em fileiras, h fileiras de 12, então a área é base vezes altura.",
+          "expressao": "12 · h = 96",
+          "foco": "12 · h = 96",
+          "titulo": "Use a área para achar o lado que falta"
+        },
+        {
+          "explicacao": "Doze vezes h dá 96. Divida os dois lados por 12, isto é, procure o número que multiplicado por 12 resulta 96. Como 12 · 8 = 96, h = 8. Dividindo cm² por cm, a altura fica em cm.",
+          "expressao": "h = 96 ÷ 12 = 8 cm",
+          "foco": "96 ÷ 12",
+          "titulo": "Calcule a altura"
+        },
+        {
+          "explicacao": "O contorno é 12 + 8 + 12 + 8. Agrupando cada base com uma altura, são duas vezes 12 + 8: 2 · 20 = 40. O perímetro é um comprimento, por isso fica em cm, e não em cm².",
+          "expressao": "P = 2 · (12 + 8) = 40 cm",
+          "foco": "12 + 8",
+          "titulo": "Some os quatro lados"
+        },
+        {
+          "explicacao": "Os lados de 12 cm e 8 cm dão área 12 · 8 = 96 cm², como no enunciado. A alternativa de 20 cm soma só uma base e uma altura, metade do contorno. O perímetro do retângulo é 40 cm.",
+          "expressao": "Alternativa C — 40 cm",
+          "foco": "40 cm",
+          "titulo": "Confira e conclua"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Cálculos"
+      ],
+      "versao": 1
+    },
+    "mat02826836": {
+      "alternativas": {
+        "A": "24 cm²",
+        "B": "30 cm²",
+        "C": "32 cm²",
+        "D": "64 cm²"
+      },
+      "aprender": "mat22434074",
+      "atualizadaEm": "2026-12-21T18:45:06.122Z",
+      "chavesAntigas": {
+        "desempenho": "Geometria — 8º ano|||Capítulo 10 — Quadriláteros|||Quadriláteros: propriedades, classificação e áreas|||Um trapézio tem bases 10 cm e 6 cm e altura 4 cm. Qual é sua área?",
+        "prova": "Um trapézio tem bases 10 cm e 6 cm e altura 4 cm. Qual é sua área?"
+      },
+      "correta": "C",
+      "editadaPor": "agente",
+      "enunciado": "Um trapézio tem bases 10 cm e 6 cm e altura 4 cm. Qual é sua área?",
+      "explicacao": "A = (B + b) × h ÷ 2 = (10 + 6) × 4 ÷ 2 = 32 cm².",
+      "figura": {
+        "dados": {
+          "altura": "4 cm",
+          "baseMaior": "10 cm",
+          "baseMenor": "6 cm"
+        },
+        "origem": "questao",
+        "tipo": "trapezio-calculo"
+      },
+      "nivel": "Médio",
+      "resolucao": [
+        {
+          "explicacao": "As bases do trapézio são seus dois lados paralelos: a base maior B e a base menor b. A altura h é a distância entre elas, medida em ângulo reto (90°). Imagine uma cópia igual do trapézio, virada de cabeça para baixo e encaixada ao lado dele. Juntos, formam um paralelogramo de altura h e base B + b, pois em cima e embaixo uma base maior fica emendada a uma menor. Remontado como retângulo, esse paralelogramo tem área (B + b) · h, e o trapézio é metade dele.",
+          "expressao": "A = (B + b) · h ÷ 2",
+          "foco": "(B + b) · h",
+          "titulo": "Entenda por que o trapézio é metade de um paralelogramo"
+        },
+        {
+          "explicacao": "A base menor, em cima, mede 6 cm, e a base maior, embaixo, mede 10 cm. A altura é o segmento tracejado de 4 cm, que forma ângulo reto com as bases, como marca o quadradinho; os lados inclinados não entram na conta. Troque B por 10, b por 6 e h por 4.",
+          "expressao": "A = (10 + 6) · 4 ÷ 2",
+          "foco": "(10 + 6) · 4",
+          "titulo": "Localize as medidas e substitua"
+        },
+        {
+          "explicacao": "Primeiro, os parênteses: 10 + 6 = 16, a base do paralelogramo. Depois, 16 · 4 = 64, a área do paralelogramo. Por fim, o trapézio é a metade: 64 ÷ 2 = 32. A área fica em cm².",
+          "expressao": "A = 16 · 4 ÷ 2 = 32 cm²",
+          "foco": "32 cm²",
+          "titulo": "Some, multiplique e tome a metade"
+        },
+        {
+          "explicacao": "A média das bases é (10 + 6) ÷ 2 = 8 cm, e 8 · 4 = 32: o trapézio tem a área de um retângulo de 8 cm por 4 cm. A alternativa de 64 cm² esquece a divisão por 2. O trapézio tem 32 cm².",
+          "expressao": "Alternativa C — 32 cm²",
+          "foco": "32 cm²",
+          "titulo": "Confira pela base média e conclua"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Cálculos"
+      ],
+      "versao": 1
+    },
+    "mat02833942": {
+      "alternativas": {
+        "A": "14 cm²",
+        "B": "28 cm²",
+        "C": "49 cm²",
+        "D": "56 cm²"
+      },
+      "aprender": "mat19080116",
+      "atualizadaEm": "2026-12-21T18:45:06.122Z",
+      "chavesAntigas": {
+        "desempenho": "Geometria — 8º ano|||Capítulo 10 — Quadriláteros|||Quadriláteros: propriedades, classificação e áreas|||Um quadrado possui lado de 7 cm. Qual é sua área?",
+        "prova": "Um quadrado possui lado de 7 cm. Qual é sua área?"
+      },
+      "correta": "C",
+      "editadaPor": "agente",
+      "enunciado": "Um quadrado possui lado de 7 cm. Qual é sua área?",
+      "explicacao": "A área do quadrado é lado²: 7 × 7 = 49 cm².",
+      "figura": {
+        "dados": {
+          "lado": "7 cm"
+        },
+        "origem": "questao",
+        "tipo": "quadrado"
+      },
+      "nivel": "Médio",
+      "resolucao": [
+        {
+          "explicacao": "O quadrado tem os quatro ângulos retos (90°), como marca o quadradinho no canto, e os quatro lados com a mesma medida ℓ. Ele é, então, um retângulo cuja base e cuja altura medem ℓ. A área de um retângulo conta os quadradinhos de 1 cm² em fileiras: aqui, ℓ fileiras com ℓ quadradinhos cada. O produto ℓ · ℓ se escreve ℓ², lido como ℓ ao quadrado.",
+          "expressao": "A = ℓ · ℓ = ℓ²",
+          "foco": "ℓ · ℓ",
+          "titulo": "Veja o quadrado como um retângulo"
+        },
+        {
+          "explicacao": "O lado mede 7 cm: são 7 fileiras de 7 quadradinhos de 1 cm². O expoente 2 em ℓ² manda multiplicar o lado por ele mesmo, e não por 2. Assim, 7 · 7 = 49.",
+          "expressao": "A = 7 · 7 = 49 cm²",
+          "foco": "7 · 7",
+          "titulo": "Multiplique o lado por ele mesmo"
+        },
+        {
+          "explicacao": "A alternativa de 14 cm² é 2 · 7, o lado vezes 2; a de 28 cm² é 4 · 7, que seria o perímetro, em cm. Nenhuma das duas conta os quadradinhos de dentro. A área do quadrado é 49 cm².",
+          "expressao": "Alternativa C — 49 cm²",
+          "foco": "49 cm²",
+          "titulo": "Afaste as confusões e conclua"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Cálculos"
+      ],
+      "versao": 1
+    },
+    "mat02835602": {
+      "alternativas": {
+        "A": "7 m",
+        "B": "12 m",
+        "C": "14 m",
+        "D": "21 m"
+      },
+      "aprender": "mat97193622",
+      "atualizadaEm": "2026-12-21T18:45:06.121Z",
+      "chavesAntigas": {
+        "desempenho": "Geometria — 8º ano|||Capítulo 8 — Triângulos|||Triângulos: classificação, propriedades, congruência e área|||Um terreno triangular tem área de 84 m² e altura de 12 m. Qual é a base?",
+        "prova": "Um terreno triangular tem área de 84 m² e altura de 12 m. Qual é a base?"
+      },
+      "correta": "C",
+      "editadaPor": "agente",
+      "enunciado": "Um terreno triangular tem área de 84 m² e altura de 12 m. Qual é a base?",
+      "explicacao": "84 = b × 12 ÷ 2 = 6b. Logo, b = 84 ÷ 6 = 14 m.",
+      "figura": {
+        "dados": {
+          "altura": "12 m",
+          "area": "A = 84 m²",
+          "base": "b = ?"
+        },
+        "origem": "questao",
+        "tipo": "triangulo-area"
+      },
+      "nivel": "Difícil",
+      "resolucao": [
+        {
+          "explicacao": "Dois triângulos iguais a este formam um paralelogramo de base b e altura h, cuja área é b × h. Por isso, a área de um triângulo é (b × h) ÷ 2. Na figura, o segmento tracejado de 12 m forma ângulo reto com a base; então, ele é a altura relativa à base b que procuramos. A área é 84 m².",
+          "expressao": "84 m² = (b × 12 m) ÷ 2",
+          "foco": "84 m² = (b × 12 m) ÷ 2",
+          "titulo": "Escreva a área com a base desconhecida"
+        },
+        {
+          "explicacao": "Multiplique os dois lados da igualdade por 2. Do lado direito, a multiplicação cancela a divisão por 2 e sobra b × 12 m, que é a área do paralelogramo. Do lado esquerdo, fica o dobro da área: 84 m² × 2 = 168 m².",
+          "expressao": "168 m² = b × 12 m",
+          "foco": "168 m²",
+          "titulo": "Desfaça a divisão por 2"
+        },
+        {
+          "explicacao": "Para deixar b sozinho, divida os dois lados por 12 m: 168 ÷ 12 = 14, e m² ÷ m = m, que é uma unidade de comprimento, como deve ser a base. Dividir 84 por 12 daria 7 m, porque esquece que a área do triângulo é só metade de b × h.",
+          "expressao": "b = 168 m² ÷ 12 m = 14 m",
+          "foco": "168 m² ÷ 12 m",
+          "titulo": "Descubra a base"
+        },
+        {
+          "explicacao": "Com base 14 m e altura 12 m, a área é (14 m × 12 m) ÷ 2 = 168 m² ÷ 2 = 84 m², exatamente a área do terreno. A base mede 14 m.",
+          "expressao": "Alternativa C — 14 m",
+          "foco": "14 m",
+          "titulo": "Confira a área e conclua"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Cálculos",
+        "Problemas"
+      ],
+      "versao": 1
+    },
+    "mat02836384": {
+      "alternativas": {
+        "A": "3 cm",
+        "B": "6 cm",
+        "C": "8 cm",
+        "D": "12 cm"
+      },
+      "aprender": "mat22434074",
+      "atualizadaEm": "2026-12-21T18:45:06.122Z",
+      "chavesAntigas": {
+        "desempenho": "Geometria — 8º ano|||Capítulo 10 — Quadriláteros|||Quadriláteros: propriedades, classificação e áreas|||Um trapézio tem área de 72 cm², bases de 10 cm e 14 cm. Qual é sua altura?",
+        "prova": "Um trapézio tem área de 72 cm², bases de 10 cm e 14 cm. Qual é sua altura?"
+      },
+      "correta": "B",
+      "editadaPor": "agente",
+      "enunciado": "Um trapézio tem área de 72 cm², bases de 10 cm e 14 cm. Qual é sua altura?",
+      "explicacao": "72 = (10 + 14) × h ÷ 2 = 12h. Portanto, h = 6 cm.",
+      "figura": {
+        "dados": {
+          "altura": "h = ?",
+          "area": "A = 72 cm²",
+          "baseMaior": "14 cm",
+          "baseMenor": "10 cm"
+        },
+        "origem": "questao",
+        "tipo": "trapezio-calculo"
+      },
+      "nivel": "Difícil",
+      "resolucao": [
+        {
+          "explicacao": "As bases do trapézio são os dois lados paralelos, a maior B e a menor b; a altura h é a distância entre elas, medida em ângulo reto (90°). Encaixe ao lado do trapézio uma cópia igual, virada de cabeça para baixo. Os dois formam um paralelogramo de altura h e base B + b, porque em cima e embaixo uma base maior se emenda a uma menor. Remontado como retângulo, ele tem área (B + b) · h; o trapézio é a metade.",
+          "expressao": "A = (B + b) · h ÷ 2",
+          "foco": "(B + b) · h",
+          "titulo": "Entenda por que o trapézio é metade de um paralelogramo"
+        },
+        {
+          "explicacao": "A área é 72 cm². A base maior, embaixo, mede 14 cm, e a menor, em cima, 10 cm. A altura h é o segmento tracejado, perpendicular às bases; é a medida procurada. Troque A por 72, B por 14 e b por 10.",
+          "expressao": "72 = (14 + 10) · h ÷ 2",
+          "foco": "72 = (14 + 10)",
+          "titulo": "Substitua a área e as bases"
+        },
+        {
+          "explicacao": "Nos parênteses, 14 + 10 = 24; a equação diz que a metade de 24 · h é 72. Então 24 · h é o dobro de 72. Multiplicando os dois lados por 2, a igualdade continua valendo: 2 · 72 = 144.",
+          "expressao": "24 · h = 144",
+          "foco": "24 · h",
+          "titulo": "Some as bases e desfaça a metade"
+        },
+        {
+          "explicacao": "Vinte e quatro vezes h dá 144. Divida os dois lados por 24: como 24 · 6 = 144 (24 · 5 = 120, e 120 + 24 = 144), h = 6. Dividindo cm² por cm, a altura fica em cm.",
+          "expressao": "h = 144 ÷ 24 = 6 cm",
+          "foco": "144 ÷ 24",
+          "titulo": "Divida pela soma das bases"
+        },
+        {
+          "explicacao": "Com h = 6 cm, (14 + 10) · 6 ÷ 2 = 144 ÷ 2 = 72 cm², a área dada. A alternativa de 3 cm vem de dividir 72 por 24 sem dobrar a área. A altura do trapézio mede 6 cm.",
+          "expressao": "Alternativa B — 6 cm",
+          "foco": "6 cm",
+          "titulo": "Confira a área e conclua"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Cálculos"
+      ],
+      "versao": 1
+    },
+    "mat02839476": {
+      "alternativas": {
+        "A": "9 cm",
+        "B": "6 cm",
+        "C": "12 cm",
+        "D": "18 cm"
+      },
+      "aprender": "mat96095452",
+      "atualizadaEm": "2026-12-21T18:45:06.132Z",
+      "chavesAntigas": {
+        "desempenho": "geometry-calculation-57",
+        "prova": "geometry-calculation-57"
+      },
+      "correta": "A",
+      "editadaPor": "agente",
+      "enunciado": "A área do retângulo é 108 cm². Encontre a altura x.",
+      "explicacao": "108 = 12 × x. Logo, x = 108 ÷ 12 = 9 cm.",
+      "figura": {
+        "dados": {
+          "altura": "x",
+          "base": "12 cm",
+          "interno": "A = 108 cm²"
+        },
+        "origem": "questao",
+        "tipo": "retangulo"
+      },
+      "nivel": "Difícil",
+      "resolucao": [
+        {
+          "explicacao": "A área conta quantos quadradinhos de 1 cm de lado (1 cm² cada) cabem no retângulo. Eles formam fileiras: a base diz quantos há em cada fileira, e a altura diz quantas fileiras há. Por isso, a área é a base vezes a altura.",
+          "expressao": "A = b · h",
+          "foco": "b · h",
+          "titulo": "Entenda a área como contagem de quadrados"
+        },
+        {
+          "explicacao": "A base mede 12 cm. Como os cantos são retos, a altura é o lado vertical, chamado de x. São x fileiras de 12 quadradinhos, que somam a área de 108 cm².",
+          "expressao": "12 · x = 108",
+          "foco": "12 · x = 108",
+          "titulo": "Monte a equação com os dados"
+        },
+        {
+          "explicacao": "Para desfazer a multiplicação por 12, divida os dois lados por 12; a igualdade continua valendo. Como 12 · 9 = 108, x = 9. Dividindo cm² por cm, a altura fica em cm.",
+          "expressao": "x = 108 ÷ 12 = 9 cm",
+          "foco": "108 ÷ 12",
+          "titulo": "Descubra a altura"
+        },
+        {
+          "explicacao": "Nove fileiras de 12 quadradinhos dão 12 · 9 = 108 cm², a área dada. A alternativa de 12 cm repete a medida da base. A altura x mede 9 cm.",
+          "expressao": "Alternativa A — 9 cm",
+          "foco": "9 cm",
+          "titulo": "Confira a área e conclua"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Cálculos"
+      ],
+      "versao": 1
+    },
+    "mat02839794": {
+      "alternativas": {
+        "A": "16 cm²",
+        "B": "30 cm²",
+        "C": "60 cm²",
+        "D": "120 cm²"
+      },
+      "aprender": "mat45356566",
+      "atualizadaEm": "2026-12-21T18:45:06.122Z",
+      "chavesAntigas": {
+        "desempenho": "Geometria — 8º ano|||Capítulo 10 — Quadriláteros|||Quadriláteros: propriedades, classificação e áreas|||Um losango tem diagonais de 10 cm e 6 cm. Qual é sua área?",
+        "prova": "Um losango tem diagonais de 10 cm e 6 cm. Qual é sua área?"
+      },
+      "correta": "B",
+      "editadaPor": "agente",
+      "enunciado": "Um losango tem diagonais de 10 cm e 6 cm. Qual é sua área?",
+      "explicacao": "A = D × d ÷ 2 = 10 × 6 ÷ 2 = 30 cm².",
+      "figura": {
+        "dados": {
+          "diagonalMaior": "10 cm",
+          "diagonalMenor": "6 cm"
+        },
+        "origem": "questao",
+        "tipo": "losango-calculo"
+      },
+      "nivel": "Médio",
+      "resolucao": [
+        {
+          "explicacao": "As diagonais do losango são os segmentos tracejados que ligam vértices opostos; elas se cruzam em ângulo reto (90°), como marca o quadradinho. Imagine um retângulo em volta do losango, com lados paralelos às diagonais passando pelos quatro vértices. Ele mede D por d, sendo D a diagonal maior e d a menor, e tem área D · d. As diagonais dividem esse retângulo em 4 retângulos menores, e cada lado do losango é a diagonal de um deles, cortando-o em dois triângulos iguais: um dentro e outro fora do losango. Por isso, o losango ocupa metade do retângulo.",
+          "expressao": "A = (D · d) ÷ 2",
+          "foco": "D · d",
+          "titulo": "Entenda por que o losango é metade de D · d"
+        },
+        {
+          "explicacao": "A diagonal maior, horizontal na figura, mede 10 cm; a menor, vertical, mede 6 cm. Troque D por 10 e d por 6.",
+          "expressao": "A = (10 · 6) ÷ 2",
+          "foco": "10 · 6",
+          "titulo": "Identifique as diagonais e substitua"
+        },
+        {
+          "explicacao": "O produto 10 · 6 = 60 é a área do retângulo imaginado em volta do losango. O losango é metade dele: 60 ÷ 2 = 30. Centímetros vezes centímetros dão cm².",
+          "expressao": "A = 60 ÷ 2 = 30 cm²",
+          "foco": "30 cm²",
+          "titulo": "Multiplique e tome a metade"
+        },
+        {
+          "explicacao": "Tomando antes a metade da diagonal maior, 5 · 6 = 30, o valor se repete. A alternativa de 60 cm² é a área do retângulo inteiro, sem a divisão por 2. O losango tem 30 cm².",
+          "expressao": "Alternativa B — 30 cm²",
+          "foco": "30 cm²",
+          "titulo": "Confira e conclua"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Cálculos"
+      ],
+      "versao": 1
+    },
+    "mat02839817": {
+      "alternativas": {
+        "A": "b + h",
+        "B": "2b + 2h",
+        "C": "b × h",
+        "D": "b × h ÷ 2"
+      },
+      "aprender": "mat39330604",
+      "atualizadaEm": "2026-12-21T18:45:06.122Z",
+      "chavesAntigas": {
+        "desempenho": "Geometria — 8º ano|||Capítulo 10 — Quadriláteros|||Quadriláteros: propriedades, classificação e áreas|||A área de um retângulo de base b e altura h é:",
+        "prova": "A área de um retângulo de base b e altura h é:"
+      },
+      "correta": "C",
+      "editadaPor": "agente",
+      "enunciado": "A área de um retângulo de base b e altura h é:",
+      "explicacao": "A área do retângulo é o produto da base pela altura: A = b × h.",
+      "figura": {
+        "origem": "modelo",
+        "tipo": "quadrilatero-angulos"
+      },
+      "nivel": "Fácil",
+      "resolucao": [
+        {
+          "explicacao": "Medir uma área é contar quantos quadradinhos de 1 unidade de lado, como os de 1 cm², cobrem a superfície. Como os quatro ângulos do retângulo são retos, como mostra a figura, os quadradinhos se encaixam em fileiras retas, sem sobras: cada fileira tem b quadradinhos ao longo da base, e cabem h fileiras, uma sobre a outra, ao longo da altura. Se as medidas não forem inteiras, a ideia é a mesma com quadradinhos menores.",
+          "expressao": "h fileiras com b quadradinhos",
+          "foco": "fileiras",
+          "titulo": "Cubra o retângulo com quadradinhos"
+        },
+        {
+          "explicacao": "Somar várias fileiras iguais é o mesmo que multiplicar o número de fileiras pela quantidade de cada uma. Por exemplo, num retângulo de base 5 cm e altura 3 cm, há 3 fileiras de 5 quadradinhos de 1 cm².",
+          "expressao": "5 + 5 + 5 = 3 × 5 = 15 cm²",
+          "foco": "15 cm²",
+          "titulo": "Conte as fileiras de uma vez"
+        },
+        {
+          "explicacao": "Com h fileiras de b quadradinhos, a área é b × h. Somar medidas de lados não mede a superfície: 2b + 2h é o contorno inteiro, e b + h é a metade dele. E b × h ÷ 2 é só metade do retângulo, a área do triângulo que uma diagonal separa.",
+          "expressao": "Alternativa C — b × h",
+          "foco": "b × h",
+          "titulo": "Escreva a fórmula geral"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Conceitos"
+      ],
+      "versao": 1
+    },
+    "mat02840464": {
+      "alternativas": {
+        "A": "16 cm²",
+        "B": "32 cm²",
+        "C": "63 cm²",
+        "D": "126 cm²"
+      },
+      "aprender": "mat96095452",
+      "atualizadaEm": "2026-12-21T18:45:06.131Z",
+      "chavesAntigas": {
+        "desempenho": "geometry-calculation-43",
+        "prova": "geometry-calculation-43"
+      },
+      "correta": "C",
+      "editadaPor": "agente",
+      "enunciado": "Calcule a área do retângulo.",
+      "explicacao": "A = base × altura = 9 × 7 = 63 cm².",
+      "figura": {
+        "dados": {
+          "altura": "7 cm",
+          "base": "9 cm"
+        },
+        "origem": "questao",
+        "tipo": "retangulo"
+      },
+      "nivel": "Fácil",
+      "resolucao": [
+        {
+          "explicacao": "Calcular a área é contar os quadradinhos de 1 cm de lado, de 1 cm² cada, que cobrem a figura. No retângulo, eles se organizam em fileiras iguais: a base dá a quantidade em cada fileira, e a altura, o número de fileiras. Por isso, a área é base vezes altura.",
+          "expressao": "A = b · h",
+          "foco": "b · h",
+          "titulo": "Entenda a área como contagem de quadrados"
+        },
+        {
+          "explicacao": "Com base de 9 cm, cada fileira tem 9 quadradinhos. Como os cantos são retos, a altura é o lado vertical, de 7 cm, e há 7 fileiras. Assim, 9 · 7 = 63.",
+          "expressao": "A = 9 · 7 = 63 cm²",
+          "foco": "9 · 7",
+          "titulo": "Multiplique as duas medidas"
+        },
+        {
+          "explicacao": "Somando lados, 9 + 7 = 16, e o perímetro, o contorno inteiro, é 2 · 16 = 32 cm: são as alternativas A e B, que não medem a superfície. Já 126 é o dobro da área, como se cada quadradinho fosse contado duas vezes. O retângulo tem 63 cm².",
+          "expressao": "Alternativa C — 63 cm²",
+          "foco": "63 cm²",
+          "titulo": "Diferencie área de perímetro e conclua"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Cálculos"
+      ],
+      "versao": 1
+    },
+    "mat02840977": {
+      "alternativas": {
+        "A": "128 cm²",
+        "B": "48 cm²",
+        "C": "176 cm²",
+        "D": "88 cm²"
+      },
+      "aprender": "mat22434074",
+      "atualizadaEm": "2026-12-21T18:45:06.132Z",
+      "chavesAntigas": {
+        "desempenho": "geometry-calculation-52",
+        "prova": "geometry-calculation-52"
+      },
+      "correta": "D",
+      "editadaPor": "agente",
+      "enunciado": "Calcule a área do trapézio.",
+      "explicacao": "A = (16 + 6) × 8 ÷ 2 = 88 cm².",
+      "figura": {
+        "dados": {
+          "altura": "8 cm",
+          "baseMaior": "16 cm",
+          "baseMenor": "6 cm"
+        },
+        "origem": "questao",
+        "tipo": "trapezio-calculo"
+      },
+      "nivel": "Médio",
+      "resolucao": [
+        {
+          "explicacao": "As bases do trapézio são os lados paralelos: B, a maior, e b, a menor. A altura h é a distância entre elas, medida em ângulo reto (90°). Coloque ao lado do trapézio uma cópia igual, virada de cabeça para baixo. Os dois formam um paralelogramo de altura h e base B + b, já que em cima e embaixo uma base maior fica emendada a uma menor. Remontado como retângulo, ele tem área (B + b) · h, e o trapézio ocupa a metade.",
+          "expressao": "A = (B + b) · h ÷ 2",
+          "foco": "(B + b) · h",
+          "titulo": "Entenda por que o trapézio é metade de um paralelogramo"
+        },
+        {
+          "explicacao": "A base menor, em cima, mede 6 cm; a maior, embaixo, mede 16 cm. A altura é o tracejado de 8 cm, que forma ângulo reto com as bases, como marca o quadradinho; os lados inclinados não são usados. Troque B por 16, b por 6 e h por 8.",
+          "expressao": "A = (16 + 6) · 8 ÷ 2",
+          "foco": "(16 + 6) · 8",
+          "titulo": "Localize as medidas e substitua"
+        },
+        {
+          "explicacao": "Primeiro, 16 + 6 = 22, a base do paralelogramo. Depois, 22 · 8 = 176, a área do paralelogramo. O trapézio é a metade: 176 ÷ 2 = 88. A área fica em cm².",
+          "expressao": "A = 22 · 8 ÷ 2 = 88 cm²",
+          "foco": "88 cm²",
+          "titulo": "Some, multiplique e tome a metade"
+        },
+        {
+          "explicacao": "A média das bases é (16 + 6) ÷ 2 = 11 cm, e 11 · 8 = 88, a área de um retângulo de 11 cm por 8 cm. A alternativa de 176 cm² não divide por 2. O trapézio tem 88 cm².",
+          "expressao": "Alternativa D — 88 cm²",
+          "foco": "88 cm²",
+          "titulo": "Confira pela base média e conclua"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Cálculos"
+      ],
+      "versao": 1
+    },
+    "mat02842413": {
+      "alternativas": {
+        "A": "26 cm²",
+        "B": "80 cm²",
+        "C": "160 cm²",
+        "D": "90 cm²"
+      },
+      "aprender": "mat45356566",
+      "atualizadaEm": "2026-12-21T18:45:06.132Z",
+      "chavesAntigas": {
+        "desempenho": "geometry-calculation-54",
+        "prova": "geometry-calculation-54"
+      },
+      "correta": "B",
+      "editadaPor": "agente",
+      "enunciado": "Calcule a área do losango pelas diagonais.",
+      "explicacao": "A = D × d ÷ 2 = 16 × 10 ÷ 2 = 80 cm².",
+      "figura": {
+        "dados": {
+          "diagonalMaior": "16 cm",
+          "diagonalMenor": "10 cm"
+        },
+        "origem": "questao",
+        "tipo": "losango-calculo"
+      },
+      "nivel": "Médio",
+      "resolucao": [
+        {
+          "explicacao": "As diagonais tracejadas ligam vértices opostos do losango e são perpendiculares, isto é, formam ângulo reto (90°), como marca o quadradinho. Imagine um retângulo em volta do losango, com lados paralelos às diagonais passando pelos vértices: suas medidas são D, a diagonal maior, e d, a menor, e sua área é D · d. As diagonais dividem o retângulo em 4 retângulos menores; cada lado do losango parte um deles em dois triângulos iguais, um dentro e um fora. Logo, o losango ocupa metade do retângulo.",
+          "expressao": "A = (D · d) ÷ 2",
+          "foco": "D · d",
+          "titulo": "Entenda por que o losango é metade de D · d"
+        },
+        {
+          "explicacao": "A diagonal maior, na horizontal, mede 16 cm; a menor, na vertical, mede 10 cm. Troque D por 16 e d por 10.",
+          "expressao": "A = (16 · 10) ÷ 2",
+          "foco": "16 · 10",
+          "titulo": "Identifique as diagonais e substitua"
+        },
+        {
+          "explicacao": "O produto 16 · 10 = 160 é a área do retângulo em volta. O losango é a metade: 160 ÷ 2 = 80. Como as diagonais estão em cm, a área fica em cm².",
+          "expressao": "A = 160 ÷ 2 = 80 cm²",
+          "foco": "80 cm²",
+          "titulo": "Multiplique e tome a metade"
+        },
+        {
+          "explicacao": "Tomando antes a metade da diagonal maior, 8 · 10 = 80, o resultado se repete. A alternativa de 160 cm² é o retângulo inteiro. O losango tem 80 cm².",
+          "expressao": "Alternativa B — 80 cm²",
+          "foco": "80 cm²",
+          "titulo": "Confira e conclua"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Cálculos"
+      ],
+      "versao": 1
+    },
+    "mat02845291": {
+      "alternativas": {
+        "A": "30 cm²",
+        "B": "216 cm²",
+        "C": "108 cm²",
+        "D": "120 cm²"
+      },
+      "aprender": "mat45356566",
+      "atualizadaEm": "2026-12-21T18:45:06.132Z",
+      "chavesAntigas": {
+        "desempenho": "geometry-calculation-55",
+        "prova": "geometry-calculation-55"
+      },
+      "correta": "C",
+      "editadaPor": "agente",
+      "enunciado": "Calcule a área do losango pelas diagonais.",
+      "explicacao": "A = D × d ÷ 2 = 18 × 12 ÷ 2 = 108 cm².",
+      "figura": {
+        "dados": {
+          "diagonalMaior": "18 cm",
+          "diagonalMenor": "12 cm"
+        },
+        "origem": "questao",
+        "tipo": "losango-calculo"
+      },
+      "nivel": "Médio",
+      "resolucao": [
+        {
+          "explicacao": "As diagonais do losango, tracejadas, ligam vértices opostos e se cruzam em ângulo reto (90°), como mostra o quadradinho. Pense num retângulo em volta do losango, com lados paralelos às diagonais passando pelos quatro vértices: ele mede D (diagonal maior) por d (diagonal menor) e tem área D · d. Cortado pelas diagonais em 4 retângulos menores, cada um deles fica dividido por um lado do losango em dois triângulos iguais, um dentro e um fora. Então, o losango é metade do retângulo.",
+          "expressao": "A = (D · d) ÷ 2",
+          "foco": "D · d",
+          "titulo": "Entenda por que o losango é metade de D · d"
+        },
+        {
+          "explicacao": "A diagonal maior, horizontal, mede 18 cm, e a menor, vertical, mede 12 cm. Troque D por 18 e d por 12.",
+          "expressao": "A = (18 · 12) ÷ 2",
+          "foco": "18 · 12",
+          "titulo": "Identifique as diagonais e substitua"
+        },
+        {
+          "explicacao": "Primeiro, 18 · 12 = 216 (18 · 10 = 180 e 18 · 2 = 36; 180 + 36 = 216), a área do retângulo em volta. O losango é a metade: 216 ÷ 2 = 108. A área fica em cm².",
+          "expressao": "A = 216 ÷ 2 = 108 cm²",
+          "foco": "108 cm²",
+          "titulo": "Multiplique e tome a metade"
+        },
+        {
+          "explicacao": "Com a metade da diagonal maior, 9 · 12 = 108, o valor se repete. A alternativa de 216 cm² deixa de dividir por 2. A área do losango é 108 cm².",
+          "expressao": "Alternativa C — 108 cm²",
+          "foco": "108 cm²",
+          "titulo": "Confira e conclua"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Cálculos"
+      ],
+      "versao": 1
+    },
+    "mat02846477": {
+      "alternativas": {
+        "A": "9 cm",
+        "B": "14 cm",
+        "C": "21 cm",
+        "D": "18 cm"
+      },
+      "aprender": "mat96095452",
+      "atualizadaEm": "2026-12-21T18:45:06.132Z",
+      "chavesAntigas": {
+        "desempenho": "geometry-calculation-60",
+        "prova": "geometry-calculation-60"
+      },
+      "correta": "D",
+      "editadaPor": "agente",
+      "enunciado": "O paralelogramo tem área de 126 cm². Calcule a base x.",
+      "explicacao": "126 = x × 7. Portanto, x = 126 ÷ 7 = 18 cm.",
+      "figura": {
+        "dados": {
+          "altura": "7 cm",
+          "base": "x"
+        },
+        "origem": "questao",
+        "tipo": "paralelogramo"
+      },
+      "nivel": "Difícil",
+      "resolucao": [
+        {
+          "explicacao": "O segmento tracejado é a altura: forma ângulo reto (90°) com a base, como marca o quadradinho, e mede a distância entre os lados paralelos. Recorte o triângulo que ele separa à esquerda e encaixe-o na ponta direita: forma-se um retângulo com a mesma base e a mesma altura, sem ganhar nem perder área. Por isso, a área do paralelogramo também é base vezes altura.",
+          "expressao": "A = b · h",
+          "foco": "b · h",
+          "titulo": "Transforme o paralelogramo em retângulo"
+        },
+        {
+          "explicacao": "A base é x e a altura mede 7 cm. A área, dada no enunciado, é 126 cm².",
+          "expressao": "x · 7 = 126",
+          "foco": "x · 7",
+          "titulo": "Monte a equação com os dados"
+        },
+        {
+          "explicacao": "Para desfazer a multiplicação por 7, divida os dois lados por 7. Como 7 · 18 = 126 (7 · 10 = 70 e 7 · 8 = 56; 70 + 56 = 126), x = 18. Dividindo cm² por cm, a base fica em cm.",
+          "expressao": "x = 126 ÷ 7 = 18 cm",
+          "foco": "126 ÷ 7",
+          "titulo": "Descubra a base"
+        },
+        {
+          "explicacao": "O retângulo remontado teria 18 cm de base e 7 cm de altura, com 18 · 7 = 126 cm², a área do enunciado. A base x mede 18 cm.",
+          "expressao": "Alternativa D — 18 cm",
+          "foco": "18 cm",
+          "titulo": "Confira a área e conclua"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Cálculos"
+      ],
+      "versao": 1
+    },
+    "mat02848689": {
+      "alternativas": {
+        "A": "108 cm²",
+        "B": "84 cm²",
+        "C": "60 cm²",
+        "D": "168 cm²"
+      },
+      "aprender": "mat22434074",
+      "atualizadaEm": "2026-12-21T18:45:06.131Z",
+      "chavesAntigas": {
+        "desempenho": "geometry-calculation-50",
+        "prova": "geometry-calculation-50"
+      },
+      "correta": "B",
+      "editadaPor": "agente",
+      "enunciado": "Calcule a área do trapézio.",
+      "explicacao": "A = (18 + 10) × 6 ÷ 2 = 84 cm².",
+      "figura": {
+        "dados": {
+          "altura": "6 cm",
+          "baseMaior": "18 cm",
+          "baseMenor": "10 cm"
+        },
+        "origem": "questao",
+        "tipo": "trapezio-calculo"
+      },
+      "nivel": "Médio",
+      "resolucao": [
+        {
+          "explicacao": "As bases são os lados paralelos do trapézio: B, a maior, e b, a menor. A altura h é a distância entre elas, em ângulo reto (90°). Junte ao trapézio uma cópia igual, de cabeça para baixo, encaixada ao lado. Forma-se um paralelogramo de altura h e base B + b, porque em cima e embaixo uma base maior fica emendada a uma menor. Remontado como retângulo, ele tem área (B + b) · h, e o trapézio é a metade.",
+          "expressao": "A = (B + b) · h ÷ 2",
+          "foco": "(B + b) · h",
+          "titulo": "Entenda por que o trapézio é metade de um paralelogramo"
+        },
+        {
+          "explicacao": "A base menor, em cima, mede 10 cm; a base maior, embaixo, mede 18 cm. A altura é o tracejado de 6 cm, que forma ângulo reto com as bases, como marca o quadradinho; os lados inclinados ficam de fora. Troque B por 18, b por 10 e h por 6.",
+          "expressao": "A = (18 + 10) · 6 ÷ 2",
+          "foco": "(18 + 10) · 6",
+          "titulo": "Localize as medidas e substitua"
+        },
+        {
+          "explicacao": "Primeiro, 18 + 10 = 28, a base do paralelogramo. Depois, 28 · 6 = 168, a área do paralelogramo. Metade disso é o trapézio: 168 ÷ 2 = 84. A área fica em cm².",
+          "expressao": "A = 28 · 6 ÷ 2 = 84 cm²",
+          "foco": "84 cm²",
+          "titulo": "Some, multiplique e tome a metade"
+        },
+        {
+          "explicacao": "A média das bases é (18 + 10) ÷ 2 = 14 cm, e 14 · 6 = 84, a área de um retângulo de 14 cm por 6 cm. A alternativa de 168 cm² não divide por 2. O trapézio tem 84 cm².",
+          "expressao": "Alternativa B — 84 cm²",
+          "foco": "84 cm²",
+          "titulo": "Confira pela base média e conclua"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Cálculos"
+      ],
+      "versao": 1
+    },
+    "mat02854893": {
+      "alternativas": {
+        "A": "90 cm²",
+        "B": "36 cm²",
+        "C": "45 cm²",
+        "D": "60 cm²"
+      },
+      "aprender": "mat33631527",
+      "atualizadaEm": "2026-12-21T18:45:06.129Z",
+      "chavesAntigas": {
+        "desempenho": "geometry-calculation-11",
+        "prova": "geometry-calculation-11"
+      },
+      "correta": "C",
+      "editadaPor": "agente",
+      "enunciado": "Calcule a área da região triangular.",
+      "explicacao": "A = 15 × 6 ÷ 2 = 90 ÷ 2 = 45 cm².",
+      "figura": {
+        "dados": {
+          "altura": "6 cm",
+          "base": "15 cm"
+        },
+        "origem": "questao",
+        "tipo": "triangulo-area"
+      },
+      "nivel": "Médio",
+      "resolucao": [
+        {
+          "explicacao": "Gire uma cópia igual do triângulo meia volta (180°) e encaixe-a ao lado dele. Os dois formam um paralelogramo, quadrilátero de lados opostos paralelos, com a mesma base b e a mesma altura h. Esse paralelogramo pode ser remontado como um retângulo b por h, de área b · h, e o triângulo ocupa a metade.",
+          "expressao": "A = (b · h) ÷ 2",
+          "foco": "b · h",
+          "titulo": "Entenda por que o triângulo é metade de b · h"
+        },
+        {
+          "explicacao": "A base é o lado de baixo, de 15 cm. A altura é o segmento tracejado de 6 cm, que vai do vértice de cima até a base e forma com ela um ângulo reto (90°), como mostra o quadradinho. Troque b por 15 e h por 6.",
+          "expressao": "A = (15 · 6) ÷ 2",
+          "foco": "15 · 6",
+          "titulo": "Leia a base e a altura na figura"
+        },
+        {
+          "explicacao": "O produto 15 · 6 = 90 é a área do paralelogramo das duas cópias. A região triangular é a metade: 90 ÷ 2 = 45. Centímetros vezes centímetros dão cm².",
+          "expressao": "A = 90 ÷ 2 = 45 cm²",
+          "foco": "45 cm²",
+          "titulo": "Multiplique e tome a metade"
+        },
+        {
+          "explicacao": "Com a metade da altura, 15 · 3 = 45, chegamos ao mesmo resultado. A alternativa de 90 cm² é o produto sem a divisão por 2. A região triangular tem 45 cm².",
+          "expressao": "Alternativa C — 45 cm²",
+          "foco": "45 cm²",
+          "titulo": "Confira e conclua"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Cálculos"
+      ],
+      "versao": 1
+    },
+    "mat02855719": {
+      "alternativas": {
+        "A": "6 cm",
+        "B": "10 cm",
+        "C": "12 cm",
+        "D": "24 cm"
+      },
+      "aprender": "mat45356566",
+      "atualizadaEm": "2026-12-21T18:45:06.132Z",
+      "chavesAntigas": {
+        "desempenho": "geometry-calculation-59",
+        "prova": "geometry-calculation-59"
+      },
+      "correta": "C",
+      "editadaPor": "agente",
+      "enunciado": "A área do losango é 120 cm² e a diagonal maior mede 20 cm. Calcule a diagonal x.",
+      "explicacao": "120 = 20 × x ÷ 2 = 10x. Assim, x = 12 cm.",
+      "figura": {
+        "dados": {
+          "diagonalMaior": "20 cm",
+          "diagonalMenor": "x"
+        },
+        "origem": "questao",
+        "tipo": "losango-calculo"
+      },
+      "nivel": "Difícil",
+      "resolucao": [
+        {
+          "explicacao": "As diagonais tracejadas ligam vértices opostos do losango e se cruzam em ângulo reto (90°), como marca o quadradinho. Um retângulo em volta do losango, com lados paralelos às diagonais passando pelos vértices, mede D por d, sendo D a diagonal maior e d a menor, e tem área D · d. As diagonais o dividem em 4 retângulos menores, e cada lado do losango corta um deles em dois triângulos iguais, um dentro e um fora. Assim, o losango ocupa metade do retângulo.",
+          "expressao": "A = (D · d) ÷ 2",
+          "foco": "D · d",
+          "titulo": "Entenda por que o losango é metade de D · d"
+        },
+        {
+          "explicacao": "A área é 120 cm², e a diagonal maior, horizontal, mede 20 cm. A diagonal menor, vertical, é a incógnita x. Troque A por 120, D por 20 e d por x.",
+          "expressao": "120 = (20 · x) ÷ 2",
+          "foco": "20 · x",
+          "titulo": "Substitua a área e a diagonal maior"
+        },
+        {
+          "explicacao": "A equação diz que a metade de 20 · x é 120. Então 20 · x é o dobro: multiplique os dois lados por 2, e a igualdade se mantém. 2 · 120 = 240.",
+          "expressao": "20 · x = 240",
+          "foco": "20 · x",
+          "titulo": "Desfaça a divisão por 2"
+        },
+        {
+          "explicacao": "Vinte vezes x dá 240. Divida os dois lados por 20: como 20 · 12 = 240, x = 12. Dividindo cm² por cm, a diagonal fica em cm.",
+          "expressao": "x = 240 ÷ 20 = 12 cm",
+          "foco": "240 ÷ 20",
+          "titulo": "Divida pela diagonal maior"
+        },
+        {
+          "explicacao": "Com x = 12 cm, (20 · 12) ÷ 2 = 240 ÷ 2 = 120 cm², a área dada. A alternativa de 6 cm vem de dividir 120 por 20 sem dobrar a área. A diagonal x mede 12 cm.",
+          "expressao": "Alternativa C — 12 cm",
+          "foco": "12 cm",
+          "titulo": "Confira a área e conclua"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Cálculos"
+      ],
+      "versao": 1
+    },
+    "mat02871503": {
+      "alternativas": {
+        "A": "126 cm²",
+        "B": "54 cm²",
+        "C": "78 cm²",
+        "D": "63 cm²"
+      },
+      "aprender": "mat33631527",
+      "atualizadaEm": "2026-12-21T18:45:06.129Z",
+      "chavesAntigas": {
+        "desempenho": "geometry-calculation-12",
+        "prova": "geometry-calculation-12"
+      },
+      "correta": "D",
+      "editadaPor": "agente",
+      "enunciado": "Calcule a área da região triangular.",
+      "explicacao": "A = 18 × 7 ÷ 2 = 126 ÷ 2 = 63 cm².",
+      "figura": {
+        "dados": {
+          "altura": "7 cm",
+          "base": "18 cm"
+        },
+        "origem": "questao",
+        "tipo": "triangulo-area"
+      },
+      "nivel": "Médio",
+      "resolucao": [
+        {
+          "explicacao": "Uma cópia igual do triângulo, girada meia volta (180°) e encaixada ao lado dele, forma com ele um paralelogramo, quadrilátero de lados opostos paralelos, de mesma base b e mesma altura h. Remontado como retângulo b por h, esse paralelogramo tem área b · h. O triângulo é metade dele.",
+          "expressao": "A = (b · h) ÷ 2",
+          "foco": "b · h",
+          "titulo": "Entenda por que o triângulo é metade de b · h"
+        },
+        {
+          "explicacao": "A base é o lado de baixo, de 18 cm. A altura é o segmento tracejado de 7 cm, perpendicular à base: os dois formam um ângulo reto (90°), marcado pelo quadradinho. Troque b por 18 e h por 7.",
+          "expressao": "A = (18 · 7) ÷ 2",
+          "foco": "18 · 7",
+          "titulo": "Leia a base e a altura na figura"
+        },
+        {
+          "explicacao": "Primeiro, 18 · 7 = 126 (10 · 7 = 70 e 8 · 7 = 56; 70 + 56 = 126), a área do paralelogramo. O triângulo é a metade: 126 ÷ 2 = 63. A área fica em cm².",
+          "expressao": "A = 126 ÷ 2 = 63 cm²",
+          "foco": "63 cm²",
+          "titulo": "Multiplique e tome a metade"
+        },
+        {
+          "explicacao": "Tomando antes a metade da base, 9 · 7 = 63, o valor se repete. A alternativa de 126 cm² deixa de dividir por 2. A região triangular mede 63 cm².",
+          "expressao": "Alternativa D — 63 cm²",
+          "foco": "63 cm²",
+          "titulo": "Confira e conclua"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Cálculos"
+      ],
+      "versao": 1
+    },
+    "mat02872726": {
+      "alternativas": {
+        "A": "8 cm",
+        "B": "4 cm",
+        "C": "10 cm",
+        "D": "16 cm"
+      },
+      "aprender": "mat33631527",
+      "atualizadaEm": "2026-12-21T18:45:06.129Z",
+      "chavesAntigas": {
+        "desempenho": "geometry-calculation-13",
+        "prova": "geometry-calculation-13"
+      },
+      "correta": "A",
+      "editadaPor": "agente",
+      "enunciado": "A área é 48 cm². Encontre a altura x.",
+      "explicacao": "48 = 12 × x ÷ 2. Logo, 12x = 96 e x = 8 cm.",
+      "figura": {
+        "dados": {
+          "altura": "x",
+          "base": "12 cm"
+        },
+        "origem": "questao",
+        "tipo": "triangulo-area"
+      },
+      "nivel": "Médio",
+      "resolucao": [
+        {
+          "explicacao": "Encaixe ao lado do triângulo uma cópia igual, girada meia volta (180°). Juntos, formam um paralelogramo, quadrilátero de lados opostos paralelos, com a mesma base b e a mesma altura h. Remontado como retângulo b por h, ele tem área b · h; o triângulo ocupa a metade.",
+          "expressao": "A = (b · h) ÷ 2",
+          "foco": "b · h",
+          "titulo": "Entenda por que o triângulo é metade de b · h"
+        },
+        {
+          "explicacao": "A área é 48 cm² e a base, o lado de baixo, mede 12 cm. A altura é o segmento tracejado, chamado de x na figura, que forma ângulo reto (90°) com a base, como marca o quadradinho. Troque A por 48, b por 12 e h por x.",
+          "expressao": "48 = (12 · x) ÷ 2",
+          "foco": "12 · x",
+          "titulo": "Substitua a área e a base"
+        },
+        {
+          "explicacao": "A equação diz que a metade de 12 · x é 48. Logo, 12 · x é o dobro de 48. Multiplique os dois lados por 2; com a mesma operação dos dois lados, a igualdade se mantém: 2 · 48 = 96.",
+          "expressao": "12 · x = 96",
+          "foco": "12 · x",
+          "titulo": "Desfaça a divisão por 2"
+        },
+        {
+          "explicacao": "Doze vezes x dá 96. Divida os dois lados por 12, isto é, procure o número que multiplicado por 12 resulta 96. Como 12 · 8 = 96, x = 8. Dividindo cm² por cm, a altura fica em cm.",
+          "expressao": "x = 96 ÷ 12 = 8 cm",
+          "foco": "96 ÷ 12",
+          "titulo": "Divida pela base"
+        },
+        {
+          "explicacao": "Com x = 8 cm, a área fica (12 · 8) ÷ 2 = 96 ÷ 2 = 48 cm², o valor dado. A alternativa de 4 cm vem de dividir 48 por 12 sem dobrar a área. A altura x mede 8 cm.",
+          "expressao": "Alternativa A — 8 cm",
+          "foco": "8 cm",
+          "titulo": "Confira a área e conclua"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Cálculos"
+      ],
+      "versao": 1
+    },
+    "mat02876452": {
+      "alternativas": {
+        "A": "40 cm²",
+        "B": "13 cm²",
+        "C": "26 cm²",
+        "D": "80 cm²"
+      },
+      "aprender": "mat96095452",
+      "atualizadaEm": "2026-12-21T18:45:06.131Z",
+      "chavesAntigas": {
+        "desempenho": "geometry-calculation-41",
+        "prova": "geometry-calculation-41"
+      },
+      "correta": "A",
+      "editadaPor": "agente",
+      "enunciado": "Calcule a área do retângulo.",
+      "explicacao": "A = base × altura = 8 × 5 = 40 cm².",
+      "figura": {
+        "dados": {
+          "altura": "5 cm",
+          "base": "8 cm"
+        },
+        "origem": "questao",
+        "tipo": "retangulo"
+      },
+      "nivel": "Fácil",
+      "resolucao": [
+        {
+          "explicacao": "Medir a área é contar quantos quadradinhos de 1 cm de lado, de 1 cm² cada, cobrem a figura. No retângulo, eles formam fileiras iguais: cada fileira tem o número de quadradinhos que a base mede, e o número de fileiras é a medida da altura. Assim, a área é base vezes altura.",
+          "expressao": "A = b · h",
+          "foco": "b · h",
+          "titulo": "Entenda a área como contagem de quadrados"
+        },
+        {
+          "explicacao": "A base de 8 cm comporta 8 quadradinhos por fileira. Os cantos são retos, então a altura é o lado vertical, de 5 cm, e há 5 fileiras. No total, 8 · 5 = 40.",
+          "expressao": "A = 8 · 5 = 40 cm²",
+          "foco": "8 · 5",
+          "titulo": "Multiplique as duas medidas"
+        },
+        {
+          "explicacao": "Somar os lados leva às alternativas erradas: 8 + 5 = 13, e o contorno inteiro, o perímetro, mede 2 · 13 = 26 cm. A área cobre o interior e é um produto. O retângulo tem área de 40 cm².",
+          "expressao": "Alternativa A — 40 cm²",
+          "foco": "40 cm²",
+          "titulo": "Diferencie área de perímetro e conclua"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Cálculos"
+      ],
+      "versao": 1
+    },
+    "mat02877562": {
+      "alternativas": {
+        "A": "base × altura",
+        "B": "diagonal maior × diagonal menor",
+        "C": "base + altura",
+        "D": "lado² ÷ 2"
+      },
+      "aprender": "mat39330604",
+      "atualizadaEm": "2026-12-21T18:45:06.122Z",
+      "chavesAntigas": {
+        "desempenho": "Geometria — 8º ano|||Capítulo 10 — Quadriláteros|||Quadriláteros: propriedades, classificação e áreas|||A fórmula da área do paralelogramo é:",
+        "prova": "A fórmula da área do paralelogramo é:"
+      },
+      "correta": "A",
+      "editadaPor": "agente",
+      "enunciado": "A fórmula da área do paralelogramo é:",
+      "explicacao": "Recortando e deslocando uma parte, o paralelogramo forma um retângulo de mesma base e altura: A = b × h.",
+      "figura": {
+        "origem": "modelo",
+        "tipo": "quadrilatero-area"
+      },
+      "nivel": "Fácil",
+      "resolucao": [
+        {
+          "explicacao": "A base é um dos lados paralelos; na figura, b = 10 cm. A altura é a distância entre a base e o lado paralelo a ela, medida na perpendicular: é o tracejado com o ângulo reto, h = 4 cm. O lado inclinado não é a altura, porque não forma ângulo reto com a base.",
+          "expressao": "b = 10 cm; h = 4 cm",
+          "foco": "b = 10 cm; h = 4 cm",
+          "titulo": "Localize a base e a altura"
+        },
+        {
+          "explicacao": "O tracejado separa, à esquerda, um triângulo retângulo. Recorte-o e deslize-o 10 cm para a direita. Como os dois lados inclinados são paralelos e têm a mesma medida, o lado inclinado do triângulo cai exatamente sobre o outro, e a figura vira o retângulo verde, de base 10 cm e altura 4 cm. Nenhum pedaço foi tirado ou acrescentado, então as duas figuras têm a mesma área.",
+          "expressao": "paralelogramo → retângulo",
+          "foco": "retângulo",
+          "titulo": "Recorte e desloque um triângulo"
+        },
+        {
+          "explicacao": "No retângulo, cabem 4 fileiras de 10 quadradinhos de 1 cm². São 10 × 4 = 40 cm². Esse é o valor indicado nos dois desenhos, porque a área não mudou com o recorte.",
+          "expressao": "10 × 4 = 40 cm²",
+          "foco": "40 cm²",
+          "titulo": "Calcule a área do retângulo"
+        },
+        {
+          "explicacao": "Em qualquer paralelogramo, cortes como esse levam a um retângulo com a mesma base e a mesma altura; por isso a área é base × altura. A expressão com as diagonais não serve: ela dá o dobro da área de um losango.",
+          "expressao": "Alternativa A — base × altura",
+          "foco": "base × altura",
+          "titulo": "Generalize o recorte"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Conceitos"
+      ],
+      "versao": 1
+    },
+    "mat02877578": {
+      "alternativas": {
+        "A": "140 cm²",
+        "B": "84 cm²",
+        "C": "112 cm²",
+        "D": "224 cm²"
+      },
+      "aprender": "mat22434074",
+      "atualizadaEm": "2026-12-21T18:45:06.131Z",
+      "chavesAntigas": {
+        "desempenho": "geometry-calculation-51",
+        "prova": "geometry-calculation-51"
+      },
+      "correta": "C",
+      "editadaPor": "agente",
+      "enunciado": "Calcule a área do trapézio.",
+      "explicacao": "A = (20 + 12) × 7 ÷ 2 = 112 cm².",
+      "figura": {
+        "dados": {
+          "altura": "7 cm",
+          "baseMaior": "20 cm",
+          "baseMenor": "12 cm"
+        },
+        "origem": "questao",
+        "tipo": "trapezio-calculo"
+      },
+      "nivel": "Médio",
+      "resolucao": [
+        {
+          "explicacao": "No trapézio, as bases são os dois lados paralelos, a maior B e a menor b, e a altura h é a distância entre elas, medida em ângulo reto (90°). Uma cópia igual do trapézio, de cabeça para baixo e encaixada ao lado, forma com ele um paralelogramo de altura h e base B + b, pois em cima e embaixo uma base maior se emenda a uma menor. Remontado como retângulo, o paralelogramo tem área (B + b) · h; o trapézio é metade.",
+          "expressao": "A = (B + b) · h ÷ 2",
+          "foco": "(B + b) · h",
+          "titulo": "Entenda por que o trapézio é metade de um paralelogramo"
+        },
+        {
+          "explicacao": "A base menor, em cima, mede 12 cm, e a maior, embaixo, mede 20 cm. A altura é o segmento tracejado de 7 cm, perpendicular às bases, como marca o quadradinho; os lados inclinados não entram. Troque B por 20, b por 12 e h por 7.",
+          "expressao": "A = (20 + 12) · 7 ÷ 2",
+          "foco": "(20 + 12) · 7",
+          "titulo": "Localize as medidas e substitua"
+        },
+        {
+          "explicacao": "Nos parênteses, 20 + 12 = 32, a base do paralelogramo. Depois, 32 · 7 = 224, a área do paralelogramo. O trapézio é a metade: 224 ÷ 2 = 112. A área fica em cm².",
+          "expressao": "A = 32 · 7 ÷ 2 = 112 cm²",
+          "foco": "112 cm²",
+          "titulo": "Some, multiplique e tome a metade"
+        },
+        {
+          "explicacao": "A média das bases é (20 + 12) ÷ 2 = 16 cm, e 16 · 7 = 112, a área de um retângulo de 16 cm por 7 cm. A alternativa de 224 cm² esquece a divisão por 2. A área do trapézio é 112 cm².",
+          "expressao": "Alternativa C — 112 cm²",
+          "foco": "112 cm²",
+          "titulo": "Confira pela base média e conclua"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Cálculos"
+      ],
+      "versao": 1
+    },
+    "mat02884067": {
+      "alternativas": {
+        "A": "21 cm²",
+        "B": "42 cm²",
+        "C": "180 cm²",
+        "D": "90 cm²"
+      },
+      "aprender": "mat96095452",
+      "atualizadaEm": "2026-12-21T18:45:06.131Z",
+      "chavesAntigas": {
+        "desempenho": "geometry-calculation-44",
+        "prova": "geometry-calculation-44"
+      },
+      "correta": "D",
+      "editadaPor": "agente",
+      "enunciado": "Calcule a área do retângulo.",
+      "explicacao": "A = base × altura = 15 × 6 = 90 cm².",
+      "figura": {
+        "dados": {
+          "altura": "6 cm",
+          "base": "15 cm"
+        },
+        "origem": "questao",
+        "tipo": "retangulo"
+      },
+      "nivel": "Fácil",
+      "resolucao": [
+        {
+          "explicacao": "A área informa quantos quadradinhos de 1 cm de lado, de 1 cm² cada, cabem na figura. Dentro do retângulo, eles formam fileiras: a base indica quantos cabem em cada uma, e a altura indica quantas fileiras há. A área, então, é a base vezes a altura.",
+          "expressao": "A = b · h",
+          "foco": "b · h",
+          "titulo": "Entenda a área como contagem de quadrados"
+        },
+        {
+          "explicacao": "A base de 15 cm dá 15 quadradinhos por fileira. Os cantos são retos, então a altura é o lado vertical, de 6 cm, com 6 fileiras. Ao todo, 15 · 6 = 90 (10 · 6 = 60 e 5 · 6 = 30; 60 + 30 = 90).",
+          "expressao": "A = 15 · 6 = 90 cm²",
+          "foco": "15 · 6",
+          "titulo": "Multiplique as duas medidas"
+        },
+        {
+          "explicacao": "Somar lados dá 15 + 6 = 21, e o perímetro, o contorno inteiro, mede 2 · 21 = 42 cm; nenhum deles mede a superfície. A alternativa de 180 cm² é o dobro da área. O retângulo tem 90 cm².",
+          "expressao": "Alternativa D — 90 cm²",
+          "foco": "90 cm²",
+          "titulo": "Diferencie área de perímetro e conclua"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Cálculos"
+      ],
+      "versao": 1
+    },
+    "mat02886967": {
+      "alternativas": {
+        "A": "17 cm²",
+        "B": "30 cm²",
+        "C": "60 cm²",
+        "D": "120 cm²"
+      },
+      "aprender": "mat33631527",
+      "atualizadaEm": "2026-12-21T18:45:06.121Z",
+      "chavesAntigas": {
+        "desempenho": "Geometria — 8º ano|||Capítulo 8 — Triângulos|||Triângulos: classificação, propriedades, congruência e área|||Um triângulo tem base de 12 cm e altura de 5 cm. Qual é sua área?",
+        "prova": "Um triângulo tem base de 12 cm e altura de 5 cm. Qual é sua área?"
+      },
+      "correta": "B",
+      "editadaPor": "agente",
+      "enunciado": "Um triângulo tem base de 12 cm e altura de 5 cm. Qual é sua área?",
+      "explicacao": "A = 12 × 5 ÷ 2 = 60 ÷ 2 = 30 cm².",
+      "figura": {
+        "dados": {
+          "altura": "5 cm",
+          "base": "12 cm"
+        },
+        "origem": "questao",
+        "tipo": "triangulo-area"
+      },
+      "nivel": "Médio",
+      "resolucao": [
+        {
+          "explicacao": "A área mede o espaço que a figura ocupa por dentro. Imagine uma cópia igual do triângulo, girada meia volta (180°) e encaixada ao lado dele. Os dois juntos formam um paralelogramo, quadrilátero de lados opostos paralelos, com a mesma base b e a mesma altura h do triângulo. Esse paralelogramo pode ser recortado e remontado como um retângulo de base b e altura h; por isso, sua área é b · h. O triângulo ocupa exatamente metade dele.",
+          "expressao": "A = (b · h) ÷ 2",
+          "foco": "b · h",
+          "titulo": "Entenda por que o triângulo é metade de b · h"
+        },
+        {
+          "explicacao": "A base é o lado de baixo, de 12 cm. A altura é o segmento tracejado de 5 cm: ele sai do vértice de cima e encontra a base em ângulo reto (90°), como marca o quadradinho. É essa medida perpendicular, e não um lado inclinado, que entra na fórmula. Troque b por 12 e h por 5.",
+          "expressao": "A = (12 · 5) ÷ 2",
+          "foco": "12 · 5",
+          "titulo": "Localize a base e a altura na figura"
+        },
+        {
+          "explicacao": "Primeiro, 12 · 5 = 60: essa é a área do paralelogramo formado pelas duas cópias. O triângulo é a metade dele: 60 ÷ 2 = 30. Como multiplicamos centímetros por centímetros, a área fica em centímetros quadrados (cm²).",
+          "expressao": "A = 60 ÷ 2 = 30 cm²",
+          "foco": "30 cm²",
+          "titulo": "Multiplique e tome a metade"
+        },
+        {
+          "explicacao": "Dividindo a base por 2 antes de multiplicar, 6 · 5 = 30, o resultado se repete. A alternativa de 60 cm² esquece a divisão por 2: é a área das duas cópias juntas. O triângulo tem área de 30 cm².",
+          "expressao": "Alternativa B — 30 cm²",
+          "foco": "30 cm²",
+          "titulo": "Confira e conclua"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Cálculos"
+      ],
+      "versao": 1
+    },
+    "mat02889158": {
+      "alternativas": {
+        "A": "base × altura",
+        "B": "base + altura",
+        "C": "base × altura ÷ 2",
+        "D": "2 × base + 2 × altura"
+      },
+      "aprender": "mat89871385",
+      "atualizadaEm": "2026-12-21T18:45:06.120Z",
+      "chavesAntigas": {
+        "desempenho": "Geometria — 8º ano|||Capítulo 8 — Triângulos|||Triângulos: classificação, propriedades, congruência e área|||Qual expressão calcula a área de um triângulo?",
+        "prova": "Qual expressão calcula a área de um triângulo?"
+      },
+      "correta": "C",
+      "editadaPor": "agente",
+      "enunciado": "Qual expressão calcula a área de um triângulo?",
+      "explicacao": "A área do triângulo é metade da área de um paralelogramo de mesma base e altura: A = b × h ÷ 2.",
+      "figura": {
+        "origem": "modelo",
+        "tipo": "triangulo-area"
+      },
+      "nivel": "Fácil",
+      "resolucao": [
+        {
+          "explicacao": "Faça uma cópia igual do triângulo e gire-a meia-volta. Encostando essa cópia no lado inclinado da direita do triângulo original, as duas peças formam um paralelogramo, isto é, um quadrilátero com dois pares de lados paralelos. A base do triângulo é a base do paralelogramo, e o lado de cima do paralelogramo passa pelo vértice de cima do triângulo, paralelo à base.",
+          "expressao": "2 triângulos → paralelogramo",
+          "foco": "paralelogramo",
+          "titulo": "Forme um paralelogramo com duas cópias"
+        },
+        {
+          "explicacao": "A altura do triângulo, o tracejado com o ângulo reto, é a distância entre a base e o vértice de cima. Como o lado de cima do paralelogramo passa por esse vértice, essa também é a altura do paralelogramo. Recortando um triângulo de uma ponta do paralelogramo e encaixando-o na outra, ele vira um retângulo com a mesma base e a mesma altura, sem ganhar nem perder superfície. Por isso, a área do paralelogramo é a base multiplicada pela altura.",
+          "expressao": "paralelogramo: base × altura",
+          "foco": "base × altura",
+          "titulo": "Use a área do paralelogramo"
+        },
+        {
+          "explicacao": "O paralelogramo é formado pelas duas cópias, que são iguais e não se sobrepõem. Então cada triângulo ocupa exatamente metade da área do paralelogramo.",
+          "expressao": "triângulo = paralelogramo ÷ 2",
+          "foco": "÷ 2",
+          "titulo": "Tome a metade"
+        },
+        {
+          "explicacao": "Juntando os dois últimos passos, a área do triângulo é base × altura ÷ 2. Na figura, 8 × 6 ÷ 2 = 24 cm², metade dos 48 cm² do paralelogramo de base 8 cm e altura 6 cm. Sem dividir por 2, a conta daria a área do paralelogramo inteiro.",
+          "expressao": "Alternativa C — base × altura ÷ 2",
+          "foco": "base × altura ÷ 2",
+          "titulo": "Escreva a fórmula e aplique à figura"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Conceitos"
+      ],
+      "versao": 1
+    },
+    "mat02891273": {
+      "alternativas": {
+        "A": "5 cm",
+        "B": "10 cm",
+        "C": "12 cm",
+        "D": "20 cm"
+      },
+      "aprender": "mat33631527",
+      "atualizadaEm": "2026-12-21T18:45:06.129Z",
+      "chavesAntigas": {
+        "desempenho": "geometry-calculation-14",
+        "prova": "geometry-calculation-14"
+      },
+      "correta": "B",
+      "editadaPor": "agente",
+      "enunciado": "A área é 70 cm². Encontre a altura x.",
+      "explicacao": "70 = 14 × x ÷ 2. Logo, 14x = 140 e x = 10 cm.",
+      "figura": {
+        "dados": {
+          "altura": "x",
+          "base": "14 cm"
+        },
+        "origem": "questao",
+        "tipo": "triangulo-area"
+      },
+      "nivel": "Médio",
+      "resolucao": [
+        {
+          "explicacao": "Uma cópia igual do triângulo, girada meia volta (180°) e encaixada ao lado dele, forma um paralelogramo, quadrilátero de lados opostos paralelos, de mesma base b e mesma altura h. Remontado como retângulo b por h, ele tem área b · h. O triângulo é a metade.",
+          "expressao": "A = (b · h) ÷ 2",
+          "foco": "b · h",
+          "titulo": "Entenda por que o triângulo é metade de b · h"
+        },
+        {
+          "explicacao": "A área é 70 cm² e a base, o lado de baixo, mede 14 cm. A altura x é o segmento tracejado, perpendicular à base, ou seja, forma com ela um ângulo reto (90°), marcado pelo quadradinho. Troque A por 70, b por 14 e h por x.",
+          "expressao": "70 = (14 · x) ÷ 2",
+          "foco": "14 · x",
+          "titulo": "Substitua a área e a base"
+        },
+        {
+          "explicacao": "A metade de 14 · x é 70; então 14 · x é o dobro de 70. Multiplicando os dois lados por 2, a igualdade continua valendo: 2 · 70 = 140.",
+          "expressao": "14 · x = 140",
+          "foco": "14 · x",
+          "titulo": "Desfaça a divisão por 2"
+        },
+        {
+          "explicacao": "Catorze vezes x dá 140. Divida os dois lados por 14: o número que multiplicado por 14 dá 140 é 10, pois 14 · 10 = 140. Dividindo cm² por cm, a altura fica em cm.",
+          "expressao": "x = 140 ÷ 14 = 10 cm",
+          "foco": "140 ÷ 14",
+          "titulo": "Divida pela base"
+        },
+        {
+          "explicacao": "Com x = 10 cm, (14 · 10) ÷ 2 = 140 ÷ 2 = 70 cm², a área dada. A alternativa de 5 cm vem de dividir 70 por 14 sem dobrar a área. A altura x mede 10 cm.",
+          "expressao": "Alternativa B — 10 cm",
+          "foco": "10 cm",
+          "titulo": "Confira a área e conclua"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Cálculos"
+      ],
+      "versao": 1
+    },
+    "mat02891780": {
+      "alternativas": {
+        "A": "23 m²",
+        "B": "46 m²",
+        "C": "120 m²",
+        "D": "240 m²"
+      },
+      "aprender": "mat61448213",
+      "atualizadaEm": "2026-12-21T18:45:06.125Z",
+      "chavesAntigas": {
+        "desempenho": "Geometria — 8º ano|||Revisão complementar — Áreas, capacidade e volume|||Áreas, capacidade e volume|||Um terreno retangular mede 15 m por 8 m. Qual é sua área?",
+        "prova": "Um terreno retangular mede 15 m por 8 m. Qual é sua área?"
+      },
+      "correta": "C",
+      "editadaPor": "agente",
+      "enunciado": "Um terreno retangular mede 15 m por 8 m. Qual é sua área?",
+      "explicacao": "A = 15 × 8 = 120 m².",
+      "figura": {
+        "dados": {
+          "altura": "8 m",
+          "base": "15 m"
+        },
+        "origem": "questao",
+        "tipo": "retangulo"
+      },
+      "nivel": "Médio",
+      "resolucao": [
+        {
+          "explicacao": "A área mede a superfície do terreno, isto é, quantos quadrados de 1 m de lado cabem nele, e não o comprimento do contorno. No retângulo de 15 m por 8 m, cabem 15 quadrados em cada fileira, e há 8 fileiras iguais. Por isso, multiplicamos os dois lados vizinhos.",
+          "expressao": "A = 15 m × 8 m",
+          "foco": "15 m × 8 m",
+          "titulo": "Conte os quadrados de 1 m²"
+        },
+        {
+          "explicacao": "Faça 10 × 8 = 80 e 5 × 8 = 40; juntos, 80 + 40 = 120. Como m × m = m², a área fica em metros quadrados.",
+          "expressao": "A = 120 m²",
+          "foco": "120 m²",
+          "titulo": "Multiplique os lados"
+        },
+        {
+          "explicacao": "Dividindo a área pela base, 120 m² ÷ 15 m = 8 m, a largura do terreno. Somar os lados, 15 + 8 = 23, daria um comprimento, e não uma superfície. A área do terreno é 120 m².",
+          "expressao": "Alternativa C — 120 m²",
+          "foco": "120 m²",
+          "titulo": "Confira e conclua"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Cálculos",
+        "Problemas"
+      ],
+      "versao": 1
+    },
+    "mat02892123": {
+      "alternativas": {
+        "A": "4 cm",
+        "B": "8 cm",
+        "C": "6 cm",
+        "D": "12 cm"
+      },
+      "aprender": "mat22434074",
+      "atualizadaEm": "2026-12-21T18:45:06.132Z",
+      "chavesAntigas": {
+        "desempenho": "geometry-calculation-58",
+        "prova": "geometry-calculation-58"
+      },
+      "correta": "B",
+      "editadaPor": "agente",
+      "enunciado": "A área do trapézio é 96 cm². Calcule a altura x.",
+      "explicacao": "96 = (16 + 8) × x ÷ 2 = 12x. Portanto, x = 8 cm.",
+      "figura": {
+        "dados": {
+          "altura": "x",
+          "baseMaior": "16 cm",
+          "baseMenor": "8 cm"
+        },
+        "origem": "questao",
+        "tipo": "trapezio-calculo"
+      },
+      "nivel": "Difícil",
+      "resolucao": [
+        {
+          "explicacao": "No trapézio, as bases são os lados paralelos, B a maior e b a menor, e a altura h é a distância entre elas, medida em ângulo reto (90°). Uma cópia igual do trapézio, de cabeça para baixo e encaixada ao lado, forma com ele um paralelogramo de mesma altura e base B + b, pois em cima e embaixo uma base maior se emenda a uma menor. Remontado como retângulo, esse paralelogramo tem área (B + b) · h; o trapézio é a metade.",
+          "expressao": "A = (B + b) · h ÷ 2",
+          "foco": "(B + b) · h",
+          "titulo": "Entenda por que o trapézio é metade de um paralelogramo"
+        },
+        {
+          "explicacao": "A área é 96 cm². Na figura, a base maior, embaixo, mede 16 cm, e a menor, em cima, 8 cm. A altura é o tracejado chamado de x, perpendicular às bases. Troque A por 96, B por 16, b por 8 e h por x.",
+          "expressao": "96 = (16 + 8) · x ÷ 2",
+          "foco": "(16 + 8)",
+          "titulo": "Substitua a área e as bases"
+        },
+        {
+          "explicacao": "Nos parênteses, 16 + 8 = 24; a metade de 24 · x é 96. Logo, 24 · x é o dobro de 96. Multiplicando os dois lados por 2, a igualdade se mantém: 2 · 96 = 192.",
+          "expressao": "24 · x = 192",
+          "foco": "24 · x",
+          "titulo": "Some as bases e desfaça a metade"
+        },
+        {
+          "explicacao": "Vinte e quatro vezes x dá 192. Divida os dois lados por 24: como 24 · 8 = 192 (24 · 10 = 240, e 240 − 48 = 192), x = 8. Dividindo cm² por cm, a altura fica em cm.",
+          "expressao": "x = 192 ÷ 24 = 8 cm",
+          "foco": "192 ÷ 24",
+          "titulo": "Divida pela soma das bases"
+        },
+        {
+          "explicacao": "Com x = 8 cm, (16 + 8) · 8 ÷ 2 = 192 ÷ 2 = 96 cm², a área dada. A alternativa de 4 cm vem de dividir 96 por 24 sem dobrar a área. A altura x mede 8 cm, por coincidência a mesma medida da base menor.",
+          "expressao": "Alternativa B — 8 cm",
+          "foco": "Alternativa B",
+          "titulo": "Confira a área e conclua"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Cálculos"
+      ],
+      "versao": 1
+    },
+    "mat02892580": {
+      "alternativas": {
+        "A": "4 cm",
+        "B": "6 cm",
+        "C": "8 cm",
+        "D": "12 cm"
+      },
+      "aprender": "mat33631527",
+      "atualizadaEm": "2026-12-21T18:45:06.121Z",
+      "chavesAntigas": {
+        "desempenho": "Geometria — 8º ano|||Capítulo 8 — Triângulos|||Triângulos: classificação, propriedades, congruência e área|||A área de um triângulo é 36 cm² e sua base mede 9 cm. Qual é a altura?",
+        "prova": "A área de um triângulo é 36 cm² e sua base mede 9 cm. Qual é a altura?"
+      },
+      "correta": "C",
+      "editadaPor": "agente",
+      "enunciado": "A área de um triângulo é 36 cm² e sua base mede 9 cm. Qual é a altura?",
+      "explicacao": "36 = 9 × h ÷ 2. Multiplicando por 2: 72 = 9h; portanto, h = 8 cm.",
+      "figura": {
+        "dados": {
+          "altura": "h = ?",
+          "area": "A = 36 cm²",
+          "base": "9 cm"
+        },
+        "origem": "questao",
+        "tipo": "triangulo-area"
+      },
+      "nivel": "Médio",
+      "resolucao": [
+        {
+          "explicacao": "Encaixe ao lado do triângulo uma cópia igual, girada meia volta (180°). Os dois formam um paralelogramo, quadrilátero de lados opostos paralelos, com a mesma base b e a mesma altura h. Recortado e remontado, ele vira um retângulo de base b e altura h, com área b · h. O triângulo ocupa a metade dessa área.",
+          "expressao": "A = (b · h) ÷ 2",
+          "foco": "b · h",
+          "titulo": "Entenda por que o triângulo é metade de b · h"
+        },
+        {
+          "explicacao": "A área é 36 cm² e a base, o lado de baixo, mede 9 cm. A altura h é o segmento tracejado, que encontra a base em ângulo reto (90°), como marca o quadradinho; é a medida que procuramos. Troque A por 36 e b por 9.",
+          "expressao": "36 = (9 · h) ÷ 2",
+          "foco": "36 = (9 · h) ÷ 2",
+          "titulo": "Substitua a área e a base"
+        },
+        {
+          "explicacao": "A equação diz que a metade de 9 · h é 36. Então o valor inteiro, 9 · h, é o dobro de 36. Multiplique os dois lados da igualdade por 2; fazendo a mesma operação dos dois lados, a igualdade continua valendo: 2 · 36 = 72.",
+          "expressao": "9 · h = 72",
+          "foco": "9 · h",
+          "titulo": "Desfaça a divisão por 2"
+        },
+        {
+          "explicacao": "Agora, 9 vezes h dá 72. Para achar h, divida os dois lados por 9, ou seja, procure o número que multiplicado por 9 resulta 72. Como 9 · 8 = 72, h = 8. Dividindo cm² por cm, a altura fica em cm.",
+          "expressao": "h = 72 ÷ 9 = 8 cm",
+          "foco": "72 ÷ 9",
+          "titulo": "Divida pela base"
+        },
+        {
+          "explicacao": "Com altura de 8 cm, a área fica (9 · 8) ÷ 2 = 72 ÷ 2 = 36 cm², como diz o enunciado. A alternativa de 4 cm vem de dividir 36 por 9 sem dobrar a área antes. A altura mede 8 cm.",
+          "expressao": "Alternativa C — 8 cm",
+          "foco": "8 cm",
+          "titulo": "Confira a área e conclua"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Cálculos"
+      ],
+      "versao": 1
+    },
+    "mat02897116": {
+      "alternativas": {
+        "A": "17 cm²",
+        "B": "60 cm²",
+        "C": "30 cm²",
+        "D": "50 cm²"
+      },
+      "aprender": "mat33631527",
+      "atualizadaEm": "2026-12-21T18:45:06.129Z",
+      "chavesAntigas": {
+        "desempenho": "geometry-calculation-7",
+        "prova": "geometry-calculation-7"
+      },
+      "correta": "C",
+      "editadaPor": "agente",
+      "enunciado": "Qual é a área do triângulo representado?",
+      "explicacao": "Use A = base × altura ÷ 2. A = 12 × 5 ÷ 2 = 30 cm².",
+      "figura": {
+        "dados": {
+          "altura": "5 cm",
+          "base": "12 cm"
+        },
+        "origem": "questao",
+        "tipo": "triangulo-area"
+      },
+      "nivel": "Fácil",
+      "resolucao": [
+        {
+          "explicacao": "Pense em duas cópias iguais deste triângulo, uma delas girada meia volta (180°) e encaixada ao lado da outra. Juntas, formam um paralelogramo, quadrilátero de lados opostos paralelos, com a mesma base b e a mesma altura h. Esse paralelogramo pode ser recortado e remontado como um retângulo b por h, de área b · h. Cada triângulo fica com a metade.",
+          "expressao": "A = (b · h) ÷ 2",
+          "foco": "b · h",
+          "titulo": "Entenda por que o triângulo é metade de b · h"
+        },
+        {
+          "explicacao": "A base é o lado horizontal, de 12 cm. A altura é o segmento tracejado de 5 cm, que desce do vértice de cima e forma ângulo reto (90°) com a base, como indica o quadradinho. Os lados inclinados não entram na conta. Troque b por 12 e h por 5.",
+          "expressao": "A = (12 · 5) ÷ 2",
+          "foco": "12 · 5",
+          "titulo": "Leia a base e a altura na figura"
+        },
+        {
+          "explicacao": "O produto 12 · 5 = 60 é a área do paralelogramo das duas cópias. Metade disso é a área do triângulo: 60 ÷ 2 = 30. Centímetro vezes centímetro dá centímetro quadrado (cm²).",
+          "expressao": "A = 60 ÷ 2 = 30 cm²",
+          "foco": "30 cm²",
+          "titulo": "Multiplique e tome a metade"
+        },
+        {
+          "explicacao": "Tomando primeiro a metade da base, 6 · 5 = 30, chegamos ao mesmo valor. Quem esquece a divisão por 2 marca 60 cm², a área do paralelogramo. A região triangular mede 30 cm².",
+          "expressao": "Alternativa C — 30 cm²",
+          "foco": "30 cm²",
+          "titulo": "Confira e conclua"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Cálculos"
+      ],
+      "versao": 1
+    }
+  },
+  "textos": {}
+}

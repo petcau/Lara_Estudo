@@ -1,0 +1,96 @@
+{
+  "assunto": "mat019",
+  "atualizadaEm": "2026-12-21T18:45:06.123Z",
+  "cards": [
+    {
+      "apoio": {
+        "figura": {
+          "origem": "modelo",
+          "tipo": "poligono-convexidade"
+        }
+      },
+      "destaque": "polígono convexo: para quaisquer P e Q da figura, o segmento PQ fica dentro dela, e todo ângulo interno < 180°",
+      "id": "c1",
+      "papel": "ideia",
+      "texto": "Um polígono é convexo quando, para quaisquer dois pontos P e Q da figura, no interior ou na borda, o segmento PQ fica inteiro dentro dela. Se existir pelo menos um par de pontos cujo segmento passa por fora, o polígono é não convexo. Esse teste combina com os ângulos: num polígono convexo, todo ângulo interno mede menos que 180°, isto é, menos que meia volta. Quando a borda tem uma dobra voltada para dentro, o vértice dessa dobra tem ângulo interno maior que 180°. Então, um segmento entre pontos dos dois lados da dobra passa por fora. O teste vale para qualquer polígono; só os ângulos usam unidade, o grau. Por exemplo, num trapézio, todo segmento entre dois pontos fica dentro; numa estrela de cinco pontas, o segmento que liga duas pontas vizinhas passa por fora.",
+      "tipo": "texto",
+      "titulo": "A ideia que você precisa"
+    },
+    {
+      "alternativas": {
+        "A": "Convexo, pois todos os seus lados são segmentos de reta",
+        "B": "Regular, pois possui ângulos de 90°",
+        "C": "Não convexo, pois um segmento entre dois pontos seus escapa da região do polígono",
+        "D": "Convexo, pois possui seis lados"
+      },
+      "correta": "C",
+      "feedbackCorreto": "Correto: basta existir um par de pontos da figura cujo segmento passa por fora para que o polígono seja não convexo.",
+      "feedbackErro": "Aplique o teste do segmento: se o caminho reto entre dois pontos da figura atravessa a parte externa, ele não está contido na região do polígono.",
+      "id": "c2",
+      "papel": "pratica",
+      "pergunta": "Um polígono plano tem o formato da letra L, com uma dobra voltada para dentro. Ligando um ponto da haste vertical a um ponto da ponta horizontal, o segmento cruza o espaço externo ao L. Esse polígono é:",
+      "tipo": "questao",
+      "titulo": "Teste a ideia"
+    },
+    {
+      "id": "c3",
+      "itens": [
+        {
+          "titulo": "Escolha dois pontos"
+        },
+        {
+          "titulo": "Trace o segmento reto"
+        },
+        {
+          "titulo": "Veja se sai da borda"
+        },
+        {
+          "titulo": "Observe a abertura"
+        }
+      ],
+      "modelo": "etapas",
+      "papel": "explicacao",
+      "texto": "Para distinguir um polígono convexo de um não convexo, teste segmentos entre pontos da figura e observe se algum vértice aponta para dentro.",
+      "tipo": "esquema",
+      "titulo": "Caminho do raciocínio"
+    },
+    {
+      "id": "c4",
+      "papel": "explicacao",
+      "texto": "Faça dois testes equivalentes: (1) imagine ligar dois pontos das pontas da figura para ver se o segmento sai da borda; (2) procure algum vértice apontando para dentro, cuja abertura interna ultrapasse meia volta.",
+      "tipo": "texto",
+      "titulo": "Estratégia"
+    },
+    {
+      "id": "c5",
+      "itens": [
+        {
+          "exemplo": "pentágono: cinco ângulos menores que 180°",
+          "texto": "Não possui reentrância; todos os ângulos internos são menores que 180° e as diagonais ficam dentro.",
+          "titulo": "Convexo"
+        },
+        {
+          "exemplo": "ponta de flecha com reentrância de 270°",
+          "texto": "Possui reentrância, ao menos um ângulo interno maior que 180° e alguma diagonal passa fora.",
+          "titulo": "Não convexo"
+        }
+      ],
+      "modelo": "comparacao",
+      "papel": "explicacao",
+      "tipo": "esquema",
+      "titulo": "Quadro de consulta"
+    },
+    {
+      "id": "c6",
+      "papel": "armadilha",
+      "texto": "Erro comum: pensar que um polígono é não convexo só porque tem lados diferentes, ou porque tem mais de quatro lados. Parece plausível porque costumamos desenhar convexos 'bonitos' (como quadrados) e não convexos irregulares. Está errado porque um trapézio escaleno ou um hexágono irregular sem dobras para dentro continua sendo convexo. O raciocínio correto é checar exclusivamente se existe uma dobra para o interior ou um segmento ligando dois pontos da figura que saia dela.",
+      "tipo": "texto",
+      "titulo": "Cuidado com esta armadilha"
+    }
+  ],
+  "editadaPor": "agente",
+  "materia": "mat",
+  "status": "publicada",
+  "titulo": "Aplique o teste do segmento e observe as dobras do contorno",
+  "versao": 1
+}

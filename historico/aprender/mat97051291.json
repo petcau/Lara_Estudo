@@ -1,0 +1,101 @@
+{
+  "assunto": "mat029",
+  "atualizadaEm": "2026-12-21T18:45:06.125Z",
+  "cards": [
+    {
+      "apoio": {
+        "figura": {
+          "origem": "modelo",
+          "tipo": "area-composta"
+        }
+      },
+      "destaque": "área útil = área inteira − área da abertura",
+      "id": "c1",
+      "papel": "ideia",
+      "texto": "A área útil, a parte que será pintada ou revestida, é a área inteira menos a área das aberturas, como portas e janelas. Isso funciona porque a superfície inteira é formada pela parte útil e pela abertura, sem sobreposição. Quando a superfície ou a abertura é retangular, sua área é b × h, em que b e h são dois lados vizinhos. Se a abertura vier dada pelos lados, calcule primeiro a área dela; se já vier em m², use esse valor direto. Desconte sempre área de área, na mesma unidade. Por exemplo, a lateral de um galpão mede 10 m por 7 m e tem um portão de 5 m por 2,2 m. A lateral tem 70 m², o portão tem 5 × 2,2 = 11 m², e sobram 70 − 11 = 59 m².",
+      "tipo": "texto",
+      "titulo": "A ideia que você precisa"
+    },
+    {
+      "alternativas": {
+        "A": "51 m²",
+        "B": "45 m²",
+        "C": "40 m²",
+        "D": "39 m²"
+      },
+      "correta": "D",
+      "feedbackCorreto": "Correto: a fachada inteira tem 9 m × 5 m = 45 m², a vitrine tem 3 m × 2 m = 6 m², e a área revestida é 45 m² − 6 m² = 39 m².",
+      "feedbackErro": "Ache a área da fachada e a área da vitrine multiplicando os lados de cada uma. Depois subtraia a área da vitrine; não some os lados dela, não some as áreas e não pare na fachada inteira.",
+      "id": "c2",
+      "papel": "pratica",
+      "pergunta": "Uma fachada retangular de 9 m por 5 m será revestida, exceto em uma vitrine retangular de 3 m por 2 m. Qual área será revestida?",
+      "tipo": "questao",
+      "titulo": "Teste a ideia"
+    },
+    {
+      "id": "c3",
+      "itens": [
+        {
+          "titulo": "Ache a área inteira"
+        },
+        {
+          "titulo": "Obtenha a abertura"
+        },
+        {
+          "titulo": "Compare as unidades"
+        },
+        {
+          "titulo": "Subtraia as áreas"
+        }
+      ],
+      "modelo": "etapas",
+      "papel": "explicacao",
+      "texto": "A área útil é a parte da superfície que realmente será usada ou revestida: a área inteira menos as aberturas.",
+      "tipo": "esquema",
+      "titulo": "Caminho do raciocínio"
+    },
+    {
+      "id": "c4",
+      "papel": "explicacao",
+      "texto": "Ache a área da superfície inteira. Veja se a abertura foi dada por seus lados (m) ou já pela área (m²) e, se necessário, multiplique os lados. Com as duas áreas na mesma unidade, desconte a abertura uma única vez. Confira: área útil mais abertura deve dar a área inteira.",
+      "tipo": "texto",
+      "titulo": "Estratégia"
+    },
+    {
+      "id": "c5",
+      "itens": [
+        {
+          "exemplo": "14 × 8 menos o recorte 4 × 2",
+          "texto": "Divida a figura em retângulos, triângulos, círculos ou outras formas conhecidas.",
+          "titulo": "Decompor"
+        },
+        {
+          "exemplo": "10 × 6 + 4 × 3 → 72 cm²",
+          "texto": "Some áreas quando as partes se juntam sem sobreposição.",
+          "titulo": "Somar"
+        },
+        {
+          "exemplo": "parede 8 × 4 menos janela 2,5 × 2 → 27 m²",
+          "texto": "Retire áreas de portas, janelas, recortes ou regiões vazias.",
+          "titulo": "Subtrair"
+        }
+      ],
+      "modelo": "comparacao",
+      "papel": "explicacao",
+      "tipo": "esquema",
+      "titulo": "Quadro de consulta"
+    },
+    {
+      "id": "c6",
+      "papel": "armadilha",
+      "texto": "Erro comum: parar na área inteira ou descontar apenas um lado da abertura. Na lateral do galpão do exemplo, seria responder 70 m² ou calcular 70 − 2,2 = 67,8 e responder 67,8 m². Parece plausível porque a primeira multiplicação já dá um resultado em m², e o lado do portão é um número pronto para subtrair. Está errado porque 70 m² ainda inclui o portão, e 2,2 m é um comprimento, que não pode ser subtraído de uma área. O raciocínio correto é descontar a área do portão: 70 m² − 11 m² = 59 m². Quando a abertura já vem em m², esse valor é a própria área a descontar.",
+      "tipo": "texto",
+      "titulo": "Cuidado com esta armadilha"
+    }
+  ],
+  "editadaPor": "agente",
+  "materia": "mat",
+  "status": "publicada",
+  "titulo": "Desconte as aberturas para achar a área útil",
+  "versao": 1
+}

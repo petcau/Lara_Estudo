@@ -1,0 +1,101 @@
+{
+  "assunto": "mat019",
+  "atualizadaEm": "2026-12-21T18:45:06.123Z",
+  "cards": [
+    {
+      "apoio": {
+        "figura": {
+          "origem": "modelo",
+          "tipo": "poligono-angulos"
+        }
+      },
+      "destaque": "S = (n − 2) · 180°   e, no caminho inverso,   n = S ÷ 180° + 2",
+      "id": "c1",
+      "papel": "ideia",
+      "texto": "A soma S dos ângulos internos de um polígono convexo de n lados é S = (n − 2) · 180°. Isso acontece porque as diagonais que saem de um mesmo vértice dividem o polígono em n − 2 triângulos, e os ângulos desses triângulos preenchem exatamente os ângulos do polígono. Como os ângulos de cada triângulo somam 180°, basta multiplicar. S fica em graus, e n é o número de lados, a partir de 3. A relação vale para qualquer polígono convexo, regular ou não. No caminho inverso, divida S por 180° para achar n − 2 e depois some 2. Por exemplo, num polígono de 11 lados, S = (11 − 2) · 180° = 9 · 180° = 1.620°. Se S = 1.620°, então 1.620° ÷ 180° = 9 e n = 9 + 2 = 11.",
+      "tipo": "texto",
+      "titulo": "A ideia que você precisa"
+    },
+    {
+      "alternativas": {
+        "A": "10 lados",
+        "B": "12 lados",
+        "C": "14 lados",
+        "D": "16 lados"
+      },
+      "correta": "C",
+      "feedbackCorreto": "Correto: dividindo 2.160° por 180° obtêm-se 12 triângulos (n − 2 = 12), e somando 2 chega-se a n = 14 lados.",
+      "feedbackErro": "Use o caminho inverso de S = (n − 2) · 180°: primeiro divida 2.160° por 180° para descobrir quantos triângulos há (n − 2) e só depois some 2.",
+      "id": "c2",
+      "papel": "pratica",
+      "pergunta": "A soma dos ângulos internos de um polígono convexo é 2.160°. Quantos lados ele possui?",
+      "tipo": "questao",
+      "titulo": "Teste a ideia"
+    },
+    {
+      "id": "c3",
+      "itens": [
+        {
+          "titulo": "Conte os lados n"
+        },
+        {
+          "titulo": "Subtraia 2 para achar triângulos"
+        },
+        {
+          "titulo": "Multiplique por 180°"
+        },
+        {
+          "titulo": "No inverso, divida e some 2"
+        }
+      ],
+      "modelo": "etapas",
+      "papel": "explicacao",
+      "texto": "As diagonais que saem de um único vértice dividem qualquer polígono convexo em triângulos que não se sobrepõem, e a soma de seus ângulos é a soma dos ângulos internos do polígono.",
+      "tipo": "esquema",
+      "titulo": "Caminho do raciocínio"
+    },
+    {
+      "id": "c4",
+      "papel": "explicacao",
+      "texto": "Para calcular S a partir de n, primeiro faça n − 2 e só depois multiplique por 180°. Para descobrir n a partir de S, desfaça as operações na ordem inversa: primeiro divida S por 180° e depois some 2 ao quociente.",
+      "tipo": "texto",
+      "titulo": "Estratégia"
+    },
+    {
+      "id": "c5",
+      "itens": [
+        {
+          "exemplo": "hexágono → 720°",
+          "texto": "S = (n − 2) × 180°, pois o polígono se divide em n − 2 triângulos.",
+          "titulo": "Soma dos internos"
+        },
+        {
+          "exemplo": "hexágono regular → 120°",
+          "texto": "Divida a soma interna por n.",
+          "titulo": "Cada interno regular"
+        },
+        {
+          "exemplo": "octógono regular → 45°",
+          "texto": "A soma é sempre 360°. No regular, cada externo mede 360° ÷ n.",
+          "titulo": "Ângulos externos"
+        }
+      ],
+      "modelo": "comparacao",
+      "papel": "explicacao",
+      "tipo": "esquema",
+      "titulo": "Quadro de consulta"
+    },
+    {
+      "id": "c6",
+      "papel": "armadilha",
+      "texto": "Erro comum: calcular n · 180° em vez de (n − 2) · 180°, ou subtrair 2 ao inverter a fórmula. Parece plausível porque o polígono tem n vértices e na conta inversa o sinal de menos aparece na fórmula original. Está errado porque as diagonais que partem de um vértice dividem o polígono em n − 2 triângulos, e não em n triângulos; no dodecágono (n = 12), fazer 12 · 180° = 2.160° passa 360° da soma real. O raciocínio correto é formar os n − 2 triângulos, obtendo (12 − 2) · 180° = 1.800°, e ao inverter somar 2 depois de dividir por 180°.",
+      "tipo": "texto",
+      "titulo": "Cuidado com esta armadilha"
+    }
+  ],
+  "editadaPor": "agente",
+  "materia": "mat",
+  "status": "publicada",
+  "titulo": "Decomponha o polígono em triângulos a partir de um vértice",
+  "versao": 1
+}

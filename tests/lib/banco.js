@@ -2,6 +2,7 @@
 // e guarda em tmp-revisao/banco.json (fora do git). A cópia vale 10 minutos.
 // Uso direto: node tests/lib/banco.js   → baixa de novo agora
 // Nos scripts: require("./banco.js").documentos() → { "questoes/mat044": {...}, ... }
+//              require("./banco.js").documentos({ atualizar: true }) → sem usar a cópia
 const fs = require("fs");
 const path = require("path");
 const { execFileSync } = require("child_process");
@@ -34,8 +35,9 @@ async function baixar() {
   fs.writeFileSync(arquivo, JSON.stringify(docs));
 }
 
-function documentos() {
-  const recente = fs.existsSync(arquivo) && Date.now() - fs.statSync(arquivo).mtimeMs < VALIDADE;
+// atualizar: true baixa de novo agora, sem usar a cópia (firebase/publicar.js usa assim).
+function documentos({ atualizar = false } = {}) {
+  const recente = !atualizar && fs.existsSync(arquivo) && Date.now() - fs.statSync(arquivo).mtimeMs < VALIDADE;
   if (!recente) execFileSync(process.execPath, [__filename], { stdio: "inherit" });
   return JSON.parse(fs.readFileSync(arquivo, "utf8"));
 }

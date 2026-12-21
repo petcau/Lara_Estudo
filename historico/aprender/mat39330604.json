@@ -1,0 +1,77 @@
+{
+  "assunto": "mat028",
+  "atualizadaEm": "2026-12-21T18:45:06.122Z",
+  "cards": [
+    {
+      "apoio": {
+        "figura": {
+          "origem": "modelo",
+          "tipo": "quadrilatero-area"
+        }
+      },
+      "destaque": "área do retângulo = b × h;   área do paralelogramo = b × h (mesma base b e mesma altura perpendicular h)",
+      "id": "c1",
+      "papel": "ideia",
+      "texto": "A área de um paralelogramo é igual à de um retângulo com a mesma base e a mesma altura. A base b é um dos lados, e a altura h é a distância perpendicular, a 90°, entre esse lado e o lado oposto. Recorte o triângulo de uma ponta do paralelogramo e encaixe-o na outra ponta: forma-se um retângulo de base b e altura h. Nada foi retirado nem acrescentado, então a área não mudou e vale b × h nas duas figuras. Base e altura ficam na mesma unidade de comprimento, e a área em unidade ao quadrado. Por exemplo, um paralelogramo de base 7 cm e altura 3 cm vira um retângulo de 7 cm por 3 cm, com área 7 × 3 = 21 cm².",
+      "tipo": "texto",
+      "titulo": "A ideia que você precisa"
+    },
+    {
+      "alternativas": {
+        "A": "A área da figura.",
+        "B": "O comprimento de todos os lados.",
+        "C": "A medida de cada ângulo.",
+        "D": "A inclinação dos lados."
+      },
+      "correta": "A",
+      "feedbackCorreto": "Correto. O recorte e o deslocamento mudam a forma, mas conservam a área.",
+      "feedbackErro": "A peça apenas muda de posição; não se retira nem se acrescenta superfície.",
+      "id": "c2",
+      "papel": "pratica",
+      "pergunta": "Ao recortar e deslocar uma ponta de um paralelogramo para formar um retângulo, o que permanece igual?",
+      "tipo": "questao",
+      "titulo": "Teste a ideia"
+    },
+    {
+      "id": "c3",
+      "itens": [
+        {
+          "titulo": "base"
+        },
+        {
+          "titulo": "altura perpendicular"
+        },
+        {
+          "titulo": "recortar uma ponta"
+        },
+        {
+          "titulo": "deslocar sem perda"
+        }
+      ],
+      "modelo": "etapas",
+      "papel": "explicacao",
+      "texto": "Uma transformação por recorte e deslocamento permite comparar áreas sem alterar a superfície.",
+      "tipo": "esquema",
+      "titulo": "Caminho do raciocínio"
+    },
+    {
+      "id": "c4",
+      "papel": "explicacao",
+      "texto": "Marque a base e a distância perpendicular entre as bases; acompanhe o recorte deslocado até completar um retângulo, conservando a área e usando b × h.",
+      "tipo": "texto",
+      "titulo": "Estratégia"
+    },
+    {
+      "id": "c5",
+      "papel": "armadilha",
+      "texto": "Erro comum: usar o lado inclinado do paralelogramo como altura. Parece plausível porque esse lado é visível e pode parecer a dimensão vertical da figura. Está errado porque a altura é a distância perpendicular entre as bases; um lado oblíquo geralmente mede outra distância. O raciocínio correto é identificar a perpendicular à base e comparar com o retângulo de mesma base e altura.",
+      "tipo": "texto",
+      "titulo": "Cuidado com esta armadilha"
+    }
+  ],
+  "editadaPor": "agente",
+  "materia": "mat",
+  "status": "publicada",
+  "titulo": "Compare o paralelogramo com um retângulo",
+  "versao": 1
+}

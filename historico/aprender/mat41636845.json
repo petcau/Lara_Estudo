@@ -1,0 +1,106 @@
+{
+  "assunto": "mat019",
+  "atualizadaEm": "2026-12-21T18:45:06.127Z",
+  "cards": [
+    {
+      "apoio": {
+        "figura": {
+          "origem": "modelo",
+          "tipo": "poligonos-nomes"
+        }
+      },
+      "destaque": "n = 10 + u;   nome = prefixo de u + deca + gono",
+      "id": "c1",
+      "papel": "ideia",
+      "texto": "Os polígonos de 11 a 19 lados têm nomes montados em partes. Escreva o número de lados n como 10 + u, em que u é o algarismo das unidades, de 1 a 9. O nome junta o prefixo de u, depois deca, que indica 10, e por fim a terminação gono. Cada pedaço do nome guarda uma parcela da soma. Alguns prefixos das unidades são un (1), tri (3), tetra (4), hexa (6), hepta (7), octo (8) e enea (9). O polígono de 20 lados é uma exceção: ele não usa deca e tem um nome próprio. A regra nomeia a figura a partir de n ou dá n a partir do nome; n é uma contagem, sem unidade. Por exemplo, 16 = 10 + 6, e hexa + deca + gono forma hexadecágono, o polígono de 16 lados.",
+      "tipo": "texto",
+      "titulo": "A ideia que você precisa"
+    },
+    {
+      "alternativas": {
+        "A": "Tridecágono",
+        "B": "Hexadecágono",
+        "C": "Octodecágono",
+        "D": "Eneadecágono"
+      },
+      "correta": "C",
+      "feedbackCorreto": "Correto: 18 = 8 + 10; o prefixo de 8 é octo e o de 10 é deca, formando octodecágono.",
+      "feedbackErro": "Decomponha 18 em 8 + 10: encontre primeiro o prefixo que representa 8 unidades e una-o ao radical deca.",
+      "id": "c2",
+      "papel": "pratica",
+      "pergunta": "Um polígono possui 18 lados. Aplicando a composição de unidade com dezena, qual é o seu nome?",
+      "tipo": "questao",
+      "titulo": "Teste a ideia"
+    },
+    {
+      "id": "c3",
+      "itens": [
+        {
+          "titulo": "Separe 10 + u"
+        },
+        {
+          "titulo": "Nomeie a unidade u"
+        },
+        {
+          "titulo": "Junte a deca"
+        },
+        {
+          "titulo": "Feche com -gono"
+        }
+      ],
+      "modelo": "etapas",
+      "papel": "explicacao",
+      "texto": "Para polígonos maiores, entre 11 e 19 lados, os nomes seguem uma composição regular que junta o prefixo da unidade ao prefixo de 10.",
+      "tipo": "esquema",
+      "titulo": "Caminho do raciocínio"
+    },
+    {
+      "id": "c4",
+      "papel": "explicacao",
+      "texto": "Decomponha o número de lados em 10 + u, traduza u para o prefixo grego da unidade e junte-o a deca + -gono; se o total atingir duas dezenas completas, lembre-se da raiz especial para vinte.",
+      "tipo": "texto",
+      "titulo": "Estratégia"
+    },
+    {
+      "id": "c5",
+      "itens": [
+        {
+          "exemplo": "triângulo = 3; quadrilátero = 4",
+          "texto": "Triângulo tem 3 lados; quadrilátero tem 4.",
+          "titulo": "3 e 4 lados"
+        },
+        {
+          "exemplo": "penta = 5; hexa = 6",
+          "texto": "Pentágono tem 5 lados; hexágono tem 6.",
+          "titulo": "5 e 6 lados"
+        },
+        {
+          "exemplo": "hepta = 7; octo = 8",
+          "texto": "Heptágono tem 7 lados; octógono tem 8.",
+          "titulo": "7 e 8 lados"
+        },
+        {
+          "exemplo": "enea = 9; deca = 10",
+          "texto": "Eneágono tem 9 lados; decágono tem 10.",
+          "titulo": "9 e 10 lados"
+        }
+      ],
+      "modelo": "comparacao",
+      "papel": "explicacao",
+      "tipo": "esquema",
+      "titulo": "Quadro de consulta"
+    },
+    {
+      "id": "c6",
+      "papel": "armadilha",
+      "texto": "Erro comum: confundir eneadecágono (9 + 10 = 19) com undecágono (1 + 10 = 11) ou tridecágono (3 + 10 = 13) com tetradecágono (4 + 10 = 14). Parece plausível porque todos terminam em -decágono, mudando só o início da palavra. Está errado porque o prefixo inicial é quem define quantas unidades somam a 10. O raciocínio correto é isolar a parte anterior a 'deca' e traduzi-la para o algarismo u antes de somar 10.",
+      "tipo": "texto",
+      "titulo": "Cuidado com esta armadilha"
+    }
+  ],
+  "editadaPor": "agente",
+  "materia": "mat",
+  "status": "publicada",
+  "titulo": "Combine dezena e unidade para nomear polígonos de 11 a 20 lados",
+  "versao": 1
+}

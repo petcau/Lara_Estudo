@@ -1,0 +1,185 @@
+{
+  "area": "Linguagens, Códigos e suas Tecnologias",
+  "ativo": true,
+  "itens": {
+    "art001": {
+      "ativo": true,
+      "nome": "Linha, forma, cor e composição",
+      "oficial": false,
+      "ordem": 1,
+      "pai": "art68053644",
+      "tipo": "assunto"
+    },
+    "art002": {
+      "ativo": true,
+      "nome": "Pintura, escultura e fotografia",
+      "oficial": false,
+      "ordem": 2,
+      "pai": "art68053644",
+      "tipo": "assunto"
+    },
+    "art003": {
+      "ativo": true,
+      "nome": "Movimentos artísticos",
+      "oficial": false,
+      "ordem": 3,
+      "pai": "art68053644",
+      "tipo": "assunto"
+    },
+    "art004": {
+      "ativo": true,
+      "nome": "Arte brasileira",
+      "oficial": false,
+      "ordem": 4,
+      "pai": "art68053644",
+      "tipo": "assunto"
+    },
+    "art005": {
+      "ativo": true,
+      "nome": "Arte urbana e contemporânea",
+      "oficial": false,
+      "ordem": 5,
+      "pai": "art68053644",
+      "tipo": "assunto"
+    },
+    "art006": {
+      "ativo": true,
+      "nome": "Elementos da cena",
+      "oficial": false,
+      "ordem": 1,
+      "pai": "art26753364",
+      "tipo": "assunto"
+    },
+    "art007": {
+      "ativo": true,
+      "nome": "Teatro no Brasil",
+      "oficial": false,
+      "ordem": 2,
+      "pai": "art26753364",
+      "tipo": "assunto"
+    },
+    "art008": {
+      "ativo": true,
+      "nome": "Ritmo, melodia e harmonia",
+      "oficial": false,
+      "ordem": 1,
+      "pai": "art99373999",
+      "tipo": "assunto"
+    },
+    "art009": {
+      "ativo": true,
+      "nome": "Gêneros da música brasileira",
+      "oficial": false,
+      "ordem": 2,
+      "pai": "art99373999",
+      "tipo": "assunto"
+    },
+    "art00972089": {
+      "ativo": true,
+      "nome": "Produção e recepção de textos artísticos: interpretação e representação do mundo para o fortalecimento dos processos de identidade e cidadania",
+      "oficial": true,
+      "ordem": 1,
+      "pai": "art",
+      "tipo": "capitulo"
+    },
+    "art010": {
+      "ativo": true,
+      "nome": "Corpo, espaço e tempo",
+      "oficial": false,
+      "ordem": 1,
+      "pai": "art83388535",
+      "tipo": "assunto"
+    },
+    "art011": {
+      "ativo": true,
+      "nome": "Danças populares brasileiras",
+      "oficial": false,
+      "ordem": 2,
+      "pai": "art83388535",
+      "tipo": "assunto"
+    },
+    "art012": {
+      "ativo": true,
+      "nome": "Relações entre as linguagens artísticas",
+      "oficial": false,
+      "ordem": 1,
+      "pai": "art80371516",
+      "tipo": "assunto"
+    },
+    "art013": {
+      "ativo": true,
+      "nome": "Arte indígena",
+      "oficial": false,
+      "ordem": 1,
+      "pai": "art06701719",
+      "tipo": "assunto"
+    },
+    "art014": {
+      "ativo": true,
+      "nome": "Arte afro-brasileira",
+      "oficial": false,
+      "ordem": 2,
+      "pai": "art06701719",
+      "tipo": "assunto"
+    },
+    "art015": {
+      "ativo": true,
+      "nome": "Arte e pessoas com deficiência",
+      "oficial": false,
+      "ordem": 3,
+      "pai": "art06701719",
+      "tipo": "assunto"
+    },
+    "art06701719": {
+      "ativo": true,
+      "nome": "Inclusão, diversidade e multiculturalidade: a valorização da pluralidade expressada nas produções estéticas e artísticas das minorias sociais e das pessoas com deficiência",
+      "oficial": true,
+      "ordem": 6,
+      "pai": "art00972089",
+      "tipo": "conteudo"
+    },
+    "art26753364": {
+      "ativo": true,
+      "nome": "Teatro: estrutura morfológica, sintática, o contexto da obra artística, o contexto da comunidade, as fontes de criação",
+      "oficial": true,
+      "ordem": 2,
+      "pai": "art00972089",
+      "tipo": "conteudo"
+    },
+    "art68053644": {
+      "ativo": true,
+      "nome": "Artes Visuais: estrutura morfológica, sintática, o contexto da obra artística, o contexto da comunidade",
+      "oficial": true,
+      "ordem": 1,
+      "pai": "art00972089",
+      "tipo": "conteudo"
+    },
+    "art80371516": {
+      "ativo": true,
+      "nome": "Conteúdos estruturantes das linguagens artísticas (Artes Visuais, Dança, Música, Teatro), elaborados a partir de suas estruturas morfológicas e sintáticas",
+      "oficial": true,
+      "ordem": 5,
+      "pai": "art00972089",
+      "tipo": "conteudo"
+    },
+    "art83388535": {
+      "ativo": true,
+      "nome": "Dança: estrutura morfológica, sintática, o contexto da obra artística, o contexto da comunidade, as fontes de criação",
+      "oficial": true,
+      "ordem": 4,
+      "pai": "art00972089",
+      "tipo": "conteudo"
+    },
+    "art99373999": {
+      "ativo": true,
+      "nome": "Música: estrutura morfológica, sintática, o contexto da obra artística, o contexto da comunidade, as fontes de criação",
+      "oficial": true,
+      "ordem": 3,
+      "pai": "art00972089",
+      "tipo": "conteudo"
+    }
+  },
+  "matriz": "Inep 2026",
+  "nome": "Artes",
+  "ordem": 5
+}

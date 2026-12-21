@@ -1,0 +1,121 @@
+{
+  "area": "Linguagens, Códigos e suas Tecnologias",
+  "ativo": true,
+  "itens": {
+    "edf04858803": {
+      "ativo": true,
+      "nome": "A dança",
+      "oficial": true,
+      "ordem": 10,
+      "pai": "edf90446484",
+      "tipo": "conteudo"
+    },
+    "edf23103509": {
+      "ativo": true,
+      "nome": "Exercício físico e saúde",
+      "oficial": true,
+      "ordem": 4,
+      "pai": "edf90446484",
+      "tipo": "conteudo"
+    },
+    "edf24920861": {
+      "ativo": true,
+      "nome": "Performance corporal e identidades juvenis",
+      "oficial": true,
+      "ordem": 1,
+      "pai": "edf90446484",
+      "tipo": "conteudo"
+    },
+    "edf26724744": {
+      "ativo": true,
+      "nome": "As lutas",
+      "oficial": true,
+      "ordem": 11,
+      "pai": "edf90446484",
+      "tipo": "conteudo"
+    },
+    "edf41745138": {
+      "ativo": true,
+      "nome": "Práticas corporais e autonomia",
+      "oficial": true,
+      "ordem": 7,
+      "pai": "edf90446484",
+      "tipo": "conteudo"
+    },
+    "edf58154830": {
+      "ativo": true,
+      "nome": "Os jogos",
+      "oficial": true,
+      "ordem": 12,
+      "pai": "edf90446484",
+      "tipo": "conteudo"
+    },
+    "edf67391096": {
+      "ativo": true,
+      "nome": "As brincadeiras",
+      "oficial": true,
+      "ordem": 13,
+      "pai": "edf90446484",
+      "tipo": "conteudo"
+    },
+    "edf70246452": {
+      "ativo": true,
+      "nome": "Mitos e verdades sobre os corpos masculino e feminino na sociedade atual",
+      "oficial": true,
+      "ordem": 3,
+      "pai": "edf90446484",
+      "tipo": "conteudo"
+    },
+    "edf75942383": {
+      "ativo": true,
+      "nome": "O corpo no mundo dos símbolos e como produção da cultura",
+      "oficial": true,
+      "ordem": 6,
+      "pai": "edf90446484",
+      "tipo": "conteudo"
+    },
+    "edf76139964": {
+      "ativo": true,
+      "nome": "Possibilidades de vivência crítica e emancipada do lazer",
+      "oficial": true,
+      "ordem": 2,
+      "pai": "edf90446484",
+      "tipo": "conteudo"
+    },
+    "edf78565500": {
+      "ativo": true,
+      "nome": "Condicionamentos e esforços físicos",
+      "oficial": true,
+      "ordem": 8,
+      "pai": "edf90446484",
+      "tipo": "conteudo"
+    },
+    "edf79657634": {
+      "ativo": true,
+      "nome": "Corpo e expressão artística e cultural",
+      "oficial": true,
+      "ordem": 5,
+      "pai": "edf90446484",
+      "tipo": "conteudo"
+    },
+    "edf85581856": {
+      "ativo": true,
+      "nome": "O esporte",
+      "oficial": true,
+      "ordem": 9,
+      "pai": "edf90446484",
+      "tipo": "conteudo"
+    },
+    "edf90446484": {
+      "ativo": true,
+      "nome": "Estudo das práticas corporais: a linguagem corporal como integradora social e formadora de identidade",
+      "oficial": true,
+      "ordem": 1,
+      "pai": "edf",
+      "tipo": "capitulo"
+    }
+  },
+  "matriz": "Inep 2026",
+  "nome": "Educação Física",
+  "ordem": 6
+}

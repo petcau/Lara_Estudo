@@ -1,0 +1,77 @@
+{
+  "assunto": "mat018",
+  "atualizadaEm": "2026-12-21T18:45:06.122Z",
+  "cards": [
+    {
+      "apoio": {
+        "figura": {
+          "origem": "modelo",
+          "tipo": "quadrilateros-tipos"
+        }
+      },
+      "destaque": "teste L: AB = BC = CD = DA ;  teste R: Â = B̂ = Ĉ = D̂ = 90° ;  a figura pertence a uma família exatamente quando cumpre todas as exigências dela",
+      "id": "c1",
+      "papel": "ideia",
+      "texto": "Dois testes organizam os paralelogramos notáveis. No teste L, os quatro lados, em cm, têm a mesma medida: AB = BC = CD = DA. No teste R, os quatro ângulos internos medem 90°: Â = B̂ = Ĉ = D̂ = 90°. A definição de cada figura lista só o mínimo obrigatório. Se a figura cumpre todas as exigências de uma família, ela pertence a essa família, mesmo tendo propriedades a mais; se falta uma, não pertence. Por isso, uma figura pode estar em duas famílias ao mesmo tempo. Não exigir é diferente de proibir: uma definição que não pede ângulos de 90° deixa que eles apareçam. Por exemplo, um triângulo de lados 4 cm, 4 cm e 4 cm cumpre a exigência do isósceles (pelo menos dois lados iguais) e a do equilátero (três lados iguais).",
+      "tipo": "texto",
+      "titulo": "A ideia que você precisa"
+    },
+    {
+      "alternativas": {
+        "A": "L e R",
+        "B": "Somente L",
+        "C": "Somente R",
+        "D": "Nem L nem R"
+      },
+      "correta": "D",
+      "feedbackCorreto": "Correto: 5 cm ≠ 8 cm, então falha o teste L; 70° ≠ 90°, então falha o teste R. É um paralelogramo sem nenhuma das exigências extras.",
+      "feedbackErro": "Faça os dois testes separadamente: compare as quatro medidas de lados (teste L) e depois compare cada ângulo com 90° (teste R).",
+      "id": "c2",
+      "papel": "pratica",
+      "pergunta": "Um paralelogramo tem lados de 5 cm, 8 cm, 5 cm e 8 cm e ângulos de 70°, 110°, 70° e 110°. Quais testes ele cumpre?",
+      "tipo": "questao",
+      "titulo": "Teste a ideia"
+    },
+    {
+      "id": "c3",
+      "itens": [
+        {
+          "titulo": "Liste os dados"
+        },
+        {
+          "titulo": "Faça os testes L e R"
+        },
+        {
+          "titulo": "Compare as exigências"
+        },
+        {
+          "titulo": "Escolha o nome"
+        }
+      ],
+      "modelo": "etapas",
+      "papel": "explicacao",
+      "texto": "Cada nome de quadrilátero notável exige uma lista curta de propriedades; o que não está na lista pode acontecer ou não.",
+      "tipo": "esquema",
+      "titulo": "Caminho do raciocínio"
+    },
+    {
+      "id": "c4",
+      "papel": "explicacao",
+      "texto": "Escreva as exigências que o enunciado dá ou pergunta, confronte cada alternativa com elas e lembre que 'não exigir' é diferente de 'proibir'.",
+      "tipo": "texto",
+      "titulo": "Estratégia"
+    },
+    {
+      "id": "c5",
+      "papel": "armadilha",
+      "texto": "Erro comum: achar que uma figura com propriedades extras deixa de pertencer à família mais geral, como dizer que um triângulo de lados 6 cm, 6 cm e 6 cm não é isósceles por ser equilátero. Parece plausível porque, no dia a dia, cada objeto costuma ter um único nome. Está errado porque a definição lista apenas o mínimo obrigatório: quem cumpre essa lista pertence à família, mesmo tendo algo a mais. O raciocínio correto é conferir cada lista de exigências separadamente e aceitar todas as famílias cujas exigências a figura cumpre.",
+      "tipo": "texto",
+      "titulo": "Cuidado com esta armadilha"
+    }
+  ],
+  "editadaPor": "agente",
+  "materia": "mat",
+  "status": "publicada",
+  "titulo": "Identifique o quadrilátero pelas exigências da definição",
+  "versao": 1
+}

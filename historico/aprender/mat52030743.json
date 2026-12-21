@@ -1,0 +1,101 @@
+{
+  "assunto": "mat016",
+  "atualizadaEm": "2026-12-21T18:45:06.121Z",
+  "cards": [
+    {
+      "apoio": {
+        "figura": {
+          "origem": "modelo",
+          "tipo": "triangulo-classificacao"
+        }
+      },
+      "destaque": "Â = B̂ exatamente quando a = b (a oposto a Â, b oposto a B̂)",
+      "id": "c1",
+      "papel": "ideia",
+      "texto": "Num triângulo ABC, chame de a, b e c os lados opostos aos ângulos Â, B̂ e Ĉ; o lado oposto a um ângulo é o que fica de frente para ele, sem tocar seu vértice. Vale Â = B̂ exatamente quando a = b: ângulos de mesma medida ficam de frente para lados de mesma medida. Funciona porque, se Â = B̂, a dobra pela mediatriz de AB leva A sobre B e, como os ângulos ali são iguais, leva o lado b sobre o lado a. Assim, os ângulos dizem quais lados são iguais; para a classificação pelos ângulos, compare o maior ângulo M com 90°. Por exemplo, com ângulos de 50°, 50° e 80°, os lados opostos aos dois ângulos de 50° são iguais, o oposto a 80° é diferente, e M = 80° < 90°.",
+      "tipo": "texto",
+      "titulo": "A ideia que você precisa"
+    },
+    {
+      "alternativas": {
+        "A": "Os opostos aos dois ângulos de 70°",
+        "B": "Os opostos aos ângulos de 40° e de 70°",
+        "C": "Os três lados",
+        "D": "Nenhum par de lados"
+      },
+      "correta": "A",
+      "feedbackCorreto": "Correto: os ângulos congruentes são os de 70°, e os lados opostos a eles são congruentes. O oposto a 40° tem medida diferente.",
+      "feedbackErro": "Procure os ângulos que têm a mesma medida. A relação Â = B̂ ⇔ a = b liga cada um deles ao lado que fica à sua frente.",
+      "id": "c2",
+      "papel": "pratica",
+      "pergunta": "Um triângulo tem ângulos de 40°, 70° e 70°. Quais lados são congruentes?",
+      "tipo": "questao",
+      "titulo": "Teste a ideia"
+    },
+    {
+      "id": "c3",
+      "itens": [
+        {
+          "titulo": "Confira a soma 180°"
+        },
+        {
+          "titulo": "Ângulos iguais → lados"
+        },
+        {
+          "titulo": "Maior ângulo vs 90°"
+        },
+        {
+          "titulo": "Combine"
+        }
+      ],
+      "modelo": "etapas",
+      "papel": "explicacao",
+      "texto": "Quando a pergunta combina duas classificações, cada uma tem seu próprio critério.",
+      "tipo": "esquema",
+      "titulo": "Caminho do raciocínio"
+    },
+    {
+      "id": "c4",
+      "papel": "explicacao",
+      "texto": "Faça duas análises separadas: primeiro, que ângulos são iguais e o que isso diz sobre os lados; depois, como o maior ângulo se compara com 90°. Só aceite a alternativa em que as duas partes estão corretas.",
+      "tipo": "texto",
+      "titulo": "Estratégia"
+    },
+    {
+      "id": "c5",
+      "itens": [
+        {
+          "exemplo": "6, 6 e 9 → isósceles",
+          "texto": "Equilátero: três iguais; isósceles: dois iguais; escaleno: três diferentes.",
+          "titulo": "Pelos lados"
+        },
+        {
+          "exemplo": "45°, 45° e 90° → retângulo",
+          "texto": "Acutângulo: todos menores que 90°; retângulo: um de 90°; obtusângulo: um maior que 90°.",
+          "titulo": "Pelos ângulos"
+        },
+        {
+          "exemplo": "dois lados iguais + um ângulo de 90° → isósceles e retângulo",
+          "texto": "Uma característica de cada grupo pode aparecer ao mesmo tempo.",
+          "titulo": "Classificação completa"
+        }
+      ],
+      "modelo": "comparacao",
+      "papel": "explicacao",
+      "tipo": "esquema",
+      "titulo": "Quadro de consulta"
+    },
+    {
+      "id": "c6",
+      "papel": "armadilha",
+      "texto": "Erro comum: escolher 'equilátero' porque há ângulos repetidos. Parece plausível porque ângulos iguais indicam lados iguais. Está errado porque três lados iguais exigiriam três ângulos iguais, cada um com 180° ÷ 3 = 60°, o que não acontece quando um dos ângulos é diferente dos outros. O raciocínio correto é contar quantos ângulos são iguais: dois ângulos iguais e um diferente dão exatamente dois lados iguais.",
+      "tipo": "texto",
+      "titulo": "Cuidado com esta armadilha"
+    }
+  ],
+  "editadaPor": "agente",
+  "materia": "mat",
+  "status": "publicada",
+  "titulo": "Classifique pelos lados e pelos ângulos separadamente",
+  "versao": 1
+}

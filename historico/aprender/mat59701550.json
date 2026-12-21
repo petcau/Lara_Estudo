@@ -1,0 +1,106 @@
+{
+  "assunto": "mat025",
+  "atualizadaEm": "2026-12-21T18:45:06.124Z",
+  "cards": [
+    {
+      "apoio": {
+        "figura": {
+          "origem": "modelo",
+          "tipo": "volume-capacidade"
+        }
+      },
+      "destaque": "1 m³ = 1.000 L, então C = V × 1.000 L/m³",
+      "id": "c1",
+      "papel": "ideia",
+      "texto": "Para passar de metros cúbicos para litros, multiplique por 1.000, porque cada metro cúbico comporta 1.000 litros. Assim, C = V × 1.000 L/m³, em que V é o volume interno em m³ e C é a capacidade em litros. O fator 1.000 L/m³ quer dizer 1.000 litros para cada metro cúbico. Isso funciona porque 1 m = 10 dm, e essa troca acontece nas três dimensões: 1 m³ = 10 dm × 10 dm × 10 dm = 1.000 dm³. Como 1 dm³ = 1 L, temos 1 m³ = 1.000 L. O volume também pode ser decimal. Nas unidades, m³ se cancela e sobra L. Como o litro é menor que o metro cúbico, o número de litros fica maior. Por exemplo, uma piscina infantil com volume interno de 7 m³ comporta 7 × 1.000 = 7.000 L.",
+      "tipo": "texto",
+      "titulo": "A ideia que você precisa"
+    },
+    {
+      "alternativas": {
+        "A": "45 L",
+        "B": "450 L",
+        "C": "4.500 L",
+        "D": "45.000 L"
+      },
+      "correta": "C",
+      "feedbackCorreto": "Correto: são 1.000 L para cada metro cúbico. Assim, 4,5 m³ × 1.000 L/m³ = 4.500 L.",
+      "feedbackErro": "Use o número de litros de 1 m³ como fator e multiplique por 4,5. Para conferir, divida sua resposta por 1.000: o resultado deve ser 4,5.",
+      "id": "c2",
+      "papel": "pratica",
+      "pergunta": "O tanque de um caminhão-pipa tem volume interno de 4,5 m³. Qual é sua capacidade em litros?",
+      "tipo": "questao",
+      "titulo": "Teste a ideia"
+    },
+    {
+      "id": "c3",
+      "itens": [
+        {
+          "titulo": "Confira se está em m³"
+        },
+        {
+          "titulo": "Lembre os litros de 1 m³"
+        },
+        {
+          "titulo": "Multiplique pelo fator"
+        },
+        {
+          "titulo": "Confira dividindo"
+        }
+      ],
+      "modelo": "etapas",
+      "papel": "explicacao",
+      "texto": "Cada metro cúbico corresponde à mesma quantidade de litros; basta repetir essa quantidade para cada metro cúbico.",
+      "tipo": "esquema",
+      "titulo": "Caminho do raciocínio"
+    },
+    {
+      "id": "c4",
+      "papel": "explicacao",
+      "texto": "Veja se o volume está em m³. Escreva quantos litros correspondem a 1 m³ e multiplique essa quantidade pelo número de metros cúbicos. Confira com a divisão: ela deve devolver o volume inicial.",
+      "tipo": "texto",
+      "titulo": "Estratégia"
+    },
+    {
+      "id": "c5",
+      "itens": [
+        {
+          "exemplo": "5 × 4 × 3 → 60 cm³",
+          "texto": "Volume = comprimento × largura × altura.",
+          "titulo": "Bloco retangular"
+        },
+        {
+          "exemplo": "aresta 3 cm → 27 cm³",
+          "texto": "As três dimensões são iguais: volume = aresta³.",
+          "titulo": "Cubo"
+        },
+        {
+          "exemplo": "5 dm³ → 5 L",
+          "texto": "1 L corresponde exatamente a 1 dm³.",
+          "titulo": "Litro e decímetro"
+        },
+        {
+          "exemplo": "20 000 cm³ → 20 L",
+          "texto": "1 L = 1000 cm³ e 1 m³ = 1000 L.",
+          "titulo": "Conversões"
+        }
+      ],
+      "modelo": "comparacao",
+      "papel": "explicacao",
+      "tipo": "esquema",
+      "titulo": "Quadro de consulta"
+    },
+    {
+      "id": "c6",
+      "papel": "armadilha",
+      "texto": "Erro comum: trocar o fator 1.000 por 100 ou por 10.000. No exemplo da piscina, responder 700 L ou 70.000 L. Parece plausível porque todos esses fatores são potências de 10 e só muda a quantidade de zeros; além disso, 100 = 10 × 10 aparece na conversão de m² para dm². Está errado porque o volume tem três dimensões: 100 leva em conta só duas, e 10.000 usa um fator 10 a mais. O raciocínio correto é usar o fator 10 uma vez por dimensão: 10 × 10 × 10 = 1.000. Assim, 7 m³ correspondem a 7.000 L.",
+      "tipo": "texto",
+      "titulo": "Cuidado com esta armadilha"
+    }
+  ],
+  "editadaPor": "agente",
+  "materia": "mat",
+  "status": "publicada",
+  "titulo": "Passe de metros cúbicos para litros",
+  "versao": 1
+}

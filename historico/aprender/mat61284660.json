@@ -1,0 +1,101 @@
+{
+  "assunto": "mat019",
+  "atualizadaEm": "2026-12-21T18:45:06.123Z",
+  "cards": [
+    {
+      "apoio": {
+        "figura": {
+          "origem": "modelo",
+          "tipo": "poligono-angulos"
+        }
+      },
+      "destaque": "n · aₑ = 360°,  logo  aₑ = 360° ÷ n; n = 360° ÷ aₑ",
+      "id": "c1",
+      "papel": "ideia",
+      "texto": "Ao contornar um polígono convexo, você vira em cada vértice pelo ângulo externo, e esses giros somam uma volta completa, 360°. Num polígono regular de n lados, os n ângulos externos são iguais; se cada um mede aₑ, então n · aₑ = 360°. Daí saem duas contas: aₑ = 360° ÷ n, quando você conhece o número de lados, e n = 360° ÷ aₑ, quando conhece o ângulo externo. Os ângulos ficam em graus, e n é uma contagem. Essas contas só valem para polígonos regulares, em que todos os giros são iguais. Por exemplo, num eneágono regular (n = 9), cada ângulo externo mede aₑ = 360° ÷ 9 = 40°; no caminho inverso, se aₑ = 40°, então n = 360° ÷ 40° = 9 lados.",
+      "tipo": "texto",
+      "titulo": "A ideia que você precisa"
+    },
+    {
+      "alternativas": {
+        "A": "14 lados",
+        "B": "16 lados",
+        "C": "18 lados",
+        "D": "22 lados"
+      },
+      "correta": "C",
+      "feedbackCorreto": "Correto: como os n ângulos externos iguais somam 360°, n = 360° ÷ 20° = 18 lados.",
+      "feedbackErro": "A soma de todos os ângulos externos de qualquer polígono convexo é 360°. Divida 360° pela medida de um ângulo externo (20°) para obter o número de lados.",
+      "id": "c2",
+      "papel": "pratica",
+      "pergunta": "Cada ângulo externo de um polígono regular mede 20°. Quantos lados ele possui?",
+      "tipo": "questao",
+      "titulo": "Teste a ideia"
+    },
+    {
+      "id": "c3",
+      "itens": [
+        {
+          "titulo": "Fixe a soma externa em 360°"
+        },
+        {
+          "titulo": "Identifique n ou aₑ"
+        },
+        {
+          "titulo": "Divida 360° pelo dado"
+        },
+        {
+          "titulo": "Confira multiplicando n · aₑ"
+        }
+      ],
+      "modelo": "etapas",
+      "papel": "explicacao",
+      "texto": "Ao contornar qualquer polígono convexo, a soma dos ângulos externos vale sempre uma volta completa (360°); quando o polígono é regular, todos esses giros são iguais.",
+      "tipo": "esquema",
+      "titulo": "Caminho do raciocínio"
+    },
+    {
+      "id": "c4",
+      "papel": "explicacao",
+      "texto": "Verifique se o polígono é regular. Se conhecer o número de lados n, divida 360° por n para achar cada ângulo externo. Se conhecer a medida aₑ de um ângulo externo, divida 360° por aₑ para encontrar n, e confira multiplicando n · aₑ = 360°.",
+      "tipo": "texto",
+      "titulo": "Estratégia"
+    },
+    {
+      "id": "c5",
+      "itens": [
+        {
+          "exemplo": "hexágono → 720°",
+          "texto": "S = (n − 2) × 180°, pois o polígono se divide em n − 2 triângulos.",
+          "titulo": "Soma dos internos"
+        },
+        {
+          "exemplo": "hexágono regular → 120°",
+          "texto": "Divida a soma interna por n.",
+          "titulo": "Cada interno regular"
+        },
+        {
+          "exemplo": "octógono regular → 45°",
+          "texto": "A soma é sempre 360°. No regular, cada externo mede 360° ÷ n.",
+          "titulo": "Ângulos externos"
+        }
+      ],
+      "modelo": "comparacao",
+      "papel": "explicacao",
+      "tipo": "esquema",
+      "titulo": "Quadro de consulta"
+    },
+    {
+      "id": "c6",
+      "papel": "armadilha",
+      "texto": "Erro comum: dividir 180° por n em vez de 360° por n, ou acreditar que a soma dos ângulos externos varia com o número de lados. Parece plausível porque 180° é a soma dos ângulos de um triângulo e na soma interna mais lados aumentam o total. Está errado porque a volta completa do contorno é sempre 360°, independentemente de n; no eneágono regular (n = 9), fazer 180° ÷ 9 daria 20°, que somado 9 vezes dá apenas 180° e não fecha o contorno. O raciocínio correto é partir sempre de 360° ÷ n.",
+      "tipo": "texto",
+      "titulo": "Cuidado com esta armadilha"
+    }
+  ],
+  "editadaPor": "agente",
+  "materia": "mat",
+  "status": "publicada",
+  "titulo": "Divida a volta completa de 360° pelos lados do polígono regular",
+  "versao": 1
+}

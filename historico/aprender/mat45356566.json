@@ -1,0 +1,101 @@
+{
+  "assunto": "mat028",
+  "atualizadaEm": "2026-12-21T18:45:06.122Z",
+  "cards": [
+    {
+      "apoio": {
+        "figura": {
+          "origem": "modelo",
+          "tipo": "losango"
+        }
+      },
+      "destaque": "A = (D · d) ÷ 2; 2 · A = D · d",
+      "id": "c1",
+      "papel": "ideia",
+      "texto": "A área de um losango vale A = (D · d) ÷ 2, em que D é a diagonal maior e d, a menor. Desenhe em volta dele um retângulo que passa pelos quatro vértices, com lados paralelos às diagonais; esse retângulo tem lados D e d, logo área D · d. As diagonais dividem o losango em quatro triângulos, e cada canto do retângulo que fica de fora é igual a um deles. Logo, qualquer losango ocupa metade do retângulo. Com D e d em cm ou m, a área fica em cm² ou m². Por exemplo, com D = 15 cm e d = 6 cm, A = (15 · 6) ÷ 2 = 90 ÷ 2 = 45 cm². No caminho inverso, 2 · A = D · d: se A = 45 cm² e D = 15 cm, então d = 90 ÷ 15 = 6 cm.",
+      "tipo": "texto",
+      "titulo": "A ideia que você precisa"
+    },
+    {
+      "alternativas": {
+        "A": "27 m²",
+        "B": "55 m²",
+        "C": "110 m²",
+        "D": "220 m²"
+      },
+      "correta": "B",
+      "feedbackCorreto": "Correto: multiplicando as diagonais e dividindo por 2, obtém-se A = (22 · 5) ÷ 2 = 110 ÷ 2 = 55 m².",
+      "feedbackErro": "Multiplique as duas diagonais e divida o produto por 2. Somar 22 + 5 (27) não mede superfície, e 110 m² é a área do retângulo inteiro D · d antes de dividir por 2.",
+      "id": "c2",
+      "papel": "pratica",
+      "pergunta": "Um losango tem diagonais medindo 22 m e 5 m. Qual é a sua área?",
+      "tipo": "questao",
+      "titulo": "Teste a ideia"
+    },
+    {
+      "id": "c3",
+      "itens": [
+        {
+          "titulo": "Identifique D e d"
+        },
+        {
+          "titulo": "Multiplique D · d"
+        },
+        {
+          "titulo": "Divida por 2 (ou dobre A)"
+        },
+        {
+          "titulo": "Confira a unidade"
+        }
+      ],
+      "modelo": "etapas",
+      "papel": "explicacao",
+      "texto": "As diagonais do losango cruzam-se em ângulo reto (90°) e o dividem em quatro triângulos retângulos iguais, que juntos formam metade do retângulo envolvido pelas diagonais.",
+      "tipo": "esquema",
+      "titulo": "Caminho do raciocínio"
+    },
+    {
+      "id": "c4",
+      "papel": "explicacao",
+      "texto": "Para achar a área, multiplique a diagonal maior pela menor e divida o produto por 2. Para descobrir uma diagonal a partir da área, primeiro dobre a área (2 · A) e depois divida pela diagonal conhecida.",
+      "tipo": "texto",
+      "titulo": "Estratégia"
+    },
+    {
+      "id": "c5",
+      "itens": [
+        {
+          "exemplo": "quatro lados de 5 cm",
+          "texto": "Os quatro lados possuem a mesma medida.",
+          "titulo": "Lados"
+        },
+        {
+          "exemplo": "D = 8 cm e d = 6 cm; cruzamento de 90°",
+          "texto": "São perpendiculares, cortam-se ao meio e bissetam os ângulos do losango.",
+          "titulo": "Diagonais"
+        },
+        {
+          "exemplo": "D = 8 e d = 6 → área 24",
+          "texto": "Multiplique a diagonal maior pela menor e divida por 2.",
+          "titulo": "Área"
+        }
+      ],
+      "modelo": "comparacao",
+      "papel": "explicacao",
+      "tipo": "esquema",
+      "titulo": "Quadro de consulta"
+    },
+    {
+      "id": "c6",
+      "papel": "armadilha",
+      "texto": "Erro comum: esquecer de dividir por 2 no cálculo direto (obtendo D · d) ou esquecer de dobrar a área no cálculo inverso (fazendo A ÷ D). Parece plausível porque D e d lembram base e altura de um retângulo. Está errado porque o retângulo de lados D e d envolve o losango com quatro triângulos sobrando fora, exatamente iguais aos quatro de dentro: para D = 9 cm e d = 4 cm, 9 · 4 = 36 cm² é o dobro da área real (18 cm²), e fazer 18 ÷ 9 daria 2 cm (metade da diagonal d = 4 cm). O raciocínio correto é manter sempre a divisão por 2 na ida e a multiplicação por 2 na volta.",
+      "tipo": "texto",
+      "titulo": "Cuidado com esta armadilha"
+    }
+  ],
+  "editadaPor": "agente",
+  "materia": "mat",
+  "status": "publicada",
+  "titulo": "Calcule metade do produto das duas diagonais do losango",
+  "versao": 1
+}

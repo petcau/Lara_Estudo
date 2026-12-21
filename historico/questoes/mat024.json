@@ -1,0 +1,115 @@
+{
+  "materia": "mat",
+  "questoes": {
+    "mat02435982": {
+      "alternativas": {
+        "A": "cm",
+        "B": "cm²",
+        "C": "cm³",
+        "D": "L²"
+      },
+      "aprender": "mat75522566",
+      "atualizadaEm": "2026-12-21T18:45:06.123Z",
+      "chavesAntigas": {
+        "desempenho": "Geometria — 8º ano|||Revisão complementar — Áreas, capacidade e volume|||Áreas, capacidade e volume|||Qual é a unidade adequada para o volume de uma caixa?",
+        "prova": "Qual é a unidade adequada para o volume de uma caixa?"
+      },
+      "correta": "C",
+      "editadaPor": "agente",
+      "enunciado": "Qual é a unidade adequada para o volume de uma caixa?",
+      "explicacao": "Volume ocupa três dimensões e usa unidades cúbicas, como cm³.",
+      "figura": {
+        "dados": {
+          "altura": "altura",
+          "comprimento": "comprimento",
+          "largura": "largura",
+          "preenchimento": "espaço ocupado"
+        },
+        "origem": "questao",
+        "tipo": "bloco"
+      },
+      "nivel": "Fácil",
+      "resolucao": [
+        {
+          "explicacao": "O volume é a medida do espaço que a caixa ocupa, representada pelo bloco da figura. Esse espaço se estende em três direções: comprimento, largura e altura.",
+          "expressao": "comprimento, largura e altura",
+          "foco": "comprimento, largura e altura",
+          "titulo": "Veja em quantas direções a caixa se estende"
+        },
+        {
+          "explicacao": "Medir um volume é contar quantos cubinhos iguais cabem no espaço. A única unidade de comprimento das alternativas é o centímetro (cm), então usamos cubinhos de 1 cm de aresta, isto é, de lado. Comprimento × largura conta os cubinhos de uma camada, e a altura conta quantas camadas há; por isso, o volume é o produto das três medidas. As unidades também se multiplicam.",
+          "expressao": "unidade do volume: cm × cm × cm",
+          "foco": "cm × cm × cm",
+          "titulo": "Meça o volume com cubinhos"
+        },
+        {
+          "explicacao": "O fator cm aparece três vezes, uma para cada dimensão, e isso se escreve cm³, o centímetro cúbico. As outras não servem: cm mede comprimento e cm² mede área. Já o litro é, ele próprio, uma unidade de volume; por isso, L² seria um volume multiplicado por outro volume, e não é unidade de volume nem de capacidade.",
+          "expressao": "Alternativa C — cm³",
+          "foco": "cm³",
+          "titulo": "Nomeie a unidade e conclua"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Conceitos",
+        "Problemas"
+      ],
+      "versao": 1
+    },
+    "mat02442000": {
+      "alternativas": {
+        "A": "Metro",
+        "B": "Metro quadrado",
+        "C": "Metro cúbico",
+        "D": "Litro"
+      },
+      "aprender": "mat14581099",
+      "atualizadaEm": "2026-12-21T18:45:06.123Z",
+      "chavesAntigas": {
+        "desempenho": "Geometria — 8º ano|||Revisão complementar — Áreas, capacidade e volume|||Áreas, capacidade e volume|||Qual é a unidade adequada para medir a área de uma sala?",
+        "prova": "Qual é a unidade adequada para medir a área de uma sala?"
+      },
+      "correta": "B",
+      "editadaPor": "agente",
+      "enunciado": "Qual é a unidade adequada para medir a área de uma sala?",
+      "explicacao": "Área mede superfície e usa unidades quadradas, como m².",
+      "figura": {
+        "dados": {
+          "altura": "largura",
+          "base": "comprimento",
+          "interno": "superfície da sala"
+        },
+        "origem": "questao",
+        "tipo": "retangulo"
+      },
+      "nivel": "Fácil",
+      "resolucao": [
+        {
+          "explicacao": "A área de uma sala é a medida da superfície do piso, representado pelo retângulo da figura. Essa superfície se estende em duas direções: o comprimento e a largura. A altura da sala, do chão ao teto, não faz parte do piso.",
+          "expressao": "piso: comprimento e largura",
+          "foco": "comprimento e largura",
+          "titulo": "Veja em quantas direções o piso se estende"
+        },
+        {
+          "explicacao": "Medir uma área é contar quantos quadrados iguais cabem na superfície. Para uma sala, o comprimento e a largura costumam ser medidos em metros, então usamos quadrados de 1 m de lado. O comprimento diz quantos quadrados cabem em uma fileira, e a largura diz quantas fileiras há; por isso, a área é comprimento × largura. Nesse produto, as unidades também se multiplicam.",
+          "expressao": "unidade da área: m × m",
+          "foco": "m × m",
+          "titulo": "Meça a área com quadrados"
+        },
+        {
+          "explicacao": "O produto m × m se escreve m², e o expoente 2 indica as duas dimensões do piso. Essa unidade, o metro quadrado, é a área de um quadrado com 1 m de lado. As outras não servem: o metro mede comprimento, o metro cúbico mede volume e o litro mede capacidade.",
+          "expressao": "Alternativa B — Metro quadrado",
+          "foco": "Metro quadrado",
+          "titulo": "Dê nome à unidade e conclua"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Conceitos",
+        "Problemas"
+      ],
+      "versao": 1
+    }
+  },
+  "textos": {}
+}

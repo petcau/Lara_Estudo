@@ -1,0 +1,101 @@
+{
+  "assunto": "mat020",
+  "atualizadaEm": "2026-12-21T18:45:06.128Z",
+  "cards": [
+    {
+      "apoio": {
+        "figura": {
+          "origem": "modelo",
+          "tipo": "hexagono-inscrito-angulos"
+        }
+      },
+      "destaque": "α = 360° ÷ 6 = 60°;   β = (180° − α) ÷ 2 = 60°",
+      "id": "c1",
+      "papel": "ideia",
+      "texto": "Num hexágono regular inscrito, todos os vértices estão na circunferência, então cada segmento do centro até um vértice é um raio. Esses raios dividem a volta em seis ângulos centrais iguais; chamando cada um de α, temos α = 360° ÷ 6 = 60°. Escolha dois vértices vizinhos e ligue-os ao centro: forma-se um triângulo com dois lados iguais, pois ambos são raios. Num triângulo assim, os ângulos opostos aos lados iguais também são iguais; chame cada um de β. Como os três ângulos somam 180°, sobram 180° − α para os dois, e β = (180° − α) ÷ 2 = 60°. Essas contas usam só ângulos, em graus, e o mesmo método vale para qualquer polígono regular inscrito. Para comparar, num octógono regular inscrito, α = 360° ÷ 8 = 45° e β = (180° − 45°) ÷ 2 = 67,5°.",
+      "tipo": "texto",
+      "titulo": "A ideia que você precisa"
+    },
+    {
+      "alternativas": {
+        "A": "30°",
+        "B": "60°",
+        "C": "90°",
+        "D": "120°"
+      },
+      "correta": "B",
+      "feedbackCorreto": "Correto. Os seis ângulos centrais iguais completam os 360 graus de uma volta.",
+      "feedbackErro": "Divida os 360 graus da volta completa igualmente pelos seis setores.",
+      "id": "c2",
+      "papel": "pratica",
+      "pergunta": "Um hexágono regular divide a circunferência em seis setores centrais iguais. Qual é a medida de cada ângulo central?",
+      "tipo": "questao",
+      "titulo": "Teste a ideia"
+    },
+    {
+      "id": "c3",
+      "itens": [
+        {
+          "titulo": "seis partes iguais"
+        },
+        {
+          "titulo": "360° na volta"
+        },
+        {
+          "titulo": "raios consecutivos"
+        },
+        {
+          "titulo": "ângulos do triângulo central"
+        }
+      ],
+      "modelo": "etapas",
+      "papel": "explicacao",
+      "texto": "Derive os ângulos do triângulo central antes de comparar os segmentos da construção.",
+      "tipo": "esquema",
+      "titulo": "Caminho do raciocínio"
+    },
+    {
+      "id": "c4",
+      "papel": "explicacao",
+      "texto": "Divida a volta pelos seis setores e use os ângulos iguais e a soma de 180° no triângulo central.",
+      "tipo": "texto",
+      "titulo": "Estratégia"
+    },
+    {
+      "id": "c5",
+      "itens": [
+        {
+          "exemplo": "α = 360° ÷ 6 = 60°",
+          "texto": "Os seis ângulos centrais iguais dividem a volta de 360°.",
+          "titulo": "Volta completa"
+        },
+        {
+          "exemplo": "α = 60°; soma interna = 180°",
+          "texto": "Dois lados que partem do centro são raios; os ângulos opostos a eles são iguais.",
+          "titulo": "Triângulo central"
+        },
+        {
+          "exemplo": "β = (180° − α) ÷ 2 = 60°",
+          "texto": "Divida igualmente a medida que resta depois do ângulo central.",
+          "titulo": "Ângulos da base"
+        }
+      ],
+      "modelo": "comparacao",
+      "papel": "explicacao",
+      "tipo": "esquema",
+      "titulo": "Quadro de consulta"
+    },
+    {
+      "id": "c6",
+      "papel": "armadilha",
+      "texto": "Erro comum: usar o diâmetro no lugar do segmento entre vértices consecutivos. Parece plausível porque ambos são cordas. Está errado porque o diâmetro atravessa o centro e liga vértices opostos, enquanto o lado liga vértices vizinhos. O raciocínio correto é identificar o setor central e usar as propriedades do triângulo formado.",
+      "tipo": "texto",
+      "titulo": "Cuidado com esta armadilha"
+    }
+  ],
+  "editadaPor": "agente",
+  "materia": "mat",
+  "status": "publicada",
+  "titulo": "Use o raio para compreender o hexágono inscrito",
+  "versao": 1
+}

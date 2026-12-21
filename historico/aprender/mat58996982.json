@@ -1,0 +1,77 @@
+{
+  "assunto": "mat019",
+  "atualizadaEm": "2026-12-21T18:45:06.123Z",
+  "cards": [
+    {
+      "apoio": {
+        "figura": {
+          "origem": "modelo",
+          "tipo": "poligono-angulos"
+        }
+      },
+      "destaque": "S = T × 180°, em que T é o número de triângulos formados a partir de um vértice",
+      "id": "c1",
+      "papel": "ideia",
+      "texto": "Escolha um vértice V de um polígono convexo de n lados e trace todas as diagonais que saem dele. O polígono fica dividido em T triângulos que não se sobrepõem, e os ângulos desses triângulos preenchem exatamente os ângulos internos do polígono. Como os ângulos de cada triângulo somam 180°, a soma S dos ângulos internos do polígono é S = T × 180°, em graus. Para contar T, olhe os lados: os dois lados que tocam V não ficam de frente para ele, mas cada um dos outros lados forma com V um triângulo diferente. Isso vale para qualquer polígono convexo. Por exemplo, num decágono, 2 lados tocam V e os outros 8 formam T = 8 triângulos, então S = 8 × 180° = 1.440°.",
+      "tipo": "texto",
+      "titulo": "A ideia que você precisa"
+    },
+    {
+      "alternativas": {
+        "A": "4 triângulos",
+        "B": "5 triângulos",
+        "C": "6 triângulos",
+        "D": "7 triângulos"
+      },
+      "correta": "B",
+      "feedbackCorreto": "Correto: dos 7 lados do heptágono, 2 encostam no vértice escolhido; os outros 5 lados fecham 5 triângulos com esse vértice.",
+      "feedbackErro": "Conte os lados que não encostam no vértice escolhido: os 2 lados vizinhos partem desse vértice e não fecham triângulos opostos a ele.",
+      "id": "c2",
+      "papel": "pratica",
+      "pergunta": "Traçando todas as diagonais que partem de um único vértice de um heptágono (7 lados), em quantos triângulos o polígono fica dividido?",
+      "tipo": "questao",
+      "titulo": "Teste a ideia"
+    },
+    {
+      "id": "c3",
+      "itens": [
+        {
+          "titulo": "Fixe um vértice V"
+        },
+        {
+          "titulo": "Trace as diagonais de V"
+        },
+        {
+          "titulo": "Conte T triângulos"
+        },
+        {
+          "titulo": "Multiplique T por 180°"
+        }
+      ],
+      "modelo": "etapas",
+      "papel": "explicacao",
+      "texto": "Traçando todas as diagonais que partem de um único vértice, o polígono se divide em triângulos cujos ângulos internos preenchem exatamente os ângulos do polígono.",
+      "tipo": "esquema",
+      "titulo": "Caminho do raciocínio"
+    },
+    {
+      "id": "c4",
+      "papel": "explicacao",
+      "texto": "Desenhe ou imagine um vértice V, elimine os 2 lados que chegam diretamente a V e conte quantos lados restam para fechar T triângulos; depois multiplique T por 180°.",
+      "tipo": "texto",
+      "titulo": "Estratégia"
+    },
+    {
+      "id": "c5",
+      "papel": "armadilha",
+      "texto": "Erro comum: multiplicar n diretamente por 180°, obtendo por exemplo 6 × 180° = 1080° para o hexágono. Parece plausível porque o polígono tem n lados, sugerindo n triângulos. Está errado porque, na divisão a partir de um vértice da borda, os dois lados que tocam V já pertencem aos primeiros triângulos e não formam bases extras (e, se alguém dividir ligando todos os vértices ao centro, haverá n triângulos, mas é preciso descontar os 360° do centro, o que dá o mesmo resultado). O raciocínio correto é contar apenas os lados que não encostam em V.",
+      "tipo": "texto",
+      "titulo": "Cuidado com esta armadilha"
+    }
+  ],
+  "editadaPor": "agente",
+  "materia": "mat",
+  "status": "publicada",
+  "titulo": "Decomponha o polígono em triângulos a partir de um vértice",
+  "versao": 1
+}

@@ -1,0 +1,101 @@
+{
+  "assunto": "mat019",
+  "atualizadaEm": "2026-12-21T18:45:06.123Z",
+  "cards": [
+    {
+      "apoio": {
+        "figura": {
+          "origem": "modelo",
+          "tipo": "poligono-regular"
+        }
+      },
+      "destaque": "polígono regular = equilátero (lados de mesma medida) + equiângulo (ângulos de mesma medida)",
+      "id": "c1",
+      "papel": "ideia",
+      "texto": "Um polígono é regular quando cumpre duas condições ao mesmo tempo. Ele é equilátero, ou seja, todos os lados têm a mesma medida, e equiângulo, ou seja, todos os ângulos internos têm a mesma medida. A partir de 4 lados, uma condição sozinha não basta. Dá para manter os lados iguais e entortar os cantos, como ao inclinar um quadrado até virar um losango. Também dá para manter os cantos em 90° e esticar dois lados, como num retângulo. Só no triângulo três lados iguais já obrigam os três ângulos a medir 60°. Os lados são medidos em cm ou m, e os ângulos em graus. Por exemplo, um losango com lados de 5 cm e ângulos de 60° e 120° é equilátero, mas não é regular; um quadrado de lado 5 cm, com quatro ângulos de 90°, é regular.",
+      "tipo": "texto",
+      "titulo": "A ideia que você precisa"
+    },
+    {
+      "alternativas": {
+        "A": "Regular, pois possui todos os lados com a mesma medida",
+        "B": "Irregular, pois embora seja equilátero não é equiângulo",
+        "C": "Regular, pois a soma dos ângulos internos vale 360°",
+        "D": "Irregular, pois todo polígono regular precisa ter ângulos de 90°"
+      },
+      "correta": "B",
+      "feedbackCorreto": "Correto: ter os lados iguais torna a figura equilátera, mas como 70° ≠ 110°, ela não é equiângula e, portanto, não é regular.",
+      "feedbackErro": "Lembre que ser regular exige duas condições ao mesmo tempo: lados de mesma medida e aberturas internas de mesma medida. Verifique se ambas se cumprem aqui.",
+      "id": "c2",
+      "papel": "pratica",
+      "pergunta": "Um quadrilátero tem os quatro lados medindo 6 cm, mas dois de seus ângulos internos medem 70° e os outros dois medem 110°. Esse polígono é:",
+      "tipo": "questao",
+      "titulo": "Teste a ideia"
+    },
+    {
+      "id": "c3",
+      "itens": [
+        {
+          "titulo": "Confira os lados"
+        },
+        {
+          "titulo": "Confira os ângulos"
+        },
+        {
+          "titulo": "Exija ambos juntos"
+        },
+        {
+          "titulo": "Decida se é regular"
+        }
+      ],
+      "modelo": "etapas",
+      "papel": "explicacao",
+      "texto": "Não basta o contorno ter lados de mesma medida, nem os cantos terem a mesma abertura: a regularidade exige os dois critérios ao mesmo tempo.",
+      "tipo": "esquema",
+      "titulo": "Caminho do raciocínio"
+    },
+    {
+      "id": "c4",
+      "papel": "explicacao",
+      "texto": "Teste as duas condições em passos separados: primeiro verifique se todos os lados são iguais; depois verifique se todos os ângulos internos são iguais. Só classifique como regular quando as duas respostas forem sim.",
+      "tipo": "texto",
+      "titulo": "Estratégia"
+    },
+    {
+      "id": "c5",
+      "itens": [
+        {
+          "exemplo": "hexágono com seis lados de 4 cm",
+          "texto": "Todos os lados têm a mesma medida.",
+          "titulo": "Equilátero"
+        },
+        {
+          "exemplo": "hexágono com seis ângulos de 120°",
+          "texto": "Todos os ângulos internos têm a mesma medida.",
+          "titulo": "Equiângulo"
+        },
+        {
+          "exemplo": "lado 4 cm + ângulo 120° em todos",
+          "texto": "Precisa ser equilátero e equiângulo ao mesmo tempo.",
+          "titulo": "Regular"
+        }
+      ],
+      "modelo": "comparacao",
+      "papel": "explicacao",
+      "tipo": "esquema",
+      "titulo": "Quadro de consulta"
+    },
+    {
+      "id": "c6",
+      "papel": "armadilha",
+      "texto": "Erro comum: concluir que qualquer figura de lados iguais (como um losango) é regular, ou que todo polígono regular precisa ter ângulos retos (90°). Parece plausível porque o quadrado, o regular mais familiar, tem quatro lados iguais e ângulos de 90°. Está errado porque um polígono regular pode ter qualquer ângulo igual em todos os vértices (como 60° no triângulo equilátero ou 120° no hexágono regular), e um losango com ângulos diferentes falha na condição de ser equiângulo. O raciocínio correto é exigir equilátero e equiângulo simultaneamente.",
+      "tipo": "texto",
+      "titulo": "Cuidado com esta armadilha"
+    }
+  ],
+  "editadaPor": "agente",
+  "materia": "mat",
+  "status": "publicada",
+  "titulo": "Verifique as duas igualdades que definem o polígono regular",
+  "versao": 1
+}

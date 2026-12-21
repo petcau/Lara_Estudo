@@ -1,0 +1,101 @@
+{
+  "assunto": "mat049",
+  "atualizadaEm": "2026-12-21T18:45:06.124Z",
+  "cards": [
+    {
+      "apoio": {
+        "figura": {
+          "origem": "modelo",
+          "tipo": "circulo-area"
+        }
+      },
+      "destaque": "A = πr², com r = raio (unidade de comprimento) e A = área (unidade ao quadrado)",
+      "id": "c1",
+      "papel": "ideia",
+      "texto": "A área de um círculo mede a superfície de dentro, enquanto o comprimento da circunferência mede só o contorno. Se r é o raio, isto é, a distância do centro até a borda, a área A é dada por A = πr². Nela, π vale cerca de 3,14 ou o valor indicado no enunciado. Para entender, corte o círculo em muitas fatias finas e encaixe-as alternando as pontas: elas formam quase um retângulo de altura r e base igual à metade do contorno; como o contorno mede 2πr, essa base mede πr. Assim, a área é πr · r = πr². O raio fica em unidade de comprimento, como cm, e a área em unidade ao quadrado, como cm². Por exemplo, com π = 3,14 e r = 2,5 cm, A = 3,14 × 6,25 = 19,625 cm².",
+      "tipo": "texto",
+      "titulo": "A ideia que você precisa"
+    },
+    {
+      "alternativas": {
+        "A": "6,28 cm²",
+        "B": "12,56 cm²",
+        "C": "18,84 cm²",
+        "D": "25,12 cm²"
+      },
+      "correta": "B",
+      "feedbackCorreto": "Certo. O quadrado de 2 cm é 4 cm² e 3,14 × 4 cm² = 12,56 cm².",
+      "feedbackErro": "Eleve o raio ao quadrado e use a relação A = πr²; a unidade da resposta é cm².",
+      "id": "c2",
+      "papel": "pratica",
+      "pergunta": "Use π = 3,14. Qual é a área de um círculo de raio 2 cm?",
+      "tipo": "questao",
+      "titulo": "Teste a ideia"
+    },
+    {
+      "id": "c3",
+      "itens": [
+        {
+          "titulo": "área da superfície"
+        },
+        {
+          "titulo": "raio r"
+        },
+        {
+          "titulo": "elevar ao quadrado"
+        },
+        {
+          "titulo": "A = πr²"
+        }
+      ],
+      "modelo": "etapas",
+      "papel": "explicacao",
+      "texto": "Diferencie a superfície preenchida do contorno e use a relação da área.",
+      "tipo": "esquema",
+      "titulo": "Caminho do raciocínio"
+    },
+    {
+      "id": "c4",
+      "papel": "explicacao",
+      "texto": "Separe superfície de contorno; para a área, eleve o raio ao quadrado e multiplique por π.",
+      "tipo": "texto",
+      "titulo": "Estratégia"
+    },
+    {
+      "id": "c5",
+      "itens": [
+        {
+          "exemplo": "diâmetro 10 cm → raio 5 cm",
+          "texto": "Segmento do centro até a borda. É metade do diâmetro.",
+          "titulo": "Raio"
+        },
+        {
+          "exemplo": "r = 3 e π = 3,14 → 28,26 cm²",
+          "texto": "A = π × r². Primeiro eleve o raio ao quadrado.",
+          "titulo": "Área"
+        },
+        {
+          "exemplo": "r = 3 cm → C = 18,84 cm",
+          "texto": "É apenas o contorno e usa C = 2πr; não confunda com a área interna.",
+          "titulo": "Circunferência"
+        }
+      ],
+      "modelo": "comparacao",
+      "papel": "explicacao",
+      "tipo": "esquema",
+      "titulo": "Quadro de consulta"
+    },
+    {
+      "id": "c6",
+      "papel": "armadilha",
+      "texto": "Erro comum: tratar o comprimento do contorno como se fosse a área. Parece plausível porque as duas medidas envolvem o raio e π. Está errado porque o contorno é uma medida linear; a área mede uma superfície e tem unidade ao quadrado. O raciocínio correto é identificar se a pergunta trata da superfície ou do contorno antes de escolher uma relação.",
+      "tipo": "texto",
+      "titulo": "Cuidado com esta armadilha"
+    }
+  ],
+  "editadaPor": "agente",
+  "materia": "mat",
+  "status": "publicada",
+  "titulo": "Entenda a área do círculo",
+  "versao": 1
+}

@@ -1,0 +1,77 @@
+{
+  "assunto": "mat019",
+  "atualizadaEm": "2026-12-21T18:45:06.123Z",
+  "cards": [
+    {
+      "apoio": {
+        "figura": {
+          "origem": "modelo",
+          "tipo": "poligono-diagonais"
+        }
+      },
+      "destaque": "AB é diagonal quando A e B são vértices que não são vizinhos;  diagonais que saem de cada vértice = n − 3",
+      "id": "c1",
+      "papel": "ideia",
+      "texto": "Ao percorrer o contorno de um polígono de n vértices, cada vértice se liga por lados somente aos seus dois vizinhos imediatos. Um segmento que une esse vértice a outro vértice que não seja vizinho é uma diagonal: ele não caminha pela borda, e sim atravessa a figura. Assim, a diagonal tem as duas pontas em vértices e não coincide com um lado. Descontando o próprio vértice e os dois vizinhos, sobram n − 3 vértices, então saem n − 3 diagonais de cada vértice, uma contagem sem unidade. Isso vale a partir de 4 lados; no triângulo, todos os vértices são vizinhos e não há diagonais. Por exemplo, no heptágono ABCDEFG, os vizinhos de A são B e G, que formam lados; com C, D, E e F, o vértice A forma as diagonais AC, AD, AE e AF.",
+      "tipo": "texto",
+      "titulo": "A ideia que você precisa"
+    },
+    {
+      "alternativas": {
+        "A": "AC",
+        "B": "AD",
+        "C": "AE",
+        "D": "BD"
+      },
+      "correta": "C",
+      "feedbackCorreto": "Correto: no contorno A-B-C-D-E, E é vizinho imediato de A, portanto AE é um lado do pentágono, não uma diagonal.",
+      "feedbackErro": "Observe a ordem dos vértices ao longo da borda fechada: os dois vizinhos imediatos de A formam lados com A; só os outros vértices formam diagonais.",
+      "id": "c2",
+      "papel": "pratica",
+      "pergunta": "Considere um pentágono de vértices em sequência A, B, C, D e E. Partindo do vértice A, qual dos segmentos abaixo pertence ao contorno (é um lado) e NÃO é uma diagonal?",
+      "tipo": "questao",
+      "titulo": "Teste a ideia"
+    },
+    {
+      "id": "c3",
+      "itens": [
+        {
+          "titulo": "Escolha um vértice"
+        },
+        {
+          "titulo": "Identifique os vizinhos"
+        },
+        {
+          "titulo": "Descarte os lados"
+        },
+        {
+          "titulo": "Ligue os demais"
+        }
+      ],
+      "modelo": "etapas",
+      "papel": "explicacao",
+      "texto": "Todo segmento traçado entre vértices de um polígono ou faz parte da borda fechada ou atravessa a figura ligando vértices afastados.",
+      "tipo": "esquema",
+      "titulo": "Caminho do raciocínio"
+    },
+    {
+      "id": "c4",
+      "papel": "explicacao",
+      "texto": "Liste os vértices na ordem em que aparecem no contorno, localize os dois vizinhos imediatos do vértice escolhido (esses formam lados) e verifique se os extremos do segmento dado são vértices do polígono que não são vizinhos.",
+      "tipo": "texto",
+      "titulo": "Estratégia"
+    },
+    {
+      "id": "c5",
+      "papel": "armadilha",
+      "texto": "Erro comum: chamar de diagonal qualquer linha interna, como um segmento que vai do vértice até o centro ou entre pontos médios dos lados. Parece plausível porque essas linhas também ficam no interior do polígono. Está errado porque uma diagonal precisa ter obrigatoriamente dois vértices do polígono como extremidades, sem coincidir com nenhum lado. O raciocínio correto é checar primeiro se as duas pontas são vértices e depois confirmar que não são vizinhas na borda.",
+      "tipo": "texto",
+      "titulo": "Cuidado com esta armadilha"
+    }
+  ],
+  "editadaPor": "agente",
+  "materia": "mat",
+  "status": "publicada",
+  "titulo": "Diferencie lados do contorno e diagonais pelo vínculo dos vértices",
+  "versao": 1
+}

@@ -1,0 +1,106 @@
+{
+  "assunto": "mat017",
+  "atualizadaEm": "2026-12-21T18:45:06.127Z",
+  "cards": [
+    {
+      "apoio": {
+        "figura": {
+          "origem": "modelo",
+          "tipo": "triangulo-centros"
+        }
+      },
+      "destaque": "P na mediatriz de AB: PA = PB",
+      "id": "c1",
+      "papel": "ideia",
+      "texto": "A mediatriz de AB é a reta perpendicular a AB que passa pelo seu ponto médio M. Todo ponto P dessa reta fica à mesma distância de A e de B, ou seja, PA = PB. Isso acontece porque os triângulos PMA e PMB têm PM em comum, MA = MB e ângulos retos em M; pelo caso LAL, eles são congruentes, isto é, têm as mesmas medidas. O circuncentro O está nas mediatrizes dos três lados, por isso OA = OB = OC. Distâncias ficam na mesma unidade; x é só um número. Com distâncias dadas por expressões, a igualdade vira uma equação. Por exemplo, se PA = 5x − 3 e PB = 2x + 9, então 5x − 3 = 2x + 9, 3x = 12 e x = 4; confira: PA = PB = 17.",
+      "tipo": "texto",
+      "titulo": "A ideia que você precisa"
+    },
+    {
+      "alternativas": {
+        "A": "3",
+        "B": "6",
+        "C": "12",
+        "D": "18"
+      },
+      "correta": "B",
+      "feedbackCorreto": "Correto: PC = PD dá 2x + 3 = 15, então 2x = 12 e x = 12 ÷ 2 = 6. Confira: 2 · 6 + 3 = 15.",
+      "feedbackErro": "Escreva PC = PD, subtraia 3 dos dois membros (não some) e depois divida pelo coeficiente de x. Atenção: 12 é o valor de 2x, não de x.",
+      "id": "c2",
+      "papel": "pratica",
+      "pergunta": "P está na mediatriz de CD, PC = 2x + 3 e PD = 15 cm. Quanto vale x?",
+      "tipo": "questao",
+      "titulo": "Teste a ideia"
+    },
+    {
+      "id": "c3",
+      "itens": [
+        {
+          "titulo": "Reconheça a mediatriz"
+        },
+        {
+          "titulo": "Escreva PA = PB"
+        },
+        {
+          "titulo": "Substitua as expressões"
+        },
+        {
+          "titulo": "Resolva e confira"
+        }
+      ],
+      "modelo": "etapas",
+      "papel": "explicacao",
+      "texto": "Todo ponto da mediatriz de um segmento está à mesma distância das duas extremidades; o circuncentro está em todas as mediatrizes dos lados.",
+      "tipo": "esquema",
+      "titulo": "Caminho do raciocínio"
+    },
+    {
+      "id": "c4",
+      "papel": "explicacao",
+      "texto": "Escreva a igualdade das distâncias, substitua as expressões, junte os termos com x de um lado e os números do outro, divida pelo coeficiente de x e confira substituindo x nas duas expressões.",
+      "tipo": "texto",
+      "titulo": "Estratégia"
+    },
+    {
+      "id": "c5",
+      "itens": [
+        {
+          "exemplo": "mediana 18 cm → 12 cm + 6 cm",
+          "texto": "Encontro das medianas. É o centro de equilíbrio e divide cada mediana na razão 2:1.",
+          "titulo": "Baricentro"
+        },
+        {
+          "exemplo": "cada altura forma 90° com o lado oposto; as três se cruzam no ortocentro",
+          "texto": "Encontro das alturas ou de seus prolongamentos.",
+          "titulo": "Ortocentro"
+        },
+        {
+          "exemplo": "ângulo 70° → 35° + 35°",
+          "texto": "Encontro das bissetrizes. Fica à mesma distância dos lados e centra a circunferência inscrita.",
+          "titulo": "Incentro"
+        },
+        {
+          "exemplo": "raio 5 cm → 5 cm até cada vértice",
+          "texto": "Encontro das mediatrizes. Fica à mesma distância dos vértices e centra a circunferência circunscrita.",
+          "titulo": "Circuncentro"
+        }
+      ],
+      "modelo": "comparacao",
+      "papel": "explicacao",
+      "tipo": "esquema",
+      "titulo": "Quadro de consulta"
+    },
+    {
+      "id": "c6",
+      "papel": "armadilha",
+      "texto": "Erro comum: encontrar a equação certa e parar no valor de 2x (ou 3x), ou somar quando deveria subtrair ao passar um número de membro. Parece plausível porque o número obtido aparece entre as alternativas e a equação parece resolvida. Está errado porque a pergunta pede x, e 2x = 16, por exemplo, significa x = 8, não 16. O raciocínio correto é isolar x até o fim e conferir que as duas distâncias ficam iguais.",
+      "tipo": "texto",
+      "titulo": "Cuidado com esta armadilha"
+    }
+  ],
+  "editadaPor": "agente",
+  "materia": "mat",
+  "status": "publicada",
+  "titulo": "Iguale as distâncias de um ponto da mediatriz aos extremos",
+  "versao": 1
+}

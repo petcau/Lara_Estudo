@@ -1,0 +1,101 @@
+{
+  "assunto": "mat017",
+  "atualizadaEm": "2026-12-21T18:45:06.122Z",
+  "cards": [
+    {
+      "apoio": {
+        "figura": {
+          "origem": "modelo",
+          "tipo": "triangulo-baricentro"
+        }
+      },
+      "destaque": "N e M pontos médios de AB e AC: NM ∥ BC e NM = BC ÷ 2",
+      "id": "c1",
+      "papel": "ideia",
+      "texto": "No triângulo ABC, marque N, o ponto médio de AB, e M, o ponto médio de AC. O segmento NM é a base média relativa a BC: é paralelo a BC (símbolo ∥) e mede metade de BC, na mesma unidade. Isso acontece porque o triângulo ANM é uma redução do triângulo ABC à metade: AN e AM são metades de AB e AC, e o ângulo Â é comum aos dois. Vale em qualquer triângulo. Por exemplo, se BC = 26 cm, então NM = 26 ÷ 2 = 13 cm. A base média ajuda a estudar as medianas BM e CN, que se cruzam em G. Como NM ∥ BC, os triângulos GNM e GCB têm os mesmos ângulos e são semelhantes. Assim, seus lados correspondentes, inclusive GM e GB, ficam na razão NM ÷ CB.",
+      "tipo": "texto",
+      "titulo": "A ideia que você precisa"
+    },
+    {
+      "alternativas": {
+        "A": "5,5 cm",
+        "B": "11 cm",
+        "C": "22 cm",
+        "D": "44 cm"
+      },
+      "correta": "B",
+      "feedbackCorreto": "Correto: a base média mede metade do lado paralelo a ela: NM = 22 ÷ 2 = 11 cm.",
+      "feedbackErro": "NM une os pontos médios de dois lados; use NM = BC ÷ 2.",
+      "id": "c2",
+      "papel": "pratica",
+      "pergunta": "No triângulo ABC, N e M são os pontos médios de AB e AC, e BC = 22 cm. Quanto mede NM?",
+      "tipo": "questao",
+      "titulo": "Teste a ideia"
+    },
+    {
+      "id": "c3",
+      "itens": [
+        {
+          "titulo": "Una os pontos médios"
+        },
+        {
+          "titulo": "Base média: ∥ e metade"
+        },
+        {
+          "titulo": "Triângulos semelhantes"
+        },
+        {
+          "titulo": "Leia a razão"
+        }
+      ],
+      "modelo": "etapas",
+      "papel": "explicacao",
+      "texto": "O segmento que une os pontos médios de dois lados é a peça que revela como o encontro das medianas divide cada uma delas.",
+      "tipo": "esquema",
+      "titulo": "Caminho do raciocínio"
+    },
+    {
+      "id": "c4",
+      "papel": "explicacao",
+      "texto": "Trace duas medianas e a base média que une seus pontos médios. Escreva a semelhança entre os dois triângulos com vértice comum no encontro G, aplique a razão NM ÷ CB aos dois trechos da mesma mediana e identifique qual trecho fica junto ao vértice.",
+      "tipo": "texto",
+      "titulo": "Estratégia"
+    },
+    {
+      "id": "c5",
+      "itens": [
+        {
+          "exemplo": "10 cm e 5 cm → razão 2:1",
+          "texto": "O trecho entre o vértice e o baricentro é duas vezes o trecho entre o baricentro e o lado.",
+          "titulo": "Razão 2:1"
+        },
+        {
+          "exemplo": "? = 18 × 2 ÷ 3 = 12 cm",
+          "texto": "Corresponde a 2/3 do comprimento total da mediana.",
+          "titulo": "Do vértice ao centro"
+        },
+        {
+          "exemplo": "? = 18 ÷ 3 = 6 cm",
+          "texto": "Corresponde a 1/3 do comprimento total da mediana.",
+          "titulo": "Do centro ao lado"
+        }
+      ],
+      "modelo": "comparacao",
+      "papel": "explicacao",
+      "tipo": "esquema",
+      "titulo": "Quadro de consulta"
+    },
+    {
+      "id": "c6",
+      "papel": "armadilha",
+      "texto": "Erro comum: responder que o encontro divide a mediana em partes iguais (1:1). Parece plausível porque a mediana nasce de um ponto médio, e é natural achar que ela também é dividida ao meio. Está errado porque o ponto médio está no lado do triângulo, e não na mediana: a semelhança entre GNM e GCB, de razão NM ÷ CB, mostra trechos de medidas diferentes. O raciocínio correto é obter a razão pela base média.",
+      "tipo": "texto",
+      "titulo": "Cuidado com esta armadilha"
+    }
+  ],
+  "editadaPor": "agente",
+  "materia": "mat",
+  "status": "publicada",
+  "titulo": "Use a base média para comparar os trechos da mediana",
+  "versao": 1
+}

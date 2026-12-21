@@ -1,0 +1,101 @@
+{
+  "assunto": "mat019",
+  "atualizadaEm": "2026-12-21T18:45:06.123Z",
+  "cards": [
+    {
+      "apoio": {
+        "figura": {
+          "origem": "modelo",
+          "tipo": "poligono-angulos"
+        }
+      },
+      "destaque": "aᵢ + aₑ = 180°, com aₑ = 360° ÷ n;  logo  aᵢ = 180° − 360° ÷ n",
+      "id": "c1",
+      "papel": "ideia",
+      "texto": "Num polígono regular de n lados, em cada vértice o ângulo interno aᵢ e o ângulo externo aₑ ficam lado a lado sobre uma mesma reta, quando prolongamos um lado. Por isso, aᵢ + aₑ = 180°. Como os n ângulos externos são iguais e somam 360°, cada um mede aₑ = 360° ÷ n, e então aᵢ = 180° − aₑ. O mesmo resultado sai dividindo a soma dos ângulos internos, (n − 2) · 180°, pelos n ângulos iguais. Tudo fica em graus, e a relação só vale para polígonos regulares. Por exemplo, num polígono regular de 20 lados, aₑ = 360° ÷ 20 = 18° e aᵢ = 180° − 18° = 162°. No caminho inverso, se aᵢ = 162°, então aₑ = 180° − 162° = 18° e n = 360° ÷ 18° = 20.",
+      "tipo": "texto",
+      "titulo": "A ideia que você precisa"
+    },
+    {
+      "alternativas": {
+        "A": "20°",
+        "B": "140°",
+        "C": "160°",
+        "D": "170°"
+      },
+      "correta": "C",
+      "feedbackCorreto": "Correto: cada ângulo externo mede 360° ÷ 18 = 20°, então cada ângulo interno mede 180° − 20° = 160°.",
+      "feedbackErro": "20° é apenas o ângulo externo (360° ÷ 18). Como o ângulo interno e o externo formam um ângulo raso no mesmo vértice, subtraia 20° de 180°.",
+      "id": "c2",
+      "papel": "pratica",
+      "pergunta": "Quanto mede cada ângulo interno de um polígono regular de 18 lados?",
+      "tipo": "questao",
+      "titulo": "Teste a ideia"
+    },
+    {
+      "id": "c3",
+      "itens": [
+        {
+          "titulo": "Escolha a rota: externo ou soma"
+        },
+        {
+          "titulo": "Ache aₑ = 360° ÷ n"
+        },
+        {
+          "titulo": "Complete 180° com aᵢ = 180° − aₑ"
+        },
+        {
+          "titulo": "No inverso, ache aₑ e divida 360°"
+        }
+      ],
+      "modelo": "etapas",
+      "papel": "explicacao",
+      "texto": "Em um polígono regular, todos os ângulos internos são iguais; você pode encontrá-los repartindo a soma interna por n ou subtraindo de 180° o ângulo externo.",
+      "tipo": "esquema",
+      "titulo": "Caminho do raciocínio"
+    },
+    {
+      "id": "c4",
+      "papel": "explicacao",
+      "texto": "Se o enunciado der n, calcule primeiro o externo aₑ = 360° ÷ n e subtraia de 180° (ou calcule (n − 2) · 180° e divida por n). Se o enunciado der aᵢ e pedir n, ache primeiro aₑ = 180° − aᵢ e depois divida 360° por aₑ.",
+      "tipo": "texto",
+      "titulo": "Estratégia"
+    },
+    {
+      "id": "c5",
+      "itens": [
+        {
+          "exemplo": "hexágono → 720°",
+          "texto": "S = (n − 2) × 180°, pois o polígono se divide em n − 2 triângulos.",
+          "titulo": "Soma dos internos"
+        },
+        {
+          "exemplo": "hexágono regular → 120°",
+          "texto": "Divida a soma interna por n.",
+          "titulo": "Cada interno regular"
+        },
+        {
+          "exemplo": "octógono regular → 45°",
+          "texto": "A soma é sempre 360°. No regular, cada externo mede 360° ÷ n.",
+          "titulo": "Ângulos externos"
+        }
+      ],
+      "modelo": "comparacao",
+      "papel": "explicacao",
+      "tipo": "esquema",
+      "titulo": "Quadro de consulta"
+    },
+    {
+      "id": "c6",
+      "papel": "armadilha",
+      "texto": "Erro comum: calcular 360° ÷ n e responder com esse valor, ou parar na soma total (n − 2) · 180°. Parece plausível porque 360° ÷ n é uma conta rápida que dá um ângulo exato do polígono. Está errado porque 360° ÷ n é o ângulo externo, que fica pequeno quando n cresce, enquanto o ângulo interno é seu suplemento; no eneágono regular (n = 9), 360° ÷ 9 = 40° é o externo, não o interno. O raciocínio correto é completar 180° fazendo 180° − 40° = 140° (ou dividir 1.260° por 9).",
+      "tipo": "texto",
+      "titulo": "Cuidado com esta armadilha"
+    }
+  ],
+  "editadaPor": "agente",
+  "materia": "mat",
+  "status": "publicada",
+  "titulo": "Conecte cada ângulo interno ao suplemento externo ou à soma dividida por n",
+  "versao": 1
+}

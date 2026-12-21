@@ -1,0 +1,101 @@
+{
+  "assunto": "mat016",
+  "atualizadaEm": "2026-12-21T18:45:06.126Z",
+  "cards": [
+    {
+      "apoio": {
+        "figura": {
+          "origem": "modelo",
+          "tipo": "triangulo-existencia"
+        }
+      },
+      "destaque": "|b − c| < x < b + c",
+      "id": "c1",
+      "papel": "ideia",
+      "texto": "Dois lados de um triângulo medem b e c, na mesma unidade. O terceiro lado x fica entre a diferença e a soma deles: |b − c| < x < b + c. As barras indicam a diferença sem sinal, o maior menos o menor. Funciona porque cada lado é menor que a soma dos outros dois. Aplicada a x, essa regra dá x < b + c; aplicada ao maior lado conhecido, dá x > |b − c|. Com x igual a um limite, os segmentos ficam alinhados e não fecham triângulo. Entre dois inteiros m < n, sem contar os extremos, há n − m − 1 inteiros. Por exemplo, com lados de 4 cm e 11 cm, 7 < x < 15, e há 15 − 7 − 1 = 7 inteiros possíveis, de 8 a 14.",
+      "tipo": "texto",
+      "titulo": "A ideia que você precisa"
+    },
+    {
+      "alternativas": {
+        "A": "6 cm",
+        "B": "7 cm",
+        "C": "11 cm",
+        "D": "13 cm"
+      },
+      "correta": "C",
+      "feedbackCorreto": "Correto: 10 − 3 = 7 e 10 + 3 = 13, então 7 < x < 13. Apenas 11 cm está estritamente entre os limites.",
+      "feedbackErro": "Calcule a diferença e a soma dos lados dados e lembre que os limites ficam de fora: 7 cm e 13 cm deixam os segmentos alinhados, e 6 cm é curto demais.",
+      "id": "c2",
+      "papel": "pratica",
+      "pergunta": "Dois lados de um triângulo medem 3 cm e 10 cm. Qual destas medidas pode ser o terceiro lado?",
+      "tipo": "questao",
+      "titulo": "Teste a ideia"
+    },
+    {
+      "id": "c3",
+      "itens": [
+        {
+          "titulo": "Calcule |b − c|"
+        },
+        {
+          "titulo": "Calcule b + c"
+        },
+        {
+          "titulo": "Monte o intervalo"
+        },
+        {
+          "titulo": "Selecione os valores"
+        }
+      ],
+      "modelo": "etapas",
+      "papel": "explicacao",
+      "texto": "Com dois lados conhecidos, o terceiro não pode ser qualquer medida: ele fica preso entre a diferença e a soma dos dois.",
+      "tipo": "esquema",
+      "titulo": "Caminho do raciocínio"
+    },
+    {
+      "id": "c4",
+      "papel": "explicacao",
+      "texto": "Calcule a diferença e a soma dos lados dados, escreva o intervalo com sinais de 'menor que' e só então aplique a condição extra do enunciado (inteiro, múltiplo, maior valor...).",
+      "tipo": "texto",
+      "titulo": "Estratégia"
+    },
+    {
+      "id": "c5",
+      "itens": [
+        {
+          "exemplo": "8 < 5 + 6 → consegue fechar",
+          "texto": "O maior lado precisa ser menor que a soma dos outros dois.",
+          "titulo": "Condição"
+        },
+        {
+          "exemplo": "9 ≥ 4 + 5 → fica alinhado ou aberto",
+          "texto": "Se o maior for igual ou maior que a soma dos menores, não existe região triangular.",
+          "titulo": "Não forma"
+        },
+        {
+          "exemplo": "2, 7, 6 → teste 7 < 2 + 6",
+          "texto": "Ordene as três medidas e teste apenas o maior lado contra os dois menores.",
+          "titulo": "Atalho seguro"
+        }
+      ],
+      "modelo": "comparacao",
+      "papel": "explicacao",
+      "tipo": "esquema",
+      "titulo": "Quadro de consulta"
+    },
+    {
+      "id": "c6",
+      "papel": "armadilha",
+      "texto": "Erro comum: aceitar um valor igual à soma ou à diferença dos lados conhecidos, ou esquecer o limite inferior. Parece plausível porque o limite é o número que acabou de ser calculado e parece 'caber', e porque o limite superior é o mais lembrado. Está errado porque, com x igual a um limite, os segmentos se deitam um sobre o outro e não formam região triangular, e com x abaixo do limite inferior os dois lados menores não alcançam as pontas do maior. O raciocínio correto é usar as duas desigualdades estritas e excluir os dois limites.",
+      "tipo": "texto",
+      "titulo": "Cuidado com esta armadilha"
+    }
+  ],
+  "editadaPor": "agente",
+  "materia": "mat",
+  "status": "publicada",
+  "titulo": "Encontre o intervalo do terceiro lado",
+  "versao": 1
+}

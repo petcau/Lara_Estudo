@@ -1,0 +1,96 @@
+{
+  "assunto": "mat016",
+  "atualizadaEm": "2026-12-21T18:45:06.120Z",
+  "cards": [
+    {
+      "apoio": {
+        "figura": {
+          "origem": "modelo",
+          "tipo": "triangulo-soma"
+        }
+      },
+      "destaque": "Â + B̂ + Ĉ = medida de um ângulo raso",
+      "id": "c1",
+      "papel": "ideia",
+      "texto": "Num triângulo ABC, trace pelo vértice A a reta r paralela ao lado BC; escreve-se r ∥ BC. O ângulo entre r e AB e o ângulo B̂ ficam em lados opostos de AB, entre as paralelas. Por isso são alternos internos e têm a mesma medida. Do mesmo modo, o ângulo entre r e AC é alterno interno de Ĉ. Assim, sobre a reta r, ficam lado a lado três ângulos com as medidas de B̂, Â e Ĉ, que juntos ocupam um ângulo raso, a meia volta. Isso vale em qualquer triângulo, porque a paralela sempre pode ser traçada, e as medidas ficam em graus. Por exemplo, se dois ângulos de um triângulo são iguais a dois de outro, o terceiro também é igual, pois os dois trios completam o mesmo ângulo raso.",
+      "tipo": "texto",
+      "titulo": "A ideia que você precisa"
+    },
+    {
+      "alternativas": {
+        "A": "Correspondentes a Â",
+        "B": "Alternos internos, congruentes a B̂ e a Ĉ",
+        "C": "Suplementares de B̂ e de Ĉ",
+        "D": "Opostos pelo vértice a Â"
+      },
+      "correta": "B",
+      "feedbackCorreto": "Correto: com r ∥ BC, AB e AC são transversais; cada ângulo em A é alterno interno de B̂ ou de Ĉ e, portanto, congruente a ele.",
+      "feedbackErro": "Observe AB como transversal das paralelas r e BC: o ângulo em A e o ângulo B̂ ficam em lados opostos da transversal, entre as paralelas.",
+      "id": "c2",
+      "papel": "pratica",
+      "pergunta": "Por A traça-se a reta r paralela a BC. Os ângulos entre r e os lados AB e AC são:",
+      "tipo": "questao",
+      "titulo": "Teste a ideia"
+    },
+    {
+      "id": "c3",
+      "itens": [
+        {
+          "titulo": "Trace a paralela"
+        },
+        {
+          "titulo": "Use alternos internos"
+        },
+        {
+          "titulo": "Junte os ângulos"
+        },
+        {
+          "titulo": "Reconheça o raso"
+        }
+      ],
+      "modelo": "etapas",
+      "papel": "explicacao",
+      "texto": "Uma reta paralela a um lado transporta os três ângulos internos para um mesmo ponto.",
+      "tipo": "esquema",
+      "titulo": "Caminho do raciocínio"
+    },
+    {
+      "id": "c4",
+      "papel": "explicacao",
+      "texto": "Imagine os três ângulos recortados e colocados lado a lado com os vértices juntos. Pergunte que tipo de ângulo eles formam juntos: um ângulo reto, um raso ou uma volta inteira?",
+      "tipo": "texto",
+      "titulo": "Estratégia"
+    },
+    {
+      "id": "c5",
+      "itens": [
+        {
+          "exemplo": "45° + 55° + 80° → 180°",
+          "texto": "A soma dos três ângulos internos de qualquer triângulo é 180°.",
+          "titulo": "Regra fixa"
+        },
+        {
+          "exemplo": "35° + 65° = 100° → ? = 180° − 100° = 80°",
+          "texto": "Some os conhecidos e retire o resultado de 180°.",
+          "titulo": "Ângulo desconhecido"
+        }
+      ],
+      "modelo": "comparacao",
+      "papel": "explicacao",
+      "tipo": "esquema",
+      "titulo": "Quadro de consulta"
+    },
+    {
+      "id": "c6",
+      "papel": "armadilha",
+      "texto": "Erro comum: responder 360°. Parece plausível porque 360° aparece em muitas situações, como os ângulos ao redor de um ponto ou os internos de um quadrilátero. Está errado porque, no triângulo, os três ângulos juntos ficam alinhados sobre uma reta, sem dar a volta no ponto. O raciocínio correto é reconhecer que a união dos três ângulos internos é um ângulo raso, meia volta.",
+      "tipo": "texto",
+      "titulo": "Cuidado com esta armadilha"
+    }
+  ],
+  "editadaPor": "agente",
+  "materia": "mat",
+  "status": "publicada",
+  "titulo": "Descubra por que os ângulos internos têm soma fixa",
+  "versao": 1
+}

@@ -1,0 +1,462 @@
+{
+  "materia": "mat",
+  "questoes": {
+    "mat04916285": {
+      "alternativas": {
+        "A": "50,24 cm²",
+        "B": "25,12 cm²",
+        "C": "26,12 cm²",
+        "D": "81,64 cm²"
+      },
+      "aprender": "mat89201078",
+      "atualizadaEm": "2026-12-21T18:45:06.132Z",
+      "chavesAntigas": {
+        "desempenho": "geometry-calculation-93",
+        "prova": "geometry-calculation-93"
+      },
+      "correta": "A",
+      "editadaPor": "agente",
+      "enunciado": "Use π = 3,14 e encontre a área do círculo.",
+      "explicacao": "A = 3,14 × 4² = 50,24 cm².",
+      "figura": {
+        "dados": {
+          "raio": "r = 4 cm"
+        },
+        "origem": "questao",
+        "tipo": "circulo-calculo"
+      },
+      "nivel": "Médio",
+      "resolucao": [
+        {
+          "explicacao": "Para achar a área, que é a medida da superfície dentro da circunferência, use A = π × r², em que r é o raio, a distância do centro até a borda. O raio entra ao quadrado porque a área tem duas dimensões. Coloque 3,14 no lugar de π, como pede o enunciado, e 4 no lugar de r, pois o raio da figura mede 4 cm.",
+          "expressao": "A = 3,14 × 4²",
+          "foco": "4²",
+          "titulo": "Monte a conta da área"
+        },
+        {
+          "explicacao": "A potência é feita antes da multiplicação e atinge só o raio. Multiplique 4 por ele mesmo. Com o raio em cm, o resultado fica em cm × cm, ou seja, em cm².",
+          "expressao": "4² = 4 × 4 = 16",
+          "foco": "4 × 4",
+          "titulo": "Eleve o raio ao quadrado"
+        },
+        {
+          "explicacao": "Multiplique 3,14 por 16. Como π não tem unidade, a área fica em cm².",
+          "expressao": "A = 3,14 × 16 = 50,24 cm²",
+          "foco": "3,14 × 16",
+          "titulo": "Multiplique por π"
+        },
+        {
+          "explicacao": "Cuidado com 25,12: esse valor é 2 × 3,14 × 4, o comprimento do contorno, que se mede em cm e não é área. A área do círculo é 50,24 cm².",
+          "expressao": "Alternativa A — 50,24 cm²",
+          "foco": "50,24 cm²",
+          "titulo": "Compare com o contorno e conclua"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Cálculos"
+      ],
+      "versao": 1
+    },
+    "mat04926585": {
+      "alternativas": {
+        "A": "2πr",
+        "B": "πr²",
+        "C": "πd",
+        "D": "r² ÷ 2"
+      },
+      "aprender": "mat12089451",
+      "atualizadaEm": "2026-12-21T18:45:06.124Z",
+      "chavesAntigas": {
+        "desempenho": "Geometria — 8º ano|||Revisão complementar — Áreas, capacidade e volume|||Áreas, capacidade e volume|||A área de um círculo de raio r é calculada por:",
+        "prova": "A área de um círculo de raio r é calculada por:"
+      },
+      "correta": "B",
+      "editadaPor": "agente",
+      "enunciado": "A área de um círculo de raio r é calculada por:",
+      "explicacao": "A fórmula da área é A = πr². Não confunda com o comprimento da circunferência, 2πr.",
+      "figura": {
+        "dados": {
+          "raio": "r"
+        },
+        "origem": "questao",
+        "tipo": "circulo-calculo"
+      },
+      "nivel": "Fácil",
+      "resolucao": [
+        {
+          "explicacao": "A área mede a superfície que fica dentro da circunferência e é dada em unidades quadradas, como cm². O comprimento da circunferência mede só a borda e é dado em unidades de comprimento, como cm. As expressões 2πr e πd calculam esse comprimento; são a mesma conta, porque o diâmetro d vale 2r. Portanto, nenhuma das duas serve para a área.",
+          "expressao": "2πr = πd: contorno",
+          "foco": "contorno",
+          "titulo": "Separe superfície e contorno"
+        },
+        {
+          "explicacao": "Divida o círculo em muitas fatias iguais, como as de uma pizza, todas com a ponta no centro. Coloque-as lado a lado, alternando uma com a ponta para cima e outra com a ponta para baixo. Quanto mais finas as fatias, mais retas ficam as bordas curvas e mais em pé ficam os lados, e a figura se parece cada vez mais com um retângulo. Nenhum pedaço foi tirado ou acrescentado, então a área continua sendo a do círculo.",
+          "expressao": "fatias → quase um retângulo",
+          "foco": "retângulo",
+          "titulo": "Corte o círculo em fatias e reorganize"
+        },
+        {
+          "explicacao": "A altura é o comprimento de cada fatia, do centro até a borda: o raio r. As bordas curvas das fatias, juntas, formam o contorno inteiro do círculo, que mede 2πr. Metade das fatias fica com a borda embaixo e a outra metade com a borda em cima; por isso, a base é metade do contorno.",
+          "expressao": "altura = r; base = 2πr ÷ 2 = πr",
+          "foco": "2πr ÷ 2 = πr",
+          "titulo": "Meça a altura e a base"
+        },
+        {
+          "explicacao": "A área de um retângulo é base × altura, então a figura montada tem área πr × r. Como as fatias só mudaram de lugar, essa é a área do círculo. O raio aparece multiplicado por ele mesmo, por isso a unidade fica ao quadrado, como cm².",
+          "expressao": "Alternativa B — πr²",
+          "foco": "πr²",
+          "titulo": "Multiplique a base pela altura"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Conceitos"
+      ],
+      "versao": 1
+    },
+    "mat04929753": {
+      "alternativas": {
+        "A": "62,8 cm²",
+        "B": "158 cm²",
+        "C": "345,4 cm²",
+        "D": "314 cm²"
+      },
+      "aprender": "mat89201078",
+      "atualizadaEm": "2026-12-21T18:45:06.132Z",
+      "chavesAntigas": {
+        "desempenho": "geometry-calculation-96",
+        "prova": "geometry-calculation-96"
+      },
+      "correta": "D",
+      "editadaPor": "agente",
+      "enunciado": "Use π = 3,14 e encontre a área do círculo.",
+      "explicacao": "A = 3,14 × 10² = 314 cm².",
+      "figura": {
+        "dados": {
+          "raio": "r = 10 cm"
+        },
+        "origem": "questao",
+        "tipo": "circulo-calculo"
+      },
+      "nivel": "Médio",
+      "resolucao": [
+        {
+          "explicacao": "Para medir a superfície dentro da circunferência, use A = π × r², em que r é o raio, a distância do centro até a borda. O raio aparece ao quadrado porque a área tem duas dimensões. Coloque 3,14 no lugar de π, valor dado no enunciado, e 10 no lugar de r, pois o raio da figura mede 10 cm.",
+          "expressao": "A = 3,14 × 10²",
+          "foco": "10²",
+          "titulo": "Monte a conta da área"
+        },
+        {
+          "explicacao": "Resolva a potência antes da multiplicação; ela vale só para o raio. Multiplique 10 por ele mesmo. Como o raio está em cm, o resultado fica em cm × cm, isto é, em cm².",
+          "expressao": "10² = 10 × 10 = 100",
+          "foco": "10 × 10",
+          "titulo": "Eleve o raio ao quadrado"
+        },
+        {
+          "explicacao": "Multiplique 3,14 por 100: basta deslocar a vírgula duas casas para a direita. O número π não tem unidade, então a área fica em cm².",
+          "expressao": "A = 3,14 × 100 = 314 cm²",
+          "foco": "3,14 × 100",
+          "titulo": "Multiplique por π"
+        },
+        {
+          "explicacao": "O valor 62,8 é 2 × 3,14 × 10, o comprimento do contorno, que se mede em cm; ele não é a área. A área do círculo é 314 cm².",
+          "expressao": "Alternativa D — 314 cm²",
+          "foco": "314 cm²",
+          "titulo": "Compare com o contorno e conclua"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Cálculos"
+      ],
+      "versao": 1
+    },
+    "mat04958372": {
+      "alternativas": {
+        "A": "18,84 cm²",
+        "B": "9 cm²",
+        "C": "28,26 cm²",
+        "D": "56,52 cm²"
+      },
+      "aprender": "mat89201078",
+      "atualizadaEm": "2026-12-21T18:45:06.132Z",
+      "chavesAntigas": {
+        "desempenho": "geometry-calculation-87",
+        "prova": "geometry-calculation-87"
+      },
+      "correta": "C",
+      "editadaPor": "agente",
+      "enunciado": "Use π = 3,14 e calcule a área do círculo.",
+      "explicacao": "A = πr² = 3,14 × 3² = 28,26 cm².",
+      "figura": {
+        "dados": {
+          "raio": "r = 3 cm"
+        },
+        "origem": "questao",
+        "tipo": "circulo-calculo"
+      },
+      "nivel": "Fácil",
+      "resolucao": [
+        {
+          "explicacao": "A área mede a superfície dentro da circunferência. Para um círculo de raio r, isto é, com distância r do centro até a borda, ela vale A = π × r²; o raio aparece ao quadrado porque a superfície tem duas dimensões. Use π = 3,14, como pede o enunciado, e o raio de 3 cm indicado na figura.",
+          "expressao": "A = 3,14 × 3²",
+          "foco": "3²",
+          "titulo": "Monte a conta da área"
+        },
+        {
+          "explicacao": "A potência vem antes da multiplicação, e só o raio está elevado ao quadrado. Multiplique 3 por ele mesmo. Com o raio em cm, o resultado fica em cm × cm, ou seja, em cm².",
+          "expressao": "3² = 3 × 3 = 9",
+          "foco": "3 × 3",
+          "titulo": "Eleve o raio ao quadrado"
+        },
+        {
+          "explicacao": "Multiplique 3,14 por 9. Como π é só um número, sem unidade, a área fica em cm².",
+          "expressao": "A = 3,14 × 9 = 28,26 cm²",
+          "foco": "3,14 × 9",
+          "titulo": "Multiplique por π"
+        },
+        {
+          "explicacao": "O valor 9 cm² seria só o quadrado do raio, sem multiplicar por π, e 18,84 = 2 × 3,14 × 3 é o comprimento do contorno, que se mede em cm. A área do círculo é 28,26 cm².",
+          "expressao": "Alternativa C — 28,26 cm²",
+          "foco": "28,26 cm²",
+          "titulo": "Compare com os erros comuns e conclua"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Cálculos"
+      ],
+      "versao": 1
+    },
+    "mat04972784": {
+      "alternativas": {
+        "A": "37,68 cm²",
+        "B": "113,04 cm²",
+        "C": "57,52 cm²",
+        "D": "144,44 cm²"
+      },
+      "aprender": "mat89201078",
+      "atualizadaEm": "2026-12-21T18:45:06.132Z",
+      "chavesAntigas": {
+        "desempenho": "geometry-calculation-94",
+        "prova": "geometry-calculation-94"
+      },
+      "correta": "B",
+      "editadaPor": "agente",
+      "enunciado": "Use π = 3,14 e encontre a área do círculo.",
+      "explicacao": "A = 3,14 × 6² = 113,04 cm².",
+      "figura": {
+        "dados": {
+          "raio": "r = 6 cm"
+        },
+        "origem": "questao",
+        "tipo": "circulo-calculo"
+      },
+      "nivel": "Médio",
+      "resolucao": [
+        {
+          "explicacao": "A área do círculo mede a superfície que fica dentro da circunferência. Ela é calculada por A = π × r², com r sendo o raio, a distância do centro até a borda; o raio fica ao quadrado porque a área tem duas dimensões. Use 3,14 para π, como manda o enunciado, e 6 para r, a medida do raio em cm.",
+          "expressao": "A = 3,14 × 6²",
+          "foco": "6²",
+          "titulo": "Monte a conta da área"
+        },
+        {
+          "explicacao": "Antes de multiplicar por π, resolva a potência, que vale só para o raio: multiplique 6 por ele mesmo. Como o raio está em cm, o resultado fica em cm × cm, isto é, em cm².",
+          "expressao": "6² = 6 × 6 = 36",
+          "foco": "6 × 6",
+          "titulo": "Eleve o raio ao quadrado"
+        },
+        {
+          "explicacao": "Multiplique 3,14 por 36. O número π não tem unidade, então a área continua em cm².",
+          "expressao": "A = 3,14 × 36 = 113,04 cm²",
+          "foco": "3,14 × 36",
+          "titulo": "Multiplique por π"
+        },
+        {
+          "explicacao": "O valor 37,68 é 2 × 3,14 × 6, o comprimento do contorno, que se mede em cm; ele não é a área. A área do círculo é 113,04 cm².",
+          "expressao": "Alternativa B — 113,04 cm²",
+          "foco": "113,04 cm²",
+          "titulo": "Compare com o contorno e conclua"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Cálculos"
+      ],
+      "versao": 1
+    },
+    "mat04978069": {
+      "alternativas": {
+        "A": "31,4 cm²",
+        "B": "25 cm²",
+        "C": "157 cm²",
+        "D": "78,5 cm²"
+      },
+      "aprender": "mat89201078",
+      "atualizadaEm": "2026-12-21T18:45:06.132Z",
+      "chavesAntigas": {
+        "desempenho": "geometry-calculation-88",
+        "prova": "geometry-calculation-88"
+      },
+      "correta": "D",
+      "editadaPor": "agente",
+      "enunciado": "Use π = 3,14 e calcule a área do círculo.",
+      "explicacao": "A = πr² = 3,14 × 5² = 78,5 cm².",
+      "figura": {
+        "dados": {
+          "raio": "r = 5 cm"
+        },
+        "origem": "questao",
+        "tipo": "circulo-calculo"
+      },
+      "nivel": "Fácil",
+      "resolucao": [
+        {
+          "explicacao": "A área do círculo é a medida da superfície interna e se calcula por A = π × r², sendo r o raio, a distância do centro até a borda. O quadrado no raio aparece porque a área tem duas dimensões. Substitua π por 3,14, valor dado no enunciado, e r por 5, o raio da figura em cm.",
+          "expressao": "A = 3,14 × 5²",
+          "foco": "5²",
+          "titulo": "Monte a conta da área"
+        },
+        {
+          "explicacao": "Resolva primeiro a potência, que vale só para o raio: multiplique 5 por ele mesmo. Como o raio está em cm, o resultado fica em cm × cm, isto é, em cm².",
+          "expressao": "5² = 5 × 5 = 25",
+          "foco": "5 × 5",
+          "titulo": "Eleve o raio ao quadrado"
+        },
+        {
+          "explicacao": "Multiplique 3,14 por 25. O número π não tem unidade, então o resultado continua em cm².",
+          "expressao": "A = 3,14 × 25 = 78,5 cm²",
+          "foco": "3,14 × 25",
+          "titulo": "Multiplique por π"
+        },
+        {
+          "explicacao": "O valor 25 cm² é só o quadrado do raio, sem π, e 31,4 = 2 × 3,14 × 5 é o comprimento do contorno, medido em cm. A área do círculo é 78,5 cm².",
+          "expressao": "Alternativa D — 78,5 cm²",
+          "foco": "78,5 cm²",
+          "titulo": "Compare com os erros comuns e conclua"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Cálculos"
+      ],
+      "versao": 1
+    },
+    "mat04979083": {
+      "alternativas": {
+        "A": "50,24 cm²",
+        "B": "101,48 cm²",
+        "C": "200,96 cm²",
+        "D": "232,36 cm²"
+      },
+      "aprender": "mat89201078",
+      "atualizadaEm": "2026-12-21T18:45:06.132Z",
+      "chavesAntigas": {
+        "desempenho": "geometry-calculation-95",
+        "prova": "geometry-calculation-95"
+      },
+      "correta": "C",
+      "editadaPor": "agente",
+      "enunciado": "Use π = 3,14 e encontre a área do círculo.",
+      "explicacao": "A = 3,14 × 8² = 200,96 cm².",
+      "figura": {
+        "dados": {
+          "raio": "r = 8 cm"
+        },
+        "origem": "questao",
+        "tipo": "circulo-calculo"
+      },
+      "nivel": "Médio",
+      "resolucao": [
+        {
+          "explicacao": "A área é a medida da superfície interna do círculo e se calcula por A = π × r², em que r é o raio, a distância do centro até a borda. Elevar o raio ao quadrado corresponde às duas dimensões da superfície. Troque π por 3,14, conforme o enunciado, e r por 8, o raio da figura em cm.",
+          "expressao": "A = 3,14 × 8²",
+          "foco": "8²",
+          "titulo": "Monte a conta da área"
+        },
+        {
+          "explicacao": "A potência é resolvida antes da multiplicação e vale só para o raio. Multiplique 8 por ele mesmo. Com o raio em cm, o resultado fica em cm × cm, ou seja, em cm².",
+          "expressao": "8² = 8 × 8 = 64",
+          "foco": "8 × 8",
+          "titulo": "Eleve o raio ao quadrado"
+        },
+        {
+          "explicacao": "Multiplique 3,14 por 64. Como π é um número sem unidade, a área fica em cm².",
+          "expressao": "A = 3,14 × 64 = 200,96 cm²",
+          "foco": "3,14 × 64",
+          "titulo": "Multiplique por π"
+        },
+        {
+          "explicacao": "O valor 50,24 é 2 × 3,14 × 8, o comprimento do contorno, que se mede em cm e não corresponde à área. A área do círculo é 200,96 cm².",
+          "expressao": "Alternativa C — 200,96 cm²",
+          "foco": "200,96 cm²",
+          "titulo": "Compare com o contorno e conclua"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Cálculos"
+      ],
+      "versao": 1
+    },
+    "mat04998763": {
+      "alternativas": {
+        "A": "6,28 cm²",
+        "B": "12,56 cm²",
+        "C": "18,84 cm²",
+        "D": "25,12 cm²"
+      },
+      "aprender": "mat89201078",
+      "atualizadaEm": "2026-12-21T18:45:06.125Z",
+      "chavesAntigas": {
+        "desempenho": "Geometria — 8º ano|||Revisão complementar — Áreas, capacidade e volume|||Áreas, capacidade e volume|||Use π = 3,14. Qual é a área de um círculo de raio 2 cm?",
+        "prova": "Use π = 3,14. Qual é a área de um círculo de raio 2 cm?"
+      },
+      "correta": "B",
+      "editadaPor": "agente",
+      "enunciado": "Use π = 3,14. Qual é a área de um círculo de raio 2 cm?",
+      "explicacao": "A = πr² = 3,14 × 2² = 3,14 × 4 = 12,56 cm².",
+      "figura": {
+        "dados": {
+          "raio": "2 cm"
+        },
+        "origem": "questao",
+        "tipo": "circulo-calculo"
+      },
+      "nivel": "Médio",
+      "resolucao": [
+        {
+          "explicacao": "A área do círculo mede a superfície dentro da circunferência e é calculada por A = π × r², em que r é o raio, a distância do centro até a borda. O raio aparece ao quadrado porque a área tem duas dimensões. Troque π por 3,14, como pede o enunciado, e r por 2, a medida do raio em cm.",
+          "expressao": "A = 3,14 × 2²",
+          "foco": "2²",
+          "titulo": "Monte a conta da área"
+        },
+        {
+          "explicacao": "Na expressão π × r², só o raio está elevado ao quadrado, e essa potência é feita antes da multiplicação por π. Multiplique o raio por ele mesmo. Como o raio está em cm, o resultado fica em cm × cm, isto é, em cm².",
+          "expressao": "2² = 2 × 2 = 4",
+          "foco": "2 × 2",
+          "titulo": "Eleve o raio ao quadrado"
+        },
+        {
+          "explicacao": "Agora multiplique 3,14 por 4. O número π não tem unidade, então a área continua em cm².",
+          "expressao": "A = 3,14 × 4 = 12,56 cm²",
+          "foco": "3,14 × 4",
+          "titulo": "Multiplique por π"
+        },
+        {
+          "explicacao": "Quem esquece de elevar o raio ao quadrado faz 3,14 × 2 = 6,28. E, só porque o raio vale 2, o contorno 2 × 3,14 × 2 também dá 12,56, mas em cm: é outra medida. A área do círculo é 12,56 cm².",
+          "expressao": "Alternativa B — 12,56 cm²",
+          "foco": "12,56 cm²",
+          "titulo": "Compare com os erros comuns e conclua"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Cálculos"
+      ],
+      "versao": 1
+    }
+  },
+  "textos": {}
+}

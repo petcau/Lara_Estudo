@@ -1,0 +1,145 @@
+{
+  "area": "Ciências Humanas e suas Tecnologias",
+  "ativo": true,
+  "itens": {
+    "fil001": {
+      "ativo": true,
+      "nome": "Pólis grega",
+      "oficial": false,
+      "ordem": 1,
+      "pai": "fil48856888",
+      "tipo": "assunto"
+    },
+    "fil002": {
+      "ativo": true,
+      "nome": "Sócrates, Platão e Aristóteles",
+      "oficial": false,
+      "ordem": 2,
+      "pai": "fil48856888",
+      "tipo": "assunto"
+    },
+    "fil003": {
+      "ativo": true,
+      "nome": "República romana",
+      "oficial": false,
+      "ordem": 3,
+      "pai": "fil48856888",
+      "tipo": "assunto"
+    },
+    "fil004": {
+      "ativo": true,
+      "nome": "Maquiavel",
+      "oficial": false,
+      "ordem": 1,
+      "pai": "fil62489919",
+      "tipo": "assunto"
+    },
+    "fil005": {
+      "ativo": true,
+      "nome": "Contratualistas: Hobbes, Locke e Rousseau",
+      "oficial": false,
+      "ordem": 2,
+      "pai": "fil62489919",
+      "tipo": "assunto"
+    },
+    "fil006": {
+      "ativo": true,
+      "nome": "Separação dos poderes",
+      "oficial": false,
+      "ordem": 3,
+      "pai": "fil62489919",
+      "tipo": "assunto"
+    },
+    "fil007": {
+      "ativo": true,
+      "nome": "Formas de democracia",
+      "oficial": false,
+      "ordem": 1,
+      "pai": "fil22374668",
+      "tipo": "assunto"
+    },
+    "fil008": {
+      "ativo": true,
+      "nome": "Participação política",
+      "oficial": false,
+      "ordem": 2,
+      "pai": "fil22374668",
+      "tipo": "assunto"
+    },
+    "fil009": {
+      "ativo": true,
+      "nome": "Ética e política",
+      "oficial": false,
+      "ordem": 3,
+      "pai": "fil22374668",
+      "tipo": "assunto"
+    },
+    "fil010": {
+      "ativo": true,
+      "nome": "Liberalismo",
+      "oficial": false,
+      "ordem": 1,
+      "pai": "fil65242036",
+      "tipo": "assunto"
+    },
+    "fil011": {
+      "ativo": true,
+      "nome": "Marx e a crítica ao capitalismo",
+      "oficial": false,
+      "ordem": 2,
+      "pai": "fil65242036",
+      "tipo": "assunto"
+    },
+    "fil012": {
+      "ativo": true,
+      "nome": "Escola de Frankfurt",
+      "oficial": false,
+      "ordem": 3,
+      "pai": "fil65242036",
+      "tipo": "assunto"
+    },
+    "fil22374668": {
+      "ativo": true,
+      "nome": "Democracia direta, indireta e representativa",
+      "oficial": true,
+      "ordem": 3,
+      "pai": "fil96518433",
+      "tipo": "conteudo"
+    },
+    "fil48856888": {
+      "ativo": true,
+      "nome": "Cidadania e democracia na Antiguidade",
+      "oficial": true,
+      "ordem": 1,
+      "pai": "fil96518433",
+      "tipo": "conteudo"
+    },
+    "fil62489919": {
+      "ativo": true,
+      "nome": "Estado e direitos do cidadão a partir da Idade Moderna",
+      "oficial": true,
+      "ordem": 2,
+      "pai": "fil96518433",
+      "tipo": "conteudo"
+    },
+    "fil65242036": {
+      "ativo": true,
+      "nome": "Desenvolvimento do pensamento liberal na sociedade capitalista e seus críticos nos séculos XIX e XX",
+      "oficial": true,
+      "ordem": 4,
+      "pai": "fil96518433",
+      "tipo": "conteudo"
+    },
+    "fil96518433": {
+      "ativo": true,
+      "nome": "Formas de organização social, movimentos sociais, pensamento político e ação do Estado",
+      "oficial": true,
+      "ordem": 1,
+      "pai": "fil",
+      "tipo": "capitulo"
+    }
+  },
+  "matriz": "Inep 2026",
+  "nome": "Filosofia",
+  "ordem": 11
+}

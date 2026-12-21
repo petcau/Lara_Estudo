@@ -1,0 +1,289 @@
+{
+  "area": "Linguagens, Códigos e suas Tecnologias",
+  "ativo": true,
+  "itens": {
+    "ing001": {
+      "ativo": true,
+      "nome": "Viagens e experiências",
+      "oficial": false,
+      "ordem": 1,
+      "pai": "ing38410921",
+      "tipo": "assunto"
+    },
+    "ing002": {
+      "ativo": true,
+      "nome": "Arte e criatividade",
+      "oficial": false,
+      "ordem": 2,
+      "pai": "ing38410921",
+      "tipo": "assunto"
+    },
+    "ing003": {
+      "ativo": true,
+      "nome": "Sentimentos",
+      "oficial": false,
+      "ordem": 3,
+      "pai": "ing38410921",
+      "tipo": "assunto"
+    },
+    "ing004": {
+      "ativo": true,
+      "nome": "Meio ambiente e problemas globais",
+      "oficial": false,
+      "ordem": 4,
+      "pai": "ing38410921",
+      "tipo": "assunto"
+    },
+    "ing005": {
+      "ativo": true,
+      "nome": "Phrasal verbs",
+      "oficial": false,
+      "ordem": 5,
+      "pai": "ing38410921",
+      "tipo": "assunto"
+    },
+    "ing006": {
+      "ativo": true,
+      "nome": "Gostos e opiniões",
+      "oficial": false,
+      "ordem": 6,
+      "pai": "ing38410921",
+      "tipo": "assunto"
+    },
+    "ing007": {
+      "ativo": true,
+      "nome": "Cognatos e falsos cognatos",
+      "oficial": false,
+      "ordem": 7,
+      "pai": "ing38410921",
+      "tipo": "assunto"
+    },
+    "ing008": {
+      "ativo": true,
+      "nome": "Textos sobre meio ambiente",
+      "oficial": false,
+      "ordem": 1,
+      "pai": "ing27025660",
+      "tipo": "assunto"
+    },
+    "ing009": {
+      "ativo": true,
+      "nome": "Textos sobre viagens",
+      "oficial": false,
+      "ordem": 2,
+      "pai": "ing27025660",
+      "tipo": "assunto"
+    },
+    "ing010": {
+      "ativo": true,
+      "nome": "Diálogos e relatos",
+      "oficial": false,
+      "ordem": 3,
+      "pai": "ing27025660",
+      "tipo": "assunto"
+    },
+    "ing011": {
+      "ativo": true,
+      "nome": "Tabelas e comparações",
+      "oficial": false,
+      "ordem": 4,
+      "pai": "ing27025660",
+      "tipo": "assunto"
+    },
+    "ing012": {
+      "ativo": true,
+      "nome": "Arte e invenções",
+      "oficial": false,
+      "ordem": 5,
+      "pai": "ing27025660",
+      "tipo": "assunto"
+    },
+    "ing013": {
+      "ativo": true,
+      "nome": "Comportamento: FOMO e JOMO",
+      "oficial": false,
+      "ordem": 6,
+      "pai": "ing27025660",
+      "tipo": "assunto"
+    },
+    "ing014": {
+      "ativo": true,
+      "nome": "Notícias e textos informativos",
+      "oficial": false,
+      "ordem": 7,
+      "pai": "ing27025660",
+      "tipo": "assunto"
+    },
+    "ing015": {
+      "ativo": true,
+      "nome": "Anúncios, charges e quadrinhos",
+      "oficial": false,
+      "ordem": 8,
+      "pai": "ing27025660",
+      "tipo": "assunto"
+    },
+    "ing016": {
+      "ativo": true,
+      "nome": "Present perfect e simple past",
+      "oficial": false,
+      "ordem": 1,
+      "pai": "ing76120762",
+      "tipo": "assunto"
+    },
+    "ing017": {
+      "ativo": true,
+      "nome": "Futuro: will e be going to",
+      "oficial": false,
+      "ordem": 2,
+      "pai": "ing76120762",
+      "tipo": "assunto"
+    },
+    "ing018": {
+      "ativo": true,
+      "nome": "Superlativos",
+      "oficial": false,
+      "ordem": 3,
+      "pai": "ing76120762",
+      "tipo": "assunto"
+    },
+    "ing019": {
+      "ativo": true,
+      "nome": "Pronomes relativos",
+      "oficial": false,
+      "ordem": 4,
+      "pai": "ing76120762",
+      "tipo": "assunto"
+    },
+    "ing020": {
+      "ativo": true,
+      "nome": "Perguntas de sujeito e de objeto",
+      "oficial": false,
+      "ordem": 5,
+      "pai": "ing76120762",
+      "tipo": "assunto"
+    },
+    "ing021": {
+      "ativo": true,
+      "nome": "Presente simples e contínuo",
+      "oficial": false,
+      "ordem": 6,
+      "pai": "ing76120762",
+      "tipo": "assunto"
+    },
+    "ing022": {
+      "ativo": true,
+      "nome": "Verbos modais",
+      "oficial": false,
+      "ordem": 7,
+      "pai": "ing76120762",
+      "tipo": "assunto"
+    },
+    "ing023": {
+      "ativo": true,
+      "nome": "Condicionais",
+      "oficial": false,
+      "ordem": 8,
+      "pai": "ing76120762",
+      "tipo": "assunto"
+    },
+    "ing024": {
+      "ativo": true,
+      "nome": "Conectivos",
+      "oficial": false,
+      "ordem": 9,
+      "pai": "ing76120762",
+      "tipo": "assunto"
+    },
+    "ing025": {
+      "ativo": true,
+      "nome": "Músicas e poemas",
+      "oficial": false,
+      "ordem": 1,
+      "pai": "ing98408743",
+      "tipo": "assunto"
+    },
+    "ing026": {
+      "ativo": true,
+      "nome": "Costumes de países de língua inglesa",
+      "oficial": false,
+      "ordem": 2,
+      "pai": "ing98408743",
+      "tipo": "assunto"
+    },
+    "ing027": {
+      "ativo": true,
+      "nome": "Variedades do inglês no mundo",
+      "oficial": false,
+      "ordem": 3,
+      "pai": "ing98408743",
+      "tipo": "assunto"
+    },
+    "ing27025660": {
+      "ativo": true,
+      "nome": "Leitura e acesso à informação",
+      "oficial": false,
+      "ordem": 1,
+      "pai": "ing97488209",
+      "tipo": "conteudo"
+    },
+    "ing38410921": {
+      "ativo": true,
+      "nome": "Vocabulário e tema",
+      "oficial": false,
+      "ordem": 1,
+      "pai": "ing96353004",
+      "tipo": "conteudo"
+    },
+    "ing39377323": {
+      "ativo": true,
+      "nome": "H7 – Relacionar um texto em LEM, as estruturas linguísticas, sua função e seu uso social.",
+      "oficial": true,
+      "ordem": 3,
+      "pai": "ing",
+      "tipo": "capitulo"
+    },
+    "ing71551097": {
+      "ativo": true,
+      "nome": "H8 – Reconhecer a importância da produção cultural em LEM como representação da diversidade cultural e linguística.",
+      "oficial": true,
+      "ordem": 4,
+      "pai": "ing",
+      "tipo": "capitulo"
+    },
+    "ing76120762": {
+      "ativo": true,
+      "nome": "Estruturas da língua e uso",
+      "oficial": false,
+      "ordem": 1,
+      "pai": "ing39377323",
+      "tipo": "conteudo"
+    },
+    "ing96353004": {
+      "ativo": true,
+      "nome": "H5 – Associar vocábulos e expressões de um texto em LEM ao seu tema.",
+      "oficial": true,
+      "ordem": 1,
+      "pai": "ing",
+      "tipo": "capitulo"
+    },
+    "ing97488209": {
+      "ativo": true,
+      "nome": "H6 – Utilizar os conhecimentos da LEM e de seus mecanismos como meio de ampliar as possibilidades de acesso a informações, tecnologias e culturas.",
+      "oficial": true,
+      "ordem": 2,
+      "pai": "ing",
+      "tipo": "capitulo"
+    },
+    "ing98408743": {
+      "ativo": true,
+      "nome": "Diversidade cultural",
+      "oficial": false,
+      "ordem": 1,
+      "pai": "ing71551097",
+      "tipo": "conteudo"
+    }
+  },
+  "matriz": "Inep 2026",
+  "nome": "Inglês",
+  "ordem": 3
+}

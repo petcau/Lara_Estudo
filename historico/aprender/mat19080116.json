@@ -1,0 +1,96 @@
+{
+  "assunto": "mat028",
+  "atualizadaEm": "2026-12-21T18:45:06.122Z",
+  "cards": [
+    {
+      "apoio": {
+        "figura": {
+          "origem": "modelo",
+          "tipo": "quadrado-area"
+        }
+      },
+      "destaque": "A = ℓ² = ℓ · ℓ",
+      "id": "c1",
+      "papel": "ideia",
+      "texto": "O quadrado é um retângulo em que a base e a altura têm a mesma medida ℓ, o lado. Por isso, sua área A, que conta quantos quadradinhos de 1 unidade de lado cobrem a figura, é A = ℓ · ℓ, que se escreve ℓ². O expoente 2 indica dois fatores iguais a ℓ; ele não manda multiplicar o lado por 2. A fórmula vale para qualquer quadrado de lado conhecido. Se ℓ está em cm, a área fica em cm²; se está em m, fica em m². Por exemplo, um quadrado de lado 5 cm tem área 5² = 5 · 5 = 25 cm².",
+      "tipo": "texto",
+      "titulo": "A ideia que você precisa"
+    },
+    {
+      "alternativas": {
+        "A": "16 m²",
+        "B": "32 m²",
+        "C": "64 m²",
+        "D": "72 m²"
+      },
+      "correta": "C",
+      "feedbackCorreto": "Correto: multiplicando o lado por ele mesmo, A = 8² = 8 · 8 = 64 m².",
+      "feedbackErro": "Em ℓ², o expoente 2 significa multiplicar o lado por ele mesmo (8 · 8), e não multiplicar por 2 (que daria 16) nem por 4 (que é o perímetro, 32).",
+      "id": "c2",
+      "papel": "pratica",
+      "pergunta": "Um quadrado possui lado de 8 m. Qual é a sua área?",
+      "tipo": "questao",
+      "titulo": "Teste a ideia"
+    },
+    {
+      "id": "c3",
+      "itens": [
+        {
+          "titulo": "Leia a medida do lado ℓ"
+        },
+        {
+          "titulo": "Escreva A = ℓ²"
+        },
+        {
+          "titulo": "Multiplique ℓ · ℓ"
+        },
+        {
+          "titulo": "Use unidade ao quadrado"
+        }
+      ],
+      "modelo": "etapas",
+      "papel": "explicacao",
+      "texto": "O quadrado é um retângulo especial em que base e altura têm exatamente a mesma medida ℓ; por isso, sua área é o quadrado da medida do lado.",
+      "tipo": "esquema",
+      "titulo": "Caminho do raciocínio"
+    },
+    {
+      "id": "c4",
+      "papel": "explicacao",
+      "texto": "Identifique o lado ℓ, escreva A = ℓ · ℓ (cuidado para não ler ℓ² como 2 · ℓ), faça a multiplicação e registre a unidade ao quadrado.",
+      "tipo": "texto",
+      "titulo": "Estratégia"
+    },
+    {
+      "id": "c5",
+      "itens": [
+        {
+          "exemplo": "lado 6 cm → 36 cm²",
+          "texto": "Multiplique o lado por ele mesmo: A = lado².",
+          "titulo": "Área"
+        },
+        {
+          "exemplo": "lado 6 cm → 24 cm",
+          "texto": "Some os quatro lados: P = 4 × lado.",
+          "titulo": "Perímetro"
+        }
+      ],
+      "modelo": "comparacao",
+      "papel": "explicacao",
+      "tipo": "esquema",
+      "titulo": "Quadro de consulta"
+    },
+    {
+      "id": "c6",
+      "papel": "armadilha",
+      "texto": "Erro comum: calcular 2 · ℓ (dobro do lado) ou 4 · ℓ (perímetro) em vez de ℓ · ℓ. Parece plausível porque o expoente 2 traz o algarismo 2 e o número 4 lembra os quatro lados do quadrado. Está errado porque 4 · ℓ mede apenas o contorno linear e 2 · ℓ soma só dois lados, enquanto a superfície cresce nas duas dimensões: para um lado de 5 cm, 2 · 5 = 10 e 4 · 5 = 20 são menores que os 5 · 5 = 25 quadradinhos de 1 cm² que cabem dentro do quadrado. O raciocínio correto é multiplicar ℓ por si mesmo.",
+      "tipo": "texto",
+      "titulo": "Cuidado com esta armadilha"
+    }
+  ],
+  "editadaPor": "agente",
+  "materia": "mat",
+  "status": "publicada",
+  "titulo": "Multiplique o lado por ele mesmo para obter a área do quadrado",
+  "versao": 1
+}

@@ -1,0 +1,106 @@
+{
+  "assunto": "mat030",
+  "atualizadaEm": "2026-12-21T18:45:06.124Z",
+  "cards": [
+    {
+      "apoio": {
+        "figura": {
+          "origem": "modelo",
+          "tipo": "volume-capacidade"
+        }
+      },
+      "destaque": "V = c · ℓ · h",
+      "id": "c1",
+      "papel": "ideia",
+      "texto": "O volume de um bloco retangular é V = c · ℓ · h, em que c é o comprimento, ℓ é a largura e h é a altura. Ele mede o espaço ocupado, contando quantos cubinhos de 1 unidade de aresta cabem dentro do bloco. Isso funciona porque c · ℓ é a área da base, isto é, quantos cubinhos formam a primeira camada, e a altura h diz quantas camadas iguais são empilhadas. Vale para caixas, aquários, tijolos e outros blocos, com as três medidas na mesma unidade. Se elas estão em cm, o volume fica em cm³; se estão em m, fica em m³. Por exemplo, um bloco de 9 cm × 7 cm × 2 cm tem base 9 · 7 = 63 cm² e volume V = 63 · 2 = 126 cm³.",
+      "tipo": "texto",
+      "titulo": "A ideia que você precisa"
+    },
+    {
+      "alternativas": {
+        "A": "15 cm³",
+        "B": "35 cm³",
+        "C": "105 cm³",
+        "D": "210 cm³"
+      },
+      "correta": "C",
+      "feedbackCorreto": "Correto: multiplicando as três dimensões, V = 7 · 5 · 3 = 35 · 3 = 105 cm³.",
+      "feedbackErro": "Multiplique as três dimensões entre si: primeiro 7 · 5 = 35 (que é só a área da base) e depois 35 · 3. Somar 7 + 5 + 3 (15) não mede volume, e 210 é o dobro do volume real.",
+      "id": "c2",
+      "papel": "pratica",
+      "pergunta": "Um bloco retangular mede 7 cm de comprimento, 5 cm de largura e 3 cm de altura. Qual é o seu volume?",
+      "tipo": "questao",
+      "titulo": "Teste a ideia"
+    },
+    {
+      "id": "c3",
+      "itens": [
+        {
+          "titulo": "Confira se a unidade é igual"
+        },
+        {
+          "titulo": "Escreva V = c · ℓ · h"
+        },
+        {
+          "titulo": "Multiplique duas dimensões"
+        },
+        {
+          "titulo": "Multiplique pela terceira"
+        }
+      ],
+      "modelo": "etapas",
+      "papel": "explicacao",
+      "texto": "Um bloco retangular (paralelepípedo reto-retângulo) tem três dimensões perpendiculares: comprimento, largura e altura. Seu volume é o produto dessas três medidas.",
+      "tipo": "esquema",
+      "titulo": "Caminho do raciocínio"
+    },
+    {
+      "id": "c4",
+      "papel": "explicacao",
+      "texto": "Verifique se comprimento, largura e altura estão na mesma unidade. Substitua os três valores em V = c · ℓ · h, efetue o produto em duas etapas (primeiro duas medidas, depois o resultado pela terceira) e confira a ordem de grandeza e a unidade cúbica.",
+      "tipo": "texto",
+      "titulo": "Estratégia"
+    },
+    {
+      "id": "c5",
+      "itens": [
+        {
+          "exemplo": "5 × 4 × 3 → 60 cm³",
+          "texto": "Volume = comprimento × largura × altura.",
+          "titulo": "Bloco retangular"
+        },
+        {
+          "exemplo": "aresta 3 cm → 27 cm³",
+          "texto": "As três dimensões são iguais: volume = aresta³.",
+          "titulo": "Cubo"
+        },
+        {
+          "exemplo": "5 dm³ → 5 L",
+          "texto": "1 L corresponde exatamente a 1 dm³.",
+          "titulo": "Litro e decímetro"
+        },
+        {
+          "exemplo": "20 000 cm³ → 20 L",
+          "texto": "1 L = 1000 cm³ e 1 m³ = 1000 L.",
+          "titulo": "Conversões"
+        }
+      ],
+      "modelo": "comparacao",
+      "papel": "explicacao",
+      "tipo": "esquema",
+      "titulo": "Quadro de consulta"
+    },
+    {
+      "id": "c6",
+      "papel": "armadilha",
+      "texto": "Erro comum: parar após multiplicar duas dimensões, somar as três medidas ou dobrar o produto. Parece plausível porque duas dimensões já formam uma multiplicação e o bloco tem faces opostas em pares. Está errado porque o produto de apenas duas medidas (como 9 · 7 = 63 no exemplo 9 cm × 7 cm × 2 cm) mede apenas uma face em cm², a soma (9 + 7 + 2 = 18) mede comprimento linear e dobrar 126 para 252 conta o bloco duas vezes. O raciocínio correto é multiplicar exatamente as três dimensões uma vez cada.",
+      "tipo": "texto",
+      "titulo": "Cuidado com esta armadilha"
+    }
+  ],
+  "editadaPor": "agente",
+  "materia": "mat",
+  "status": "publicada",
+  "titulo": "Multiplique as três dimensões na mesma unidade para achar o volume",
+  "versao": 1
+}

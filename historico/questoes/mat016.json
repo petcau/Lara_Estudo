@@ -1,0 +1,2714 @@
+{
+  "materia": "mat",
+  "questoes": {
+    "mat01611764": {
+      "alternativas": {
+        "A": "Cada lado deve ser menor que a soma dos outros dois",
+        "B": "Os três lados devem ser iguais",
+        "C": "O maior lado deve ser o dobro do menor",
+        "D": "A soma dos lados deve ser 180"
+      },
+      "aprender": "mat72970279",
+      "atualizadaEm": "2026-12-21T18:45:06.125Z",
+      "chavesAntigas": {
+        "desempenho": "geometry-material-1",
+        "prova": "geometry-material-1"
+      },
+      "correta": "A",
+      "editadaPor": "agente",
+      "enunciado": "Qual condição completa deve ser satisfeita pelas medidas a, b e c dos lados de um triângulo?",
+      "explicacao": "Em todo triângulo, cada lado é estritamente menor que a soma dos outros dois.",
+      "figura": {
+        "dados": {
+          "lados": [
+            "b",
+            "c",
+            "a"
+          ]
+        },
+        "origem": "questao",
+        "tipo": "triangulo-lados-calculo"
+      },
+      "nivel": "Fácil",
+      "resolucao": [
+        {
+          "explicacao": "Pense em ir de uma ponta à outra do lado a. Dá para ir direto, andando a, ou passar pelo vértice do alto, andando b + c. O caminho em linha reta é sempre o mais curto, então a é menor que b + c.",
+          "expressao": "a < b + c",
+          "foco": "a < b + c",
+          "titulo": "Compare o lado a com o outro caminho"
+        },
+        {
+          "explicacao": "Os lados b e c também são caminhos em linha reta entre dois vértices. Para cada um deles, o outro caminho passa pelos dois lados restantes e é mais comprido.",
+          "expressao": "b < a + c ; c < a + b",
+          "foco": "b < a + c ; c < a + b",
+          "titulo": "Use a mesma ideia nos lados b e c"
+        },
+        {
+          "explicacao": "Não basta que uma das comparações dê certo. Com medidas 3, 4 e 10, temos 3 < 4 + 10 e 4 < 3 + 10, mas 10 não é menor que 3 + 4 = 7. Os lados de 3 e 4 não alcançam as pontas do lado de 10, e o triângulo não se fecha. As três comparações precisam valer ao mesmo tempo.",
+          "expressao": "3, 4 e 10: 10 > 3 + 4, não fecha",
+          "foco": "10 > 3 + 4",
+          "titulo": "Veja por que a condição precisa ser completa"
+        },
+        {
+          "explicacao": "As três desigualdades dizem a mesma coisa para a, para b e para c: cada lado é menor que a soma dos outros dois. Cuidado com o número 180: ele aparece na soma dos ângulos internos, em graus, e não na soma dos lados.",
+          "expressao": "Alternativa A — Cada lado deve ser menor que a soma dos outros dois",
+          "foco": "menor que a soma dos outros dois",
+          "titulo": "Escreva as três comparações em uma frase"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Conceitos"
+      ],
+      "versao": 1
+    },
+    "mat01611897": {
+      "alternativas": {
+        "A": "Isósceles",
+        "B": "Equilátero",
+        "C": "Escaleno",
+        "D": "Obtusângulo"
+      },
+      "aprender": "mat67340268",
+      "atualizadaEm": "2026-12-21T18:45:06.120Z",
+      "chavesAntigas": {
+        "desempenho": "Geometria — 8º ano|||Capítulo 8 — Triângulos|||Triângulos: classificação, propriedades, congruência e área|||Um triângulo com exatamente dois lados de mesma medida é:",
+        "prova": "Um triângulo com exatamente dois lados de mesma medida é:"
+      },
+      "correta": "A",
+      "editadaPor": "agente",
+      "enunciado": "Um triângulo com exatamente dois lados de mesma medida é:",
+      "explicacao": "O triângulo isósceles possui dois lados congruentes e, por consequência, dois ângulos da base iguais.",
+      "figura": {
+        "origem": "modelo",
+        "tipo": "triangulo-angulos"
+      },
+      "nivel": "Fácil",
+      "resolucao": [
+        {
+          "explicacao": "“Exatamente dois lados de mesma medida” diz duas coisas: há um par de lados iguais e o terceiro lado é diferente deles. Assim, o triângulo não é equilátero, que tem os três lados iguais, nem escaleno, que não tem nenhum par de lados iguais.",
+          "expressao": "dois lados iguais e um diferente",
+          "foco": "dois lados iguais",
+          "titulo": "Interprete a palavra “exatamente”"
+        },
+        {
+          "explicacao": "O triângulo que tem um par de lados iguais chama-se isósceles. Obtusângulo não responde à pergunta, porque esse nome informa que há um ângulo maior que 90° e não diz nada sobre lados iguais.",
+          "expressao": "Alternativa A — Isósceles",
+          "foco": "Isósceles",
+          "titulo": "Dê o nome dessa classificação"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Conceitos"
+      ],
+      "versao": 1
+    },
+    "mat01613074": {
+      "alternativas": {
+        "A": "40°",
+        "B": "50°",
+        "C": "70°",
+        "D": "80°"
+      },
+      "aprender": "mat40859231",
+      "atualizadaEm": "2026-12-21T18:45:06.129Z",
+      "chavesAntigas": {
+        "desempenho": "geometry-calculation-15",
+        "prova": "geometry-calculation-15"
+      },
+      "correta": "C",
+      "editadaPor": "agente",
+      "enunciado": "O triângulo é isósceles. Quanto mede cada ângulo x da base?",
+      "explicacao": "Os dois ângulos da base são iguais. Restam 180° − 40° = 140°; dividindo por 2, x = 70°.",
+      "figura": {
+        "dados": {
+          "direita": "x",
+          "esquerda": "x",
+          "vertice": "40°"
+        },
+        "origem": "questao",
+        "tipo": "triangulo-isosceles"
+      },
+      "nivel": "Médio",
+      "resolucao": [
+        {
+          "explicacao": "Os tracinhos da figura mostram os dois lados de mesma medida do triângulo isósceles. Se o triângulo for dobrado ao meio a partir do vértice de cima, um lado cai sobre o outro e um ângulo da base cai sobre o outro. É por isso que os dois recebem a mesma letra, x.",
+          "expressao": "ângulos da base: x e x",
+          "foco": "x e x",
+          "titulo": "Reconheça os dois ângulos iguais"
+        },
+        {
+          "explicacao": "A figura informa que o ângulo do vértice mede 40°. Junto com os dois ângulos da base, ele deve completar 180°, a soma dos ângulos internos: 40° + x + x = 180°. Escreva x + x como 2x.",
+          "expressao": "40° + 2x = 180°",
+          "foco": "40°",
+          "titulo": "Monte a soma dos três ângulos"
+        },
+        {
+          "explicacao": "Subtraia 40° dos dois lados da igualdade para saber quanto medem, juntos, os dois ângulos da base.",
+          "expressao": "2x = 180° − 40° = 140°",
+          "foco": "180° − 40°",
+          "titulo": "Retire o ângulo do vértice"
+        },
+        {
+          "explicacao": "Como os dois ângulos da base são iguais, cada um fica com a metade de 140°.",
+          "expressao": "x = 140° ÷ 2 = 70°",
+          "foco": "140°",
+          "titulo": "Reparta entre os dois ângulos da base"
+        },
+        {
+          "explicacao": "Com x = 70°, a soma dos ângulos do triângulo é 40° + 70° + 70° = 180°. Então, cada ângulo x da base mede 70°.",
+          "expressao": "Alternativa C — 70°",
+          "foco": "70°",
+          "titulo": "Confira a soma e conclua"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Cálculos"
+      ],
+      "versao": 1
+    },
+    "mat01614742": {
+      "alternativas": {
+        "A": "40°",
+        "B": "60°",
+        "C": "70°",
+        "D": "80°"
+      },
+      "aprender": "mat40859231",
+      "atualizadaEm": "2026-12-21T18:45:06.121Z",
+      "chavesAntigas": {
+        "desempenho": "Geometria — 8º ano|||Capítulo 8 — Triângulos|||Triângulos: classificação, propriedades, congruência e área|||Um triângulo isósceles tem ângulo do vértice de 40°. Quanto mede cada ângulo da base?",
+        "prova": "Um triângulo isósceles tem ângulo do vértice de 40°. Quanto mede cada ângulo da base?"
+      },
+      "correta": "C",
+      "editadaPor": "agente",
+      "enunciado": "Um triângulo isósceles tem ângulo do vértice de 40°. Quanto mede cada ângulo da base?",
+      "explicacao": "Sobram 180° − 40° = 140°. Como os ângulos da base são iguais, cada um mede 140° ÷ 2 = 70°.",
+      "figura": {
+        "dados": {
+          "direita": "x",
+          "esquerda": "x",
+          "vertice": "40°"
+        },
+        "origem": "questao",
+        "tipo": "triangulo-isosceles"
+      },
+      "nivel": "Médio",
+      "resolucao": [
+        {
+          "explicacao": "Um triângulo isósceles tem dois lados de mesma medida, marcados com tracinhos na figura. Se ele for dobrado ao meio a partir do vértice de cima, um desses lados cai sobre o outro e os ângulos da base coincidem. Por isso, os dois ângulos da base têm a mesma medida, x.",
+          "expressao": "ângulos da base: x e x",
+          "foco": "x e x",
+          "titulo": "Reconheça os dois ângulos iguais"
+        },
+        {
+          "explicacao": "Os ângulos internos de um triângulo somam 180°. Neste, são o ângulo do vértice, de 40°, e os dois da base: 40° + x + x = 180°. Como x + x é o mesmo que 2x, a igualdade fica mais curta.",
+          "expressao": "40° + 2x = 180°",
+          "foco": "40°",
+          "titulo": "Monte a soma dos três ângulos"
+        },
+        {
+          "explicacao": "Subtraia 40° dos dois lados da igualdade. O resultado é a medida dos dois ângulos da base juntos.",
+          "expressao": "2x = 180° − 40° = 140°",
+          "foco": "180° − 40°",
+          "titulo": "Retire o ângulo do vértice"
+        },
+        {
+          "explicacao": "Os 140° pertencem a dois ângulos iguais. Então, divida por 2 para encontrar a medida de cada um.",
+          "expressao": "x = 140° ÷ 2 = 70°",
+          "foco": "140°",
+          "titulo": "Reparta entre os dois ângulos da base"
+        },
+        {
+          "explicacao": "O vértice e os dois ângulos da base somam 40° + 70° + 70° = 180°. Portanto, cada ângulo da base mede 70°.",
+          "expressao": "Alternativa C — 70°",
+          "foco": "70°",
+          "titulo": "Confira a soma e conclua"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Cálculos"
+      ],
+      "versao": 1
+    },
+    "mat01616009": {
+      "alternativas": {
+        "A": "90°",
+        "B": "180°",
+        "C": "270°",
+        "D": "360°"
+      },
+      "aprender": "mat35450823",
+      "atualizadaEm": "2026-12-21T18:45:06.120Z",
+      "chavesAntigas": {
+        "desempenho": "Geometria — 8º ano|||Capítulo 8 — Triângulos|||Triângulos: classificação, propriedades, congruência e área|||A soma dos ângulos internos de qualquer triângulo é:",
+        "prova": "A soma dos ângulos internos de qualquer triângulo é:"
+      },
+      "correta": "B",
+      "editadaPor": "agente",
+      "enunciado": "A soma dos ângulos internos de qualquer triângulo é:",
+      "explicacao": "A soma dos três ângulos internos de qualquer triângulo é sempre 180°.",
+      "figura": {
+        "origem": "modelo",
+        "tipo": "triangulo-angulos"
+      },
+      "nivel": "Fácil",
+      "resolucao": [
+        {
+          "explicacao": "Para juntar os três ângulos em um só lugar, chame de A o vértice do alto e de B e C os vértices da base. Imagine uma reta r que passa por A e é paralela à base BC. Essa reta pode ser traçada em qualquer triângulo.",
+          "expressao": "r passa por A e é paralela a BC",
+          "foco": "paralela a BC",
+          "titulo": "Imagine uma reta paralela à base"
+        },
+        {
+          "explicacao": "O lado AB corta as duas paralelas. O ângulo que ele forma com r, do lado de fora do triângulo, é igual a B̂. Os dois são alternos internos: ficam entre as paralelas e em lados opostos da reta que as corta. Quando as retas são paralelas, ângulos nessa posição têm a mesma medida. Pelo mesmo motivo, o ângulo entre AC e r é igual a Ĉ.",
+          "expressao": "ângulos ao lado de Â: B̂ e Ĉ",
+          "foco": "B̂ e Ĉ",
+          "titulo": "Leve os ângulos da base para junto de A"
+        },
+        {
+          "explicacao": "Agora B̂, Â e Ĉ estão lado a lado, com o vértice em A. Juntos, eles ocupam todo um lado da reta r, sem sobra e sem sobreposição. Essa abertura é uma meia-volta, ou seja, metade da volta completa de 360°.",
+          "expressao": "B̂ + Â + Ĉ = 360° ÷ 2",
+          "foco": "360° ÷ 2",
+          "titulo": "Junte os três ângulos sobre a reta"
+        },
+        {
+          "explicacao": "A metade de 360° é 180°, e essa é a soma dos ângulos internos. Os ângulos da figura confirmam: 50° + 60° = 110° e 110° + 70° = 180°. Como a reta paralela pode ser traçada em qualquer triângulo, a soma é sempre essa.",
+          "expressao": "Alternativa B — 180°",
+          "foco": "180°",
+          "titulo": "Calcule a meia-volta e confira na figura"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Conceitos"
+      ],
+      "versao": 1
+    },
+    "mat01617954": {
+      "alternativas": {
+        "A": "80°",
+        "B": "90°",
+        "C": "100°",
+        "D": "120°"
+      },
+      "aprender": "mat77912695",
+      "atualizadaEm": "2026-12-21T18:45:06.126Z",
+      "chavesAntigas": {
+        "desempenho": "geometry-material-26",
+        "prova": "geometry-material-26"
+      },
+      "correta": "C",
+      "editadaPor": "agente",
+      "enunciado": "Os ângulos externos de um triângulo medem x, x + 20° e x + 40°. Quanto vale x?",
+      "explicacao": "x + (x + 20) + (x + 40) = 360. Assim, 3x = 300 e x = 100°.",
+      "figura": {
+        "dados": {
+          "externos": [
+            "x",
+            "x + 20°",
+            "x + 40°"
+          ],
+          "medidas": [
+            100,
+            120,
+            140
+          ]
+        },
+        "origem": "questao",
+        "tipo": "triangulo-tres-externos"
+      },
+      "nivel": "Fácil",
+      "resolucao": [
+        {
+          "explicacao": "Cada ângulo externo fica entre um lado e o prolongamento tracejado de outro. Junto com o ângulo interno ao seu lado, ele forma uma meia-volta, de 180°. Nos três vértices, são 3 × 180° = 540°. Retirando os ângulos internos, que somam 180°, restam só os externos.",
+          "expressao": "540° − 180° = 360°",
+          "foco": "360°",
+          "titulo": "Descubra a soma dos três ângulos externos"
+        },
+        {
+          "explicacao": "Os três ângulos externos medem x, x + 20° e x + 40°. Juntos, eles devem completar os 360°.",
+          "expressao": "x + (x + 20°) + (x + 40°) = 360°",
+          "foco": "(x + 20°) + (x + 40°)",
+          "titulo": "Escreva essa soma com as expressões dadas"
+        },
+        {
+          "explicacao": "Como só há adições, os parênteses podem ser retirados sem mudar nenhum sinal. Some os x entre si, x + x + x = 3x, e os números entre si, 20° + 40° = 60°.",
+          "expressao": "3x + 60° = 360°",
+          "foco": "3x + 60°",
+          "titulo": "Junte os termos parecidos"
+        },
+        {
+          "explicacao": "Subtraia 60° dos dois lados da igualdade. Do lado esquerdo ficam apenas os três x.",
+          "expressao": "3x = 360° − 60° = 300°",
+          "foco": "360° − 60°",
+          "titulo": "Retire os 60° que acompanham 3x"
+        },
+        {
+          "explicacao": "Três valores iguais a x somam 300°. Divida os dois lados da igualdade por 3 para obter um deles.",
+          "expressao": "x = 300° ÷ 3 = 100°",
+          "foco": "300° ÷ 3",
+          "titulo": "Encontre o valor de um x"
+        },
+        {
+          "explicacao": "Com x = 100°, os externos medem 100°, 120° e 140°, e a soma é 100° + 120° + 140° = 360°. A questão pede o valor de x, que é o menor deles: 100°.",
+          "expressao": "Alternativa C — 100°",
+          "foco": "100°",
+          "titulo": "Confira a soma e conclua"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Cálculos"
+      ],
+      "versao": 1
+    },
+    "mat01619310": {
+      "alternativas": {
+        "A": "Escaleno e acutângulo",
+        "B": "Isósceles e retângulo",
+        "C": "Equilátero e retângulo",
+        "D": "Isósceles e obtusângulo"
+      },
+      "aprender": "mat52030743",
+      "atualizadaEm": "2026-12-21T18:45:06.121Z",
+      "chavesAntigas": {
+        "desempenho": "Geometria — 8º ano|||Capítulo 8 — Triângulos|||Triângulos: classificação, propriedades, congruência e área|||Um triângulo possui ângulos de 45°, 45° e 90°. Ele é classificado como:",
+        "prova": "Um triângulo possui ângulos de 45°, 45° e 90°. Ele é classificado como:"
+      },
+      "correta": "B",
+      "editadaPor": "agente",
+      "enunciado": "Um triângulo possui ângulos de 45°, 45° e 90°. Ele é classificado como:",
+      "explicacao": "Dois ângulos iguais indicam dois lados iguais: isósceles. O ângulo de 90° o torna retângulo.",
+      "figura": {
+        "dados": {
+          "angulos": [
+            "45°",
+            "90°",
+            "45°"
+          ],
+          "forma": [
+            45,
+            90,
+            45
+          ]
+        },
+        "origem": "questao",
+        "tipo": "triangulo-angulos-calculo"
+      },
+      "nivel": "Médio",
+      "resolucao": [
+        {
+          "explicacao": "Dois ângulos medem 45°. Imagine dobrar o triângulo juntando os vértices desses dois ângulos. Como as medidas são iguais, um ângulo cai exatamente sobre o outro. Por isso, os dois lados que saem do vértice de 90° também se sobrepõem: eles têm a mesma medida. O terceiro lado fica à frente do ângulo de 90°, que é o maior, e por isso é mais comprido que os outros dois.",
+          "expressao": "45° e 45° → dois lados iguais",
+          "foco": "45° e 45°",
+          "titulo": "Use os ângulos para comparar os lados"
+        },
+        {
+          "explicacao": "Para classificar pelos ângulos, olhamos o maior deles. Aqui, ele mede exatamente 90°, ou seja, é um ângulo reto.",
+          "expressao": "maior ângulo = 90° → ângulo reto",
+          "foco": "90°",
+          "titulo": "Observe o maior ângulo"
+        },
+        {
+          "explicacao": "Com exatamente dois lados iguais, o triângulo é isósceles; com um ângulo reto, é retângulo. A alternativa precisa acertar os dois nomes. “Equilátero e retângulo”, por exemplo, é impossível, pois todo equilátero tem três ângulos de 60°.",
+          "expressao": "Alternativa B — Isósceles e retângulo",
+          "foco": "Isósceles e retângulo",
+          "titulo": "Junte as duas classificações"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Conceitos"
+      ],
+      "versao": 1
+    },
+    "mat01620245": {
+      "alternativas": {
+        "A": "55°",
+        "B": "65°",
+        "C": "75°",
+        "D": "115°"
+      },
+      "aprender": "mat64324878",
+      "atualizadaEm": "2026-12-21T18:45:06.128Z",
+      "chavesAntigas": {
+        "desempenho": "geometry-calculation-2",
+        "prova": "geometry-calculation-2"
+      },
+      "correta": "B",
+      "editadaPor": "agente",
+      "enunciado": "Calcule o ângulo x indicado no triângulo.",
+      "explicacao": "Os ângulos internos somam 180°. Assim, x = 180° − 42° − 73° = 65°.",
+      "figura": {
+        "dados": {
+          "angulos": [
+            "42°",
+            "x",
+            "73°"
+          ],
+          "forma": [
+            42,
+            65,
+            73
+          ]
+        },
+        "origem": "questao",
+        "tipo": "triangulo-angulos-calculo"
+      },
+      "nivel": "Fácil",
+      "resolucao": [
+        {
+          "explicacao": "Os ângulos internos do triângulo medem 42°, 73° e x. Em todo triângulo, os três ângulos internos encaixados lado a lado formam uma meia-volta, ou seja, somam 180°.",
+          "expressao": "42° + 73° + x = 180°",
+          "foco": "42° + 73°",
+          "titulo": "Monte a soma dos três ângulos"
+        },
+        {
+          "explicacao": "Como 42° + 73° = 115°, os dois ângulos conhecidos usam 115° do total. Cuidado: 115° é a soma deles, e não a medida de x.",
+          "expressao": "115° + x = 180°",
+          "foco": "115°",
+          "titulo": "Junte os dois ângulos conhecidos"
+        },
+        {
+          "explicacao": "Para descobrir x, subtraia 115° dos dois lados da igualdade. O que sobra dos 180° é o ângulo que falta.",
+          "expressao": "x = 180° − 115° = 65°",
+          "foco": "180° − 115°",
+          "titulo": "Calcule quanto falta para 180°"
+        },
+        {
+          "explicacao": "Trocando x por 65°, temos 42° + 73° + 65° = 180°, como deve acontecer em um triângulo. Logo, x mede 65°.",
+          "expressao": "Alternativa B — 65°",
+          "foco": "65°",
+          "titulo": "Confira a soma e conclua"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Cálculos"
+      ],
+      "versao": 1
+    },
+    "mat01623608": {
+      "alternativas": {
+        "A": "10 cm",
+        "B": "11 cm",
+        "C": "12 cm",
+        "D": "16 cm"
+      },
+      "aprender": "mat14646351",
+      "atualizadaEm": "2026-12-21T18:45:06.121Z",
+      "chavesAntigas": {
+        "desempenho": "Geometria — 8º ano|||Capítulo 8 — Triângulos|||Triângulos: classificação, propriedades, congruência e área|||Um triângulo isósceles tem perímetro de 32 cm e base de 10 cm. Quanto mede cada lado congruente?",
+        "prova": "Um triângulo isósceles tem perímetro de 32 cm e base de 10 cm. Quanto mede cada lado congruente?"
+      },
+      "correta": "B",
+      "editadaPor": "agente",
+      "enunciado": "Um triângulo isósceles tem perímetro de 32 cm e base de 10 cm. Quanto mede cada lado congruente?",
+      "explicacao": "Retire a base: 32 − 10 = 22 cm. Divida igualmente entre os dois lados: 22 ÷ 2 = 11 cm.",
+      "figura": {
+        "dados": {
+          "base": "10 cm",
+          "direita": "x",
+          "esquerda": "x",
+          "medidasLados": true,
+          "perimetro": "P = 32 cm"
+        },
+        "origem": "questao",
+        "tipo": "triangulo-isosceles"
+      },
+      "nivel": "Difícil",
+      "resolucao": [
+        {
+          "explicacao": "Perímetro é a soma das medidas de todos os lados. Lados congruentes têm a mesma medida; por isso, os dois aparecem como x na figura. Somando a base e os dois lados, 10 cm + x + x = 32 cm. Como x + x é 2x, a igualdade fica mais curta.",
+          "expressao": "10 cm + 2x = 32 cm",
+          "foco": "10 cm + 2x = 32 cm",
+          "titulo": "Escreva o perímetro com x"
+        },
+        {
+          "explicacao": "Subtraia 10 cm dos dois lados da igualdade. Sobra o comprimento dos dois lados congruentes juntos. Dividir 32 cm por 2 logo no início daria 16 cm, um valor que ainda incluiria metade da base.",
+          "expressao": "2x = 32 cm − 10 cm = 22 cm",
+          "foco": "32 cm − 10 cm",
+          "titulo": "Retire a base do perímetro"
+        },
+        {
+          "explicacao": "Os 22 cm correspondem a dois lados de mesma medida. Divida por 2 para encontrar um deles.",
+          "expressao": "x = 22 cm ÷ 2 = 11 cm",
+          "foco": "22 cm",
+          "titulo": "Reparta entre os dois lados congruentes"
+        },
+        {
+          "explicacao": "Somando os três lados, 10 cm + 11 cm + 11 cm = 32 cm, que é o perímetro dado. Portanto, cada lado congruente mede 11 cm.",
+          "expressao": "Alternativa B — 11 cm",
+          "foco": "11 cm",
+          "titulo": "Confira o perímetro e conclua"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Cálculos"
+      ],
+      "versao": 1
+    },
+    "mat01630884": {
+      "alternativas": {
+        "A": "Acutângulo",
+        "B": "Retângulo",
+        "C": "Obtusângulo",
+        "D": "Escaleno"
+      },
+      "aprender": "mat14085423",
+      "atualizadaEm": "2026-12-21T18:45:06.120Z",
+      "chavesAntigas": {
+        "desempenho": "Geometria — 8º ano|||Capítulo 8 — Triângulos|||Triângulos: classificação, propriedades, congruência e área|||Um triângulo com todos os ângulos menores que 90° é:",
+        "prova": "Um triângulo com todos os ângulos menores que 90° é:"
+      },
+      "correta": "A",
+      "editadaPor": "agente",
+      "enunciado": "Um triângulo com todos os ângulos menores que 90° é:",
+      "explicacao": "Acutângulo possui três ângulos agudos, todos menores que 90°.",
+      "figura": {
+        "dados": {
+          "angulos": [
+            "60°",
+            "60°",
+            "60°"
+          ],
+          "forma": [
+            60,
+            60,
+            60
+          ]
+        },
+        "origem": "questao",
+        "tipo": "triangulo-angulos-calculo"
+      },
+      "nivel": "Fácil",
+      "resolucao": [
+        {
+          "explicacao": "Um ângulo menor que 90° é chamado de ângulo agudo. O enunciado diz que os três ângulos do triângulo são assim. A figura mostra um exemplo, com três ângulos de 60°.",
+          "expressao": "60° < 90°: ângulo agudo",
+          "foco": "60°",
+          "titulo": "Reconheça o tipo dos ângulos"
+        },
+        {
+          "explicacao": "Ter dois ângulos agudos não basta para classificar, porque todo triângulo tem pelo menos dois: se dois ângulos medissem 90° ou mais, só eles já somariam 180° ou mais, e não sobraria medida para o terceiro. É o maior ângulo que faz a diferença: no triângulo retângulo ele mede 90° e no obtusângulo ele passa de 90°. Aqui, até o maior é menor que 90°.",
+          "expressao": "maior ângulo < 90°",
+          "foco": "maior ângulo",
+          "titulo": "Perceba por que são necessários os três"
+        },
+        {
+          "explicacao": "O triângulo com os três ângulos agudos chama-se acutângulo. Escaleno não serve como resposta, porque informa que os lados são diferentes; o triângulo da figura, por exemplo, tem os três ângulos agudos e não é escaleno.",
+          "expressao": "Alternativa A — Acutângulo",
+          "foco": "Acutângulo",
+          "titulo": "Dê o nome dessa classificação"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Conceitos"
+      ],
+      "versao": 1
+    },
+    "mat01638451": {
+      "alternativas": {
+        "A": "O oposto ao lado de 5 cm",
+        "B": "O oposto ao lado de 7 cm",
+        "C": "O oposto ao lado de 9 cm",
+        "D": "Não é possível comparar"
+      },
+      "aprender": "mat50577117",
+      "atualizadaEm": "2026-12-21T18:45:06.126Z",
+      "chavesAntigas": {
+        "desempenho": "geometry-material-24",
+        "prova": "geometry-material-24"
+      },
+      "correta": "C",
+      "editadaPor": "agente",
+      "enunciado": "Os lados de um triângulo medem 5 cm, 7 cm e 9 cm. Qual ângulo é o maior?",
+      "explicacao": "O maior ângulo fica oposto ao maior lado, que mede 9 cm.",
+      "figura": {
+        "dados": {
+          "lados": [
+            "5 cm",
+            "7 cm",
+            "9 cm"
+          ]
+        },
+        "origem": "questao",
+        "tipo": "triangulo-lados-calculo"
+      },
+      "nivel": "Fácil",
+      "resolucao": [
+        {
+          "explicacao": "O ângulo oposto a um lado é o que fica em frente a ele, no vértice que esse lado não toca. Imagine uma tesoura: quanto mais ela se abre, mais as pontas se afastam. Nos triângulos há uma relação parecida: em um mesmo triângulo, o maior ângulo fica sempre em frente ao maior lado.",
+          "expressao": "maior lado ↔ maior ângulo em frente",
+          "foco": "maior ângulo em frente",
+          "titulo": "Relacione cada ângulo ao lado em frente"
+        },
+        {
+          "explicacao": "Coloque as medidas em ordem, da menor para a maior. Como as três são diferentes, existe um único lado maior e, por isso, é possível dizer qual ângulo é o maior.",
+          "expressao": "5 cm < 7 cm < 9 cm",
+          "foco": "9 cm",
+          "titulo": "Compare os três lados"
+        },
+        {
+          "explicacao": "O maior lado mede 9 cm e é a base da figura. O ângulo em frente a ele está no vértice de cima, onde se encontram os lados de 5 cm e 7 cm. Esse é o maior ângulo do triângulo.",
+          "expressao": "Alternativa C — O oposto ao lado de 9 cm",
+          "foco": "9 cm",
+          "titulo": "Localize o ângulo em frente ao maior lado"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Cálculos"
+      ],
+      "versao": 1
+    },
+    "mat01638651": {
+      "alternativas": {
+        "A": "50°",
+        "B": "70°",
+        "C": "60°",
+        "D": "120°"
+      },
+      "aprender": "mat64324878",
+      "atualizadaEm": "2026-12-21T18:45:06.128Z",
+      "chavesAntigas": {
+        "desempenho": "geometry-calculation-3",
+        "prova": "geometry-calculation-3"
+      },
+      "correta": "C",
+      "editadaPor": "agente",
+      "enunciado": "Calcule o ângulo x indicado no triângulo.",
+      "explicacao": "Os ângulos internos somam 180°. Assim, x = 180° − 28° − 92° = 60°.",
+      "figura": {
+        "dados": {
+          "angulos": [
+            "28°",
+            "x",
+            "92°"
+          ],
+          "forma": [
+            28,
+            60,
+            92
+          ]
+        },
+        "origem": "questao",
+        "tipo": "triangulo-angulos-calculo"
+      },
+      "nivel": "Fácil",
+      "resolucao": [
+        {
+          "explicacao": "O triângulo tem ângulos internos de 28°, 92° e x. Os três ângulos internos de um triângulo, encaixados lado a lado, formam uma meia-volta. Então, a soma deles é 180°.",
+          "expressao": "28° + 92° + x = 180°",
+          "foco": "28° + 92°",
+          "titulo": "Monte a soma dos três ângulos"
+        },
+        {
+          "explicacao": "Como 28° + 92° = 120°, esses dois ângulos ocupam 120° do total. Cuidado: 120° é a soma deles; a medida de x é o que ainda falta.",
+          "expressao": "120° + x = 180°",
+          "foco": "120°",
+          "titulo": "Junte os dois ângulos conhecidos"
+        },
+        {
+          "explicacao": "Subtraia 120° dos dois lados da igualdade para que reste apenas x do lado esquerdo.",
+          "expressao": "x = 180° − 120° = 60°",
+          "foco": "180° − 120°",
+          "titulo": "Calcule quanto falta para 180°"
+        },
+        {
+          "explicacao": "Juntando os três ângulos, 28° + 92° + 60° = 180°. O total está correto, portanto o ângulo indicado por x mede 60°.",
+          "expressao": "Alternativa C — 60°",
+          "foco": "60°",
+          "titulo": "Confira a soma e conclua"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Cálculos"
+      ],
+      "versao": 1
+    },
+    "mat01639092": {
+      "alternativas": {
+        "A": "À soma dos dois ângulos internos não adjacentes",
+        "B": "À metade do ângulo interno vizinho",
+        "C": "Sempre a 90°",
+        "D": "À soma dos três ângulos internos"
+      },
+      "aprender": "mat37253436",
+      "atualizadaEm": "2026-12-21T18:45:06.121Z",
+      "chavesAntigas": {
+        "desempenho": "Geometria — 8º ano|||Capítulo 8 — Triângulos|||Triângulos: classificação, propriedades, congruência e área|||Um ângulo externo de um triângulo é igual:",
+        "prova": "Um ângulo externo de um triângulo é igual:"
+      },
+      "correta": "A",
+      "editadaPor": "agente",
+      "enunciado": "Um ângulo externo de um triângulo é igual:",
+      "explicacao": "O ângulo externo corresponde à soma dos dois ângulos internos que não estão ao lado dele.",
+      "figura": {
+        "origem": "modelo",
+        "tipo": "triangulo-externo"
+      },
+      "nivel": "Médio",
+      "resolucao": [
+        {
+          "explicacao": "Na figura, chame de ê o ângulo externo, marcado com “?”, e de Ĉ o ângulo interno ao lado dele. Como um lado do triângulo foi prolongado em linha reta, ê e Ĉ juntos completam uma meia-volta, que mede 180°.",
+          "expressao": "ê + Ĉ = 180°",
+          "foco": "ê + Ĉ",
+          "titulo": "Relacione o ângulo externo com o vizinho"
+        },
+        {
+          "explicacao": "Chame de Â e B̂ os outros dois ângulos internos, que não encostam em ê. Em todo triângulo, os três ângulos internos também somam 180°.",
+          "expressao": "Â + B̂ + Ĉ = 180°",
+          "foco": "Â + B̂ + Ĉ",
+          "titulo": "Escreva a soma dos ângulos internos"
+        },
+        {
+          "explicacao": "As duas somas têm o mesmo total, 180°, e as duas incluem Ĉ. Se tirarmos Ĉ de cada uma, o que sobra também tem de ser igual: na primeira sobra ê e na segunda sobram Â e B̂.",
+          "expressao": "ê = Â + B̂",
+          "foco": "ê = Â + B̂",
+          "titulo": "Compare as duas somas"
+        },
+        {
+          "explicacao": "O interno vizinho mede 70°, então o externo mede 180° − 70° = 110°. Os outros dois internos medem 45° e 65°, e a soma deles também é 110°.",
+          "expressao": "45° + 65° = 110°",
+          "foco": "45° + 65°",
+          "titulo": "Confira com as medidas da figura"
+        },
+        {
+          "explicacao": "Os ângulos Â e B̂ são os internos não adjacentes, isto é, os que não são vizinhos do externo. Portanto, o ângulo externo é igual à soma deles. O exemplo da figura também mostra que ele não precisa ser 90° nem metade do vizinho: 110° não é metade de 70°.",
+          "expressao": "Alternativa A — À soma dos dois ângulos internos não adjacentes",
+          "foco": "soma dos dois ângulos internos",
+          "titulo": "Escreva a relação em palavras"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Conceitos"
+      ],
+      "versao": 1
+    },
+    "mat01639269": {
+      "alternativas": {
+        "A": "Forma-se um triângulo retângulo",
+        "B": "Forma-se um triângulo equilátero",
+        "C": "Os segmentos ficam alinhados e não formam triângulo",
+        "D": "Sempre se forma um triângulo isósceles"
+      },
+      "aprender": "mat72970279",
+      "atualizadaEm": "2026-12-21T18:45:06.125Z",
+      "chavesAntigas": {
+        "desempenho": "geometry-material-3",
+        "prova": "geometry-material-3"
+      },
+      "correta": "C",
+      "editadaPor": "agente",
+      "enunciado": "Quando o maior segmento mede exatamente a soma dos outros dois, o que acontece?",
+      "explicacao": "A desigualdade precisa ser estrita. Na igualdade, a figura fica degenerada, com os três pontos alinhados.",
+      "figura": {
+        "dados": {
+          "partes": [
+            "b",
+            "c"
+          ],
+          "total": "a = b + c"
+        },
+        "origem": "questao",
+        "tipo": "segmentos-degenerados"
+      },
+      "nivel": "Fácil",
+      "resolucao": [
+        {
+          "explicacao": "Na figura, a é o maior segmento. Para haver triângulo, ele teria de ser menor que a soma dos outros dois, porque o caminho em linha reta é mais curto que o caminho que passa pelo terceiro vértice. Aqui, porém, ele é igual à soma.",
+          "expressao": "triângulo: a < b + c ; aqui: a = b + c",
+          "foco": "a = b + c",
+          "titulo": "Compare a situação com a regra do triângulo"
+        },
+        {
+          "explicacao": "Deixe a deitado e prenda b em uma ponta e c na outra. Deitados sobre a, os dois se encontram e cobrem todo o comprimento, sem sobra. Se levantarmos qualquer um deles, as pontas se afastam e não se tocam mais. Com 3 cm, 4 cm e 7 cm, por exemplo, só há encontro com os segmentos de 3 cm e 4 cm deitados sobre o de 7 cm.",
+          "expressao": "3 + 4 = 7: sem sobra para levantar",
+          "foco": "sem sobra",
+          "titulo": "Tente montar a figura com os segmentos"
+        },
+        {
+          "explicacao": "Como b e c só se encontram deitados sobre a, os três segmentos ficam na mesma linha. Falta um vértice fora dela, e por isso não aparece triângulo de nenhum tipo: nem retângulo, nem equilátero, nem isósceles.",
+          "expressao": "Alternativa C — Os segmentos ficam alinhados e não formam triângulo",
+          "foco": "alinhados",
+          "titulo": "Interprete o resultado da montagem"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Conceitos"
+      ],
+      "versao": 1
+    },
+    "mat01639299": {
+      "alternativas": {
+        "A": "90°",
+        "B": "180°",
+        "C": "270°",
+        "D": "360°"
+      },
+      "aprender": "mat45220197",
+      "atualizadaEm": "2026-12-21T18:45:06.125Z",
+      "chavesAntigas": {
+        "desempenho": "geometry-material-6",
+        "prova": "geometry-material-6"
+      },
+      "correta": "D",
+      "editadaPor": "agente",
+      "enunciado": "Considerando um ângulo externo em cada vértice, qual é a soma dos três ângulos externos de um triângulo?",
+      "explicacao": "Os ângulos externos, um por vértice e no mesmo sentido, completam uma volta: 360°.",
+      "figura": {
+        "origem": "modelo",
+        "tipo": "triangulo-externo"
+      },
+      "nivel": "Fácil",
+      "resolucao": [
+        {
+          "explicacao": "O ângulo externo aparece quando prolongamos um lado do triângulo. Ele e o ângulo interno do mesmo vértice ficam lado a lado sobre uma linha reta e, juntos, medem 180°. Na figura, isso acontece com o ângulo de 70° e o marcado com “?”.",
+          "expressao": "70° + externo = 180°",
+          "foco": "70°",
+          "titulo": "Junte cada externo ao seu vizinho interno"
+        },
+        {
+          "explicacao": "Em cada vértice, há um par como esse, e cada par soma 180°. Os três pares juntos reúnem os três externos e os três internos.",
+          "expressao": "3 externos + 3 internos = 3 × 180° = 540°",
+          "foco": "3 × 180° = 540°",
+          "titulo": "Some os pares dos três vértices"
+        },
+        {
+          "explicacao": "Queremos só os externos, então precisamos descontar os internos. Em todo triângulo, os três internos somam 180°. O que sobra é a soma dos externos.",
+          "expressao": "540° − 180° = 360°",
+          "foco": "540° − 180°",
+          "titulo": "Retire os ângulos internos do total"
+        },
+        {
+          "explicacao": "Os internos medem 45°, 65° e 70°. Os externos correspondentes são 180° − 45° = 135°, 180° − 65° = 115° e 180° − 70° = 110°. Somando os três, chegamos ao mesmo resultado.",
+          "expressao": "135° + 115° + 110° = 360°",
+          "foco": "135° + 115° + 110°",
+          "titulo": "Confira com os ângulos da figura"
+        },
+        {
+          "explicacao": "O cálculo não dependeu das medidas de cada ângulo, então vale para todo triângulo: os três externos, um por vértice, somam 360°. Não confunda com 180°, que é a soma dos três internos.",
+          "expressao": "Alternativa D — 360°",
+          "foco": "360°",
+          "rotuloFigura": "110°",
+          "titulo": "Conclua para qualquer triângulo"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Conceitos"
+      ],
+      "versao": 1
+    },
+    "mat01641761": {
+      "alternativas": {
+        "A": "70°",
+        "B": "90°",
+        "C": "100°",
+        "D": "80°"
+      },
+      "aprender": "mat64324878",
+      "atualizadaEm": "2026-12-21T18:45:06.128Z",
+      "chavesAntigas": {
+        "desempenho": "geometry-calculation-4",
+        "prova": "geometry-calculation-4"
+      },
+      "correta": "D",
+      "editadaPor": "agente",
+      "enunciado": "Calcule o ângulo x indicado no triângulo.",
+      "explicacao": "Os ângulos internos somam 180°. Assim, x = 180° − 55° − 45° = 80°.",
+      "figura": {
+        "dados": {
+          "angulos": [
+            "55°",
+            "x",
+            "45°"
+          ],
+          "forma": [
+            55,
+            80,
+            45
+          ]
+        },
+        "origem": "questao",
+        "tipo": "triangulo-angulos-calculo"
+      },
+      "nivel": "Fácil",
+      "resolucao": [
+        {
+          "explicacao": "Na figura, os ângulos internos são 55°, 45° e x. Como os três ângulos internos de qualquer triângulo formam uma meia-volta quando são encaixados lado a lado, a soma deles é 180°.",
+          "expressao": "55° + 45° + x = 180°",
+          "foco": "55° + 45°",
+          "titulo": "Monte a soma dos três ângulos"
+        },
+        {
+          "explicacao": "Como 55° + 45° = 100°, os ângulos conhecidos preenchem 100° do total. Cuidado: 100° é a soma dos dois, e não a medida de x.",
+          "expressao": "100° + x = 180°",
+          "foco": "100°",
+          "titulo": "Junte os dois ângulos conhecidos"
+        },
+        {
+          "explicacao": "Subtraia 100° dos dois lados da igualdade. O resultado é a parte dos 180° que pertence ao ângulo x.",
+          "expressao": "x = 180° − 100° = 80°",
+          "foco": "180° − 100°",
+          "titulo": "Calcule quanto falta para 180°"
+        },
+        {
+          "explicacao": "De fato, 55° + 45° + 80° = 180°. Os três ângulos completam o total do triângulo, então x mede 80°.",
+          "expressao": "Alternativa D — 80°",
+          "foco": "80°",
+          "titulo": "Confira a soma e conclua"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Cálculos"
+      ],
+      "versao": 1
+    },
+    "mat01644619": {
+      "alternativas": {
+        "A": "10 cm",
+        "B": "19 cm",
+        "C": "24 cm",
+        "D": "14 cm"
+      },
+      "aprender": "mat14646351",
+      "atualizadaEm": "2026-12-21T18:45:06.129Z",
+      "chavesAntigas": {
+        "desempenho": "geometry-calculation-20",
+        "prova": "geometry-calculation-20"
+      },
+      "correta": "D",
+      "editadaPor": "agente",
+      "enunciado": "O perímetro do triângulo isósceles é 38 cm. Calcule cada lado x.",
+      "explicacao": "Retire a base: 38 − 10 = 28 cm. Os dois lados iguais medem 28 ÷ 2 = 14 cm.",
+      "figura": {
+        "dados": {
+          "base": "10 cm · P = 38 cm",
+          "direita": "x",
+          "esquerda": "x"
+        },
+        "origem": "questao",
+        "tipo": "triangulo-isosceles"
+      },
+      "nivel": "Difícil",
+      "resolucao": [
+        {
+          "explicacao": "Perímetro é a soma das medidas de todos os lados. A figura mostra que a base mede 10 cm e que os dois lados com tracinhos têm a mesma medida, x. Como o perímetro é 38 cm, temos 10 cm + x + x = 38 cm, e x + x é o mesmo que 2x.",
+          "expressao": "10 cm + 2x = 38 cm",
+          "foco": "10 cm + 2x = 38 cm",
+          "titulo": "Escreva o perímetro com x"
+        },
+        {
+          "explicacao": "Subtraia 10 cm dos dois lados da igualdade para ficar só com os dois lados iguais. Dividir 38 cm por 2 sem fazer isso daria 19 cm, um valor que ainda incluiria metade da base.",
+          "expressao": "2x = 38 cm − 10 cm = 28 cm",
+          "foco": "38 cm − 10 cm",
+          "titulo": "Retire a base do perímetro"
+        },
+        {
+          "explicacao": "Juntos, os dois lados x medem 28 cm. Como são iguais, cada um mede a metade.",
+          "expressao": "x = 28 cm ÷ 2 = 14 cm",
+          "foco": "28 cm",
+          "titulo": "Reparta entre os dois lados iguais"
+        },
+        {
+          "explicacao": "A base e os dois lados iguais somam 10 cm + 14 cm + 14 cm = 38 cm, o perímetro do enunciado. Assim, cada lado x mede 14 cm.",
+          "expressao": "Alternativa D — 14 cm",
+          "foco": "14 cm",
+          "titulo": "Confira o perímetro e conclua"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Cálculos"
+      ],
+      "versao": 1
+    },
+    "mat01644919": {
+      "alternativas": {
+        "A": "Escaleno",
+        "B": "Isósceles",
+        "C": "Equilátero",
+        "D": "Retângulo"
+      },
+      "aprender": "mat67340268",
+      "atualizadaEm": "2026-12-21T18:45:06.120Z",
+      "chavesAntigas": {
+        "desempenho": "Geometria — 8º ano|||Capítulo 8 — Triângulos|||Triângulos: classificação, propriedades, congruência e área|||Um triângulo com três lados de mesma medida é:",
+        "prova": "Um triângulo com três lados de mesma medida é:"
+      },
+      "correta": "C",
+      "editadaPor": "agente",
+      "enunciado": "Um triângulo com três lados de mesma medida é:",
+      "explicacao": "Equilátero significa três lados congruentes. Ele também possui três ângulos de 60°.",
+      "figura": {
+        "origem": "modelo",
+        "tipo": "triangulo-angulos"
+      },
+      "nivel": "Fácil",
+      "resolucao": [
+        {
+          "explicacao": "O enunciado fala só das medidas dos lados: as três são iguais. Por isso, procuramos um nome que classifique o triângulo pelos lados, e não pelos ângulos, como faz o nome “retângulo”.",
+          "expressao": "três lados com a mesma medida",
+          "foco": "três lados",
+          "titulo": "Veja o que o enunciado informa"
+        },
+        {
+          "explicacao": "Isósceles é o triângulo que tem pelo menos dois lados iguais. Um triângulo com três lados iguais até cumpre essa condição, mas esse nome não conta que o terceiro lado também é igual. Existe um nome próprio para quando os três são iguais, e é ele que descreve esse triângulo por completo.",
+          "expressao": "isósceles: pelo menos dois lados iguais",
+          "foco": "pelo menos dois",
+          "titulo": "Compare com o nome isósceles"
+        },
+        {
+          "explicacao": "O triângulo com os três lados de mesma medida chama-se equilátero. Escaleno é o oposto disso: nele, as três medidas são diferentes.",
+          "expressao": "Alternativa C — Equilátero",
+          "foco": "Equilátero",
+          "titulo": "Dê o nome específico"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Conceitos"
+      ],
+      "versao": 1
+    },
+    "mat01644985": {
+      "alternativas": {
+        "A": "6 cm e 12 cm",
+        "B": "12 cm e 18 cm",
+        "C": "18 cm e 24 cm",
+        "D": "24 cm e 30 cm"
+      },
+      "aprender": "mat54731564",
+      "atualizadaEm": "2026-12-21T18:45:06.126Z",
+      "chavesAntigas": {
+        "desempenho": "geometry-material-21",
+        "prova": "geometry-material-21"
+      },
+      "correta": "C",
+      "editadaPor": "agente",
+      "enunciado": "Dois lados de um triângulo medem 8 cm e 21 cm. Se o terceiro lado é múltiplo de 6, quais valores são possíveis?",
+      "explicacao": "Pela desigualdade, |21 − 8| < x < 21 + 8, isto é, 13 < x < 29. Os múltiplos de 6 nesse intervalo são 18 e 24.",
+      "figura": {
+        "dados": {
+          "lados": [
+            "8 cm",
+            "21 cm",
+            "x"
+          ]
+        },
+        "origem": "questao",
+        "tipo": "triangulo-lados-calculo"
+      },
+      "nivel": "Fácil",
+      "resolucao": [
+        {
+          "explicacao": "Chame de x o terceiro lado, como na figura. Para um triângulo fechar, cada lado precisa ser menor que a soma dos outros dois. Se x fosse igual a 8 cm + 21 cm, esses lados ficariam deitados sobre ele; se fosse maior, as pontas nem se encontrariam.",
+          "expressao": "x < 8 cm + 21 cm = 29 cm",
+          "foco": "8 cm + 21 cm",
+          "titulo": "Encontre o limite de cima para x"
+        },
+        {
+          "explicacao": "A mesma regra vale para o lado de 21 cm: ele deve ser menor que x + 8 cm. Subtraindo 8 cm dos dois lados dessa comparação, descobrimos que x precisa ser maior que 13 cm. O lado de 8 cm não cria outro limite, pois já é menor que o de 21 cm.",
+          "expressao": "x > 21 cm − 8 cm = 13 cm",
+          "foco": "21 cm − 8 cm",
+          "titulo": "Encontre o limite de baixo para x"
+        },
+        {
+          "explicacao": "Os múltiplos de 6 maiores que zero são 6, 12, 18, 24, 30 e assim por diante. Os valores 6 e 12 são menores que 13, e 30 já passa de 29. Dentro dos limites, restam 18 e 24.",
+          "expressao": "13 < 18 < 24 < 29",
+          "foco": "18 < 24",
+          "titulo": "Procure os múltiplos de 6 entre 13 e 29"
+        },
+        {
+          "explicacao": "Basta comparar o maior lado com a soma dos outros dois. Com x = 18 cm, o maior lado é o de 21 cm, e 8 + 18 = 26 é maior que 21. Com x = 24 cm, o maior lado é x, e 8 + 21 = 29 é maior que 24. Os dois triângulos existem, então os valores possíveis são 18 cm e 24 cm.",
+          "expressao": "Alternativa C — 18 cm e 24 cm",
+          "foco": "18 cm e 24 cm",
+          "titulo": "Confira os dois triângulos e conclua"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Cálculos"
+      ],
+      "versao": 1
+    },
+    "mat01649082": {
+      "alternativas": {
+        "A": "Acutângulo",
+        "B": "Obtusângulo",
+        "C": "Retângulo",
+        "D": "Equilátero"
+      },
+      "aprender": "mat14085423",
+      "atualizadaEm": "2026-12-21T18:45:06.120Z",
+      "chavesAntigas": {
+        "desempenho": "Geometria — 8º ano|||Capítulo 8 — Triângulos|||Triângulos: classificação, propriedades, congruência e área|||Um triângulo que possui um ângulo de 90° é:",
+        "prova": "Um triângulo que possui um ângulo de 90° é:"
+      },
+      "correta": "C",
+      "editadaPor": "agente",
+      "enunciado": "Um triângulo que possui um ângulo de 90° é:",
+      "explicacao": "Triângulo retângulo é aquele que possui um ângulo reto, isto é, de 90°.",
+      "figura": {
+        "dados": {
+          "angulos": [
+            "90°",
+            "45°",
+            "45°"
+          ],
+          "forma": [
+            90,
+            45,
+            45
+          ]
+        },
+        "origem": "questao",
+        "tipo": "triangulo-angulos-calculo"
+      },
+      "nivel": "Fácil",
+      "resolucao": [
+        {
+          "explicacao": "O ângulo de 90° é chamado de ângulo reto. É o mesmo do canto de uma folha de papel. Como a informação dada é sobre um ângulo, o triângulo será classificado pelos ângulos.",
+          "expressao": "90° = ângulo reto",
+          "foco": "90°",
+          "titulo": "Reconheça o ângulo de 90°"
+        },
+        {
+          "explicacao": "Os três ângulos internos somam 180°. Tirando o de 90°, sobram 90° para dividir entre os outros dois, então cada um deles é menor que 90°. Isso mostra que o triângulo não tem um segundo ângulo reto nem um ângulo maior que 90°.",
+          "expressao": "180° − 90° = 90° para os outros dois",
+          "foco": "para os outros dois",
+          "titulo": "Veja como são os outros dois ângulos"
+        },
+        {
+          "explicacao": "O triângulo que tem um ângulo reto chama-se retângulo. Ele não é acutângulo, pois nem todos os ângulos são menores que 90°, e não é obtusângulo, pois nenhum passa de 90°. Também não pode ser equilátero, porque nesse caso os três ângulos mediriam 60°.",
+          "expressao": "Alternativa C — Retângulo",
+          "foco": "Retângulo",
+          "titulo": "Dê o nome a partir do ângulo reto"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Conceitos"
+      ],
+      "versao": 1
+    },
+    "mat01652503": {
+      "alternativas": {
+        "A": "57°",
+        "B": "62°",
+        "C": "67°",
+        "D": "72°"
+      },
+      "aprender": "mat40859231",
+      "atualizadaEm": "2026-12-21T18:45:06.126Z",
+      "chavesAntigas": {
+        "desempenho": "geometry-material-33",
+        "prova": "geometry-material-33"
+      },
+      "correta": "C",
+      "editadaPor": "agente",
+      "enunciado": "Um triângulo isósceles tem ângulo do vértice de 46°. Quanto mede cada ângulo da base?",
+      "explicacao": "Restam 180° − 46° = 134°. Dividindo pelos dois ângulos congruentes, obtemos 67°.",
+      "figura": {
+        "dados": {
+          "direita": "x",
+          "esquerda": "x",
+          "vertice": "46°"
+        },
+        "origem": "questao",
+        "tipo": "triangulo-isosceles"
+      },
+      "nivel": "Médio",
+      "resolucao": [
+        {
+          "explicacao": "No triângulo isósceles, os dois lados marcados com tracinhos têm a mesma medida. Ao dobrar o triângulo ao meio a partir do vértice de cima, esses lados se sobrepõem, e os ângulos da base também. Logo, os dois ângulos da base são iguais, e cada um mede x.",
+          "expressao": "ângulos da base: x e x",
+          "foco": "x e x",
+          "titulo": "Reconheça os dois ângulos iguais"
+        },
+        {
+          "explicacao": "O ângulo do vértice mede 46° e os da base medem x cada um. Como os ângulos internos de um triângulo somam 180°, temos 46° + x + x = 180°. Os dois x juntos formam 2x.",
+          "expressao": "46° + 2x = 180°",
+          "foco": "46°",
+          "titulo": "Monte a soma dos três ângulos"
+        },
+        {
+          "explicacao": "Subtraia 46° dos dois lados da igualdade. Assim, fica apenas o total dos dois ângulos da base.",
+          "expressao": "2x = 180° − 46° = 134°",
+          "foco": "180° − 46°",
+          "titulo": "Retire o ângulo do vértice"
+        },
+        {
+          "explicacao": "Esses 134° são a soma de dois ângulos de mesma medida. Dividindo por 2, encontramos um deles.",
+          "expressao": "x = 134° ÷ 2 = 67°",
+          "foco": "134°",
+          "titulo": "Reparta entre os dois ângulos da base"
+        },
+        {
+          "explicacao": "Somando o ângulo do vértice e os dois da base, 46° + 67° + 67° = 180°. O total está correto, então cada ângulo da base mede 67°.",
+          "expressao": "Alternativa C — 67°",
+          "foco": "67°",
+          "rotuloFigura": false,
+          "titulo": "Confira a soma e conclua"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Cálculos"
+      ],
+      "versao": 1
+    },
+    "mat01657417": {
+      "alternativas": {
+        "A": "80°",
+        "B": "70°",
+        "C": "90°",
+        "D": "100°"
+      },
+      "aprender": "mat64324878",
+      "atualizadaEm": "2026-12-21T18:45:06.128Z",
+      "chavesAntigas": {
+        "desempenho": "geometry-calculation-1",
+        "prova": "geometry-calculation-1"
+      },
+      "correta": "A",
+      "editadaPor": "agente",
+      "enunciado": "Calcule o ângulo x indicado no triângulo.",
+      "explicacao": "Os ângulos internos somam 180°. Assim, x = 180° − 35° − 65° = 80°.",
+      "figura": {
+        "dados": {
+          "angulos": [
+            "35°",
+            "x",
+            "65°"
+          ],
+          "forma": [
+            35,
+            80,
+            65
+          ]
+        },
+        "origem": "questao",
+        "tipo": "triangulo-angulos-calculo"
+      },
+      "nivel": "Fácil",
+      "resolucao": [
+        {
+          "explicacao": "A figura mostra os três ângulos internos do triângulo: 35°, 65° e x. Encaixados lado a lado, os ângulos internos de qualquer triângulo formam uma meia-volta; por isso, somam 180°.",
+          "expressao": "35° + 65° + x = 180°",
+          "foco": "35° + 65°",
+          "titulo": "Monte a soma dos três ângulos"
+        },
+        {
+          "explicacao": "Como 35° + 65° = 100°, os ângulos conhecidos ocupam 100° do total. Cuidado: 100° é a parte já preenchida, e não a medida de x.",
+          "expressao": "100° + x = 180°",
+          "foco": "100°",
+          "titulo": "Junte os dois ângulos conhecidos"
+        },
+        {
+          "explicacao": "Subtraia 100° dos dois lados da igualdade. Assim, x fica sozinho e é igual ao que falta para completar 180°.",
+          "expressao": "x = 180° − 100° = 80°",
+          "foco": "180° − 100°",
+          "titulo": "Calcule quanto falta para 180°"
+        },
+        {
+          "explicacao": "Com x = 80°, a soma fica 35° + 65° + 80° = 180°. O total está correto, então o ângulo indicado mede 80°.",
+          "expressao": "Alternativa A — 80°",
+          "foco": "80°",
+          "titulo": "Confira a soma e conclua"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Cálculos"
+      ],
+      "versao": 1
+    },
+    "mat01659743": {
+      "alternativas": {
+        "A": "7",
+        "B": "8",
+        "C": "9",
+        "D": "10"
+      },
+      "aprender": "mat54731564",
+      "atualizadaEm": "2026-12-21T18:45:06.126Z",
+      "chavesAntigas": {
+        "desempenho": "geometry-material-22",
+        "prova": "geometry-material-22"
+      },
+      "correta": "C",
+      "editadaPor": "agente",
+      "enunciado": "Dois lados medem 5 cm e 12 cm. Quantos valores inteiros pode ter o terceiro lado?",
+      "explicacao": "Temos 7 < x < 17. Os inteiros de 8 a 16 totalizam 9 possibilidades.",
+      "figura": {
+        "dados": {
+          "lados": [
+            "5 cm",
+            "12 cm",
+            "x"
+          ]
+        },
+        "origem": "questao",
+        "tipo": "triangulo-lados-calculo"
+      },
+      "nivel": "Fácil",
+      "resolucao": [
+        {
+          "explicacao": "Chame de x o terceiro lado, como na figura. Para um triângulo fechar, cada lado precisa ser menor que a soma dos outros dois. Se x medisse o mesmo que 5 cm e 12 cm juntos, esses lados ficariam deitados sobre ele; por isso, x tem de ser menor que essa soma.",
+          "expressao": "x < 5 cm + 12 cm = 17 cm",
+          "foco": "5 cm + 12 cm",
+          "titulo": "Encontre o limite de cima para x"
+        },
+        {
+          "explicacao": "O lado de 12 cm também precisa ser menor que a soma dos outros dois, x + 5 cm. Subtraindo 5 cm dos dois lados dessa comparação, vemos que x deve ser maior que 7 cm. O lado de 5 cm não cria outro limite, pois já é menor que o de 12 cm.",
+          "expressao": "x > 12 cm − 5 cm = 7 cm",
+          "foco": "12 cm − 5 cm",
+          "titulo": "Encontre o limite de baixo para x"
+        },
+        {
+          "explicacao": "O terceiro lado fica entre 7 cm e 17 cm, sem poder ser igual a nenhum dos dois. Assim, o primeiro inteiro que serve é 8 e o último é 16.",
+          "expressao": "8, 9, 10, 11, 12, 13, 14, 15, 16",
+          "foco": "16",
+          "titulo": "Liste os valores inteiros permitidos"
+        },
+        {
+          "explicacao": "De 1 a 16 há 16 números inteiros. Os 7 primeiros, de 1 a 7, não servem. Retirando-os, resta a quantidade de números da lista.",
+          "expressao": "16 − 7 = 9 valores",
+          "foco": "16 − 7",
+          "titulo": "Conte os valores da lista"
+        },
+        {
+          "explicacao": "Com x = 8 cm, o triângulo fecha, porque 5 + 8 = 13 é maior que 12. Com x = 16 cm, também, porque 5 + 12 = 17 é maior que 16. Já 7 cm e 17 cm deixariam os três lados em linha reta. Portanto, o terceiro lado pode ter 9 valores inteiros.",
+          "expressao": "Alternativa C — 9",
+          "foco": "9",
+          "rotuloFigura": false,
+          "titulo": "Teste os extremos e conclua"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Cálculos"
+      ],
+      "versao": 1
+    },
+    "mat01660779": {
+      "alternativas": {
+        "A": "O oposto a 40°",
+        "B": "O oposto a 60°",
+        "C": "O oposto a 80°",
+        "D": "Todos são iguais"
+      },
+      "aprender": "mat50577117",
+      "atualizadaEm": "2026-12-21T18:45:06.126Z",
+      "chavesAntigas": {
+        "desempenho": "geometry-material-25",
+        "prova": "geometry-material-25"
+      },
+      "correta": "C",
+      "editadaPor": "agente",
+      "enunciado": "Os ângulos de um triângulo medem 40°, 60° e 80°. Qual lado é o maior?",
+      "explicacao": "O maior lado fica oposto ao maior ângulo, que é 80°.",
+      "figura": {
+        "dados": {
+          "angulos": [
+            "40°",
+            "60°",
+            "80°"
+          ],
+          "forma": [
+            40,
+            60,
+            80
+          ]
+        },
+        "origem": "questao",
+        "tipo": "triangulo-angulos-calculo"
+      },
+      "nivel": "Fácil",
+      "resolucao": [
+        {
+          "explicacao": "O lado oposto a um ângulo é o que fica em frente a ele, sem tocar o seu vértice. Imagine uma tesoura: quanto maior a abertura, mais afastadas ficam as pontas. Nos triângulos há uma relação parecida: em um mesmo triângulo, o maior lado fica sempre em frente ao maior ângulo.",
+          "expressao": "maior ângulo ↔ maior lado em frente",
+          "foco": "maior lado em frente",
+          "titulo": "Relacione cada lado ao ângulo em frente"
+        },
+        {
+          "explicacao": "Coloque as medidas em ordem, da menor para a maior. Os três lados só seriam iguais se os três ângulos também fossem. Como os ângulos são todos diferentes, há um único lado maior.",
+          "expressao": "40° < 60° < 80°",
+          "foco": "80°",
+          "titulo": "Compare os três ângulos"
+        },
+        {
+          "explicacao": "O maior ângulo mede 80°. O lado em frente a ele é o que liga os vértices dos ângulos de 40° e 60°. Esse é o maior lado do triângulo.",
+          "expressao": "Alternativa C — O oposto a 80°",
+          "foco": "80°",
+          "titulo": "Localize o lado em frente ao maior ângulo"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Cálculos"
+      ],
+      "versao": 1
+    },
+    "mat01663610": {
+      "alternativas": {
+        "A": "30°",
+        "B": "60°",
+        "C": "90°",
+        "D": "120°"
+      },
+      "aprender": "mat72161357",
+      "atualizadaEm": "2026-12-21T18:45:06.121Z",
+      "chavesAntigas": {
+        "desempenho": "Geometria — 8º ano|||Capítulo 8 — Triângulos|||Triângulos: classificação, propriedades, congruência e área|||Os ângulos de um triângulo medem x, 2x e 3x. Qual é o maior ângulo?",
+        "prova": "Os ângulos de um triângulo medem x, 2x e 3x. Qual é o maior ângulo?"
+      },
+      "correta": "C",
+      "editadaPor": "agente",
+      "enunciado": "Os ângulos de um triângulo medem x, 2x e 3x. Qual é o maior ângulo?",
+      "explicacao": "x + 2x + 3x = 180°, então 6x = 180° e x = 30°. O maior é 3x = 90°.",
+      "figura": {
+        "dados": {
+          "angulos": [
+            "x",
+            "2x",
+            "3x"
+          ],
+          "forma": [
+            30,
+            60,
+            90
+          ]
+        },
+        "origem": "questao",
+        "tipo": "triangulo-angulos-calculo"
+      },
+      "nivel": "Difícil",
+      "resolucao": [
+        {
+          "explicacao": "Os ângulos internos de qualquer triângulo somam 180°. Como aqui eles medem x, 2x e 3x, a soma dessas três expressões deve dar 180°.",
+          "expressao": "x + 2x + 3x = 180°",
+          "foco": "x + 2x + 3x",
+          "titulo": "Some as três expressões"
+        },
+        {
+          "explicacao": "Pense em x como uma parte: o primeiro ângulo tem 1 parte, o segundo tem 2 e o terceiro tem 3. Ao todo, são 1 + 2 + 3 = 6 partes iguais.",
+          "expressao": "6x = 180°",
+          "foco": "6x",
+          "titulo": "Conte quantos x há na soma"
+        },
+        {
+          "explicacao": "Se 6 partes iguais somam 180°, divida os dois lados da igualdade por 6 para saber o valor de uma parte. Esse é o menor ângulo, e não o que a questão pede.",
+          "expressao": "x = 180° ÷ 6 = 30°",
+          "foco": "180° ÷ 6",
+          "titulo": "Descubra quanto vale x"
+        },
+        {
+          "explicacao": "O maior ângulo é o que tem mais partes: 3x. Multiplique por 3 o valor de cada parte.",
+          "expressao": "3x = 3 × 30° = 90°",
+          "foco": "3 × 30°",
+          "titulo": "Calcule o maior ângulo"
+        },
+        {
+          "explicacao": "Os ângulos medem x = 30°, 2x = 60° e 3x = 90°. A soma é 30° + 60° + 90° = 180°, e o maior deles mede 90°.",
+          "expressao": "Alternativa C — 90°",
+          "foco": "90°",
+          "rotuloFigura": "30°",
+          "titulo": "Confira os três ângulos e conclua"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Cálculos"
+      ],
+      "versao": 1
+    },
+    "mat01664243": {
+      "alternativas": {
+        "A": "102°",
+        "B": "112°",
+        "C": "122°",
+        "D": "132°"
+      },
+      "aprender": "mat40417238",
+      "atualizadaEm": "2026-12-21T18:45:06.126Z",
+      "chavesAntigas": {
+        "desempenho": "geometry-material-28",
+        "prova": "geometry-material-28"
+      },
+      "correta": "B",
+      "editadaPor": "agente",
+      "enunciado": "O ângulo interno adjacente a um ângulo externo mede 68°. Quanto mede o externo?",
+      "explicacao": "Ângulo interno e externo adjacentes são suplementares: 180° − 68° = 112°.",
+      "figura": {
+        "dados": {
+          "externo": "x",
+          "interno": "68°"
+        },
+        "origem": "questao",
+        "tipo": "angulo-interno-externo"
+      },
+      "nivel": "Fácil",
+      "resolucao": [
+        {
+          "explicacao": "Adjacentes são ângulos vizinhos: têm o mesmo vértice e um lado em comum. Na figura, o interno de 68° e o externo x ficam lado a lado sobre uma linha reta. Juntos, eles formam uma meia-volta, que mede 180°.",
+          "expressao": "x + 68° = 180°",
+          "foco": "68°",
+          "titulo": "Observe a meia-volta formada pelos dois ângulos"
+        },
+        {
+          "explicacao": "Subtraia 68° dos dois lados da igualdade. O que resta da meia-volta é o ângulo externo.",
+          "expressao": "x = 180° − 68° = 112°",
+          "foco": "180° − 68°",
+          "titulo": "Calcule o que falta para completar 180°"
+        },
+        {
+          "explicacao": "Somando os dois ângulos vizinhos, 112° + 68° = 180°, exatamente uma meia-volta. Portanto, o ângulo externo mede 112°.",
+          "expressao": "Alternativa B — 112°",
+          "foco": "112°",
+          "titulo": "Confira a meia-volta e conclua"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Cálculos"
+      ],
+      "versao": 1
+    },
+    "mat01668007": {
+      "alternativas": {
+        "A": "60°",
+        "B": "70°",
+        "C": "80°",
+        "D": "90°"
+      },
+      "aprender": "mat64324878",
+      "atualizadaEm": "2026-12-21T18:45:06.120Z",
+      "chavesAntigas": {
+        "desempenho": "Geometria — 8º ano|||Capítulo 8 — Triângulos|||Triângulos: classificação, propriedades, congruência e área|||Dois ângulos de um triângulo medem 50° e 60°. Quanto mede o terceiro?",
+        "prova": "Dois ângulos de um triângulo medem 50° e 60°. Quanto mede o terceiro?"
+      },
+      "correta": "B",
+      "editadaPor": "agente",
+      "enunciado": "Dois ângulos de um triângulo medem 50° e 60°. Quanto mede o terceiro?",
+      "explicacao": "Some os conhecidos: 50° + 60° = 110°. Depois faça 180° − 110° = 70°.",
+      "figura": {
+        "dados": {
+          "angulos": [
+            "50°",
+            "60°",
+            "x"
+          ],
+          "forma": [
+            50,
+            60,
+            70
+          ]
+        },
+        "origem": "questao",
+        "tipo": "triangulo-angulos-calculo"
+      },
+      "nivel": "Médio",
+      "resolucao": [
+        {
+          "explicacao": "Se os três ângulos internos de um triângulo forem encaixados lado a lado, eles formam uma meia-volta. Por isso, em qualquer triângulo, a soma deles é 180°. Aqui, dois medem 50° e 60°, e o terceiro é o x da figura.",
+          "expressao": "50° + 60° + x = 180°",
+          "foco": "50° + 60°",
+          "titulo": "Monte a soma dos três ângulos"
+        },
+        {
+          "explicacao": "Como 50° + 60° = 110°, os dois ângulos dados já ocupam 110° do total. O ângulo x ocupa o restante.",
+          "expressao": "110° + x = 180°",
+          "foco": "110°",
+          "titulo": "Junte os dois ângulos conhecidos"
+        },
+        {
+          "explicacao": "Para deixar x sozinho, subtraia 110° dos dois lados da igualdade. Do lado direito aparece o que falta para completar 180°.",
+          "expressao": "x = 180° − 110° = 70°",
+          "foco": "180° − 110°",
+          "titulo": "Calcule quanto falta para 180°"
+        },
+        {
+          "explicacao": "Somando os três ângulos, 50° + 60° + 70° = 180°, que é o total esperado. Portanto, o terceiro ângulo do triângulo mede 70°.",
+          "expressao": "Alternativa B — 70°",
+          "foco": "70°",
+          "titulo": "Confira a soma e conclua"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Cálculos"
+      ],
+      "versao": 1
+    },
+    "mat01668527": {
+      "alternativas": {
+        "A": "Paralelos",
+        "B": "Perpendiculares",
+        "C": "Congruentes",
+        "D": "Sempre hipotenusas"
+      },
+      "aprender": "mat62236108",
+      "atualizadaEm": "2026-12-21T18:45:06.125Z",
+      "chavesAntigas": {
+        "desempenho": "geometry-material-5",
+        "prova": "geometry-material-5"
+      },
+      "correta": "C",
+      "editadaPor": "agente",
+      "enunciado": "Se dois ângulos de um triângulo são congruentes, os lados opostos a eles são:",
+      "explicacao": "Ângulos congruentes em um triângulo ficam opostos a lados congruentes.",
+      "figura": {
+        "origem": "modelo",
+        "tipo": "triangulo-isosceles"
+      },
+      "nivel": "Fácil",
+      "resolucao": [
+        {
+          "explicacao": "Cada ângulo tem um lado diretamente à sua frente. Portanto, os dois ângulos iguais indicados no triângulo possuem dois lados opostos correspondentes.",
+          "expressao": "ângulos iguais → lados opostos",
+          "foco": "lados opostos",
+          "titulo": "Localize os lados opostos"
+        },
+        {
+          "explicacao": "Em um triângulo, ângulos de mesma medida ficam em frente a lados de mesma medida. Na figura, esses lados medem 7 cm.",
+          "expressao": "ângulos iguais → lados iguais",
+          "foco": "lados iguais",
+          "titulo": "Use a relação entre ângulos e lados"
+        },
+        {
+          "explicacao": "Segmentos que têm a mesma medida são chamados de congruentes.",
+          "expressao": "Alternativa C — Congruentes",
+          "foco": "Congruentes",
+          "titulo": "Dê o nome aos lados iguais"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Conceitos"
+      ],
+      "versao": 1
+    },
+    "mat01672897": {
+      "alternativas": {
+        "A": "90°",
+        "B": "30°",
+        "C": "60°",
+        "D": "120°"
+      },
+      "aprender": "mat72161357",
+      "atualizadaEm": "2026-12-21T18:45:06.129Z",
+      "chavesAntigas": {
+        "desempenho": "geometry-calculation-17",
+        "prova": "geometry-calculation-17"
+      },
+      "correta": "A",
+      "editadaPor": "agente",
+      "enunciado": "Os ângulos medem 1x, 2x e 3x. Qual é o maior ângulo?",
+      "explicacao": "1x + 2x + 3x = 180°. Então 6x = 180° e x = 30°. O maior ângulo é 3x = 90°.",
+      "figura": {
+        "dados": {
+          "angulos": [
+            "1x",
+            "2x",
+            "3x"
+          ],
+          "forma": [
+            30,
+            60,
+            90
+          ]
+        },
+        "origem": "questao",
+        "tipo": "triangulo-angulos-calculo"
+      },
+      "nivel": "Difícil",
+      "resolucao": [
+        {
+          "explicacao": "Os três ângulos internos de um triângulo somam sempre 180°. Neste triângulo, eles são 1x, 2x e 3x; então, a soma das três expressões é igual a 180°.",
+          "expressao": "1x + 2x + 3x = 180°",
+          "foco": "1x + 2x + 3x",
+          "titulo": "Some as três expressões"
+        },
+        {
+          "explicacao": "O número antes de x diz quantas vezes ele aparece em cada ângulo. Como 1 + 2 + 3 = 6, a soma tem 6 vezes o valor de x.",
+          "expressao": "6x = 180°",
+          "foco": "6x",
+          "titulo": "Conte quantos x há na soma"
+        },
+        {
+          "explicacao": "Divida os dois lados da igualdade por 6 para encontrar o valor de um só x. Ele corresponde ao ângulo 1x, o menor; a pergunta é sobre o maior.",
+          "expressao": "x = 180° ÷ 6 = 30°",
+          "foco": "180° ÷ 6",
+          "titulo": "Descubra quanto vale x"
+        },
+        {
+          "explicacao": "Como x é positivo, o maior ângulo é aquele em que x aparece mais vezes: 3x. Troque x por 30° e multiplique.",
+          "expressao": "3x = 3 × 30° = 90°",
+          "foco": "3 × 30°",
+          "titulo": "Calcule o maior ângulo"
+        },
+        {
+          "explicacao": "Os outros dois ângulos medem 1x = 30° e 2x = 60°. Como 30° + 60° + 90° = 180°, a soma está correta, e o maior ângulo mede 90°.",
+          "expressao": "Alternativa A — 90°",
+          "foco": "90°",
+          "titulo": "Confira os três ângulos e conclua"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Cálculos"
+      ],
+      "versao": 1
+    },
+    "mat01675026": {
+      "alternativas": {
+        "A": "a < |b − c|",
+        "B": "|b − c| < a < b + c",
+        "C": "b + c < a",
+        "D": "a = b + c"
+      },
+      "aprender": "mat72970279",
+      "atualizadaEm": "2026-12-21T18:45:06.125Z",
+      "chavesAntigas": {
+        "desempenho": "geometry-material-2",
+        "prova": "geometry-material-2"
+      },
+      "correta": "B",
+      "editadaPor": "agente",
+      "enunciado": "Se dois lados medem b e c, em qual intervalo deve estar o terceiro lado a?",
+      "explicacao": "A forma completa da desigualdade triangular é |b − c| < a < b + c.",
+      "figura": {
+        "dados": {
+          "lados": [
+            "b",
+            "c",
+            "a"
+          ]
+        },
+        "origem": "questao",
+        "tipo": "triangulo-lados-calculo"
+      },
+      "nivel": "Fácil",
+      "resolucao": [
+        {
+          "explicacao": "O lado a é o caminho em linha reta entre dois vértices. O outro caminho entre eles passa pelos lados b e c e é mais comprido. Por isso, a precisa ser menor que b + c.",
+          "expressao": "a < b + c",
+          "foco": "b + c",
+          "titulo": "Encontre até onde a pode crescer"
+        },
+        {
+          "explicacao": "O lado a também não pode ser pequeno demais. Pela mesma ideia do caminho mais curto, b é menor que a + c. Subtraindo c dos dois lados da desigualdade, a fica sozinho, e descobrimos que ele é maior que b − c.",
+          "expressao": "b < a + c → b − c < a",
+          "foco": "b − c < a",
+          "titulo": "Use o lado b para achar um limite mínimo"
+        },
+        {
+          "explicacao": "O lado c também é menor que a soma dos outros dois: c < a + b. Subtraindo b dos dois lados da desigualdade, descobrimos que a também precisa ser maior que c − b.",
+          "expressao": "c < a + b → c − b < a",
+          "foco": "c − b < a",
+          "titulo": "Faça a mesma conta com o lado c"
+        },
+        {
+          "explicacao": "Agora, a precisa ser maior que b − c e também que c − b. Essas diferenças são opostas, como 5 e −5, ou valem zero quando b = c. Basta que a supere a que não é negativa. Ela é escrita |b − c|, que se lê “módulo de b menos c” e indica a diferença entre b e c sem o sinal de menos.",
+          "expressao": "a > |b − c|",
+          "foco": "a > |b − c|",
+          "titulo": "Junte os dois limites mínimos"
+        },
+        {
+          "explicacao": "Se b = 7 e c = 12, a diferença é 5 e a soma é 19. Com a = 5, os lados 5 e 7 somam 12 e ficam deitados sobre o lado de 12. Com a = 19, os lados 7 e 12 ficam deitados sobre o de 19. Nenhum dos dois casos fecha um triângulo, então a deve ficar entre 5 e 19, sem ser igual a eles.",
+          "expressao": "b = 7 e c = 12: 5 < a < 19",
+          "foco": "5 < a < 19",
+          "titulo": "Teste os limites com números"
+        },
+        {
+          "explicacao": "O terceiro lado precisa ser maior que a diferença entre os outros dois e menor que a soma deles. Escrevendo as duas condições juntas, obtemos o intervalo pedido.",
+          "expressao": "Alternativa B — |b − c| < a < b + c",
+          "foco": "|b − c| < a < b + c",
+          "titulo": "Reúna os dois limites"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Conceitos"
+      ],
+      "versao": 1
+    },
+    "mat01679331": {
+      "alternativas": {
+        "A": "2 cm, 3 cm e 6 cm",
+        "B": "4 cm, 4 cm e 9 cm",
+        "C": "5 cm, 6 cm e 8 cm",
+        "D": "1 cm, 2 cm e 4 cm"
+      },
+      "aprender": "mat62297711",
+      "atualizadaEm": "2026-12-21T18:45:06.121Z",
+      "chavesAntigas": {
+        "desempenho": "Geometria — 8º ano|||Capítulo 8 — Triângulos|||Triângulos: classificação, propriedades, congruência e área|||Quais medidas podem formar um triângulo?",
+        "prova": "Quais medidas podem formar um triângulo?"
+      },
+      "correta": "C",
+      "editadaPor": "agente",
+      "enunciado": "Quais medidas podem formar um triângulo?",
+      "explicacao": "O maior lado deve ser menor que a soma dos outros dois. Apenas 8 < 5 + 6 satisfaz essa condição.",
+      "figura": {
+        "dados": {
+          "lados": [
+            "a",
+            "b",
+            "c"
+          ]
+        },
+        "origem": "questao",
+        "tipo": "triangulo-lados-calculo"
+      },
+      "nivel": "Médio",
+      "resolucao": [
+        {
+          "explicacao": "Imagine o maior lado deitado e os outros dois presos nas pontas dele. Para se encontrarem fora dessa linha e formarem o terceiro vértice, os dois menores juntos precisam medir mais que o maior. Se a soma for menor, eles não se alcançam; se for igual, ficam deitados sobre o maior lado. Por isso, basta somar os dois menores e comparar com o maior.",
+          "expressao": "menor + médio > maior",
+          "foco": "> maior",
+          "titulo": "Entenda quando três lados se fecham"
+        },
+        {
+          "explicacao": "Os dois lados menores medem 2 cm e 3 cm. Juntos, eles têm 5 cm e não alcançam os 6 cm do maior lado. O triângulo não se fecha.",
+          "expressao": "A: 2 + 3 = 5 e 5 < 6",
+          "foco": "5 < 6",
+          "titulo": "Teste as medidas da alternativa A"
+        },
+        {
+          "explicacao": "Em B, os menores somam 4 + 4 = 8 cm, e o maior mede 9 cm. Em D, os menores somam 1 + 2 = 3 cm, e o maior mede 4 cm. Nos dois casos, a soma também é menor que o maior lado, e o triângulo não se fecha.",
+          "expressao": "B: 8 < 9 ; D: 3 < 4",
+          "foco": "8 < 9 ; D: 3 < 4",
+          "titulo": "Faça o mesmo teste em B e em D"
+        },
+        {
+          "explicacao": "Os dois lados menores medem 5 cm e 6 cm. Juntos, eles têm 11 cm, mais que os 8 cm do maior lado. Agora os dois lados se encontram e fecham o triângulo.",
+          "expressao": "C: 5 + 6 = 11 e 11 > 8",
+          "foco": "11 > 8",
+          "titulo": "Teste as medidas da alternativa C"
+        },
+        {
+          "explicacao": "Somente as medidas 5 cm, 6 cm e 8 cm têm a soma dos dois menores maior que o terceiro lado. São elas que podem formar um triângulo.",
+          "expressao": "Alternativa C — 5 cm, 6 cm e 8 cm",
+          "foco": "5 cm, 6 cm e 8 cm",
+          "titulo": "Escolha as medidas que passaram no teste"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Conceitos"
+      ],
+      "versao": 1
+    },
+    "mat01681183": {
+      "alternativas": {
+        "A": "55°",
+        "B": "60°",
+        "C": "65°",
+        "D": "75°"
+      },
+      "aprender": "mat78342584",
+      "atualizadaEm": "2026-12-21T18:45:06.126Z",
+      "chavesAntigas": {
+        "desempenho": "geometry-material-31",
+        "prova": "geometry-material-31"
+      },
+      "correta": "C",
+      "editadaPor": "agente",
+      "enunciado": "Dois triângulos são congruentes pelo caso ALA. Se dois ângulos de um deles medem 45° e 70°, quanto mede o terceiro?",
+      "explicacao": "A soma interna é 180°: 180° − 45° − 70° = 65°.",
+      "figura": {
+        "dados": {
+          "angulos": [
+            "45°",
+            "70°",
+            "x"
+          ],
+          "forma": [
+            45,
+            70,
+            65
+          ]
+        },
+        "origem": "questao",
+        "tipo": "triangulo-angulos-calculo"
+      },
+      "nivel": "Médio",
+      "resolucao": [
+        {
+          "explicacao": "O caso ALA compara dois ângulos e o lado que fica entre eles e garante que os dois triângulos são congruentes, isto é, que um se encaixa exatamente sobre o outro. Seus ângulos correspondentes são iguais, e basta fazer a conta em um deles. Na figura, o terceiro ângulo está indicado por x.",
+          "expressao": "terceiro ângulo = x nos dois",
+          "foco": "x",
+          "titulo": "Entenda o que a congruência permite"
+        },
+        {
+          "explicacao": "Em qualquer triângulo, os três ângulos internos, colocados lado a lado, formam meia-volta, que mede 180°. Neste triângulo, eles medem 45°, 70° e x.",
+          "expressao": "45° + 70° + x = 180°",
+          "foco": "45° + 70°",
+          "titulo": "Escreva a soma dos três ângulos"
+        },
+        {
+          "explicacao": "Somando os dois ângulos que já conhecemos, obtemos 45° + 70° = 115°. O ângulo x é a parte que falta para completar 180°.",
+          "expressao": "115° + x = 180°",
+          "foco": "115°",
+          "titulo": "Junte os ângulos conhecidos"
+        },
+        {
+          "explicacao": "Subtraímos 115° dos dois lados da igualdade para deixar x sozinho. Do lado direito, podemos tirar primeiro 100° e depois 15°: 180° − 100° = 80° e 80° − 15° = 65°.",
+          "expressao": "x = 180° − 115° = 65°",
+          "foco": "65°",
+          "titulo": "Descubra quanto falta para 180°"
+        },
+        {
+          "explicacao": "Os três ângulos precisam completar 180°, e é o que acontece: 45° + 70° + 65° = 115° + 65° = 180°. O terceiro ângulo mede 65° neste triângulo e também no outro, que é congruente a ele.",
+          "expressao": "Alternativa C — 65°",
+          "foco": "65°",
+          "titulo": "Confira a soma dos ângulos"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Cálculos"
+      ],
+      "versao": 1
+    },
+    "mat01681665": {
+      "alternativas": {
+        "A": "35°",
+        "B": "45°",
+        "C": "55°",
+        "D": "135°"
+      },
+      "aprender": "mat64324878",
+      "atualizadaEm": "2026-12-21T18:45:06.129Z",
+      "chavesAntigas": {
+        "desempenho": "geometry-calculation-6",
+        "prova": "geometry-calculation-6"
+      },
+      "correta": "B",
+      "editadaPor": "agente",
+      "enunciado": "Calcule o ângulo x indicado no triângulo.",
+      "explicacao": "Os ângulos internos somam 180°. Assim, x = 180° − 30° − 105° = 45°.",
+      "figura": {
+        "dados": {
+          "angulos": [
+            "30°",
+            "x",
+            "105°"
+          ],
+          "forma": [
+            30,
+            45,
+            105
+          ]
+        },
+        "origem": "questao",
+        "tipo": "triangulo-angulos-calculo"
+      },
+      "nivel": "Fácil",
+      "resolucao": [
+        {
+          "explicacao": "O triângulo tem ângulos internos de 30°, 105° e x. Mesmo quando um dos ângulos é maior que 90°, os três encaixados lado a lado formam uma meia-volta e somam 180°.",
+          "expressao": "30° + 105° + x = 180°",
+          "foco": "30° + 105°",
+          "titulo": "Monte a soma dos três ângulos"
+        },
+        {
+          "explicacao": "Como 30° + 105° = 135°, os dois ângulos conhecidos preenchem 135° do total. Cuidado: 135° é a soma deles, e não a medida de x.",
+          "expressao": "135° + x = 180°",
+          "foco": "135°",
+          "titulo": "Junte os dois ângulos conhecidos"
+        },
+        {
+          "explicacao": "Subtraia 135° dos dois lados da igualdade. A diferença é a medida do ângulo que completa a soma.",
+          "expressao": "x = 180° − 135° = 45°",
+          "foco": "180° − 135°",
+          "titulo": "Calcule quanto falta para 180°"
+        },
+        {
+          "explicacao": "Os três ângulos somam 30° + 105° + 45° = 180°, exatamente o total esperado. Assim, o ângulo indicado por x mede 45°.",
+          "expressao": "Alternativa B — 45°",
+          "foco": "45°",
+          "titulo": "Confira a soma e conclua"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Cálculos"
+      ],
+      "versao": 1
+    },
+    "mat01682140": {
+      "alternativas": {
+        "A": "15 cm",
+        "B": "16 cm",
+        "C": "17 cm",
+        "D": "18 cm"
+      },
+      "aprender": "mat54731564",
+      "atualizadaEm": "2026-12-21T18:45:06.126Z",
+      "chavesAntigas": {
+        "desempenho": "geometry-material-23",
+        "prova": "geometry-material-23"
+      },
+      "correta": "B",
+      "editadaPor": "agente",
+      "enunciado": "Se dois lados medem 7 cm e 10 cm, qual é o maior valor inteiro possível para o terceiro lado?",
+      "explicacao": "O terceiro lado deve satisfazer x < 17. Logo, o maior inteiro possível é 16.",
+      "figura": {
+        "dados": {
+          "lados": [
+            "7 cm",
+            "10 cm",
+            "x"
+          ]
+        },
+        "origem": "questao",
+        "tipo": "triangulo-lados-calculo"
+      },
+      "nivel": "Fácil",
+      "resolucao": [
+        {
+          "explicacao": "Chame de x o terceiro lado, como na figura. Para um triângulo fechar, cada lado precisa ser menor que a soma dos outros dois. Como a questão pede o maior valor de x, o limite que interessa é o de cima: x deve ser menor que 7 cm e 10 cm juntos.",
+          "expressao": "x < 7 cm + 10 cm = 17 cm",
+          "foco": "7 cm + 10 cm",
+          "titulo": "Encontre o limite de cima para x"
+        },
+        {
+          "explicacao": "O valor 17 não serve: os lados de 7 cm e 10 cm ficariam deitados sobre o terceiro, sem formar triângulo. O maior número inteiro menor que 17 é o que vem logo antes dele.",
+          "expressao": "x = 17 cm − 1 cm = 16 cm",
+          "foco": "16 cm",
+          "titulo": "Escolha o maior inteiro abaixo de 17"
+        },
+        {
+          "explicacao": "Com x = 16 cm, esse é o maior lado, e a soma dos outros dois, 7 + 10 = 17, é maior que 16. O triângulo existe. Como o inteiro seguinte já não serve, o maior valor inteiro possível é 16 cm.",
+          "expressao": "Alternativa B — 16 cm",
+          "foco": "16 cm",
+          "titulo": "Confira se o triângulo fecha e conclua"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Cálculos"
+      ],
+      "versao": 1
+    },
+    "mat01684460": {
+      "alternativas": {
+        "A": "32°",
+        "B": "58°",
+        "C": "84°",
+        "D": "74°"
+      },
+      "aprender": "mat40859231",
+      "atualizadaEm": "2026-12-21T18:45:06.129Z",
+      "chavesAntigas": {
+        "desempenho": "geometry-calculation-16",
+        "prova": "geometry-calculation-16"
+      },
+      "correta": "D",
+      "editadaPor": "agente",
+      "enunciado": "O triângulo é isósceles. Quanto mede cada ângulo x da base?",
+      "explicacao": "Os dois ângulos da base são iguais. Restam 180° − 32° = 148°; dividindo por 2, x = 74°.",
+      "figura": {
+        "dados": {
+          "direita": "x",
+          "esquerda": "x",
+          "vertice": "32°"
+        },
+        "origem": "questao",
+        "tipo": "triangulo-isosceles"
+      },
+      "nivel": "Médio",
+      "resolucao": [
+        {
+          "explicacao": "O triângulo é isósceles: os lados com tracinhos têm a mesma medida. Dobrando-o ao meio a partir do vértice de cima, esses lados se encaixam um sobre o outro, e os ângulos da base também se encaixam. Portanto, os dois ângulos da base têm a mesma medida, x.",
+          "expressao": "ângulos da base: x e x",
+          "foco": "x e x",
+          "titulo": "Reconheça os dois ângulos iguais"
+        },
+        {
+          "explicacao": "Os três ângulos internos são 32°, no vértice, e x duas vezes, na base. A soma dos ângulos internos de um triângulo é 180°, então 32° + x + x = 180°. Como há dois x, escreva 2x.",
+          "expressao": "32° + 2x = 180°",
+          "foco": "32°",
+          "titulo": "Monte a soma dos três ângulos"
+        },
+        {
+          "explicacao": "Subtraia 32° dos dois lados da igualdade. O que resta dos 180° é a soma dos dois ângulos da base.",
+          "expressao": "2x = 180° − 32° = 148°",
+          "foco": "180° − 32°",
+          "titulo": "Retire o ângulo do vértice"
+        },
+        {
+          "explicacao": "Divida os 148° em duas partes iguais, uma para cada ângulo da base.",
+          "expressao": "x = 148° ÷ 2 = 74°",
+          "foco": "148°",
+          "titulo": "Reparta entre os dois ângulos da base"
+        },
+        {
+          "explicacao": "Os três ângulos somam 32° + 74° + 74° = 180°, como deve ser. Logo, cada ângulo x da base mede 74°.",
+          "expressao": "Alternativa D — 74°",
+          "foco": "74°",
+          "titulo": "Confira a soma e conclua"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Cálculos"
+      ],
+      "versao": 1
+    },
+    "mat01687240": {
+      "alternativas": {
+        "A": "À soma dos dois internos não adjacentes",
+        "B": "Ao interno adjacente",
+        "C": "À metade da soma interna",
+        "D": "Sempre a 120°"
+      },
+      "aprender": "mat45220197",
+      "atualizadaEm": "2026-12-21T18:45:06.125Z",
+      "chavesAntigas": {
+        "desempenho": "geometry-material-7",
+        "prova": "geometry-material-7"
+      },
+      "correta": "A",
+      "editadaPor": "agente",
+      "enunciado": "Um ângulo externo de um triângulo equivale:",
+      "explicacao": "O teorema do ângulo externo afirma que ele é igual à soma dos dois internos afastados.",
+      "figura": {
+        "origem": "modelo",
+        "tipo": "triangulo-externo"
+      },
+      "nivel": "Fácil",
+      "resolucao": [
+        {
+          "explicacao": "Na figura, chame de ê o ângulo externo, marcado com “?”, e de Ĉ o interno que fica ao lado dele. Os dois estão sobre uma linha reta e somam 180°. Portanto, ê é o que falta a Ĉ para completar 180°.",
+          "expressao": "ê = 180° − Ĉ",
+          "foco": "ê",
+          "titulo": "Veja quanto falta ao ângulo vizinho"
+        },
+        {
+          "explicacao": "Chame de Â e B̂ os outros dois ângulos internos. Como Â, B̂ e Ĉ somam 180° em todo triângulo, Â e B̂ juntos também são o que falta a Ĉ para completar 180°.",
+          "expressao": "Â + B̂ = 180° − Ĉ",
+          "foco": "Â + B̂",
+          "titulo": "Faça a mesma conta com os internos"
+        },
+        {
+          "explicacao": "Tanto ê quanto Â + B̂ valem 180° − Ĉ. Se duas quantidades são iguais a uma terceira, são iguais entre si.",
+          "expressao": "ê = Â + B̂",
+          "foco": "ê = Â + B̂",
+          "titulo": "Iguale as duas quantidades"
+        },
+        {
+          "explicacao": "Ao lado do externo está o ângulo de 70°, então ê = 180° − 70° = 110°. Os outros internos medem 45° e 65° e, juntos, também dão 110°.",
+          "expressao": "110° = 45° + 65°",
+          "foco": "45° + 65°",
+          "titulo": "Teste a igualdade na figura"
+        },
+        {
+          "explicacao": "Â e B̂ são os internos não adjacentes, ou seja, os que não ficam ao lado do externo. A soma deles é sempre igual a ê. Já o valor 120° não é fixo: ele aparece quando o interno vizinho mede 60°, como no equilátero, mas na figura o externo mede 110°.",
+          "expressao": "Alternativa A — À soma dos dois internos não adjacentes",
+          "foco": "soma dos dois internos",
+          "titulo": "Identifique os ângulos que foram somados"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Conceitos"
+      ],
+      "versao": 1
+    },
+    "mat01687861": {
+      "alternativas": {
+        "A": "57°",
+        "B": "67°",
+        "C": "123°",
+        "D": "113°"
+      },
+      "aprender": "mat40417238",
+      "atualizadaEm": "2026-12-21T18:45:06.129Z",
+      "chavesAntigas": {
+        "desempenho": "geometry-calculation-19",
+        "prova": "geometry-calculation-19"
+      },
+      "correta": "C",
+      "editadaPor": "agente",
+      "enunciado": "O ângulo externo x é igual à soma dos dois internos não adjacentes. Calcule x.",
+      "explicacao": "Ângulo externo = 48° + 75° = 123°.",
+      "figura": {
+        "dados": {
+          "externo": "x",
+          "internos": [
+            "48°",
+            "75°"
+          ]
+        },
+        "origem": "questao",
+        "tipo": "triangulo-externo"
+      },
+      "nivel": "Difícil",
+      "resolucao": [
+        {
+          "explicacao": "Os internos não adjacentes a x são os que ficam nos outros dois vértices: 48° e 75°. O enunciado diz que x é igual à soma deles. Isso acontece porque o interno vizinho de x completa 180° com x, formando uma meia-volta, e também completa 180° com 48° e 75°, que são os outros internos do triângulo.",
+          "expressao": "x = 48° + 75°",
+          "foco": "48° + 75°",
+          "titulo": "Relacione o externo aos dois ângulos dados"
+        },
+        {
+          "explicacao": "Junte as medidas dos dois internos afastados para obter a medida do ângulo externo.",
+          "expressao": "48° + 75° = 123°",
+          "foco": "123°",
+          "titulo": "Some os dois ângulos"
+        },
+        {
+          "explicacao": "Na figura, o interno vizinho de x mede 57°. Como 123° + 57° = 180°, os dois formam a meia-volta esperada. Cuidado para não trocar os ângulos: 57° é o interno vizinho, e o externo x mede 123°.",
+          "expressao": "Alternativa C — 123°",
+          "foco": "123°",
+          "titulo": "Confira com o ângulo vizinho e conclua"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Cálculos"
+      ],
+      "versao": 1
+    },
+    "mat01688760": {
+      "alternativas": {
+        "A": "55°",
+        "B": "70°",
+        "C": "85°",
+        "D": "110°"
+      },
+      "aprender": "mat64324878",
+      "atualizadaEm": "2026-12-21T18:45:06.129Z",
+      "chavesAntigas": {
+        "desempenho": "geometry-calculation-10",
+        "prova": "geometry-calculation-10"
+      },
+      "correta": "B",
+      "editadaPor": "agente",
+      "enunciado": "Determine o valor de x.",
+      "explicacao": "x completa os 180° do triângulo: x = 180° − (75° + 35°) = 70°.",
+      "figura": {
+        "dados": {
+          "angulos": [
+            "75°",
+            "x",
+            "35°"
+          ],
+          "forma": [
+            75,
+            70,
+            35
+          ]
+        },
+        "origem": "questao",
+        "tipo": "triangulo-angulos-calculo"
+      },
+      "nivel": "Médio",
+      "resolucao": [
+        {
+          "explicacao": "Os ângulos internos deste triângulo são 75°, 35° e x. Os três ângulos internos de um triângulo sempre formam uma meia-volta quando são encaixados lado a lado. Por isso, a soma é 180°.",
+          "expressao": "75° + 35° + x = 180°",
+          "foco": "75° + 35°",
+          "titulo": "Monte a soma dos três ângulos"
+        },
+        {
+          "explicacao": "Como 75° + 35° = 110°, os ângulos conhecidos usam 110° do total. Cuidado: 110° é a soma deles, e x é apenas o que resta.",
+          "expressao": "110° + x = 180°",
+          "foco": "110°",
+          "titulo": "Junte os dois ângulos conhecidos"
+        },
+        {
+          "explicacao": "Subtraia 110° dos dois lados da igualdade para descobrir quanto sobra para o ângulo x.",
+          "expressao": "x = 180° − 110° = 70°",
+          "foco": "180° − 110°",
+          "titulo": "Calcule quanto falta para 180°"
+        },
+        {
+          "explicacao": "Os três ângulos juntos dão 75° + 35° + 70° = 180°, como em todo triângulo. Portanto, x vale 70°.",
+          "expressao": "Alternativa B — 70°",
+          "foco": "70°",
+          "titulo": "Confira a soma e conclua"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Cálculos"
+      ],
+      "versao": 1
+    },
+    "mat01691311": {
+      "alternativas": {
+        "A": "113°",
+        "B": "123°",
+        "C": "133°",
+        "D": "143°"
+      },
+      "aprender": "mat40417238",
+      "atualizadaEm": "2026-12-21T18:45:06.126Z",
+      "chavesAntigas": {
+        "desempenho": "geometry-material-27",
+        "prova": "geometry-material-27"
+      },
+      "correta": "B",
+      "editadaPor": "agente",
+      "enunciado": "Dois ângulos internos não adjacentes a um ângulo externo medem 48° e 75°. Quanto mede o externo?",
+      "explicacao": "O externo é a soma dos dois internos não adjacentes: 48° + 75° = 123°.",
+      "figura": {
+        "dados": {
+          "externo": "x",
+          "internos": [
+            "48°",
+            "75°"
+          ]
+        },
+        "origem": "questao",
+        "tipo": "triangulo-externo"
+      },
+      "nivel": "Fácil",
+      "resolucao": [
+        {
+          "explicacao": "Os internos não adjacentes são os que ficam nos outros dois vértices, longe do externo x. O interno vizinho de x completa 180° com ele, pois os dois formam uma meia-volta. Esse mesmo vizinho também completa 180° com os ângulos de 48° e 75°, pois os três são os internos do triângulo. Então, x vale o mesmo que 48° e 75° juntos.",
+          "expressao": "x = 48° + 75°",
+          "foco": "48° + 75°",
+          "titulo": "Relacione o externo aos dois ângulos dados"
+        },
+        {
+          "explicacao": "A soma dos dois internos afastados é a própria medida do externo. Por isso, o resultado é maior que cada um deles.",
+          "expressao": "48° + 75° = 123°",
+          "foco": "123°",
+          "titulo": "Some os dois ângulos"
+        },
+        {
+          "explicacao": "Se o externo mede 123°, o interno vizinho mede 180° − 123° = 57°, como aparece na figura. Os três internos somam 48° + 75° + 57° = 180°. O resultado está correto: o ângulo externo mede 123°.",
+          "expressao": "Alternativa B — 123°",
+          "foco": "123°",
+          "titulo": "Confira com o ângulo vizinho e conclua"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Cálculos"
+      ],
+      "versao": 1
+    },
+    "mat01692692": {
+      "alternativas": {
+        "A": "Acutângulo",
+        "B": "Escaleno",
+        "C": "Equilátero",
+        "D": "Isósceles"
+      },
+      "aprender": "mat67340268",
+      "atualizadaEm": "2026-12-21T18:45:06.120Z",
+      "chavesAntigas": {
+        "desempenho": "Geometria — 8º ano|||Capítulo 8 — Triângulos|||Triângulos: classificação, propriedades, congruência e área|||Como se chama o triângulo que possui os três lados com medidas diferentes?",
+        "prova": "Como se chama o triângulo que possui os três lados com medidas diferentes?"
+      },
+      "correta": "B",
+      "editadaPor": "agente",
+      "enunciado": "Como se chama o triângulo que possui os três lados com medidas diferentes?",
+      "explicacao": "Escaleno é o triângulo cujos três lados têm medidas diferentes.",
+      "figura": {
+        "origem": "modelo",
+        "tipo": "triangulo-angulos"
+      },
+      "nivel": "Fácil",
+      "resolucao": [
+        {
+          "explicacao": "Se as três medidas são diferentes, não existe nenhum par de lados iguais. Isso já afasta os nomes isósceles e equilátero, porque os dois exigem lados iguais.",
+          "expressao": "nenhum par de lados iguais",
+          "foco": "nenhum par",
+          "titulo": "Compare os lados dois a dois"
+        },
+        {
+          "explicacao": "O triângulo da figura tem os três ângulos menores que 90°, e por isso também pode ser chamado de acutângulo. Mas esse nome descreve os ângulos, e a pergunta quer o nome que descreve os lados.",
+          "expressao": "50°, 60° e 70° falam dos ângulos, não dos lados",
+          "foco": "50°, 60° e 70°",
+          "titulo": "Não confunda lados com ângulos"
+        },
+        {
+          "explicacao": "Na classificação pelos lados, o triângulo com três medidas diferentes chama-se escaleno.",
+          "expressao": "Alternativa B — Escaleno",
+          "foco": "Escaleno",
+          "titulo": "Dê o nome ligado aos lados"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Conceitos"
+      ],
+      "versao": 1
+    },
+    "mat01693411": {
+      "alternativas": {
+        "A": "Ao menor ângulo",
+        "B": "Ao maior ângulo",
+        "C": "A um ângulo de 90°",
+        "D": "A dois ângulos iguais"
+      },
+      "aprender": "mat50612419",
+      "atualizadaEm": "2026-12-21T18:45:06.125Z",
+      "chavesAntigas": {
+        "desempenho": "geometry-material-4",
+        "prova": "geometry-material-4"
+      },
+      "correta": "B",
+      "editadaPor": "agente",
+      "enunciado": "Em um triângulo, o maior lado está sempre oposto:",
+      "explicacao": "Lados e ângulos opostos variam na mesma ordem: ao maior lado se opõe o maior ângulo.",
+      "figura": {
+        "origem": "modelo",
+        "tipo": "triangulo-classificacao"
+      },
+      "nivel": "Fácil",
+      "resolucao": [
+        {
+          "explicacao": "Na figura, a base mede 9 cm e é maior que os outros dois lados. O ângulo oposto a ela fica no vértice que não pertence à base.",
+          "expressao": "maior lado: 9 cm",
+          "foco": "9 cm",
+          "titulo": "Localize o maior lado"
+        },
+        {
+          "explicacao": "Em um triângulo, lados maiores ficam em frente a ângulos maiores. Do mesmo modo, o menor lado fica em frente ao menor ângulo.",
+          "expressao": "maior lado ↔ maior ângulo",
+          "foco": "maior ângulo",
+          "titulo": "Use a relação entre lados e ângulos"
+        },
+        {
+          "explicacao": "Como a pergunta parte do maior lado, o ângulo procurado é o que está diretamente à frente dele.",
+          "expressao": "Alternativa B — Ao maior ângulo",
+          "foco": "maior ângulo",
+          "titulo": "Conclua a posição do ângulo"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Conceitos"
+      ],
+      "versao": 1
+    },
+    "mat01695226": {
+      "alternativas": {
+        "A": "65°",
+        "B": "50°",
+        "C": "80°",
+        "D": "115°"
+      },
+      "aprender": "mat64324878",
+      "atualizadaEm": "2026-12-21T18:45:06.129Z",
+      "chavesAntigas": {
+        "desempenho": "geometry-calculation-9",
+        "prova": "geometry-calculation-9"
+      },
+      "correta": "A",
+      "editadaPor": "agente",
+      "enunciado": "Determine o valor de x.",
+      "explicacao": "x completa os 180° do triângulo: x = 180° − (47° + 68°) = 65°.",
+      "figura": {
+        "dados": {
+          "angulos": [
+            "47°",
+            "x",
+            "68°"
+          ],
+          "forma": [
+            47,
+            65,
+            68
+          ]
+        },
+        "origem": "questao",
+        "tipo": "triangulo-angulos-calculo"
+      },
+      "nivel": "Médio",
+      "resolucao": [
+        {
+          "explicacao": "A letra x indica um ângulo interno do triângulo; os outros dois medem 47° e 68°. Encaixados lado a lado, os três ângulos internos de qualquer triângulo formam uma meia-volta, isto é, somam 180°.",
+          "expressao": "47° + 68° + x = 180°",
+          "foco": "47° + 68°",
+          "titulo": "Monte a soma dos três ângulos"
+        },
+        {
+          "explicacao": "Como 47° + 68° = 115°, sabemos que 115° do total já estão ocupados. Cuidado: 115° é a soma dos dois ângulos dados, e não o valor de x.",
+          "expressao": "115° + x = 180°",
+          "foco": "115°",
+          "titulo": "Junte os dois ângulos conhecidos"
+        },
+        {
+          "explicacao": "Subtraia 115° dos dois lados da igualdade. Dessa forma, x fica sozinho e é igual à parte que falta.",
+          "expressao": "x = 180° − 115° = 65°",
+          "foco": "180° − 115°",
+          "titulo": "Calcule quanto falta para 180°"
+        },
+        {
+          "explicacao": "Como 47° + 68° + 65° = 180°, o valor encontrado completa a soma dos ângulos do triângulo. Então, x vale 65°.",
+          "expressao": "Alternativa A — 65°",
+          "foco": "65°",
+          "titulo": "Confira a soma e conclua"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Cálculos"
+      ],
+      "versao": 1
+    },
+    "mat01695934": {
+      "alternativas": {
+        "A": "20°",
+        "B": "80°",
+        "C": "60°",
+        "D": "100°"
+      },
+      "aprender": "mat72161357",
+      "atualizadaEm": "2026-12-21T18:45:06.129Z",
+      "chavesAntigas": {
+        "desempenho": "geometry-calculation-18",
+        "prova": "geometry-calculation-18"
+      },
+      "correta": "B",
+      "editadaPor": "agente",
+      "enunciado": "Os ângulos medem 2x, 3x e 4x. Qual é o maior ângulo?",
+      "explicacao": "2x + 3x + 4x = 180°. Então 9x = 180° e x = 20°. O maior ângulo é 4x = 80°.",
+      "figura": {
+        "dados": {
+          "angulos": [
+            "2x",
+            "3x",
+            "4x"
+          ],
+          "forma": [
+            40,
+            60,
+            80
+          ]
+        },
+        "origem": "questao",
+        "tipo": "triangulo-angulos-calculo"
+      },
+      "nivel": "Difícil",
+      "resolucao": [
+        {
+          "explicacao": "Os ângulos internos do triângulo são 2x, 3x e 4x. Como os três ângulos internos de qualquer triângulo somam 180°, iguale a soma das expressões a 180°.",
+          "expressao": "2x + 3x + 4x = 180°",
+          "foco": "2x + 3x + 4x",
+          "titulo": "Some as três expressões"
+        },
+        {
+          "explicacao": "Os ângulos têm 2, 3 e 4 partes de tamanho x. Juntos, têm 2 + 3 + 4 = 9 partes iguais.",
+          "expressao": "9x = 180°",
+          "foco": "9x",
+          "titulo": "Conte quantos x há na soma"
+        },
+        {
+          "explicacao": "Divida os dois lados da igualdade por 9 para achar o valor de uma parte. Nenhum dos ângulos mede só x; por isso, esse valor ainda não é a resposta.",
+          "expressao": "x = 180° ÷ 9 = 20°",
+          "foco": "180° ÷ 9",
+          "titulo": "Descubra quanto vale x"
+        },
+        {
+          "explicacao": "O maior ângulo é 4x, pois tem o maior número de partes. Multiplique 4 pelo valor de x.",
+          "expressao": "4x = 4 × 20° = 80°",
+          "foco": "4 × 20°",
+          "titulo": "Calcule o maior ângulo"
+        },
+        {
+          "explicacao": "Os outros ângulos medem 2x = 40° e 3x = 60°. Como 40° + 60° + 80° = 180°, a soma está correta, e o maior ângulo do triângulo mede 80°.",
+          "expressao": "Alternativa B — 80°",
+          "foco": "80°",
+          "titulo": "Confira os três ângulos e conclua"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Cálculos"
+      ],
+      "versao": 1
+    },
+    "mat01699038": {
+      "alternativas": {
+        "A": "45°",
+        "B": "35°",
+        "C": "55°",
+        "D": "135°"
+      },
+      "aprender": "mat64324878",
+      "atualizadaEm": "2026-12-21T18:45:06.129Z",
+      "chavesAntigas": {
+        "desempenho": "geometry-calculation-5",
+        "prova": "geometry-calculation-5"
+      },
+      "correta": "A",
+      "editadaPor": "agente",
+      "enunciado": "Calcule o ângulo x indicado no triângulo.",
+      "explicacao": "Os ângulos internos somam 180°. Assim, x = 180° − 64° − 71° = 45°.",
+      "figura": {
+        "dados": {
+          "angulos": [
+            "64°",
+            "x",
+            "71°"
+          ],
+          "forma": [
+            64,
+            45,
+            71
+          ]
+        },
+        "origem": "questao",
+        "tipo": "triangulo-angulos-calculo"
+      },
+      "nivel": "Fácil",
+      "resolucao": [
+        {
+          "explicacao": "Os três ângulos internos do triângulo são 64°, 71° e x. Em qualquer triângulo, eles formam uma meia-volta quando são encaixados lado a lado; portanto, somam 180°.",
+          "expressao": "64° + 71° + x = 180°",
+          "foco": "64° + 71°",
+          "titulo": "Monte a soma dos três ângulos"
+        },
+        {
+          "explicacao": "Como 64° + 71° = 135°, os dois ângulos conhecidos ocupam 135° do total. Cuidado: 135° é a soma deles, e não o ângulo x.",
+          "expressao": "135° + x = 180°",
+          "foco": "135°",
+          "titulo": "Junte os dois ângulos conhecidos"
+        },
+        {
+          "explicacao": "Subtraia 135° dos dois lados da igualdade. Com isso, x fica sozinho e mostra quanto falta para chegar a 180°.",
+          "expressao": "x = 180° − 135° = 45°",
+          "foco": "180° − 135°",
+          "titulo": "Calcule quanto falta para 180°"
+        },
+        {
+          "explicacao": "Colocando 45° no lugar de x, a soma é 64° + 71° + 45° = 180°. Por isso, o ângulo indicado mede 45°.",
+          "expressao": "Alternativa A — 45°",
+          "foco": "45°",
+          "titulo": "Confira a soma e conclua"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Cálculos"
+      ],
+      "versao": 1
+    }
+  },
+  "textos": {}
+}

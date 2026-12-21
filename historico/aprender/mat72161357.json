@@ -1,0 +1,96 @@
+{
+  "assunto": "mat016",
+  "atualizadaEm": "2026-12-21T18:45:06.121Z",
+  "cards": [
+    {
+      "apoio": {
+        "figura": {
+          "origem": "modelo",
+          "tipo": "triangulo-soma"
+        }
+      },
+      "destaque": "a·x + b·x + c·x = 180°, então x = 180° ÷ (a + b + c)",
+      "id": "c1",
+      "papel": "ideia",
+      "texto": "Às vezes os ângulos internos de um triângulo são escritos como a·x, b·x e c·x. Aí x é a medida de uma parte, e os números positivos a, b e c dizem quantas partes tem cada ângulo. Como os três ângulos somam 180°, juntando as partes fica (a + b + c)·x = 180°, e daí x = 180° ÷ (a + b + c). Depois, cada ângulo sai multiplicando seu número de partes por x. Tudo fica em graus. Como x é positivo, o maior ângulo é o que tem mais partes, e o menor é o que tem menos. Por exemplo, com ângulos 1x, 3x e 5x, temos 9x = 180°, x = 180° ÷ 9 = 20°, e o maior ângulo é 5x = 5 × 20° = 100°.",
+      "tipo": "texto",
+      "titulo": "A ideia que você precisa"
+    },
+    {
+      "alternativas": {
+        "A": "15°",
+        "B": "45°",
+        "C": "60°",
+        "D": "75°"
+      },
+      "correta": "B",
+      "feedbackCorreto": "Correto: 3x + 4x + 5x = 12x = 180°, então x = 15°. O menor ângulo é 3x = 3 × 15° = 45°.",
+      "feedbackErro": "Monte 3x + 4x + 5x = 180°, ache x e multiplique pelo menor coeficiente. 15° é só o valor de x; 60° e 75° são os outros dois ângulos.",
+      "id": "c2",
+      "papel": "pratica",
+      "pergunta": "Os ângulos internos de um triângulo medem 3x, 4x e 5x. Quanto mede o MENOR ângulo?",
+      "tipo": "questao",
+      "titulo": "Teste a ideia"
+    },
+    {
+      "id": "c3",
+      "itens": [
+        {
+          "titulo": "Some as expressões"
+        },
+        {
+          "titulo": "Junte os termos em x"
+        },
+        {
+          "titulo": "Ache x"
+        },
+        {
+          "titulo": "Calcule o ângulo pedido"
+        }
+      ],
+      "modelo": "etapas",
+      "papel": "explicacao",
+      "texto": "Quando os três ângulos são escritos com a mesma incógnita, a soma 180° vira uma equação do 1º grau.",
+      "tipo": "esquema",
+      "titulo": "Caminho do raciocínio"
+    },
+    {
+      "id": "c4",
+      "papel": "explicacao",
+      "texto": "Escreva a soma das três expressões igual a 180°, junte os coeficientes, divida 180° por esse total e só então multiplique x pelo coeficiente do ângulo pedido.",
+      "tipo": "texto",
+      "titulo": "Estratégia"
+    },
+    {
+      "id": "c5",
+      "itens": [
+        {
+          "exemplo": "45° + 55° + 80° → 180°",
+          "texto": "A soma dos três ângulos internos de qualquer triângulo é 180°.",
+          "titulo": "Regra fixa"
+        },
+        {
+          "exemplo": "35° + 65° = 100° → ? = 180° − 100° = 80°",
+          "texto": "Some os conhecidos e retire o resultado de 180°.",
+          "titulo": "Ângulo desconhecido"
+        }
+      ],
+      "modelo": "comparacao",
+      "papel": "explicacao",
+      "tipo": "esquema",
+      "titulo": "Quadro de consulta"
+    },
+    {
+      "id": "c6",
+      "papel": "armadilha",
+      "texto": "Erro comum: responder o valor de x. Parece plausível porque x é o resultado da equação e aparece entre as alternativas. Está errado porque x é apenas uma parte; o ângulo pedido é formado por várias dessas partes. O raciocínio correto é substituir x na expressão do ângulo pedido, multiplicando-o pelo coeficiente desse ângulo.",
+      "tipo": "texto",
+      "titulo": "Cuidado com esta armadilha"
+    }
+  ],
+  "editadaPor": "agente",
+  "materia": "mat",
+  "status": "publicada",
+  "titulo": "Resolva a equação dos ângulos proporcionais",
+  "versao": 1
+}

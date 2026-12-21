@@ -1,6 +1,7 @@
 // Carrega o conteúdo do banco no Node, sem navegador, do mesmo jeito que o site: banco.js monta
 // questões, mapa e Aprender a partir dos documentos baixados (lib/banco.js); resolucao.js monta os passos.
-// Também calcula os itens da ordem de revisão (agents/ordem-revisao-geometria.md).
+// Com uma proposta (lib/proposta.js), carrega o banco como ficaria depois de publicá-la.
+// Também calcula os itens da ordem de revisão (agents/ordem-revisao.md): "mat-8" é o item 8 de Matemática.
 const fs = require("fs");
 const path = require("path");
 const vm = require("vm");
@@ -26,7 +27,22 @@ function fakeElement() {
   });
 }
 
-function load() {
+// Documentos do banco, com a proposta aplicada quando houver.
+function documentos(arquivo) {
+  const docs = require("./banco.js").documentos();
+  if (!arquivo) return { docs, proposta: null };
+  const lib = require("./proposta.js");
+  const proposta = lib.ler(arquivo);
+  return { docs: lib.aplicar(docs, proposta).docs, proposta };
+}
+
+// Arquivo da proposta passado com --proposta, se houver.
+function propostaDosArgumentos(args) {
+  const index = args.indexOf("--proposta");
+  return index >= 0 ? args[index + 1] : undefined;
+}
+
+function load({ proposta: arquivo } = {}) {
   const sources = ["banco.js", "resolucao.js"];
 
   const noop = () => {};
@@ -38,33 +54,38 @@ function load() {
     matchMedia: () => ({ matches: false, addEventListener: noop }),
   };
   context.window = context;
-  context.DECOLA_DOCS = require("./banco.js").documentos();
+  const { docs, proposta } = documentos(arquivo);
+  context.DECOLA_DOCS = docs;
   vm.createContext(context);
   const code = sources.map((file) => fs.readFileSync(path.join(root, file), "utf8")).join("\n;\n");
   vm.runInContext(code + "\n;this.__perguntas = perguntas;", context);
 
-  // Mapa da matéria no banco: capítulos → conteúdos → assuntos.
-  const chapters = context.decolaBanco.mapas["Matemática"] || [];
-  const topics = chapters.flatMap((chapter) => chapter.conteudos.flatMap((content) => content.assuntos.map((topic) => ({ capitulo: chapter.nome, conteudo: content.nome, ...topic }))));
+  // Mapa de cada matéria no banco: capítulos → conteúdos → assuntos.
+  const materias = context.decolaBanco.materias;
+  const topics = materias.flatMap((materia) => materia.capitulos.flatMap((chapter) => chapter.conteudos.flatMap((content) =>
+    content.assuntos.map((topic) => ({ sigla: materia.sigla, materia: materia.nome, capitulo: chapter.nome, conteudo: content.nome, ...topic })))));
   const typesOf = (question) => question.tipos || [question.tipo];
   // Código da questão no banco. O histórico antigo usa question.chaves (getQuestionStorageId em script.js).
   const storageKey = (question) => question.id;
-  const geometry = context.__perguntas.filter((question) => question.materia === "Matemática");
+  const questoes = context.__perguntas;
 
-  // Itens da ordem de revisão: capítulo → conteúdo → assunto → Conceitos, Cálculos, Problemas.
+  // Itens da ordem de revisão, por matéria: capítulo → conteúdo → assunto → Conceitos, Cálculos, Problemas.
   const items = [];
-  for (const topic of topics) {
-    for (const type of ORDER_TYPES) {
-      const questions = geometry.filter((question) => question.assunto === topic.nome && typesOf(question).includes(type));
-      if (questions.length) items.push({ numero: items.length + 1, tipo: type, capitulo: topic.capitulo, conteudo: topic.conteudo, assunto: topic.nome, questoes: questions });
+  for (const materia of materias) {
+    let numero = 0;
+    for (const topic of topics.filter((item) => item.sigla === materia.sigla)) {
+      for (const type of ORDER_TYPES) {
+        const questions = questoes.filter((question) => question.id.startsWith(topic.codigo) && typesOf(question).includes(type));
+        if (questions.length) items.push({ id: `${materia.sigla}-${++numero}`, numero, tipo: type, materia: materia.nome, capitulo: topic.capitulo, conteudo: topic.conteudo, assunto: topic.nome, questoes: questions });
+      }
     }
   }
 
   return {
     context,
-    perguntas: context.__perguntas,
-    geometry,
-    chapters,
+    perguntas: questoes,
+    proposta,
+    materias,
     topics,
     items,
     typesOf,
@@ -76,13 +97,27 @@ function load() {
   };
 }
 
-// Seleção pela linha de comando: número de item, "todas" ou código de uma questão.
+// Seleção pela linha de comando: item ("mat-8"; só o número vale para Matemática), sigla da matéria,
+// "todas", "proposta" (as questões da proposta) ou código de uma questão.
 function select(data, arg) {
-  if (!arg || arg === "todas") return { titulo: "Todas as questões de Matemática", questoes: data.geometry };
-  if (/^\d+$/.test(arg)) {
-    const item = data.items[Number(arg) - 1];
-    if (!item) throw new Error(`Item ${arg} não existe. Itens: 1 a ${data.items.length}.`);
-    return { titulo: `Item ${item.numero} — ${item.tipo} — ${item.assunto}`, questoes: item.questoes };
+  if (!arg && data.proposta) arg = "proposta";
+  if (!arg || arg === "todas") return { titulo: "Todas as questões do banco", questoes: data.perguntas };
+  if (arg === "proposta") {
+    if (!data.proposta) throw new Error("Use --proposta <arquivo> para selecionar as questões da proposta.");
+    const codigos = new Set(Object.keys(data.proposta.questoes));
+    const aprender = new Set(Object.keys(data.proposta.aprender));
+    // Questões novas ou alteradas e as que usam um Aprender alterado.
+    return { titulo: `Proposta: ${data.proposta.titulo || "sem título"}`, questoes: data.perguntas.filter((q) => codigos.has(q.id) || aprender.has(q.aprender)) };
+  }
+  if (/^[a-z]{3}$/.test(arg)) {
+    const questoes = data.perguntas.filter((q) => q.id.startsWith(arg));
+    return { titulo: `Matéria ${arg}`, questoes };
+  }
+  const itemId = /^\d+$/.test(arg) ? `mat-${arg}` : arg;
+  if (/^[a-z]{3}-\d+$/.test(itemId)) {
+    const item = data.items.find((entry) => entry.id === itemId);
+    if (!item) throw new Error(`Item ${itemId} não existe. Veja: node tests/extrair-item.js --lista`);
+    return { titulo: `Item ${item.id} — ${item.tipo} — ${item.assunto}`, questoes: item.questoes };
   }
   // Aceita o código do banco ou a chave antiga (id antigo ou enunciado).
   const question = data.perguntas.find((q) => q.id === arg || q.chaves?.prova === arg);
@@ -90,4 +125,4 @@ function select(data, arg) {
   return { titulo: `Questão ${arg}`, questoes: [question] };
 }
 
-module.exports = { load, select, root };
+module.exports = { load, select, root, propostaDosArgumentos };

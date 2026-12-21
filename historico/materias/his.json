@@ -1,0 +1,609 @@
+{
+  "area": "Ciências Humanas e suas Tecnologias",
+  "ativo": true,
+  "itens": {
+    "his001": {
+      "ativo": true,
+      "nome": "Patrimônio material",
+      "oficial": false,
+      "ordem": 1,
+      "pai": "his56658227",
+      "tipo": "assunto"
+    },
+    "his002": {
+      "ativo": true,
+      "nome": "Patrimônio imaterial",
+      "oficial": false,
+      "ordem": 2,
+      "pai": "his56658227",
+      "tipo": "assunto"
+    },
+    "his003": {
+      "ativo": true,
+      "nome": "Memória e preservação",
+      "oficial": false,
+      "ordem": 3,
+      "pai": "his56658227",
+      "tipo": "assunto"
+    },
+    "his004": {
+      "ativo": true,
+      "nome": "Povos pré-colombianos",
+      "oficial": false,
+      "ordem": 1,
+      "pai": "his31318366",
+      "tipo": "assunto"
+    },
+    "his005": {
+      "ativo": true,
+      "nome": "Conquista espanhola",
+      "oficial": false,
+      "ordem": 2,
+      "pai": "his31318366",
+      "tipo": "assunto"
+    },
+    "his006": {
+      "ativo": true,
+      "nome": "Colonização portuguesa",
+      "oficial": false,
+      "ordem": 3,
+      "pai": "his31318366",
+      "tipo": "assunto"
+    },
+    "his00689774": {
+      "ativo": true,
+      "nome": "Lutas pela conquista da independência política das colônias da América",
+      "oficial": true,
+      "ordem": 3,
+      "pai": "his59212324",
+      "tipo": "conteudo"
+    },
+    "his007": {
+      "ativo": true,
+      "nome": "Tráfico atlântico",
+      "oficial": false,
+      "ordem": 1,
+      "pai": "his80219204",
+      "tipo": "assunto"
+    },
+    "his008": {
+      "ativo": true,
+      "nome": "Quilombos",
+      "oficial": false,
+      "ordem": 2,
+      "pai": "his80219204",
+      "tipo": "assunto"
+    },
+    "his009": {
+      "ativo": true,
+      "nome": "Resistência indígena",
+      "oficial": false,
+      "ordem": 3,
+      "pai": "his80219204",
+      "tipo": "assunto"
+    },
+    "his010": {
+      "ativo": true,
+      "nome": "Abolição",
+      "oficial": false,
+      "ordem": 4,
+      "pai": "his80219204",
+      "tipo": "assunto"
+    },
+    "his011": {
+      "ativo": true,
+      "nome": "Reinos africanos",
+      "oficial": false,
+      "ordem": 1,
+      "pai": "his21464107",
+      "tipo": "assunto"
+    },
+    "his012": {
+      "ativo": true,
+      "nome": "Cultura afro-brasileira",
+      "oficial": false,
+      "ordem": 2,
+      "pai": "his21464107",
+      "tipo": "assunto"
+    },
+    "his013": {
+      "ativo": true,
+      "nome": "Movimento negro",
+      "oficial": false,
+      "ordem": 3,
+      "pai": "his21464107",
+      "tipo": "assunto"
+    },
+    "his014": {
+      "ativo": true,
+      "nome": "Povos originários",
+      "oficial": false,
+      "ordem": 1,
+      "pai": "his65062829",
+      "tipo": "assunto"
+    },
+    "his015": {
+      "ativo": true,
+      "nome": "Direitos e terras indígenas",
+      "oficial": false,
+      "ordem": 2,
+      "pai": "his65062829",
+      "tipo": "assunto"
+    },
+    "his016": {
+      "ativo": true,
+      "nome": "Renascimento",
+      "oficial": false,
+      "ordem": 1,
+      "pai": "his61563069",
+      "tipo": "assunto"
+    },
+    "his017": {
+      "ativo": true,
+      "nome": "Iluminismo",
+      "oficial": false,
+      "ordem": 2,
+      "pai": "his61563069",
+      "tipo": "assunto"
+    },
+    "his018": {
+      "ativo": true,
+      "nome": "Contracultura",
+      "oficial": false,
+      "ordem": 3,
+      "pai": "his61563069",
+      "tipo": "assunto"
+    },
+    "his019": {
+      "ativo": true,
+      "nome": "Revoluções Inglesas",
+      "oficial": false,
+      "ordem": 1,
+      "pai": "his14771607",
+      "tipo": "assunto"
+    },
+    "his020": {
+      "ativo": true,
+      "nome": "Revolução Francesa",
+      "oficial": false,
+      "ordem": 2,
+      "pai": "his14771607",
+      "tipo": "assunto"
+    },
+    "his021": {
+      "ativo": true,
+      "nome": "Tratados e fronteiras",
+      "oficial": false,
+      "ordem": 1,
+      "pai": "his66762736",
+      "tipo": "assunto"
+    },
+    "his022": {
+      "ativo": true,
+      "nome": "Bandeiras e interiorização",
+      "oficial": false,
+      "ordem": 2,
+      "pai": "his66762736",
+      "tipo": "assunto"
+    },
+    "his023": {
+      "ativo": true,
+      "nome": "Independência dos Estados Unidos",
+      "oficial": false,
+      "ordem": 1,
+      "pai": "his00689774",
+      "tipo": "assunto"
+    },
+    "his024": {
+      "ativo": true,
+      "nome": "Independência do Haiti",
+      "oficial": false,
+      "ordem": 2,
+      "pai": "his00689774",
+      "tipo": "assunto"
+    },
+    "his025": {
+      "ativo": true,
+      "nome": "Independências na América espanhola",
+      "oficial": false,
+      "ordem": 3,
+      "pai": "his00689774",
+      "tipo": "assunto"
+    },
+    "his026": {
+      "ativo": true,
+      "nome": "Independência do Brasil",
+      "oficial": false,
+      "ordem": 4,
+      "pai": "his00689774",
+      "tipo": "assunto"
+    },
+    "his027": {
+      "ativo": true,
+      "nome": "Primeiro Reinado",
+      "oficial": false,
+      "ordem": 1,
+      "pai": "his92107793",
+      "tipo": "assunto"
+    },
+    "his028": {
+      "ativo": true,
+      "nome": "Período Regencial e revoltas",
+      "oficial": false,
+      "ordem": 2,
+      "pai": "his92107793",
+      "tipo": "assunto"
+    },
+    "his029": {
+      "ativo": true,
+      "nome": "Segundo Reinado",
+      "oficial": false,
+      "ordem": 3,
+      "pai": "his92107793",
+      "tipo": "assunto"
+    },
+    "his030": {
+      "ativo": true,
+      "nome": "Revolução Bolchevique",
+      "oficial": false,
+      "ordem": 1,
+      "pai": "his16625277",
+      "tipo": "assunto"
+    },
+    "his031": {
+      "ativo": true,
+      "nome": "Revolução Chinesa",
+      "oficial": false,
+      "ordem": 2,
+      "pai": "his16625277",
+      "tipo": "assunto"
+    },
+    "his032": {
+      "ativo": true,
+      "nome": "Revolução Cubana",
+      "oficial": false,
+      "ordem": 3,
+      "pai": "his16625277",
+      "tipo": "assunto"
+    },
+    "his033": {
+      "ativo": true,
+      "nome": "Imperialismo",
+      "oficial": false,
+      "ordem": 1,
+      "pai": "his45144217",
+      "tipo": "assunto"
+    },
+    "his034": {
+      "ativo": true,
+      "nome": "Primeira Guerra Mundial",
+      "oficial": false,
+      "ordem": 2,
+      "pai": "his45144217",
+      "tipo": "assunto"
+    },
+    "his035": {
+      "ativo": true,
+      "nome": "Segunda Guerra Mundial",
+      "oficial": false,
+      "ordem": 3,
+      "pai": "his45144217",
+      "tipo": "assunto"
+    },
+    "his036": {
+      "ativo": true,
+      "nome": "Guerra Fria",
+      "oficial": false,
+      "ordem": 4,
+      "pai": "his45144217",
+      "tipo": "assunto"
+    },
+    "his037": {
+      "ativo": true,
+      "nome": "Descolonização da Ásia e da África",
+      "oficial": false,
+      "ordem": 5,
+      "pai": "his45144217",
+      "tipo": "assunto"
+    },
+    "his038": {
+      "ativo": true,
+      "nome": "Fascismo e nazismo",
+      "oficial": false,
+      "ordem": 1,
+      "pai": "his98306588",
+      "tipo": "assunto"
+    },
+    "his039": {
+      "ativo": true,
+      "nome": "Franquismo e salazarismo",
+      "oficial": false,
+      "ordem": 2,
+      "pai": "his98306588",
+      "tipo": "assunto"
+    },
+    "his040": {
+      "ativo": true,
+      "nome": "Stalinismo",
+      "oficial": false,
+      "ordem": 3,
+      "pai": "his98306588",
+      "tipo": "assunto"
+    },
+    "his041": {
+      "ativo": true,
+      "nome": "Era Vargas e Estado Novo",
+      "oficial": false,
+      "ordem": 1,
+      "pai": "his73642551",
+      "tipo": "assunto"
+    },
+    "his042": {
+      "ativo": true,
+      "nome": "Ditadura civil-militar no Brasil",
+      "oficial": false,
+      "ordem": 2,
+      "pai": "his73642551",
+      "tipo": "assunto"
+    },
+    "his043": {
+      "ativo": true,
+      "nome": "Ditaduras na América Latina",
+      "oficial": false,
+      "ordem": 3,
+      "pai": "his73642551",
+      "tipo": "assunto"
+    },
+    "his044": {
+      "ativo": true,
+      "nome": "Redemocratização",
+      "oficial": false,
+      "ordem": 4,
+      "pai": "his73642551",
+      "tipo": "assunto"
+    },
+    "his045": {
+      "ativo": true,
+      "nome": "Escravismo antigo",
+      "oficial": false,
+      "ordem": 1,
+      "pai": "his12186105",
+      "tipo": "assunto"
+    },
+    "his046": {
+      "ativo": true,
+      "nome": "Feudalismo",
+      "oficial": false,
+      "ordem": 2,
+      "pai": "his12186105",
+      "tipo": "assunto"
+    },
+    "his047": {
+      "ativo": true,
+      "nome": "Capitalismo",
+      "oficial": false,
+      "ordem": 3,
+      "pai": "his12186105",
+      "tipo": "assunto"
+    },
+    "his048": {
+      "ativo": true,
+      "nome": "Socialismo",
+      "oficial": false,
+      "ordem": 4,
+      "pai": "his12186105",
+      "tipo": "assunto"
+    },
+    "his049": {
+      "ativo": true,
+      "nome": "Açúcar",
+      "oficial": false,
+      "ordem": 1,
+      "pai": "his53592961",
+      "tipo": "assunto"
+    },
+    "his050": {
+      "ativo": true,
+      "nome": "Mineração",
+      "oficial": false,
+      "ordem": 2,
+      "pai": "his53592961",
+      "tipo": "assunto"
+    },
+    "his051": {
+      "ativo": true,
+      "nome": "Café",
+      "oficial": false,
+      "ordem": 3,
+      "pai": "his53592961",
+      "tipo": "assunto"
+    },
+    "his052": {
+      "ativo": true,
+      "nome": "Borracha",
+      "oficial": false,
+      "ordem": 4,
+      "pai": "his53592961",
+      "tipo": "assunto"
+    },
+    "his053": {
+      "ativo": true,
+      "nome": "Origem na Inglaterra",
+      "oficial": false,
+      "ordem": 1,
+      "pai": "his89230918",
+      "tipo": "assunto"
+    },
+    "his054": {
+      "ativo": true,
+      "nome": "Trabalho nas fábricas",
+      "oficial": false,
+      "ordem": 2,
+      "pai": "his89230918",
+      "tipo": "assunto"
+    },
+    "his055": {
+      "ativo": true,
+      "nome": "Movimento operário",
+      "oficial": false,
+      "ordem": 3,
+      "pai": "his89230918",
+      "tipo": "assunto"
+    },
+    "his12186105": {
+      "ativo": true,
+      "nome": "Diferentes formas de organização da produção: escravismo antigo, feudalismo, capitalismo, socialismo e suas diferentes experiências",
+      "oficial": true,
+      "ordem": 1,
+      "pai": "his63169001",
+      "tipo": "conteudo"
+    },
+    "his14771607": {
+      "ativo": true,
+      "nome": "Revoluções sociais e políticas na Europa Moderna",
+      "oficial": true,
+      "ordem": 1,
+      "pai": "his59212324",
+      "tipo": "conteudo"
+    },
+    "his16625277": {
+      "ativo": true,
+      "nome": "Atuação dos grupos sociais e os grandes processos revolucionários do século XX: Revolução Bolchevique, Revolução Chinesa, Revolução Cubana",
+      "oficial": true,
+      "ordem": 5,
+      "pai": "his59212324",
+      "tipo": "conteudo"
+    },
+    "his21464107": {
+      "ativo": true,
+      "nome": "História cultural dos povos africanos: a luta dos negros no Brasil e o negro na formação da sociedade brasileira",
+      "oficial": true,
+      "ordem": 4,
+      "pai": "his44712307",
+      "tipo": "conteudo"
+    },
+    "his31318366": {
+      "ativo": true,
+      "nome": "A Conquista da América: conflitos entre europeus e indígenas na América colonial",
+      "oficial": true,
+      "ordem": 2,
+      "pai": "his44712307",
+      "tipo": "conteudo"
+    },
+    "his44712307": {
+      "ativo": true,
+      "nome": "Diversidade cultural, conflitos e vida em sociedade",
+      "oficial": true,
+      "ordem": 1,
+      "pai": "his",
+      "tipo": "capitulo"
+    },
+    "his45144217": {
+      "ativo": true,
+      "nome": "Geopolítica e conflitos entre os séculos XIX e XX: Imperialismo, a ocupação da Ásia e da África, as Guerras Mundiais e a Guerra Fria",
+      "oficial": true,
+      "ordem": 6,
+      "pai": "his59212324",
+      "tipo": "conteudo"
+    },
+    "his53592961": {
+      "ativo": true,
+      "nome": "Economia agroexportadora brasileira: complexo açucareiro, mineração no período colonial, economia cafeeira e borracha na Amazônia",
+      "oficial": true,
+      "ordem": 2,
+      "pai": "his63169001",
+      "tipo": "conteudo"
+    },
+    "his56658227": {
+      "ativo": true,
+      "nome": "Cultura material e imaterial: patrimônio e diversidade cultural no Brasil",
+      "oficial": true,
+      "ordem": 1,
+      "pai": "his44712307",
+      "tipo": "conteudo"
+    },
+    "his59212324": {
+      "ativo": true,
+      "nome": "Formas de organização social, movimentos sociais, pensamento político e ação do Estado",
+      "oficial": true,
+      "ordem": 2,
+      "pai": "his",
+      "tipo": "capitulo"
+    },
+    "his61563069": {
+      "ativo": true,
+      "nome": "Movimentos culturais no mundo ocidental e seus impactos na vida política e social",
+      "oficial": true,
+      "ordem": 6,
+      "pai": "his44712307",
+      "tipo": "conteudo"
+    },
+    "his63169001": {
+      "ativo": true,
+      "nome": "Características e transformações das estruturas produtivas",
+      "oficial": true,
+      "ordem": 3,
+      "pai": "his",
+      "tipo": "capitulo"
+    },
+    "his65062829": {
+      "ativo": true,
+      "nome": "História dos povos indígenas e a formação sócio-cultural brasileira",
+      "oficial": true,
+      "ordem": 5,
+      "pai": "his44712307",
+      "tipo": "conteudo"
+    },
+    "his66762736": {
+      "ativo": true,
+      "nome": "Formação territorial brasileira",
+      "oficial": true,
+      "ordem": 2,
+      "pai": "his59212324",
+      "tipo": "conteudo"
+    },
+    "his73642551": {
+      "ativo": true,
+      "nome": "Ditaduras políticas na América Latina: Estado Novo no Brasil e ditaduras na América",
+      "oficial": true,
+      "ordem": 8,
+      "pai": "his59212324",
+      "tipo": "conteudo"
+    },
+    "his80219204": {
+      "ativo": true,
+      "nome": "A escravidão e as formas de resistência indígena e africana na América",
+      "oficial": true,
+      "ordem": 3,
+      "pai": "his44712307",
+      "tipo": "conteudo"
+    },
+    "his89230918": {
+      "ativo": true,
+      "nome": "Revolução Industrial: criação do sistema de fábrica na Europa e transformações no processo de produção",
+      "oficial": true,
+      "ordem": 3,
+      "pai": "his63169001",
+      "tipo": "conteudo"
+    },
+    "his92107793": {
+      "ativo": true,
+      "nome": "Grupos sociais em conflito no Brasil imperial e a construção da nação",
+      "oficial": true,
+      "ordem": 4,
+      "pai": "his59212324",
+      "tipo": "conteudo"
+    },
+    "his98306588": {
+      "ativo": true,
+      "nome": "Sistemas totalitários na Europa do século XX: nazifascista, franquismo, salazarismo e stalinismo",
+      "oficial": true,
+      "ordem": 7,
+      "pai": "his59212324",
+      "tipo": "conteudo"
+    }
+  },
+  "matriz": "Inep 2026",
+  "nome": "História",
+  "ordem": 9
+}

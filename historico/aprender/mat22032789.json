@@ -1,0 +1,106 @@
+{
+  "assunto": "mat008",
+  "atualizadaEm": "2026-12-21T18:45:06.132Z",
+  "cards": [
+    {
+      "apoio": {
+        "figura": {
+          "origem": "modelo",
+          "tipo": "volume-capacidade"
+        }
+      },
+      "destaque": "Q = (p ÷ 100) × C",
+      "id": "c1",
+      "papel": "ideia",
+      "texto": "Se p% de um reservatório está cheio, a quantidade que há nele é Q = (p ÷ 100) × C. Aqui, C é a capacidade total, que corresponde a 100%, p é o número da porcentagem cheia e Q é a quantidade que há no reservatório. Isso funciona porque por cento quer dizer “em cada 100”. Dividindo a capacidade em 100 partes iguais, cada parte vale C ÷ 100, e p dessas partes valem (p ÷ 100) × C. O número p ÷ 100 não tem unidade, então Q fica na mesma unidade de C, como litros. Por exemplo, em um reservatório de 200 L, 35% cheio, temos 35 ÷ 100 = 0,35 e 0,35 × 200 L = 70 L.",
+      "tipo": "texto",
+      "titulo": "A ideia que você precisa"
+    },
+    {
+      "alternativas": {
+        "A": "30 L",
+        "B": "90 L",
+        "C": "210 L",
+        "D": "270 L"
+      },
+      "correta": "D",
+      "feedbackCorreto": "Correto: 90 ÷ 100 = 0,90 e 0,90 × 300 L = 270 L. A quantidade fica perto da capacidade total, como se espera de uma caixa quase cheia.",
+      "feedbackErro": "Escreva a porcentagem como decimal e multiplique pela capacidade. O número da porcentagem não é uma quantidade de litros nem deve ser subtraído da capacidade. Confira também se você calculou a parte cheia, e não a vazia.",
+      "id": "c2",
+      "papel": "pratica",
+      "pergunta": "Uma caixa-d'água comporta 300 L e está 90% cheia. Quantos litros de água há nela?",
+      "tipo": "questao",
+      "titulo": "Teste a ideia"
+    },
+    {
+      "id": "c3",
+      "itens": [
+        {
+          "titulo": "Veja a capacidade"
+        },
+        {
+          "titulo": "Divida p por 100"
+        },
+        {
+          "titulo": "Multiplique por C"
+        },
+        {
+          "titulo": "Confira pela divisão"
+        }
+      ],
+      "modelo": "etapas",
+      "papel": "explicacao",
+      "texto": "A capacidade corresponde a 100% do reservatório. A porcentagem cheia mostra que parte desse total está ocupada.",
+      "tipo": "esquema",
+      "titulo": "Caminho do raciocínio"
+    },
+    {
+      "id": "c4",
+      "papel": "explicacao",
+      "texto": "Reconheça a capacidade como 100%, divida o número da porcentagem por 100 e multiplique o decimal pela capacidade. Para conferir, divida a quantidade encontrada pela capacidade: o resultado deve ser o mesmo decimal.",
+      "tipo": "texto",
+      "titulo": "Estratégia"
+    },
+    {
+      "id": "c5",
+      "itens": [
+        {
+          "exemplo": "5 × 4 × 3 → 60 cm³",
+          "texto": "Volume = comprimento × largura × altura.",
+          "titulo": "Bloco retangular"
+        },
+        {
+          "exemplo": "aresta 3 cm → 27 cm³",
+          "texto": "As três dimensões são iguais: volume = aresta³.",
+          "titulo": "Cubo"
+        },
+        {
+          "exemplo": "5 dm³ → 5 L",
+          "texto": "1 L corresponde exatamente a 1 dm³.",
+          "titulo": "Litro e decímetro"
+        },
+        {
+          "exemplo": "20 000 cm³ → 20 L",
+          "texto": "1 L = 1000 cm³ e 1 m³ = 1000 L.",
+          "titulo": "Conversões"
+        }
+      ],
+      "modelo": "comparacao",
+      "papel": "explicacao",
+      "tipo": "esquema",
+      "titulo": "Quadro de consulta"
+    },
+    {
+      "id": "c6",
+      "papel": "armadilha",
+      "texto": "O erro: tratar o número da porcentagem como litros. No reservatório de 200 L, 35% cheio, seria responder 35 L. Parece plausível porque 35 aparece no enunciado e pode ser confundido com a quantidade que há no reservatório. Está errado porque 35% são 35 partes de 100, e o tamanho de cada parte depende da capacidade. O número da porcentagem só coincidiria com o número de litros se a capacidade fosse 100 L. O raciocínio correto é multiplicar o decimal pela capacidade: 0,35 × 200 L = 70 L.",
+      "tipo": "texto",
+      "titulo": "Cuidado com esta armadilha"
+    }
+  ],
+  "editadaPor": "agente",
+  "materia": "mat",
+  "status": "publicada",
+  "titulo": "Encontre a parte ocupada do reservatório",
+  "versao": 1
+}

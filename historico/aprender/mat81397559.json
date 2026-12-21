@@ -1,0 +1,101 @@
+{
+  "assunto": "mat019",
+  "atualizadaEm": "2026-12-21T18:45:06.128Z",
+  "cards": [
+    {
+      "apoio": {
+        "figura": {
+          "origem": "modelo",
+          "tipo": "poligono-diagonais"
+        }
+      },
+      "destaque": "n · (n − 3) = 2 · D,  logo  D = n · (n − 3) ÷ 2",
+      "id": "c1",
+      "papel": "ideia",
+      "texto": "De cada um dos n vértices de um polígono saem n − 3 diagonais, porque o vértice não se liga a si mesmo nem aos dois vizinhos, que já formam lados. Multiplicando pelos n vértices, obtemos n · (n − 3), mas essa lista anota cada diagonal duas vezes. O segmento que vai de P até Q é o mesmo que vai de Q até P, e aparece uma vez em cada ponta. Por isso, n · (n − 3) = 2 · D, em que D é o total de diagonais. A relação vale para qualquer polígono, e n e D são contagens, sem unidade. Por exemplo, num quadrado PQRS sai 1 diagonal de cada vértice: PR, QS, RP e SQ. São 4 anotações, mas PR e RP são o mesmo traço, assim como QS e SQ; logo D = 4 ÷ 2 = 2.",
+      "tipo": "texto",
+      "titulo": "A ideia que você precisa"
+    },
+    {
+      "alternativas": {
+        "A": "2",
+        "B": "5",
+        "C": "10",
+        "D": "20"
+      },
+      "correta": "B",
+      "feedbackCorreto": "Correto: como cada diagonal foi anotada uma vez em cada ponta, os 10 registros equivalem ao dobro do total; logo D = 10 ÷ 2 = 5.",
+      "feedbackErro": "Lembre que o segmento AB e o segmento BA são a mesma diagonal: o produto 5 × 2 contou cada traço em dobro.",
+      "id": "c2",
+      "papel": "pratica",
+      "pergunta": "Em um pentágono (n = 5), de cada vértice saem 5 − 3 = 2 diagonais. Multiplicando pelos 5 vértices obtém-se 5 × 2 = 10 segmentos anotados. Quantas diagonais distintas esse pentágono realmente possui?",
+      "tipo": "questao",
+      "titulo": "Teste a ideia"
+    },
+    {
+      "id": "c3",
+      "itens": [
+        {
+          "titulo": "Saídas de 1 vértice"
+        },
+        {
+          "titulo": "Multiplique por n"
+        },
+        {
+          "titulo": "Veja os pares repetidos"
+        },
+        {
+          "titulo": "Divida por 2"
+        }
+      ],
+      "modelo": "etapas",
+      "papel": "explicacao",
+      "texto": "Ao multiplicar o número de vértices pelas diagonais que saem de cada um, a mesma linha acaba sendo anotada duas vezes na lista.",
+      "tipo": "esquema",
+      "titulo": "Caminho do raciocínio"
+    },
+    {
+      "id": "c4",
+      "papel": "explicacao",
+      "texto": "Identifique que n − 3 conta as diagonais que partem de um único vértice e que n · (n − 3) soma essas saídas para todos os n vértices. Pergunte quantas vezes o mesmo segmento PQ aparece nessa lista (uma partindo de P, outra partindo de Q) para justificar a divisão por 2.",
+      "tipo": "texto",
+      "titulo": "Estratégia"
+    },
+    {
+      "id": "c5",
+      "itens": [
+        {
+          "exemplo": "pentágono: 5 lados e 5 diagonais",
+          "texto": "Segmento que une dois vértices não consecutivos.",
+          "titulo": "O que é diagonal"
+        },
+        {
+          "exemplo": "hexágono → 3 por vértice",
+          "texto": "Não liga ao próprio vértice nem aos dois vizinhos: restam n − 3 diagonais.",
+          "titulo": "De um vértice"
+        },
+        {
+          "exemplo": "pentágono → 5 diagonais",
+          "texto": "D = n(n − 3)/2, pois cada diagonal seria contada duas vezes.",
+          "titulo": "Total"
+        }
+      ],
+      "modelo": "comparacao",
+      "papel": "explicacao",
+      "tipo": "esquema",
+      "titulo": "Quadro de consulta"
+    },
+    {
+      "id": "c6",
+      "papel": "armadilha",
+      "texto": "Erro comum: achar que dividimos por 2 porque cada diagonal tem metade do comprimento de um lado, ou porque só metade dos vértices forma diagonais. Parece plausível se o estudante apenas decora o '÷ 2' sem ligar o número aos vértices. Está errado porque todos os n vértices (para n ≥ 4) formam diagonais e o divisor 2 não mede comprimento. O raciocínio correto é enxergar a dupla contagem: o traço PQ e o traço QP são o mesmo segmento.",
+      "tipo": "texto",
+      "titulo": "Cuidado com esta armadilha"
+    }
+  ],
+  "editadaPor": "agente",
+  "materia": "mat",
+  "status": "publicada",
+  "titulo": "Entenda por que o produto de saídas é dividido por 2",
+  "versao": 1
+}

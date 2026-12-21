@@ -1,0 +1,101 @@
+{
+  "assunto": "mat044",
+  "atualizadaEm": "2026-12-21T18:45:06.123Z",
+  "cards": [
+    {
+      "apoio": {
+        "figura": {
+          "origem": "modelo",
+          "tipo": "escala-area"
+        }
+      },
+      "destaque": "A' = k² · A; V' = k³ · V",
+      "id": "c1",
+      "papel": "ideia",
+      "texto": "Se todas as medidas lineares de uma figura plana (lados, alturas, diagonais) são multiplicadas pelo mesmo número k, a área nova é A' = k² · A. O fator k é medida nova ÷ medida antiga, sem unidade; A e A' são as áreas antiga e nova, em cm² ou m². Toda fórmula de área multiplica duas medidas lineares, e cada uma ganha o fator k; o produto ganha k · k = k². Num sólido, com três medidas, o volume V passa a V' = k³ · V, em cm³ ou m³. Se só uma medida muda, a área fica multiplicada só por k. Por exemplo, um retângulo de 2 cm por 5 cm tem área 10 cm²; com k = 3, ele fica com 6 cm por 15 cm e área 90 cm² = 9 · 10 cm².",
+      "tipo": "texto",
+      "titulo": "A ideia que você precisa"
+    },
+    {
+      "alternativas": {
+        "A": "5",
+        "B": "10",
+        "C": "25",
+        "D": "125"
+      },
+      "correta": "C",
+      "feedbackCorreto": "Correto: k = 5 e a área é lado × lado, então o fator é k² = 5 · 5 = 25. Confira: lado 1 cm → área 1 cm²; lado 5 cm → área 25 cm².",
+      "feedbackErro": "A área do quadrado multiplica duas medidas que foram aumentadas 5 vezes cada. Multiplique o fator 5 duas vezes; 125 = 5³ seria o fator de um volume.",
+      "id": "c2",
+      "papel": "pratica",
+      "pergunta": "Os lados de um quadrado são multiplicados por 5. A área fica multiplicada por:",
+      "tipo": "questao",
+      "titulo": "Teste a ideia"
+    },
+    {
+      "id": "c3",
+      "itens": [
+        {
+          "titulo": "Ache o fator linear k"
+        },
+        {
+          "titulo": "Veja quantas medidas mudam"
+        },
+        {
+          "titulo": "Eleve k ao expoente"
+        },
+        {
+          "titulo": "Confira pela fórmula"
+        }
+      ],
+      "modelo": "etapas",
+      "papel": "explicacao",
+      "texto": "Área é produto de duas medidas lineares; se cada uma é multiplicada por k, a área recebe o fator k duas vezes.",
+      "tipo": "esquema",
+      "titulo": "Caminho do raciocínio"
+    },
+    {
+      "id": "c4",
+      "papel": "explicacao",
+      "texto": "Identifique o fator k de cada medida que muda e conte quantas medidas da fórmula receberam esse fator. Multiplique os fatores (k · k para área). Se quiser confirmar, calcule a área antes e depois e divida uma pela outra.",
+      "tipo": "texto",
+      "titulo": "Estratégia"
+    },
+    {
+      "id": "c5",
+      "itens": [
+        {
+          "exemplo": "2b × h → 2A",
+          "texto": "Se apenas uma dimensão dobra, mantendo a outra, a área dobra.",
+          "titulo": "Uma medida dobra"
+        },
+        {
+          "exemplo": "2b × 2h → 4A",
+          "texto": "Se as duas dimensões dobram, a área fica quatro vezes maior.",
+          "titulo": "Duas medidas dobram"
+        },
+        {
+          "exemplo": "k = 3 → área 9 vezes maior",
+          "texto": "Multiplicar todas as medidas lineares por k multiplica a área por k².",
+          "titulo": "Regra geral"
+        }
+      ],
+      "modelo": "comparacao",
+      "papel": "explicacao",
+      "tipo": "esquema",
+      "titulo": "Quadro de consulta"
+    },
+    {
+      "id": "c6",
+      "papel": "armadilha",
+      "texto": "Erro comum: responder com o próprio k ou com k³. No exemplo do retângulo, dizer que a área triplicou (fator 3) ou que ficou 27 vezes maior. Parece plausível porque 'as medidas triplicaram' sugere 'a área triplicou', e k³ aparece na mesma relação. Está errado porque a área multiplica duas medidas, cada uma com fator 3, e k³ vale para volume, que tem três dimensões. O raciocínio correto é contar as medidas lineares da fórmula: duas na área, fator k²; três no volume, fator k³.",
+      "tipo": "texto",
+      "titulo": "Cuidado com esta armadilha"
+    }
+  ],
+  "editadaPor": "agente",
+  "materia": "mat",
+  "status": "publicada",
+  "titulo": "Descubra quanto a área cresce quando as medidas crescem",
+  "versao": 1
+}

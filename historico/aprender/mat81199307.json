@@ -1,0 +1,106 @@
+{
+  "assunto": "mat025",
+  "atualizadaEm": "2026-12-21T18:45:06.124Z",
+  "cards": [
+    {
+      "apoio": {
+        "figura": {
+          "origem": "modelo",
+          "tipo": "volume-capacidade"
+        }
+      },
+      "destaque": "1 dm³ = 1 L, então V (em dm³) e C (em L) têm o mesmo número",
+      "id": "c1",
+      "papel": "ideia",
+      "texto": "Cada decímetro cúbico de espaço interno comporta exatamente 1 litro: 1 dm³ = 1 L. Por isso, o volume V, em dm³, e a capacidade C, em litros, têm o mesmo número, e a troca funciona nos dois sentidos multiplicando por 1. Isso acontece porque um cubo de aresta 1 dm, ou 10 cm, é preenchido por 10 × 10 × 10 = 1.000 cubinhos de 1 cm³. Em cada cubinho cabe 1 mL, e 1.000 mL formam 1 L. A troca direta vale para recipientes de qualquer formato; se o volume estiver em outra unidade, como cm³ ou m³, converta antes. Só a unidade muda, não o número. Por exemplo, 8 dm³ de espaço interno comportam 8 L, e 30 L ocupam 30 dm³.",
+      "tipo": "texto",
+      "titulo": "A ideia que você precisa"
+    },
+    {
+      "alternativas": {
+        "A": "No aquário cabe 10 vezes o que cabe no tambor",
+        "B": "Os dois comportam a mesma quantidade de líquido",
+        "C": "No tambor cabe 10 vezes o que cabe no aquário",
+        "D": "No tambor cabe 1.000 vezes o que cabe no aquário"
+      },
+      "correta": "B",
+      "feedbackCorreto": "Correto: em cada dm³ cabe 1 L. Como 46 × 1 = 46, no aquário cabem 46 L, a mesma capacidade do tambor.",
+      "feedbackErro": "Escreva as duas capacidades na mesma unidade antes de comparar. Quantos litros cabem em cada dm³ do aquário? Entre essas duas unidades, não há fator 10 nem 1.000.",
+      "id": "c2",
+      "papel": "pratica",
+      "pergunta": "Um aquário tem volume interno de 46 dm³. Um tambor tem capacidade de 46 L. Qual comparação está correta?",
+      "tipo": "questao",
+      "titulo": "Teste a ideia"
+    },
+    {
+      "id": "c3",
+      "itens": [
+        {
+          "titulo": "Veja a unidade dada"
+        },
+        {
+          "titulo": "Veja a unidade pedida"
+        },
+        {
+          "titulo": "Use 1 dm³ = 1 L"
+        },
+        {
+          "titulo": "Confira na volta"
+        }
+      ],
+      "modelo": "etapas",
+      "papel": "explicacao",
+      "texto": "O decímetro cúbico e o litro representam o mesmo espaço. Por isso, a troca entre essas duas unidades é direta nos dois sentidos.",
+      "tipo": "esquema",
+      "titulo": "Caminho do raciocínio"
+    },
+    {
+      "id": "c4",
+      "papel": "explicacao",
+      "texto": "Veja qual unidade foi dada e qual foi pedida. Se forem dm³ e L, escreva a equivalência no sentido necessário, multiplique por 1 e troque a unidade. Para conferir, faça a conversão de volta e veja se o dado inicial reaparece.",
+      "tipo": "texto",
+      "titulo": "Estratégia"
+    },
+    {
+      "id": "c5",
+      "itens": [
+        {
+          "exemplo": "5 × 4 × 3 → 60 cm³",
+          "texto": "Volume = comprimento × largura × altura.",
+          "titulo": "Bloco retangular"
+        },
+        {
+          "exemplo": "aresta 3 cm → 27 cm³",
+          "texto": "As três dimensões são iguais: volume = aresta³.",
+          "titulo": "Cubo"
+        },
+        {
+          "exemplo": "5 dm³ → 5 L",
+          "texto": "1 L corresponde exatamente a 1 dm³.",
+          "titulo": "Litro e decímetro"
+        },
+        {
+          "exemplo": "20 000 cm³ → 20 L",
+          "texto": "1 L = 1000 cm³ e 1 m³ = 1000 L.",
+          "titulo": "Conversões"
+        }
+      ],
+      "modelo": "comparacao",
+      "papel": "explicacao",
+      "tipo": "esquema",
+      "titulo": "Quadro de consulta"
+    },
+    {
+      "id": "c6",
+      "papel": "armadilha",
+      "texto": "O erro: deslocar a vírgula e escrever que 8 dm³ correspondem a 0,8 L ou a 80 L. Parece plausível porque muitas conversões usam fator 10 ou 1.000, como 1 dm = 10 cm e 1 L = 1.000 mL. Está errado porque esses fatores pertencem a outros pares de unidades: cada dm³ corresponde a exatamente 1 L. O raciocínio correto é multiplicar por 1 e trocar só a unidade: 8 × 1 = 8, portanto 8 dm³ = 8 L.",
+      "tipo": "texto",
+      "titulo": "Cuidado com esta armadilha"
+    }
+  ],
+  "editadaPor": "agente",
+  "materia": "mat",
+  "status": "publicada",
+  "titulo": "Troque dm³ por litro, e litro por dm³",
+  "versao": 1
+}

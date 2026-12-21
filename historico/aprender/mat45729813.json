@@ -1,0 +1,106 @@
+{
+  "assunto": "mat025",
+  "atualizadaEm": "2026-12-21T18:45:06.125Z",
+  "cards": [
+    {
+      "apoio": {
+        "figura": {
+          "origem": "modelo",
+          "tipo": "volume-capacidade"
+        }
+      },
+      "destaque": "1 L = 1.000 cm³, então C = V ÷ (1.000 cm³/L)",
+      "id": "c1",
+      "papel": "ideia",
+      "texto": "Para passar de centímetros cúbicos para litros, divida por 1.000, porque cada litro é formado por 1.000 cm³. Assim, C = V ÷ (1.000 cm³/L), em que V é o volume em cm³ e C é a capacidade em litros. O divisor 1.000 cm³/L quer dizer 1.000 cm³ para cada litro. Isso funciona porque 1 L = 1 dm³ e 1 dm = 10 cm, então 1 dm³ = 10 cm × 10 cm × 10 cm = 1.000 cm³. A divisão conta quantos grupos de 1.000 cm³ cabem no volume, e o resultado pode ser decimal. Nas unidades, cm³ se cancela e sobra L. Como o litro é maior que o centímetro cúbico, o número de litros fica menor. Por exemplo, uma mochila com volume interno de 35.000 cm³ tem capacidade de 35.000 ÷ 1.000 = 35 L.",
+      "tipo": "texto",
+      "titulo": "A ideia que você precisa"
+    },
+    {
+      "alternativas": {
+        "A": "0,85 L",
+        "B": "8,5 L",
+        "C": "85 L",
+        "D": "850 L"
+      },
+      "correta": "B",
+      "feedbackCorreto": "Correto: cada 1.000 cm³ formam 1 L. Assim, 8.500 cm³ ÷ (1.000 cm³/L) = 8,5 L.",
+      "feedbackErro": "Conte quantos grupos de 1.000 cm³ há em 8.500 cm³; a resposta pode ser decimal. Para conferir, multiplique o número de litros por 1.000: o resultado deve ser 8.500.",
+      "id": "c2",
+      "papel": "pratica",
+      "pergunta": "Uma panela tem volume interno de 8.500 cm³. Qual é sua capacidade em litros?",
+      "tipo": "questao",
+      "titulo": "Teste a ideia"
+    },
+    {
+      "id": "c3",
+      "itens": [
+        {
+          "titulo": "Confira se está em cm³"
+        },
+        {
+          "titulo": "Lembre os cm³ de 1 L"
+        },
+        {
+          "titulo": "Divida em grupos"
+        },
+        {
+          "titulo": "Confira multiplicando"
+        }
+      ],
+      "modelo": "etapas",
+      "papel": "explicacao",
+      "texto": "Descubra quantos grupos de 1.000 cm³ existem no volume; cada grupo forma um litro.",
+      "tipo": "esquema",
+      "titulo": "Caminho do raciocínio"
+    },
+    {
+      "id": "c4",
+      "papel": "explicacao",
+      "texto": "Veja se o volume está em cm³. Escreva quantos centímetros cúbicos formam 1 L e divida o volume em grupos desse tamanho. Confira com a multiplicação: ela deve devolver o volume inicial.",
+      "tipo": "texto",
+      "titulo": "Estratégia"
+    },
+    {
+      "id": "c5",
+      "itens": [
+        {
+          "exemplo": "5 × 4 × 3 → 60 cm³",
+          "texto": "Volume = comprimento × largura × altura.",
+          "titulo": "Bloco retangular"
+        },
+        {
+          "exemplo": "aresta 3 cm → 27 cm³",
+          "texto": "As três dimensões são iguais: volume = aresta³.",
+          "titulo": "Cubo"
+        },
+        {
+          "exemplo": "5 dm³ → 5 L",
+          "texto": "1 L corresponde exatamente a 1 dm³.",
+          "titulo": "Litro e decímetro"
+        },
+        {
+          "exemplo": "20 000 cm³ → 20 L",
+          "texto": "1 L = 1000 cm³ e 1 m³ = 1000 L.",
+          "titulo": "Conversões"
+        }
+      ],
+      "modelo": "comparacao",
+      "papel": "explicacao",
+      "tipo": "esquema",
+      "titulo": "Quadro de consulta"
+    },
+    {
+      "id": "c6",
+      "papel": "armadilha",
+      "texto": "Erro comum: usar 10 ou 100 como divisor. No exemplo da mochila, responder 3.500 L ou 350 L. Parece plausível porque 10 cm = 1 dm e 100 cm² = 1 dm². Está errado porque a primeira igualdade compara comprimentos e a segunda compara áreas; o volume tem três dimensões. O raciocínio correto é usar o fator 10 em cada dimensão: 10 × 10 × 10 = 1.000. Assim, 35.000 cm³ correspondem a 35 L.",
+      "tipo": "texto",
+      "titulo": "Cuidado com esta armadilha"
+    }
+  ],
+  "editadaPor": "agente",
+  "materia": "mat",
+  "status": "publicada",
+  "titulo": "Passe de centímetros cúbicos para litros",
+  "versao": 1
+}

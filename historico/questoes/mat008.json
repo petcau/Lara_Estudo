@@ -1,0 +1,120 @@
+{
+  "materia": "mat",
+  "questoes": {
+    "mat00883058": {
+      "alternativas": {
+        "A": "20 L",
+        "B": "40 L",
+        "C": "60 L",
+        "D": "75 L"
+      },
+      "aprender": "mat22032789",
+      "atualizadaEm": "2026-12-21T18:45:06.132Z",
+      "chavesAntigas": {
+        "desempenho": "geometry-calculation-99",
+        "prova": "geometry-calculation-99"
+      },
+      "correta": "C",
+      "editadaPor": "agente",
+      "enunciado": "O reservatório de 80 L está 75% cheio. Quantos litros há nele?",
+      "explicacao": "75% = 0,75. Então 0,75 × 80 = 60 L.",
+      "figura": {
+        "dados": {
+          "capacidade": "capacidade: 80 L",
+          "nivelY": 75,
+          "percentual": "75%"
+        },
+        "origem": "questao",
+        "tipo": "reservatorio"
+      },
+      "nivel": "Difícil",
+      "resolucao": [
+        {
+          "explicacao": "Por cento significa em cada 100. Estar 75% cheio quer dizer ter 75 de cada 100 partes da capacidade total de 80 L, que corresponde a 100%.",
+          "expressao": "75% = 75 ÷ 100 = 0,75",
+          "foco": "75%",
+          "titulo": "Escreva a porcentagem como decimal"
+        },
+        {
+          "explicacao": "Multiplique a capacidade por 0,75. Como 0,75 é três quartos, faça 80 ÷ 4 = 20 e depois 3 × 20 = 60. O número 75 indica partes de 100, e não litros; por isso, 75 L não é a quantidade no reservatório.",
+          "expressao": "0,75 × 80 L = 60 L",
+          "foco": "80 L",
+          "titulo": "Calcule a parte cheia"
+        },
+        {
+          "explicacao": "Dividindo o que há pela capacidade, 60 L ÷ 80 L = 0,75, ou seja, 75%. Os 20 L que faltam são os outros 25%. Há 60 L no reservatório.",
+          "expressao": "Alternativa C — 60 L",
+          "foco": "60 L",
+          "titulo": "Confira a porcentagem e conclua"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Cálculos",
+        "Problemas"
+      ],
+      "versao": 1
+    },
+    "mat00891831": {
+      "alternativas": {
+        "A": "48 L",
+        "B": "60 L",
+        "C": "80 L",
+        "D": "72 L"
+      },
+      "aprender": "mat53877080",
+      "atualizadaEm": "2026-12-21T18:45:06.132Z",
+      "chavesAntigas": {
+        "desempenho": "geometry-calculation-100",
+        "prova": "geometry-calculation-100"
+      },
+      "correta": "D",
+      "editadaPor": "agente",
+      "enunciado": "O reservatório de 120 L está 40% cheio. Quantos litros faltam para completar?",
+      "explicacao": "Há 40% de 120 = 48 L. Faltam 120 − 48 = 72 L.",
+      "figura": {
+        "dados": {
+          "capacidade": "capacidade: 120 L",
+          "nivelY": 138,
+          "percentual": "40%"
+        },
+        "origem": "questao",
+        "tipo": "reservatorio"
+      },
+      "nivel": "Difícil",
+      "resolucao": [
+        {
+          "explicacao": "Por cento significa em cada 100. Estar 40% cheio quer dizer ter 40 de cada 100 partes da capacidade total de 120 L, que corresponde a 100%.",
+          "expressao": "40% = 40 ÷ 100 = 0,40",
+          "foco": "40%",
+          "titulo": "Escreva a porcentagem como decimal"
+        },
+        {
+          "explicacao": "Multiplique a capacidade por 0,40: um décimo de 120 L é 12 L, e quatro décimos são 4 × 12 L = 48 L. Essa é a água que já está no reservatório; a pergunta, porém, é quanto falta.",
+          "expressao": "0,40 × 120 L = 48 L",
+          "foco": "120 L",
+          "titulo": "Calcule a parte cheia"
+        },
+        {
+          "explicacao": "A parte cheia e a parte que falta formam juntas a capacidade total. Por isso, o que falta, que chamaremos de F, é a capacidade menos a parte cheia, tudo em litros. Fazer 120 − 40 seria errado, porque 40 indica partes de 100, e não litros.",
+          "expressao": "F = 120 L − 48 L = 72 L",
+          "foco": "120 L − 48 L",
+          "titulo": "Desconte a parte cheia"
+        },
+        {
+          "explicacao": "Dividindo o que falta pela capacidade, 72 L ÷ 120 L = 0,60, ou seja, 60%; com os 40% cheios, completam 100%. Faltam 72 L para completar o reservatório.",
+          "expressao": "Alternativa D — 72 L",
+          "foco": "72 L",
+          "titulo": "Confira a porcentagem e conclua"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Cálculos",
+        "Problemas"
+      ],
+      "versao": 1
+    }
+  },
+  "textos": {}
+}

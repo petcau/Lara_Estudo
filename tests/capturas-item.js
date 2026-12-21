@@ -8,32 +8,36 @@
 //      acerto → feedback de acerto; nada gravado no navegador; reabrir o Aprender reinicia.
 // As imagens NÃO verificam sobreposição nem posição: o Revisor precisa olhá-las.
 // Uso:
-//   node tests/capturas-item.js 3                  → item 3, imagens em tests/capturas/item-3/
-//   node tests/capturas-item.js <id>               → uma questão
-//   node tests/capturas-item.js 3 --larguras 390,1500
-//   node tests/capturas-item.js 3 --todos-passos   → também uma imagem por passo da resolução
-//   node tests/capturas-item.js 3 --microquestao   → também imagens da microquestão (erro e acerto)
+//   node tests/capturas-item.js mat-3              → item 3 de Matemática, imagens em tests/capturas/item-mat-3/
+//   node tests/capturas-item.js --proposta <arquivo> → as questões da proposta, imagens em tests/capturas/<nome da proposta>/
+//   node tests/capturas-item.js <código>           → uma questão
+//   node tests/capturas-item.js mat-3 --larguras 390,1500
+//   node tests/capturas-item.js mat-3 --todos-passos   → também uma imagem por passo da resolução
+//   node tests/capturas-item.js mat-3 --microquestao   → também imagens da microquestão (erro e acerto)
 // Requer Google Chrome. Outro caminho: variável de ambiente CHROME.
 const fs = require("fs");
 const path = require("path");
 const http = require("http");
 const { spawn } = require("child_process");
 const { pathToFileURL } = require("url");
-const { load, select, root } = require("./lib/carregar.js");
+const { load, select, root, propostaDosArgumentos } = require("./lib/carregar.js");
+// Primeiro argumento que não é opção nem valor de opção.
+const alvoDosArgumentos = (args) => args.find((arg, index) => !arg.startsWith("--") && !["--proposta", "--larguras"].includes(args[index - 1]));
 
 const args = process.argv.slice(2);
-const target = args.find((arg) => !arg.startsWith("--") && !/^\d+(,\d+)+$/.test(arg));
+const arquivoProposta = propostaDosArgumentos(args);
+const target = alvoDosArgumentos(args) || (arquivoProposta ? "proposta" : undefined);
 if (!target) {
-  console.log("Uso: node tests/capturas-item.js <item ou id> [--larguras 390,1024,1500]");
+  console.log("Uso: node tests/capturas-item.js <item ou código> [--proposta <arquivo>] [--larguras 390,1024,1500]");
   process.exit(1);
 }
 const withAllSteps = args.includes("--todos-passos");
 const withMicroShots = args.includes("--microquestao");
 const widthsArg = args[args.indexOf("--larguras") + 1];
 const widths = args.includes("--larguras") ? widthsArg.split(",").map(Number) : [390, 1024, 1500];
-const data = load();
+const data = load({ proposta: arquivoProposta });
 const { titulo, questoes } = select(data, target);
-const outDir = path.join(__dirname, "capturas", /^\d+$/.test(target) ? `item-${target}` : "questao");
+const outDir = path.join(__dirname, "capturas", target === "proposta" ? path.basename(arquivoProposta, ".json") : /^([a-z]{3}-)?\d+$/.test(target) ? `item-${target}` : "questao");
 fs.mkdirSync(outDir, { recursive: true });
 
 const chrome = process.env.CHROME || [
@@ -97,9 +101,9 @@ const getJson = (url) => new Promise((resolve, reject) => http.get(url, (respons
   };
   await send("Runtime.enable");
   const url = pathToFileURL(path.join(root, "portal.html")).href;
-  // A página recebe os mesmos documentos do banco usados pelos testes (lib/banco.js).
+  // A página recebe os mesmos documentos usados pelos testes: o banco, com a proposta aplicada se houver.
   await send("Page.enable");
-  await send("Page.addScriptToEvaluateOnNewDocument", { source: `window.DECOLA_DOCS = ${JSON.stringify(require("./lib/banco.js").documentos())};` });
+  await send("Page.addScriptToEvaluateOnNewDocument", { source: `window.DECOLA_DOCS = ${JSON.stringify(data.context.DECOLA_DOCS)};` });
   const files = [];
   const behaviorErrors = [];
   const checked = { resolucao: 0, micro: 0 };

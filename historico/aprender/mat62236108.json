@@ -1,0 +1,101 @@
+{
+  "assunto": "mat016",
+  "atualizadaEm": "2026-12-21T18:45:06.125Z",
+  "cards": [
+    {
+      "apoio": {
+        "figura": {
+          "origem": "modelo",
+          "tipo": "triangulo-isosceles"
+        }
+      },
+      "destaque": "a < b exatamente quando Â < B̂ (a oposto a Â, b oposto a B̂)",
+      "id": "c1",
+      "papel": "ideia",
+      "texto": "Num triângulo ABC, chame de a, b e c os lados opostos aos ângulos Â, B̂ e Ĉ. Para achar o oposto, parta do lado e vá até o único vértice que não pertence a ele; assim, a = BC fica de frente para A. Vale a < b exatamente quando Â < B̂: a ordem dos lados é a ordem dos ângulos à frente deles. Pense em dois lados presos por uma dobradiça no vértice. Quanto mais o ângulo se abre, mais as pontas se afastam, e maior fica o lado que as une. A relação vale em qualquer triângulo e compara sem calcular medidas, lados com lados e ângulos com ângulos. Por exemplo, com lados de 6 cm, 10 cm e 11 cm, o ângulo oposto ao lado de 6 cm é o menor.",
+      "tipo": "texto",
+      "titulo": "A ideia que você precisa"
+    },
+    {
+      "alternativas": {
+        "A": "Ĉ",
+        "B": "B̂",
+        "C": "Â",
+        "D": "Não é possível saber"
+      },
+      "correta": "C",
+      "feedbackCorreto": "Correto: o menor lado é BC = 4 cm, e o vértice que não pertence a BC é A. Logo, Â é o menor ângulo.",
+      "feedbackErro": "Ache o menor lado e depois o vértice que não pertence a ele. Pela relação a < b ⇔ Â < B̂, o ângulo nesse vértice é o menor.",
+      "id": "c2",
+      "papel": "pratica",
+      "pergunta": "No triângulo ABC, BC = 4 cm, AC = 6 cm e AB = 8 cm. Qual é o menor ângulo interno?",
+      "tipo": "questao",
+      "titulo": "Teste a ideia"
+    },
+    {
+      "id": "c3",
+      "itens": [
+        {
+          "titulo": "Ache o oposto"
+        },
+        {
+          "titulo": "Compare os lados"
+        },
+        {
+          "titulo": "Compare os ângulos"
+        },
+        {
+          "titulo": "Use a mesma ordem"
+        }
+      ],
+      "modelo": "etapas",
+      "papel": "explicacao",
+      "texto": "Em um triângulo, a ordem dos lados acompanha a ordem dos ângulos opostos.",
+      "tipo": "esquema",
+      "titulo": "Caminho do raciocínio"
+    },
+    {
+      "id": "c4",
+      "papel": "explicacao",
+      "texto": "Nomeie os lados pelos ângulos opostos. Para uma pergunta sobre 'maior', aplique a relação comparando esse lado com cada um dos outros. Para uma pergunta sobre ângulos iguais, pergunte se algum dos dois lados poderia ser menor sem contrariar a relação.",
+      "tipo": "texto",
+      "titulo": "Estratégia"
+    },
+    {
+      "id": "c5",
+      "itens": [
+        {
+          "exemplo": "lado 7 cm = lado 7 cm",
+          "texto": "Os dois lados iguais encontram-se no ângulo do vértice.",
+          "titulo": "Lados congruentes"
+        },
+        {
+          "exemplo": "65° e 65° na base",
+          "texto": "Ficam opostos aos lados iguais e, por isso, também possuem a mesma medida.",
+          "titulo": "Ângulos da base"
+        },
+        {
+          "exemplo": "x = (180° − 40°) ÷ 2 = 70°",
+          "texto": "Retire o ângulo do vértice de 180° e divida o restante por dois.",
+          "titulo": "Como calcular"
+        }
+      ],
+      "modelo": "comparacao",
+      "papel": "explicacao",
+      "tipo": "esquema",
+      "titulo": "Quadro de consulta"
+    },
+    {
+      "id": "c6",
+      "papel": "armadilha",
+      "texto": "Erro comum: dizer que o maior lado fica sempre diante de um ângulo de 90°, ou chamar esses lados de hipotenusas. Parece plausível porque, nos triângulos retângulos, a hipotenusa é o maior lado e fica diante do ângulo reto. Está errado porque muitos triângulos não têm ângulo reto e, sem ele, não há hipotenusa. O raciocínio correto é usar a relação geral entre lados e ângulos opostos, válida em qualquer triângulo.",
+      "tipo": "texto",
+      "titulo": "Cuidado com esta armadilha"
+    }
+  ],
+  "editadaPor": "agente",
+  "materia": "mat",
+  "status": "publicada",
+  "titulo": "Compare lados pelos ângulos que ficam à sua frente",
+  "versao": 1
+}

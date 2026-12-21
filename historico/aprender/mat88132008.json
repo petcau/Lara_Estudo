@@ -1,0 +1,101 @@
+{
+  "assunto": "mat034",
+  "atualizadaEm": "2026-12-21T18:45:06.122Z",
+  "cards": [
+    {
+      "apoio": {
+        "figura": {
+          "origem": "modelo",
+          "tipo": "mediatriz"
+        }
+      },
+      "destaque": "|r₁ − r₂| < d < r₁ + r₂",
+      "id": "c1",
+      "papel": "ideia",
+      "texto": "Trace duas circunferências de centros A e B, com raios r₁ e r₂, e chame de d a distância AB. Elas têm dois pontos em comum exatamente quando |r₁ − r₂| < d < r₁ + r₂, com tudo na mesma unidade. As barras indicam a diferença sem sinal, o maior raio menos o menor. Um ponto P comum às duas forma o triângulo APB, com PA = r₁, PB = r₂ e AB = d. Como cada lado de um triângulo é menor que a soma dos outros dois, surge a dupla desigualdade. Se d = r₁ + r₂, elas só se tocam; se d > r₁ + r₂, não se encontram. Por exemplo, com r₁ = 5 cm, r₂ = 3 cm e d = 6 cm, vale 2 < 6 < 8, e há dois cruzamentos.",
+      "tipo": "texto",
+      "titulo": "A ideia que você precisa"
+    },
+    {
+      "alternativas": {
+        "A": "Nenhum",
+        "B": "Um",
+        "C": "Dois",
+        "D": "Infinitos"
+      },
+      "correta": "A",
+      "feedbackCorreto": "Correto: 4 + 3 = 7 e 9 > 7. A distância entre os centros supera a soma dos raios, e as circunferências não se encontram.",
+      "feedbackErro": "Teste d < r₁ + r₂: compare 9 cm com 4 cm + 3 cm.",
+      "id": "c2",
+      "papel": "pratica",
+      "pergunta": "Duas circunferências têm raios de 4 cm e 3 cm, e seus centros estão a 9 cm um do outro. Quantos pontos elas têm em comum?",
+      "tipo": "questao",
+      "titulo": "Teste a ideia"
+    },
+    {
+      "id": "c3",
+      "itens": [
+        {
+          "titulo": "Centros e raios"
+        },
+        {
+          "titulo": "Monte o triângulo APB"
+        },
+        {
+          "titulo": "Teste a desigualdade"
+        },
+        {
+          "titulo": "Conte os cruzamentos"
+        }
+      ],
+      "modelo": "etapas",
+      "papel": "explicacao",
+      "texto": "Na construção com compasso, os arcos só determinam a reta se as duas circunferências tiverem dois pontos em comum.",
+      "tipo": "esquema",
+      "titulo": "Caminho do raciocínio"
+    },
+    {
+      "id": "c4",
+      "papel": "explicacao",
+      "texto": "Substitua r₁ = r₂ = r na relação, simplifique cada lado da dupla desigualdade e isole r. Depois teste a conclusão com um segmento de medida conhecida e duas aberturas diferentes.",
+      "tipo": "texto",
+      "titulo": "Estratégia"
+    },
+    {
+      "id": "c5",
+      "itens": [
+        {
+          "exemplo": "AB = 12 cm → 6 cm de cada lado",
+          "texto": "A mediatriz passa exatamente no meio do segmento.",
+          "titulo": "Ponto médio"
+        },
+        {
+          "exemplo": "AB = 12 cm e cruzamento = 90°",
+          "texto": "Forma um ângulo de 90° com o segmento.",
+          "titulo": "Perpendicular"
+        },
+        {
+          "exemplo": "PA = 7 cm e PB = 7 cm",
+          "texto": "Qualquer ponto sobre a mediatriz está à mesma distância das duas extremidades.",
+          "titulo": "Equidistância"
+        }
+      ],
+      "modelo": "comparacao",
+      "papel": "explicacao",
+      "tipo": "esquema",
+      "titulo": "Quadro de consulta"
+    },
+    {
+      "id": "c6",
+      "papel": "armadilha",
+      "texto": "Erro comum: achar que a abertura precisa ser igual ao segmento. Parece plausível porque, na construção do triângulo equilátero, o compasso é aberto exatamente com a medida do segmento. Está errado porque a relação aceita infinitas aberturas: qualquer r que satisfaça a dupla desigualdade com r₁ = r₂ = r produz dois cruzamentos, e a medida do segmento é apenas uma delas. O raciocínio correto é resolver a desigualdade para r, sem impor um valor único.",
+      "tipo": "texto",
+      "titulo": "Cuidado com esta armadilha"
+    }
+  ],
+  "editadaPor": "agente",
+  "materia": "mat",
+  "status": "publicada",
+  "titulo": "Decida quando dois arcos se cruzam",
+  "versao": 1
+}

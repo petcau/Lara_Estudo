@@ -1,0 +1,101 @@
+{
+  "assunto": "mat019",
+  "atualizadaEm": "2026-12-21T18:45:06.128Z",
+  "cards": [
+    {
+      "apoio": {
+        "figura": {
+          "origem": "modelo",
+          "tipo": "poligono-regular"
+        }
+      },
+      "destaque": "c = V ÷ n;   e = V ÷ n   (V = uma volta completa)",
+      "id": "c1",
+      "papel": "ideia",
+      "texto": "Num polígono regular de n lados, dois tipos de ângulo repartem uma volta completa em n partes iguais. Chame de V a medida de uma volta completa. O ângulo central c é formado por dois segmentos que saem do centro e vão às pontas de um mesmo lado; os n ângulos centrais rodeiam o centro uma vez, então n · c = V. O ângulo externo e é quanto você vira em cada vértice ao andar pela borda; contornando a figura, você também dá uma volta inteira, então n · e = V. Isso vale só para polígonos regulares, em que todas essas partes são iguais, e as medidas ficam em graus. Por exemplo, num quadrado, cada ângulo central e cada ângulo externo valem 1/4 de volta; num octógono regular, 1/8 de volta.",
+      "tipo": "texto",
+      "titulo": "A ideia que você precisa"
+    },
+    {
+      "alternativas": {
+        "A": "1/2 de volta",
+        "B": "1/5 de volta",
+        "C": "1/10 de volta",
+        "D": "10 voltas"
+      },
+      "correta": "C",
+      "feedbackCorreto": "Correto: como os 10 ângulos centrais repartem igualmente uma volta completa ao redor do centro, cada um mede 1/10 de volta.",
+      "feedbackErro": "Os n ângulos centrais de um polígono regular dividem uma única volta completa em n partes congruentes. Com n = 10, qual fração da volta cabe a cada parte?",
+      "id": "c2",
+      "papel": "pratica",
+      "pergunta": "Em um decágono regular (n = 10 lados), que fração de uma volta completa corresponde a cada ângulo central?",
+      "tipo": "questao",
+      "titulo": "Teste a ideia"
+    },
+    {
+      "id": "c3",
+      "itens": [
+        {
+          "titulo": "Use a simetria regular"
+        },
+        {
+          "titulo": "Divida a volta por n"
+        },
+        {
+          "titulo": "Escreva o ângulo central"
+        },
+        {
+          "titulo": "Compare com o externo"
+        }
+      ],
+      "modelo": "etapas",
+      "papel": "explicacao",
+      "texto": "Em um polígono regular, tanto os n ângulos em torno do centro quanto os n giros externos na borda repartem uma volta inteira em n partes congruentes.",
+      "tipo": "esquema",
+      "titulo": "Caminho do raciocínio"
+    },
+    {
+      "id": "c4",
+      "papel": "explicacao",
+      "texto": "Traduza 'volta completa' para sua medida em graus, divida por n para achar o giro correspondente a um lado e compare diretamente as expressões de c e de e.",
+      "tipo": "texto",
+      "titulo": "Estratégia"
+    },
+    {
+      "id": "c5",
+      "itens": [
+        {
+          "exemplo": "hexágono com seis lados de 4 cm",
+          "texto": "Todos os lados têm a mesma medida.",
+          "titulo": "Equilátero"
+        },
+        {
+          "exemplo": "hexágono com seis ângulos de 120°",
+          "texto": "Todos os ângulos internos têm a mesma medida.",
+          "titulo": "Equiângulo"
+        },
+        {
+          "exemplo": "lado 4 cm + ângulo 120° em todos",
+          "texto": "Precisa ser equilátero e equiângulo ao mesmo tempo.",
+          "titulo": "Regular"
+        }
+      ],
+      "modelo": "comparacao",
+      "papel": "explicacao",
+      "tipo": "esquema",
+      "titulo": "Quadro de consulta"
+    },
+    {
+      "id": "c6",
+      "papel": "armadilha",
+      "texto": "Erro comum: usar meia volta no lugar da volta completa ao calcular o ângulo central, ou afirmar que um deles é o dobro do outro. Parece plausível porque em problemas de triângulo aparece 180° (meia volta) e em circunferência o ângulo inscrito é metade do central. Está errado porque os n ângulos centrais somam uma volta inteira ao redor do centro, e os n ângulos externos também somam uma volta inteira ao redor da borda. O raciocínio correto é dividir a mesma volta completa por n nos dois casos.",
+      "tipo": "texto",
+      "titulo": "Cuidado com esta armadilha"
+    }
+  ],
+  "editadaPor": "agente",
+  "materia": "mat",
+  "status": "publicada",
+  "titulo": "Relacione o ângulo central e o ângulo externo à volta completa",
+  "versao": 1
+}

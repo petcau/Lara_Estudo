@@ -1,0 +1,106 @@
+{
+  "assunto": "mat028",
+  "atualizadaEm": "2026-12-21T18:45:06.121Z",
+  "cards": [
+    {
+      "apoio": {
+        "figura": {
+          "origem": "modelo",
+          "tipo": "triangulo-area"
+        }
+      },
+      "destaque": "A = (b × h) ÷ 2; b = (2 × A) ÷ h",
+      "id": "c1",
+      "papel": "ideia",
+      "texto": "A área de um triângulo é A = (b × h) ÷ 2, em que b é a base e h é a altura relativa a ela, medida a 90°. Para achar a base a partir da área e da altura, desfaça as contas na ordem inversa. Multiplique a área por 2, o que dá 2 × A = b × h, e divida pela altura. Isso funciona porque dois triângulos iguais formam um paralelogramo de área b × h, e cada um é metade dele. Vale em qualquer triângulo, desde que a altura seja a da base procurada. Com A em m² e h em m, a base sai em m. Por exemplo, se A = 50 cm² e h = 5 cm, o dobro da área é 100 cm², e b = 100 ÷ 5 = 20 cm.",
+      "tipo": "texto",
+      "titulo": "A ideia que você precisa"
+    },
+    {
+      "alternativas": {
+        "A": "5 dm",
+        "B": "10 dm",
+        "C": "20 dm",
+        "D": "45 dm"
+      },
+      "correta": "B",
+      "feedbackCorreto": "Correto: o dobro da área é 2 × 15 dm² = 30 dm², e 30 dm² ÷ 3 dm = 10 dm. Confira: (10 dm × 3 dm) ÷ 2 = 15 dm².",
+      "feedbackErro": "Primeiro multiplique a área por 2, uma única vez, para desfazer a metade. Depois divida o resultado pela altura; não multiplique a área pela altura.",
+      "id": "c2",
+      "papel": "pratica",
+      "pergunta": "Uma bandeirola triangular tem área de 15 dm². A altura relativa à base mede 3 dm. Quanto mede essa base?",
+      "tipo": "questao",
+      "titulo": "Teste a ideia"
+    },
+    {
+      "id": "c3",
+      "itens": [
+        {
+          "titulo": "Escreva a fórmula"
+        },
+        {
+          "titulo": "Dobre a área"
+        },
+        {
+          "titulo": "Divida pela altura"
+        },
+        {
+          "titulo": "Confira a área"
+        }
+      ],
+      "modelo": "etapas",
+      "papel": "explicacao",
+      "texto": "A fórmula da área do triângulo também serve para achar uma medida: basta desfazer as operações na ordem inversa.",
+      "tipo": "esquema",
+      "titulo": "Caminho do raciocínio"
+    },
+    {
+      "id": "c4",
+      "papel": "explicacao",
+      "texto": "Escreva a fórmula da área e substitua só o que é conhecido. Desfaça primeiro a divisão por 2, multiplicando os dois lados por 2. Em seguida, divida os dois lados pela altura. Confira colocando a base encontrada na fórmula: o resultado deve ser a área dada.",
+      "tipo": "texto",
+      "titulo": "Estratégia"
+    },
+    {
+      "id": "c5",
+      "itens": [
+        {
+          "exemplo": "base = 8 cm",
+          "texto": "Pode ser qualquer lado escolhido como apoio. A altura usada precisa corresponder a essa base.",
+          "titulo": "Base"
+        },
+        {
+          "exemplo": "altura = 6 cm e forma 90°",
+          "texto": "É a distância perpendicular entre a base e o vértice oposto; forma 90° com a base.",
+          "titulo": "Altura"
+        },
+        {
+          "exemplo": "b = 8 e h = 6 → área = 24",
+          "texto": "Multiplique base por altura e divida por 2, pois o triângulo é metade de um paralelogramo.",
+          "titulo": "Cálculo"
+        },
+        {
+          "exemplo": "8 cm × 6 cm ÷ 2 → 24 cm²",
+          "texto": "Área sempre usa unidade ao quadrado: cm², m², km² e semelhantes.",
+          "titulo": "Unidade"
+        }
+      ],
+      "modelo": "comparacao",
+      "papel": "explicacao",
+      "tipo": "esquema",
+      "titulo": "Quadro de consulta"
+    },
+    {
+      "id": "c6",
+      "papel": "armadilha",
+      "texto": "Erro comum: dividir a área diretamente pela altura. No triângulo do exemplo, seria fazer 50 cm² ÷ 5 cm = 10 cm. Parece plausível porque essa conta funciona no retângulo, em que a área é base × altura. Está errado porque a área do triângulo é metade desse produto: com base 10 cm e altura 5 cm, a área seria (10 cm × 5 cm) ÷ 2 = 25 cm², e não 50 cm². O raciocínio correto é dobrar a área antes de dividir: 100 cm² ÷ 5 cm = 20 cm.",
+      "tipo": "texto",
+      "titulo": "Cuidado com esta armadilha"
+    }
+  ],
+  "editadaPor": "agente",
+  "materia": "mat",
+  "status": "publicada",
+  "titulo": "Descubra a base quando a área do triângulo é conhecida",
+  "versao": 1
+}

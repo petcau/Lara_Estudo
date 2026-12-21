@@ -1,0 +1,101 @@
+{
+  "assunto": "mat017",
+  "atualizadaEm": "2026-12-21T18:45:06.122Z",
+  "cards": [
+    {
+      "apoio": {
+        "figura": {
+          "origem": "modelo",
+          "tipo": "mediatriz"
+        }
+      },
+      "destaque": "MA = MB, ângulos PMA e PMB de 90° e PM comum, logo △PMA ≅ △PMB (LAL)",
+      "id": "c1",
+      "papel": "ideia",
+      "texto": "A mediatriz r do segmento AB é a reta perpendicular a AB (símbolo ⟂) pelo seu ponto médio M. Ligue a A e a B um ponto P de r, diferente de M. Os triângulos PMA e PMB têm MA = MB, porque M é ponto médio; ângulo de 90° em M, porque r ⟂ AB; e o lado PM em comum. Dois lados e o ângulo entre eles determinam um único triângulo: é o caso LAL. Por isso △PMA ≅ △PMB: os triângulos são congruentes, e cada elemento de um mede o mesmo que o correspondente do outro. A ordem das letras dá a correspondência: P com P, M com M e A com B. Por exemplo, se MA = 7 cm e PM = 24 cm, o triângulo PMB também tem catetos de 7 cm e 24 cm.",
+      "tipo": "texto",
+      "titulo": "A ideia que você precisa"
+    },
+    {
+      "alternativas": {
+        "A": "LLL",
+        "B": "LAL",
+        "C": "ALA",
+        "D": "LAAo"
+      },
+      "correta": "B",
+      "feedbackCorreto": "Correto: são dois lados, MA e PM, e o ângulo formado entre eles, em M.",
+      "feedbackErro": "Conte quantos lados e quantos ângulos foram usados e veja se o ângulo conhecido fica entre os dois lados conhecidos.",
+      "id": "c2",
+      "papel": "pratica",
+      "pergunta": "Para concluir △PMA ≅ △PMB, usam-se MA = MB, o ângulo reto em M e o lado comum PM. Qual é o caso de congruência?",
+      "tipo": "questao",
+      "titulo": "Teste a ideia"
+    },
+    {
+      "id": "c3",
+      "itens": [
+        {
+          "titulo": "Marque M"
+        },
+        {
+          "titulo": "Liste os elementos iguais"
+        },
+        {
+          "titulo": "Aplique LAL"
+        },
+        {
+          "titulo": "Leia as correspondências"
+        }
+      ],
+      "modelo": "etapas",
+      "papel": "explicacao",
+      "texto": "Um ponto da mediatriz e o ponto médio do segmento formam dois triângulos retângulos que podem ser comparados.",
+      "tipo": "esquema",
+      "titulo": "Caminho do raciocínio"
+    },
+    {
+      "id": "c4",
+      "papel": "explicacao",
+      "texto": "Escreva a congruência com as letras na ordem correta e leia qual lado de △PMB corresponde a PA. Depois compare cada alternativa com o que essa correspondência garante — e com o que ela não garante.",
+      "tipo": "texto",
+      "titulo": "Estratégia"
+    },
+    {
+      "id": "c5",
+      "itens": [
+        {
+          "exemplo": "AB = 12 cm → 6 cm de cada lado",
+          "texto": "A mediatriz passa exatamente no meio do segmento.",
+          "titulo": "Ponto médio"
+        },
+        {
+          "exemplo": "AB = 12 cm e cruzamento = 90°",
+          "texto": "Forma um ângulo de 90° com o segmento.",
+          "titulo": "Perpendicular"
+        },
+        {
+          "exemplo": "PA = 7 cm e PB = 7 cm",
+          "texto": "Qualquer ponto sobre a mediatriz está à mesma distância das duas extremidades.",
+          "titulo": "Equidistância"
+        }
+      ],
+      "modelo": "comparacao",
+      "papel": "explicacao",
+      "tipo": "esquema",
+      "titulo": "Quadro de consulta"
+    },
+    {
+      "id": "c6",
+      "papel": "armadilha",
+      "texto": "Erro comum: concluir que P, A e B formam sempre um triângulo equilátero. Parece plausível porque o equilátero aparece com frequência nas construções com compasso sobre um segmento. Está errado porque a congruência compara PA apenas com o lado correspondente de △PMB e nada diz sobre AB; à medida que P sobe ou desce na mediatriz, PA muda, mas AB fica fixo. O raciocínio correto é ler somente o que a congruência garante.",
+      "tipo": "texto",
+      "titulo": "Cuidado com esta armadilha"
+    }
+  ],
+  "editadaPor": "agente",
+  "materia": "mat",
+  "status": "publicada",
+  "titulo": "Prove a propriedade da mediatriz por congruência",
+  "versao": 1
+}

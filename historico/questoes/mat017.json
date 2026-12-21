@@ -1,0 +1,2873 @@
+{
+  "materia": "mat",
+  "questoes": {
+    "mat01710500": {
+      "alternativas": {
+        "A": "Somente baricentro e incentro",
+        "B": "Somente ortocentro e circuncentro",
+        "C": "Baricentro, incentro, circuncentro e ortocentro",
+        "D": "Nenhum deles"
+      },
+      "aprender": "mat38586144",
+      "atualizadaEm": "2026-12-21T18:45:06.126Z",
+      "chavesAntigas": {
+        "desempenho": "geometry-material-19",
+        "prova": "geometry-material-19"
+      },
+      "correta": "C",
+      "editadaPor": "agente",
+      "enunciado": "No triângulo equilátero, quais pontos notáveis coincidem?",
+      "explicacao": "A simetria do equilátero faz medianas, bissetrizes, alturas e mediatrizes coincidirem; seus quatro centros são o mesmo ponto.",
+      "figura": {
+        "origem": "modelo",
+        "tipo": "triangulo-centros"
+      },
+      "nivel": "Difícil",
+      "resolucao": [
+        {
+          "explicacao": "Em cada direção, a linha que sai de um vértice e passa pelo meio do lado oposto também divide o ângulo ao meio e forma 90° com esse lado.",
+          "expressao": "mediana = bissetriz = altura = mediatriz",
+          "foco": "mesma linha",
+          "titulo": "Use a simetria do triângulo equilátero"
+        },
+        {
+          "explicacao": "As medianas formam o baricentro; as bissetrizes, o incentro; as mediatrizes, o circuncentro; e as alturas, o ortocentro.",
+          "expressao": "quatro famílias de linhas",
+          "foco": "quatro famílias",
+          "titulo": "Relacione cada linha ao seu ponto"
+        },
+        {
+          "explicacao": "Como as quatro famílias usam as mesmas três retas, seus pontos de encontro ocupam a mesma posição.",
+          "expressao": "Alternativa C — Baricentro, incentro, circuncentro e ortocentro",
+          "foco": "Baricentro, incentro, circuncentro e ortocentro",
+          "titulo": "Conclua sobre os encontros"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Conceitos"
+      ],
+      "versao": 1
+    },
+    "mat01713370": {
+      "alternativas": {
+        "A": "7",
+        "B": "5",
+        "C": "9",
+        "D": "14"
+      },
+      "aprender": "mat98952076",
+      "atualizadaEm": "2026-12-21T18:45:06.131Z",
+      "chavesAntigas": {
+        "desempenho": "geometry-calculation-37",
+        "prova": "geometry-calculation-37"
+      },
+      "correta": "A",
+      "editadaPor": "agente",
+      "enunciado": "O ponto P está na mediatriz de AB, portanto PA = PB. Calcule x.",
+      "explicacao": "Iguale as distâncias: 2x + 3 = x + 10. Resolvendo a equação, x = 7.",
+      "figura": {
+        "dados": {
+          "distancias": [
+            "2x + 3",
+            "x + 10"
+          ]
+        },
+        "origem": "questao",
+        "tipo": "mediatriz"
+      },
+      "nivel": "Difícil",
+      "resolucao": [
+        {
+          "explicacao": "A mediatriz de AB, tracejada na figura, é a reta que passa pelo meio de AB e forma ângulo reto com ele. Dobrando a figura por essa reta, A cai sobre B e P não sai do lugar; por isso, PA = PB. Na figura, essas distâncias são 2x + 3 e x + 10.",
+          "expressao": "2x + 3 = x + 10",
+          "foco": "2x + 3 = x + 10",
+          "titulo": "Iguale as distâncias PA e PB"
+        },
+        {
+          "explicacao": "Subtraia x dos dois lados da igualdade. À esquerda, 2x − x = x; à direita, o x desaparece e resta 10.",
+          "expressao": "x + 3 = 10",
+          "foco": "x + 3 = 10",
+          "titulo": "Deixe x em um só lado da igualdade"
+        },
+        {
+          "explicacao": "Agora, 3 está somado a x. Subtraia 3 dos dois lados da igualdade para x ficar sozinho.",
+          "expressao": "x = 10 − 3 = 7",
+          "foco": "10 − 3",
+          "titulo": "Encontre o valor de x"
+        },
+        {
+          "explicacao": "Com x = 7, PA = 2 · 7 + 3 = 17 e PB = 7 + 10 = 17. As distâncias ficaram iguais, como deve acontecer com um ponto da mediatriz. Portanto, x vale 7.",
+          "expressao": "Alternativa A — 7",
+          "foco": "7",
+          "titulo": "Confira as duas distâncias e conclua"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Cálculos"
+      ],
+      "versao": 1
+    },
+    "mat01714160": {
+      "alternativas": {
+        "A": "38°",
+        "B": "58°",
+        "C": "48°",
+        "D": "96°"
+      },
+      "aprender": "mat40025157",
+      "atualizadaEm": "2026-12-21T18:45:06.131Z",
+      "chavesAntigas": {
+        "desempenho": "geometry-calculation-27",
+        "prova": "geometry-calculation-27"
+      },
+      "correta": "C",
+      "editadaPor": "agente",
+      "enunciado": "A bissetriz divide um ângulo de 96°. Calcule x.",
+      "explicacao": "A bissetriz divide em duas partes iguais: x = 96° ÷ 2 = 48°.",
+      "figura": {
+        "dados": {
+          "partes": [
+            "x",
+            "x"
+          ],
+          "total": "96°"
+        },
+        "origem": "questao",
+        "tipo": "bissetriz"
+      },
+      "nivel": "Fácil",
+      "resolucao": [
+        {
+          "explicacao": "A linha que sai do vértice na figura é a bissetriz, que divide o ângulo em dois ângulos de mesma medida. É por isso que os dois aparecem com a letra x.",
+          "expressao": "partes do ângulo: x e x",
+          "foco": "x e x",
+          "titulo": "Reconheça os dois ângulos iguais"
+        },
+        {
+          "explicacao": "Uma parte mais a outra completam o ângulo de 96°: x + x = 96°. Os dois x juntos formam 2x.",
+          "expressao": "2x = 96°",
+          "foco": "96°",
+          "titulo": "Relacione as partes com o ângulo inteiro"
+        },
+        {
+          "explicacao": "Se o dobro de x é 96°, então x é a metade de 96°. Divida os dois lados da igualdade por 2.",
+          "expressao": "x = 96° ÷ 2 = 48°",
+          "foco": "96°",
+          "titulo": "Reparta o ângulo ao meio"
+        },
+        {
+          "explicacao": "Os dois ângulos juntos medem 48° + 48° = 96°, exatamente o ângulo dado. Assim, x mede 48°.",
+          "expressao": "Alternativa C — 48°",
+          "foco": "48°",
+          "rotuloFigura": false,
+          "titulo": "Confira a soma e conclua"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Cálculos"
+      ],
+      "versao": 1
+    },
+    "mat01715404": {
+      "alternativas": {
+        "A": "Circuncentro",
+        "B": "Baricentro",
+        "C": "Incentro",
+        "D": "Ortocentro"
+      },
+      "aprender": "mat40258156",
+      "atualizadaEm": "2026-12-21T18:45:06.121Z",
+      "chavesAntigas": {
+        "desempenho": "Geometria — 8º ano|||Capítulo 9 — Segmentos e pontos notáveis nos triângulos|||Segmentos e pontos notáveis nos triângulos|||O encontro das mediatrizes dos lados é o:",
+        "prova": "O encontro das mediatrizes dos lados é o:"
+      },
+      "correta": "A",
+      "editadaPor": "agente",
+      "enunciado": "O encontro das mediatrizes dos lados é o:",
+      "explicacao": "O circuncentro é equidistante dos três vértices e é o centro da circunferência circunscrita.",
+      "figura": {
+        "origem": "modelo",
+        "tipo": "mediatriz"
+      },
+      "nivel": "Fácil",
+      "resolucao": [
+        {
+          "explicacao": "A mediatriz passa pelo ponto médio de um lado e forma 90° com ele. Todo ponto dessa reta fica à mesma distância das duas extremidades do lado.",
+          "expressao": "PA = PB",
+          "foco": "mesma distância",
+          "titulo": "Retome a propriedade da mediatriz"
+        },
+        {
+          "explicacao": "As mediatrizes dos três lados passam por um mesmo ponto. Como ele está nas três mediatrizes, fica à mesma distância dos três vértices.",
+          "expressao": "PA = PB = PC",
+          "foco": "PA = PB = PC",
+          "titulo": "Identifique o encontro"
+        },
+        {
+          "explicacao": "O encontro das mediatrizes chama-se circuncentro. Ele é o centro da circunferência que passa pelos três vértices.",
+          "expressao": "Alternativa A — Circuncentro",
+          "foco": "Circuncentro",
+          "titulo": "Dê o nome ao ponto"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Conceitos"
+      ],
+      "versao": 1
+    },
+    "mat01717423": {
+      "alternativas": {
+        "A": "32 cm",
+        "B": "18 cm",
+        "C": "64 cm",
+        "D": "48 cm"
+      },
+      "aprender": "mat84721841",
+      "atualizadaEm": "2026-12-21T18:45:06.131Z",
+      "chavesAntigas": {
+        "desempenho": "geometry-calculation-36",
+        "prova": "geometry-calculation-36"
+      },
+      "correta": "D",
+      "editadaPor": "agente",
+      "enunciado": "O trecho do baricentro ao ponto médio mede 16 cm. Qual é a mediana inteira?",
+      "explicacao": "Esse trecho é 1/3 da mediana. Portanto, a mediana mede 16 × 3 = 48 cm.",
+      "figura": {
+        "dados": {
+          "gm": "16 cm",
+          "total": "?",
+          "vg": "2 partes"
+        },
+        "origem": "questao",
+        "tipo": "baricentro"
+      },
+      "nivel": "Médio",
+      "resolucao": [
+        {
+          "explicacao": "O baricentro é o ponto em que se encontram as três medianas do triângulo. Em todo triângulo, a distância dele ao vértice é o dobro da distância dele ao ponto médio do lado, medida sobre a mesma mediana. Portanto, há 2 partes iguais junto ao vértice e 1 parte junto ao lado.",
+          "expressao": "mediana = 2 partes + 1 parte",
+          "foco": "2 partes",
+          "titulo": "Entenda como o baricentro divide a mediana"
+        },
+        {
+          "explicacao": "Do baricentro ao ponto médio há 1 parte, que mede 16 cm. Para ter a mediana inteira, são necessárias 2 + 1 = 3 partes como essa. Multiplique 16 cm por 3.",
+          "expressao": "mediana = 3 · 16 cm = 48 cm",
+          "foco": "16 cm",
+          "titulo": "Calcule as três partes juntas"
+        },
+        {
+          "explicacao": "Junto ao vértice ficam 48 cm − 16 cm = 32 cm, e 32 cm é mesmo o dobro de 16 cm. Assim, a mediana inteira mede 48 cm.",
+          "expressao": "Alternativa D — 48 cm",
+          "foco": "48 cm",
+          "titulo": "Confira os dois trechos e conclua"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Cálculos"
+      ],
+      "versao": 1
+    },
+    "mat01725421": {
+      "alternativas": {
+        "A": "Ortocentro",
+        "B": "Baricentro",
+        "C": "Incentro",
+        "D": "Circuncentro"
+      },
+      "aprender": "mat15467887",
+      "atualizadaEm": "2026-12-21T18:45:06.122Z",
+      "chavesAntigas": {
+        "desempenho": "Geometria — 8º ano|||Capítulo 9 — Segmentos e pontos notáveis nos triângulos|||Segmentos e pontos notáveis nos triângulos|||Qual ponto notável é o centro da circunferência inscrita no triângulo?",
+        "prova": "Qual ponto notável é o centro da circunferência inscrita no triângulo?"
+      },
+      "correta": "C",
+      "editadaPor": "agente",
+      "enunciado": "Qual ponto notável é o centro da circunferência inscrita no triângulo?",
+      "explicacao": "A circunferência inscrita toca os lados. Seu centro é o incentro, encontro das bissetrizes.",
+      "figura": {
+        "origem": "modelo",
+        "tipo": "triangulo-segmentos"
+      },
+      "nivel": "Médio",
+      "resolucao": [
+        {
+          "explicacao": "A circunferência inscrita fica dentro do triângulo e toca os três lados. Seu centro está à mesma distância desses lados.",
+          "expressao": "distâncias iguais aos três lados",
+          "foco": "três lados",
+          "titulo": "Observe qual circunferência foi citada"
+        },
+        {
+          "explicacao": "O ponto que fica à mesma distância dos lados de um ângulo pertence à bissetriz. Por isso, o centro da inscrita está no encontro das três bissetrizes internas.",
+          "expressao": "encontro das bissetrizes",
+          "foco": "bissetrizes",
+          "titulo": "Relacione essa propriedade às bissetrizes"
+        },
+        {
+          "explicacao": "O encontro das bissetrizes internas, centro da circunferência inscrita, chama-se incentro.",
+          "expressao": "Alternativa C — Incentro",
+          "foco": "Incentro",
+          "titulo": "Dê o nome ao centro"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Conceitos"
+      ],
+      "versao": 1
+    },
+    "mat01726189": {
+      "alternativas": {
+        "A": "Baricentro",
+        "B": "Incentro",
+        "C": "Ortocentro",
+        "D": "Circuncentro"
+      },
+      "aprender": "mat40258156",
+      "atualizadaEm": "2026-12-21T18:45:06.121Z",
+      "chavesAntigas": {
+        "desempenho": "Geometria — 8º ano|||Capítulo 9 — Segmentos e pontos notáveis nos triângulos|||Segmentos e pontos notáveis nos triângulos|||O encontro das três bissetrizes internas é o:",
+        "prova": "O encontro das três bissetrizes internas é o:"
+      },
+      "correta": "B",
+      "editadaPor": "agente",
+      "enunciado": "O encontro das três bissetrizes internas é o:",
+      "explicacao": "O incentro é o encontro das bissetrizes e fica à mesma distância dos três lados.",
+      "figura": {
+        "origem": "modelo",
+        "tipo": "triangulo-segmentos"
+      },
+      "nivel": "Fácil",
+      "resolucao": [
+        {
+          "explicacao": "A bissetriz divide um ângulo do triângulo em duas partes iguais. O triângulo possui uma bissetriz interna em cada vértice.",
+          "expressao": "ângulo ÷ 2",
+          "foco": "duas partes iguais",
+          "titulo": "Retome a função da bissetriz"
+        },
+        {
+          "explicacao": "As três bissetrizes internas passam por um mesmo ponto. Esse ponto fica à mesma distância dos três lados e é o centro da circunferência inscrita.",
+          "expressao": "encontro das três bissetrizes",
+          "foco": "três bissetrizes",
+          "titulo": "Identifique o encontro"
+        },
+        {
+          "explicacao": "O encontro das bissetrizes internas chama-se incentro. O prefixo \"in\" ajuda a lembrar a circunferência que fica dentro do triângulo.",
+          "expressao": "Alternativa B — Incentro",
+          "foco": "Incentro",
+          "titulo": "Dê o nome ao ponto"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Conceitos"
+      ],
+      "versao": 1
+    },
+    "mat01726270": {
+      "alternativas": {
+        "A": "12 cm",
+        "B": "15 cm",
+        "C": "18 cm",
+        "D": "20 cm"
+      },
+      "aprender": "mat84721841",
+      "atualizadaEm": "2026-12-21T18:45:06.122Z",
+      "chavesAntigas": {
+        "desempenho": "Geometria — 8º ano|||Capítulo 9 — Segmentos e pontos notáveis nos triângulos|||Segmentos e pontos notáveis nos triângulos|||Do vértice ao baricentro, uma mediana mede 10 cm. Qual é o comprimento total da mediana?",
+        "prova": "Do vértice ao baricentro, uma mediana mede 10 cm. Qual é o comprimento total da mediana?"
+      },
+      "correta": "B",
+      "editadaPor": "agente",
+      "enunciado": "Do vértice ao baricentro, uma mediana mede 10 cm. Qual é o comprimento total da mediana?",
+      "explicacao": "O trecho do vértice ao baricentro corresponde a 2/3 da mediana. Se 2/3 da mediana medem 10 cm, a mediana inteira é 10 × 3 ÷ 2 = 15 cm.",
+      "figura": {
+        "dados": {
+          "gm": "1 parte",
+          "total": "?",
+          "vg": "10 cm"
+        },
+        "origem": "questao",
+        "tipo": "baricentro"
+      },
+      "nivel": "Difícil",
+      "resolucao": [
+        {
+          "explicacao": "O baricentro é o ponto em que as três medianas do triângulo se encontram. Em qualquer triângulo, ele divide cada mediana em dois trechos, e o trecho que sai do vértice é o dobro do trecho que chega ao lado. É como repartir a mediana em partes iguais: 2 ficam junto ao vértice e 1 fica junto ao ponto médio M.",
+          "expressao": "mediana = 2 partes + 1 parte",
+          "foco": "2 partes",
+          "titulo": "Entenda como o baricentro divide a mediana"
+        },
+        {
+          "explicacao": "O trecho dado, de 10 cm, vai do vértice ao baricentro. Ele contém 2 partes iguais; por isso, dividindo 10 cm por 2, encontramos 1 parte, que é o trecho do baricentro até M.",
+          "expressao": "1 parte = 10 cm ÷ 2 = 5 cm",
+          "foco": "10 cm",
+          "titulo": "Descubra quanto mede uma parte"
+        },
+        {
+          "explicacao": "A mediana inteira vai do vértice até M. Seu comprimento é a soma do trecho de 10 cm com o trecho de 5 cm.",
+          "expressao": "mediana = 10 cm + 5 cm = 15 cm",
+          "foco": "10 cm + 5 cm",
+          "titulo": "Junte os dois trechos da mediana"
+        },
+        {
+          "explicacao": "A mediana deve ter 3 partes de 5 cm, e 3 · 5 cm = 15 cm. O resultado combina com a divisão feita pelo baricentro, então a mediana inteira mede 15 cm.",
+          "expressao": "Alternativa B — 15 cm",
+          "foco": "15 cm",
+          "titulo": "Confira as três partes e conclua"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Cálculos"
+      ],
+      "versao": 1
+    },
+    "mat01727459": {
+      "alternativas": {
+        "A": "Acutângulo",
+        "B": "Retângulo",
+        "C": "Obtusângulo",
+        "D": "Equilátero"
+      },
+      "aprender": "mat20270434",
+      "atualizadaEm": "2026-12-21T18:45:06.122Z",
+      "chavesAntigas": {
+        "desempenho": "Geometria — 8º ano|||Capítulo 9 — Segmentos e pontos notáveis nos triângulos|||Segmentos e pontos notáveis nos triângulos|||Em qual tipo de triângulo o circuncentro fica fora da figura?",
+        "prova": "Em qual tipo de triângulo o circuncentro fica fora da figura?"
+      },
+      "correta": "C",
+      "editadaPor": "agente",
+      "enunciado": "Em qual tipo de triângulo o circuncentro fica fora da figura?",
+      "explicacao": "No obtusângulo, o encontro das mediatrizes ocorre fora. No retângulo fica no ponto médio da hipotenusa.",
+      "figura": {
+        "origem": "modelo",
+        "tipo": "mediatriz"
+      },
+      "nivel": "Difícil",
+      "resolucao": [
+        {
+          "explicacao": "O circuncentro é o encontro das mediatrizes e fica à mesma distância dos três vértices.",
+          "expressao": "OA = OB = OC",
+          "foco": "mesma distância",
+          "titulo": "Retome o que é o circuncentro"
+        },
+        {
+          "explicacao": "No triângulo acutângulo, ele fica dentro; no retângulo, fica no ponto médio da hipotenusa; no obtusângulo, fica fora.",
+          "expressao": "agudo: dentro; reto: no lado; obtuso: fora",
+          "foco": "obtuso: fora",
+          "titulo": "Relacione sua posição ao tipo de triângulo"
+        },
+        {
+          "explicacao": "Como a pergunta informa que o circuncentro está fora, o triângulo possui um ângulo obtuso.",
+          "expressao": "Alternativa C — Obtusângulo",
+          "foco": "Obtusângulo",
+          "titulo": "Escolha a classificação"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Conceitos"
+      ],
+      "versao": 1
+    },
+    "mat01730610": {
+      "alternativas": {
+        "A": "8 cm",
+        "B": "16 cm",
+        "C": "12 cm",
+        "D": "20 cm"
+      },
+      "aprender": "mat84721841",
+      "atualizadaEm": "2026-12-21T18:45:06.131Z",
+      "chavesAntigas": {
+        "desempenho": "geometry-calculation-30",
+        "prova": "geometry-calculation-30"
+      },
+      "correta": "B",
+      "editadaPor": "agente",
+      "enunciado": "A mediana inteira mede 24 cm. Calcule o trecho do vértice ao baricentro.",
+      "explicacao": "Do vértice ao baricentro há 2/3 da mediana: 24 × 2 ÷ 3 = 16 cm.",
+      "figura": {
+        "dados": {
+          "gm": "1 parte",
+          "total": "24 cm",
+          "vg": "x"
+        },
+        "origem": "questao",
+        "tipo": "baricentro"
+      },
+      "nivel": "Médio",
+      "resolucao": [
+        {
+          "explicacao": "O ponto marcado sobre a mediana é o baricentro, onde as três medianas do triângulo se encontram. Em todo triângulo, o trecho do vértice ao baricentro é o dobro do trecho do baricentro ao ponto médio do lado. Então, se o trecho de baixo é 1 parte, o trecho de cima, x, tem 2 partes iguais a ela.",
+          "expressao": "mediana = 2 partes + 1 parte",
+          "foco": "1 parte",
+          "titulo": "Entenda como o baricentro divide a mediana"
+        },
+        {
+          "explicacao": "A mediana é formada por 2 + 1 = 3 partes iguais, que juntas medem 24 cm.",
+          "expressao": "3 partes = 24 cm",
+          "foco": "24 cm",
+          "titulo": "Conte as partes da mediana inteira"
+        },
+        {
+          "explicacao": "Reparta os 24 cm em 3 partes iguais. O valor obtido é o trecho de baixo, do baricentro ao ponto médio, e servirá para calcular o de cima.",
+          "expressao": "1 parte = 24 cm ÷ 3 = 8 cm",
+          "foco": "24 cm",
+          "titulo": "Descubra quanto mede uma parte"
+        },
+        {
+          "explicacao": "O trecho x, do vértice ao baricentro, tem 2 partes de 8 cm. Por isso, calcule o dobro de 8 cm.",
+          "expressao": "x = 2 · 8 cm = 16 cm",
+          "foco": "8 cm",
+          "titulo": "Calcule o trecho junto ao vértice"
+        },
+        {
+          "explicacao": "Somando o trecho de cima com o de baixo, 16 cm + 8 cm = 24 cm, a medida da mediana inteira. Logo, o trecho do vértice ao baricentro mede 16 cm.",
+          "expressao": "Alternativa B — 16 cm",
+          "foco": "16 cm",
+          "titulo": "Confira a soma dos trechos e conclua"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Cálculos"
+      ],
+      "versao": 1
+    },
+    "mat01730773": {
+      "alternativas": {
+        "A": "4",
+        "B": "5",
+        "C": "6",
+        "D": "13"
+      },
+      "aprender": "mat17620817",
+      "atualizadaEm": "2026-12-21T18:45:06.127Z",
+      "chavesAntigas": {
+        "desempenho": "geometry-material-39",
+        "prova": "geometry-material-39"
+      },
+      "correta": "B",
+      "editadaPor": "agente",
+      "enunciado": "O circuncentro O está à mesma distância dos vértices. Se OA = 3x − 1 e OB = 14 cm, quanto vale x?",
+      "explicacao": "OA = OB. Assim, 3x − 1 = 14, 3x = 15 e x = 5.",
+      "figura": {
+        "dados": {
+          "raios": [
+            "OA = 3x − 1",
+            "OB = 14 cm"
+          ]
+        },
+        "origem": "questao",
+        "tipo": "circuncentro-raios"
+      },
+      "nivel": "Difícil",
+      "resolucao": [
+        {
+          "explicacao": "O circuncentro O é o centro da circunferência que passa pelos três vértices do triângulo. Os segmentos OA e OB ligam o centro a pontos dessa circunferência, ou seja, são raios e têm a mesma medida. Então, 3x − 1 e 14 representam o mesmo comprimento, em centímetros.",
+          "expressao": "3x − 1 = 14",
+          "foco": "3x − 1 = 14",
+          "titulo": "Iguale as distâncias até A e até B"
+        },
+        {
+          "explicacao": "Some 1 aos dois lados da igualdade. À esquerda, a subtração de 1 é desfeita e sobra 3x; à direita, 14 + 1 = 15.",
+          "expressao": "3x = 14 + 1 = 15",
+          "foco": "14 + 1",
+          "titulo": "Desfaça a subtração de 1"
+        },
+        {
+          "explicacao": "O triplo de x é 15. Para encontrar x, divida os dois lados da igualdade por 3.",
+          "expressao": "x = 15 ÷ 3 = 5",
+          "foco": "15",
+          "titulo": "Encontre o valor de x"
+        },
+        {
+          "explicacao": "Com x = 5, OA mede 3 · 5 − 1 = 14 cm, a mesma medida de OB. Portanto, x vale 5.",
+          "expressao": "Alternativa B — 5",
+          "foco": "5",
+          "titulo": "Confira a medida de OA e conclua"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Cálculos"
+      ],
+      "versao": 1
+    },
+    "mat01732287": {
+      "alternativas": {
+        "A": "20°",
+        "B": "30°",
+        "C": "45°",
+        "D": "60°"
+      },
+      "aprender": "mat41047754",
+      "atualizadaEm": "2026-12-21T18:45:06.126Z",
+      "chavesAntigas": {
+        "desempenho": "geometry-material-34",
+        "prova": "geometry-material-34"
+      },
+      "correta": "B",
+      "editadaPor": "agente",
+      "enunciado": "Em um triângulo equilátero, uma altura divide o ângulo do vértice em duas partes. Quanto mede cada parte?",
+      "explicacao": "Cada ângulo do equilátero mede 60° e a altura também é bissetriz: 60° ÷ 2 = 30°.",
+      "figura": {
+        "dados": {
+          "partes": [
+            "x",
+            "x"
+          ],
+          "total": "60°"
+        },
+        "origem": "questao",
+        "tipo": "bissetriz"
+      },
+      "nivel": "Médio",
+      "resolucao": [
+        {
+          "explicacao": "No triângulo equilátero, os três lados são iguais e os três ângulos também. Como os ângulos internos somam 180°, cada um mede um terço desse total. É o valor que aparece no vértice da figura.",
+          "expressao": "180° ÷ 3 = 60°",
+          "foco": "60°",
+          "titulo": "Encontre o ângulo inteiro do vértice"
+        },
+        {
+          "explicacao": "A altura forma um ângulo de 90° com a base e separa o triângulo em dois. Cada um deles tem um ângulo de 90° e um ângulo de 60°, que é um dos ângulos da base. Como esses dois ângulos são os mesmos nos dois triângulos, o terceiro também é. Por isso, as duas partes do vértice têm a mesma medida, x.",
+          "expressao": "x + x = 60°",
+          "foco": "x + x",
+          "titulo": "Mostre que as duas partes são iguais"
+        },
+        {
+          "explicacao": "Duas partes iguais a x formam os 60° do vértice. Divida esse ângulo por 2 para encontrar cada parte.",
+          "expressao": "x = 60° ÷ 2 = 30°",
+          "foco": "60° ÷ 2",
+          "titulo": "Divida o ângulo do vértice ao meio"
+        },
+        {
+          "explicacao": "Cada metade do triângulo tem ângulos que somam 90° + 60° + 30° = 180°, como deve ser. O ângulo inteiro do vértice mede 60°, e cada parte formada pela altura mede 30°.",
+          "expressao": "Alternativa B — 30°",
+          "foco": "30°",
+          "rotuloFigura": false,
+          "titulo": "Confira em um dos triângulos e conclua"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Cálculos"
+      ],
+      "versao": 1
+    },
+    "mat01734241": {
+      "alternativas": {
+        "A": "Somente diagonal",
+        "B": "Altura e bissetriz do ângulo do vértice",
+        "C": "Paralela à base",
+        "D": "Um lado congruente"
+      },
+      "aprender": "mat86173683",
+      "atualizadaEm": "2026-12-21T18:45:06.126Z",
+      "chavesAntigas": {
+        "desempenho": "geometry-material-20",
+        "prova": "geometry-material-20"
+      },
+      "correta": "B",
+      "editadaPor": "agente",
+      "enunciado": "No triângulo isósceles, a mediana relativa à base também é:",
+      "explicacao": "O eixo de simetria do isósceles reúne mediana, altura, bissetriz e mediatriz da base.",
+      "figura": {
+        "origem": "modelo",
+        "tipo": "triangulo-segmentos"
+      },
+      "nivel": "Difícil",
+      "resolucao": [
+        {
+          "explicacao": "A mediana traçada do vértice principal até a base divide a figura em duas metades iguais. Por isso, ela passa pelo eixo de simetria do triângulo.",
+          "expressao": "duas metades iguais",
+          "foco": "simetria",
+          "titulo": "Observe a simetria do triângulo isósceles"
+        },
+        {
+          "explicacao": "Essa mediana divide o ângulo do vértice em duas partes iguais e encontra a base formando 90°.",
+          "expressao": "ângulos iguais e 90°",
+          "foco": "90°",
+          "titulo": "Veja o que a simetria garante"
+        },
+        {
+          "explicacao": "Por dividir o ângulo, ela é bissetriz; por formar 90° com a base, também é altura.",
+          "expressao": "Alternativa B — Altura e bissetriz do ângulo do vértice",
+          "foco": "Altura e bissetriz",
+          "titulo": "Nomeie as duas propriedades"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Conceitos"
+      ],
+      "versao": 1
+    },
+    "mat01735208": {
+      "alternativas": {
+        "A": "Incentro",
+        "B": "Circuncentro",
+        "C": "Baricentro",
+        "D": "Ortocentro"
+      },
+      "aprender": "mat15467887",
+      "atualizadaEm": "2026-12-21T18:45:06.126Z",
+      "chavesAntigas": {
+        "desempenho": "geometry-material-16",
+        "prova": "geometry-material-16"
+      },
+      "correta": "A",
+      "editadaPor": "agente",
+      "enunciado": "Qual ponto notável é equidistante dos três lados do triângulo?",
+      "explicacao": "O incentro é o encontro das bissetrizes e o centro da circunferência inscrita.",
+      "figura": {
+        "origem": "modelo",
+        "tipo": "triangulo-centros"
+      },
+      "nivel": "Médio",
+      "resolucao": [
+        {
+          "explicacao": "Equidistante significa estar à mesma distância. Aqui, procuramos o ponto cuja distância perpendicular aos três lados é igual.",
+          "expressao": "d(P, AB) = d(P, BC) = d(P, CA)",
+          "foco": "mesma distância",
+          "titulo": "Interprete a palavra equidistante"
+        },
+        {
+          "explicacao": "Pontos da bissetriz ficam à mesma distância dos dois lados do ângulo. Portanto, o ponto que iguala as distâncias aos três lados está no encontro das três bissetrizes internas.",
+          "expressao": "encontro das bissetrizes",
+          "foco": "bissetrizes",
+          "titulo": "Relacione a propriedade às bissetrizes"
+        },
+        {
+          "explicacao": "O encontro das bissetrizes internas chama-se incentro. Ele é o centro da circunferência que toca os três lados.",
+          "expressao": "Alternativa A — Incentro",
+          "foco": "Incentro",
+          "titulo": "Dê o nome ao ponto"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Conceitos"
+      ],
+      "versao": 1
+    },
+    "mat01736536": {
+      "alternativas": {
+        "A": "20°",
+        "B": "40°",
+        "C": "60°",
+        "D": "80°"
+      },
+      "aprender": "mat40025157",
+      "atualizadaEm": "2026-12-21T18:45:06.122Z",
+      "chavesAntigas": {
+        "desempenho": "Geometria — 8º ano|||Capítulo 9 — Segmentos e pontos notáveis nos triângulos|||Segmentos e pontos notáveis nos triângulos|||Uma bissetriz divide um ângulo de 80°. Quanto mede cada parte?",
+        "prova": "Uma bissetriz divide um ângulo de 80°. Quanto mede cada parte?"
+      },
+      "correta": "B",
+      "editadaPor": "agente",
+      "enunciado": "Uma bissetriz divide um ângulo de 80°. Quanto mede cada parte?",
+      "explicacao": "Bissetar é dividir em duas partes iguais: 80° ÷ 2 = 40°.",
+      "figura": {
+        "dados": {
+          "partes": [
+            "x",
+            "x"
+          ],
+          "total": "80°"
+        },
+        "origem": "questao",
+        "tipo": "bissetriz"
+      },
+      "nivel": "Médio",
+      "resolucao": [
+        {
+          "explicacao": "A bissetriz é a linha que sai do vértice de um ângulo e o divide em dois ângulos de mesma medida. Na figura, cada um desses ângulos está indicado por x.",
+          "expressao": "partes do ângulo: x e x",
+          "foco": "x e x",
+          "titulo": "Reconheça os dois ângulos iguais"
+        },
+        {
+          "explicacao": "Lado a lado, os dois ângulos formam o ângulo de 80°: x + x = 80°. Como x + x é o mesmo que 2x, o dobro de x vale 80°.",
+          "expressao": "2x = 80°",
+          "foco": "80°",
+          "titulo": "Relacione as partes com o ângulo inteiro"
+        },
+        {
+          "explicacao": "Duas partes iguais somam 80°; então, cada uma é a metade desse valor. Divida os dois lados da igualdade por 2.",
+          "expressao": "x = 80° ÷ 2 = 40°",
+          "foco": "80°",
+          "titulo": "Reparta o ângulo ao meio"
+        },
+        {
+          "explicacao": "Juntando as duas partes, 40° + 40° = 80°, que é o ângulo inteiro. Portanto, cada parte mede 40°.",
+          "expressao": "Alternativa B — 40°",
+          "foco": "40°",
+          "rotuloFigura": false,
+          "titulo": "Confira a soma e conclua"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Cálculos"
+      ],
+      "versao": 1
+    },
+    "mat01738854": {
+      "alternativas": {
+        "A": "5 cm",
+        "B": "7 cm",
+        "C": "14 cm",
+        "D": "28 cm"
+      },
+      "aprender": "mat84721841",
+      "atualizadaEm": "2026-12-21T18:45:06.127Z",
+      "chavesAntigas": {
+        "desempenho": "geometry-material-35",
+        "prova": "geometry-material-35"
+      },
+      "correta": "B",
+      "editadaPor": "agente",
+      "enunciado": "Do vértice ao baricentro, o trecho de uma mediana mede 14 cm. Quanto mede o trecho do baricentro ao ponto médio?",
+      "explicacao": "A razão é 2:1. Se a parte maior mede 14 cm, a menor mede 7 cm.",
+      "figura": {
+        "dados": {
+          "gm": "x",
+          "vg": "14 cm"
+        },
+        "origem": "questao",
+        "tipo": "baricentro"
+      },
+      "nivel": "Médio",
+      "resolucao": [
+        {
+          "explicacao": "O baricentro é o ponto de encontro das três medianas do triângulo. Em qualquer triângulo, ele separa a mediana em um trecho maior, junto ao vértice, e um menor, junto ao lado, sendo o maior o dobro do menor. Por isso, o trecho maior tem 2 partes iguais e o menor, indicado por x, tem 1 parte.",
+          "expressao": "mediana = 2 partes + 1 parte",
+          "foco": "2 partes",
+          "titulo": "Entenda como o baricentro divide a mediana"
+        },
+        {
+          "explicacao": "O trecho do vértice ao baricentro mede 14 cm e contém 2 partes. O trecho x é apenas 1 parte, ou seja, a metade de 14 cm.",
+          "expressao": "x = 14 cm ÷ 2 = 7 cm",
+          "foco": "14 cm",
+          "titulo": "Calcule a metade do trecho maior"
+        },
+        {
+          "explicacao": "O dobro de 7 cm é 14 cm, como pede a relação entre os trechos. Multiplicar 14 cm por 2 daria 28 cm, mas o trecho junto ao lado não pode ser maior que o trecho junto ao vértice. Portanto, do baricentro ao ponto médio há 7 cm.",
+          "expressao": "Alternativa B — 7 cm",
+          "foco": "7 cm",
+          "titulo": "Confira a relação e conclua"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Cálculos"
+      ],
+      "versao": 1
+    },
+    "mat01739031": {
+      "alternativas": {
+        "A": "6 cm",
+        "B": "9 cm",
+        "C": "12 cm",
+        "D": "15 cm"
+      },
+      "aprender": "mat84721841",
+      "atualizadaEm": "2026-12-21T18:45:06.122Z",
+      "chavesAntigas": {
+        "desempenho": "Geometria — 8º ano|||Capítulo 9 — Segmentos e pontos notáveis nos triângulos|||Segmentos e pontos notáveis nos triângulos|||Uma mediana mede 18 cm. Quanto mede o trecho entre o baricentro e o ponto médio do lado?",
+        "prova": "Uma mediana mede 18 cm. Quanto mede o trecho entre o baricentro e o ponto médio do lado?"
+      },
+      "correta": "A",
+      "editadaPor": "agente",
+      "enunciado": "Uma mediana mede 18 cm. Quanto mede o trecho entre o baricentro e o ponto médio do lado?",
+      "explicacao": "Do baricentro ao lado há 1/3 da mediana: 18 ÷ 3 = 6 cm.",
+      "figura": {
+        "dados": {
+          "gm": "x",
+          "total": "18 cm",
+          "vg": "2 partes"
+        },
+        "origem": "questao",
+        "tipo": "baricentro"
+      },
+      "nivel": "Difícil",
+      "resolucao": [
+        {
+          "explicacao": "O baricentro é o ponto em que as três medianas do triângulo se cruzam. Em todo triângulo, o trecho da mediana que vai do vértice ao baricentro é o dobro do trecho que vai do baricentro ao ponto médio do lado. Assim, o primeiro trecho tem 2 partes iguais, e o segundo, indicado por x, tem 1 parte.",
+          "expressao": "mediana = 2 partes + 1 parte",
+          "foco": "2 partes",
+          "titulo": "Entenda como o baricentro divide a mediana"
+        },
+        {
+          "explicacao": "Somando os dois trechos, são 2 + 1 = 3 partes iguais. Essas 3 partes juntas formam a mediana inteira, de 18 cm.",
+          "expressao": "3 partes = 18 cm",
+          "foco": "18 cm",
+          "titulo": "Conte as partes da mediana inteira"
+        },
+        {
+          "explicacao": "O trecho pedido é exatamente 1 dessas partes. Como as três são iguais, divida 18 cm por 3.",
+          "expressao": "x = 18 cm ÷ 3 = 6 cm",
+          "foco": "18 cm",
+          "titulo": "Calcule uma das três partes"
+        },
+        {
+          "explicacao": "O trecho junto ao vértice mede o dobro: 2 · 6 cm = 12 cm. Somando os dois, 12 cm + 6 cm = 18 cm, que é a mediana inteira. Logo, do baricentro ao ponto médio há 6 cm.",
+          "expressao": "Alternativa A — 6 cm",
+          "foco": "6 cm",
+          "titulo": "Confira os dois trechos e conclua"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Cálculos"
+      ],
+      "versao": 1
+    },
+    "mat01739773": {
+      "alternativas": {
+        "A": "13 cm",
+        "B": "17 cm",
+        "C": "30 cm",
+        "D": "15 cm"
+      },
+      "aprender": "mat63308870",
+      "atualizadaEm": "2026-12-21T18:45:06.129Z",
+      "chavesAntigas": {
+        "desempenho": "geometry-calculation-24",
+        "prova": "geometry-calculation-24"
+      },
+      "correta": "D",
+      "editadaPor": "agente",
+      "enunciado": "A mediana encontra o ponto médio de um lado de 30 cm. Quanto mede x?",
+      "explicacao": "A mediana divide o lado ao meio: 30 ÷ 2 = 15 cm.",
+      "figura": {
+        "dados": {
+          "partes": [
+            "x",
+            "x"
+          ],
+          "total": "30 cm"
+        },
+        "origem": "questao",
+        "tipo": "mediana"
+      },
+      "nivel": "Fácil",
+      "resolucao": [
+        {
+          "explicacao": "A mediana parte de um vértice e termina no ponto médio, ou seja, bem no meio do lado oposto. À esquerda e à direita desse ponto ficam partes de mesma medida, marcadas com x na figura.",
+          "expressao": "partes do lado: x e x",
+          "foco": "x e x",
+          "titulo": "Reconheça as duas partes iguais"
+        },
+        {
+          "explicacao": "O lado de 30 cm é a soma das duas partes: x + x = 30 cm. Como são duas medidas iguais a x, podemos escrever 2x.",
+          "expressao": "2x = 30 cm",
+          "foco": "30 cm",
+          "titulo": "Relacione as partes com o lado inteiro"
+        },
+        {
+          "explicacao": "As duas partes juntas medem 30 cm, e a pergunta pede só uma. Divida os dois lados da igualdade por 2.",
+          "expressao": "x = 30 cm ÷ 2 = 15 cm",
+          "foco": "30 cm",
+          "titulo": "Reparta o lado ao meio"
+        },
+        {
+          "explicacao": "De fato, 15 cm + 15 cm = 30 cm, o comprimento do lado inteiro. Então, x mede 15 cm.",
+          "expressao": "Alternativa D — 15 cm",
+          "foco": "15 cm",
+          "titulo": "Confira a soma e conclua"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Cálculos"
+      ],
+      "versao": 1
+    },
+    "mat01740189": {
+      "alternativas": {
+        "A": "Incentro",
+        "B": "Ortocentro",
+        "C": "Baricentro",
+        "D": "Circuncentro"
+      },
+      "aprender": "mat40258156",
+      "atualizadaEm": "2026-12-21T18:45:06.121Z",
+      "chavesAntigas": {
+        "desempenho": "Geometria — 8º ano|||Capítulo 9 — Segmentos e pontos notáveis nos triângulos|||Segmentos e pontos notáveis nos triângulos|||O encontro das três medianas chama-se:",
+        "prova": "O encontro das três medianas chama-se:"
+      },
+      "correta": "C",
+      "editadaPor": "agente",
+      "enunciado": "O encontro das três medianas chama-se:",
+      "explicacao": "As três medianas encontram-se no baricentro, centro de equilíbrio do triângulo.",
+      "figura": {
+        "origem": "modelo",
+        "tipo": "triangulo-segmentos"
+      },
+      "nivel": "Fácil",
+      "resolucao": [
+        {
+          "explicacao": "A mediana liga um vértice ao ponto médio do lado oposto. Como o triângulo tem três vértices, podemos traçar três medianas.",
+          "expressao": "vértice → ponto médio",
+          "foco": "ponto médio",
+          "titulo": "Retome o que é uma mediana"
+        },
+        {
+          "explicacao": "As três medianas passam por um mesmo ponto. Esse ponto também representa o centro de equilíbrio do triângulo.",
+          "expressao": "encontro das três medianas",
+          "foco": "três medianas",
+          "titulo": "Identifique o encontro das medianas"
+        },
+        {
+          "explicacao": "O encontro das medianas chama-se baricentro. Incentro, circuncentro e ortocentro são encontros de outras famílias de linhas.",
+          "expressao": "Alternativa C — Baricentro",
+          "foco": "Baricentro",
+          "titulo": "Dê o nome ao ponto"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Conceitos"
+      ],
+      "versao": 1
+    },
+    "mat01741155": {
+      "alternativas": {
+        "A": "Está mais perto de A",
+        "B": "Está mais perto de B",
+        "C": "Está à mesma distância de A e B",
+        "D": "Forma sempre um triângulo equilátero"
+      },
+      "aprender": "mat68653107",
+      "atualizadaEm": "2026-12-21T18:45:06.122Z",
+      "chavesAntigas": {
+        "desempenho": "Geometria — 8º ano|||Capítulo 9 — Segmentos e pontos notáveis nos triângulos|||Segmentos e pontos notáveis nos triângulos|||Um ponto está sobre a mediatriz do segmento AB. O que se pode afirmar?",
+        "prova": "Um ponto está sobre a mediatriz do segmento AB. O que se pode afirmar?"
+      },
+      "correta": "C",
+      "editadaPor": "agente",
+      "enunciado": "Um ponto está sobre a mediatriz do segmento AB. O que se pode afirmar?",
+      "explicacao": "Todo ponto da mediatriz é equidistante das extremidades do segmento: PA = PB.",
+      "figura": {
+        "origem": "modelo",
+        "tipo": "mediatriz"
+      },
+      "nivel": "Difícil",
+      "resolucao": [
+        {
+          "explicacao": "A mediatriz de AB é a reta perpendicular ao segmento que passa pelo seu ponto médio. Na figura, ela é a reta tracejada. Chame de M o ponto em que ela corta AB: de M até A são 6 cm, de M até B também são 6 cm, e os ângulos em M medem 90°.",
+          "expressao": "MA = MB = 6 cm; 90° em M",
+          "foco": "MA = MB = 6 cm",
+          "titulo": "Use as duas condições da mediatriz"
+        },
+        {
+          "explicacao": "Chame de P um ponto qualquer da mediatriz, diferente de M, e ligue-o a A e a B. Os triângulos PMA e PMB têm MA = MB, o lado PM em comum e, entre esses lados, um ângulo de 90°. Dois lados e o ângulo entre eles são iguais; pelo caso LAL, os triângulos são congruentes.",
+          "expressao": "ΔPMA ≅ ΔPMB",
+          "foco": "ΔPMA ≅ ΔPMB",
+          "titulo": "Compare os triângulos formados"
+        },
+        {
+          "explicacao": "Triângulos congruentes se encaixam exatamente. Nesse encaixe, M e P ficam no lugar e A cai sobre B; então, PA e PB têm o mesmo comprimento. Se P for o próprio ponto M, a igualdade também vale, pois M é o ponto médio de AB.",
+          "expressao": "PA = PB",
+          "foco": "PA = PB",
+          "titulo": "Compare os lados PA e PB"
+        },
+        {
+          "explicacao": "PA é a distância de P até A, e PB é a distância de P até B. Como são iguais, P não está mais perto de uma ponta do que da outra. Também não é certo que PAB seja equilátero: quando P se afasta de AB pela mediatriz, PA e PB aumentam juntos, mas AB continua com a mesma medida.",
+          "expressao": "Alternativa C — Está à mesma distância de A e B",
+          "foco": "mesma distância",
+          "titulo": "Interprete a igualdade"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Conceitos"
+      ],
+      "versao": 1
+    },
+    "mat01744988": {
+      "alternativas": {
+        "A": "5 cm e 9 cm",
+        "B": "6 cm e 8 cm",
+        "C": "7 cm e 7 cm",
+        "D": "4 cm e 10 cm"
+      },
+      "aprender": "mat63308870",
+      "atualizadaEm": "2026-12-21T18:45:06.121Z",
+      "chavesAntigas": {
+        "desempenho": "Geometria — 8º ano|||Capítulo 9 — Segmentos e pontos notáveis nos triângulos|||Segmentos e pontos notáveis nos triângulos|||Uma mediana chega a um lado de 14 cm. Em quais medidas ela divide esse lado?",
+        "prova": "Uma mediana chega a um lado de 14 cm. Em quais medidas ela divide esse lado?"
+      },
+      "correta": "C",
+      "editadaPor": "agente",
+      "enunciado": "Uma mediana chega a um lado de 14 cm. Em quais medidas ela divide esse lado?",
+      "explicacao": "A mediana termina no ponto médio. Portanto, divide 14 cm em duas partes de 7 cm.",
+      "figura": {
+        "dados": {
+          "partes": [
+            "x",
+            "x"
+          ],
+          "total": "14 cm"
+        },
+        "origem": "questao",
+        "tipo": "mediana"
+      },
+      "nivel": "Médio",
+      "resolucao": [
+        {
+          "explicacao": "A mediana liga um vértice ao ponto médio do lado oposto, isto é, ao ponto que fica exatamente no meio desse lado. Por isso, as duas partes em que o lado fica dividido têm a mesma medida, indicada por x na figura.",
+          "expressao": "partes do lado: x e x",
+          "foco": "x e x",
+          "titulo": "Reconheça as duas partes iguais"
+        },
+        {
+          "explicacao": "Juntas, as duas partes formam o lado de 14 cm: x + x = 14 cm. Como x + x é o mesmo que 2x, o dobro de x vale 14 cm.",
+          "expressao": "2x = 14 cm",
+          "foco": "14 cm",
+          "titulo": "Relacione as partes com o lado inteiro"
+        },
+        {
+          "explicacao": "Se duas partes iguais medem 14 cm juntas, cada uma mede a metade. Divida os dois lados da igualdade por 2.",
+          "expressao": "x = 14 cm ÷ 2 = 7 cm",
+          "foco": "14 cm",
+          "titulo": "Reparta o lado ao meio"
+        },
+        {
+          "explicacao": "As partes são iguais e recompõem o lado: 7 cm + 7 cm = 14 cm. Nas outras alternativas, as medidas também somam 14 cm, mas são diferentes entre si; nesse caso, o ponto não estaria no meio do lado. A mediana divide o lado em 7 cm e 7 cm.",
+          "expressao": "Alternativa C — 7 cm e 7 cm",
+          "foco": "7 cm e 7 cm",
+          "rotuloFigura": "7 cm",
+          "titulo": "Confira as partes e conclua"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Cálculos"
+      ],
+      "versao": 1
+    },
+    "mat01746358": {
+      "alternativas": {
+        "A": "5",
+        "B": "7",
+        "C": "9",
+        "D": "14"
+      },
+      "aprender": "mat98952076",
+      "atualizadaEm": "2026-12-21T18:45:06.131Z",
+      "chavesAntigas": {
+        "desempenho": "geometry-calculation-38",
+        "prova": "geometry-calculation-38"
+      },
+      "correta": "B",
+      "editadaPor": "agente",
+      "enunciado": "O ponto P está na mediatriz de AB, portanto PA = PB. Calcule x.",
+      "explicacao": "Iguale as distâncias: 3x − 2 = x + 12. Resolvendo a equação, x = 7.",
+      "figura": {
+        "dados": {
+          "distancias": [
+            "3x − 2",
+            "x + 12"
+          ]
+        },
+        "origem": "questao",
+        "tipo": "mediatriz"
+      },
+      "nivel": "Difícil",
+      "resolucao": [
+        {
+          "explicacao": "O ponto P está na mediatriz, a reta tracejada que corta AB ao meio e forma ângulo reto com ele. Ao dobrar a figura por essa reta, o segmento PA cai sobre PB, porque A coincide com B e P fica parado. Logo, as medidas 3x − 2 e x + 12 são iguais.",
+          "expressao": "3x − 2 = x + 12",
+          "foco": "3x − 2 = x + 12",
+          "titulo": "Iguale as distâncias PA e PB"
+        },
+        {
+          "explicacao": "Subtraia x dos dois lados da igualdade. À esquerda, 3x − x = 2x; à direita, sobra apenas 12.",
+          "expressao": "2x − 2 = 12",
+          "foco": "2x − 2 = 12",
+          "titulo": "Deixe x em um só lado da igualdade"
+        },
+        {
+          "explicacao": "Some 2 aos dois lados da igualdade. Assim, 2x fica sozinho à esquerda, e à direita temos 12 + 2 = 14.",
+          "expressao": "2x = 12 + 2 = 14",
+          "foco": "12 + 2",
+          "titulo": "Desfaça a subtração de 2"
+        },
+        {
+          "explicacao": "O número 14 é o dobro de x, e não o próprio x. Divida os dois lados da igualdade por 2.",
+          "expressao": "x = 14 ÷ 2 = 7",
+          "foco": "14",
+          "titulo": "Encontre o valor de x"
+        },
+        {
+          "explicacao": "Trocando x por 7, PA = 3 · 7 − 2 = 19 e PB = 7 + 12 = 19. Como PA e PB são iguais, o valor está correto: x vale 7.",
+          "expressao": "Alternativa B — 7",
+          "foco": "7",
+          "titulo": "Confira as duas distâncias e conclua"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Cálculos"
+      ],
+      "versao": 1
+    },
+    "mat01747243": {
+      "alternativas": {
+        "A": "2 cm",
+        "B": "4 cm",
+        "C": "8 cm",
+        "D": "16 cm"
+      },
+      "aprender": "mat40102514",
+      "atualizadaEm": "2026-12-21T18:45:06.127Z",
+      "chavesAntigas": {
+        "desempenho": "geometry-material-40",
+        "prova": "geometry-material-40"
+      },
+      "correta": "B",
+      "editadaPor": "agente",
+      "enunciado": "Num triângulo equilátero, o raio da circunferência circunscrita mede 8 cm. Sabendo que R = 2r, quanto mede o raio da inscrita?",
+      "explicacao": "Como R = 2r, temos 8 = 2r e r = 4 cm.",
+      "figura": {
+        "dados": {
+          "raioExterno": "R = 8 cm",
+          "raioInterno": "r = ?"
+        },
+        "origem": "questao",
+        "tipo": "equilatero-circunferencias"
+      },
+      "nivel": "Difícil",
+      "resolucao": [
+        {
+          "explicacao": "A circunferência circunscrita é a de fora, que passa pelos três vértices; seu raio é R = 8 cm. A inscrita é a de dentro, que encosta nos três lados; seu raio é r. O enunciado informa que R = 2r, ou seja, o raio maior é o dobro do menor. Troque R por 8 cm.",
+          "expressao": "8 cm = 2r",
+          "foco": "8 cm",
+          "titulo": "Coloque o raio conhecido na relação"
+        },
+        {
+          "explicacao": "Se 8 cm é o dobro de r, então r é a metade de 8 cm. Por isso, divida os dois lados da igualdade por 2.",
+          "expressao": "r = 8 cm ÷ 2 = 4 cm",
+          "foco": "8 cm ÷ 2",
+          "titulo": "Divida por 2 para achar o raio menor"
+        },
+        {
+          "explicacao": "O dobro de 4 cm é 8 cm, como pede a relação R = 2r. Além disso, a circunferência de dentro ficou com o raio menor, o que não aconteceria se 8 cm fossem multiplicados por 2. Logo, o raio da inscrita mede 4 cm.",
+          "expressao": "Alternativa B — 4 cm",
+          "foco": "4 cm",
+          "titulo": "Confira o dobro e conclua"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Cálculos"
+      ],
+      "versao": 1
+    },
+    "mat01750979": {
+      "alternativas": {
+        "A": "6 cm",
+        "B": "12 cm",
+        "C": "9 cm",
+        "D": "13 cm"
+      },
+      "aprender": "mat84721841",
+      "atualizadaEm": "2026-12-21T18:45:06.131Z",
+      "chavesAntigas": {
+        "desempenho": "geometry-calculation-29",
+        "prova": "geometry-calculation-29"
+      },
+      "correta": "A",
+      "editadaPor": "agente",
+      "enunciado": "A mediana inteira mede 18 cm. Calcule o trecho do baricentro ao ponto médio.",
+      "explicacao": "Do baricentro ao ponto médio há 1/3 da mediana: 18 ÷ 3 = 6 cm.",
+      "figura": {
+        "dados": {
+          "gm": "x",
+          "total": "18 cm",
+          "vg": "2 partes"
+        },
+        "origem": "questao",
+        "tipo": "baricentro"
+      },
+      "nivel": "Médio",
+      "resolucao": [
+        {
+          "explicacao": "As três medianas de um triângulo se encontram em um ponto chamado baricentro. Esse ponto divide cada mediana em dois trechos: o que sai do vértice é sempre o dobro do que chega ao ponto médio do lado. Por isso, a figura mostra 2 partes iguais no trecho de cima; o trecho de baixo, x, tem 1 parte.",
+          "expressao": "mediana = 2 partes + 1 parte",
+          "foco": "2 partes",
+          "titulo": "Entenda como o baricentro divide a mediana"
+        },
+        {
+          "explicacao": "Do vértice ao ponto médio há 2 + 1 = 3 partes iguais. Elas correspondem aos 18 cm da mediana inteira.",
+          "expressao": "3 partes = 18 cm",
+          "foco": "18 cm",
+          "titulo": "Conte as partes da mediana inteira"
+        },
+        {
+          "explicacao": "O trecho do baricentro ao ponto médio tem 1 parte. Para encontrar sua medida, reparta os 18 cm em 3 partes iguais.",
+          "expressao": "x = 18 cm ÷ 3 = 6 cm",
+          "foco": "18 cm",
+          "titulo": "Calcule uma das três partes"
+        },
+        {
+          "explicacao": "Se x mede 6 cm, o trecho de cima mede 2 · 6 cm = 12 cm, e os dois juntos dão 12 cm + 6 cm = 18 cm. O valor está de acordo com a mediana dada; o trecho pedido mede 6 cm.",
+          "expressao": "Alternativa A — 6 cm",
+          "foco": "6 cm",
+          "titulo": "Confira os dois trechos e conclua"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Cálculos"
+      ],
+      "versao": 1
+    },
+    "mat01751206": {
+      "alternativas": {
+        "A": "32°",
+        "B": "22°",
+        "C": "42°",
+        "D": "64°"
+      },
+      "aprender": "mat40025157",
+      "atualizadaEm": "2026-12-21T18:45:06.129Z",
+      "chavesAntigas": {
+        "desempenho": "geometry-calculation-25",
+        "prova": "geometry-calculation-25"
+      },
+      "correta": "A",
+      "editadaPor": "agente",
+      "enunciado": "A bissetriz divide um ângulo de 64°. Calcule x.",
+      "explicacao": "A bissetriz divide em duas partes iguais: x = 64° ÷ 2 = 32°.",
+      "figura": {
+        "dados": {
+          "partes": [
+            "x",
+            "x"
+          ],
+          "total": "64°"
+        },
+        "origem": "questao",
+        "tipo": "bissetriz"
+      },
+      "nivel": "Fácil",
+      "resolucao": [
+        {
+          "explicacao": "A bissetriz sai do vértice e divide o ângulo em dois ângulos de mesma medida. Por isso, a figura indica os dois pela mesma letra, x.",
+          "expressao": "partes do ângulo: x e x",
+          "foco": "x e x",
+          "titulo": "Reconheça os dois ângulos iguais"
+        },
+        {
+          "explicacao": "Os dois ângulos menores, juntos, formam o ângulo de 64°: x + x = 64°. Escrevendo x + x como 2x, vemos que o dobro de x é 64°.",
+          "expressao": "2x = 64°",
+          "foco": "64°",
+          "titulo": "Relacione as partes com o ângulo inteiro"
+        },
+        {
+          "explicacao": "Para encontrar apenas uma das partes, divida os dois lados da igualdade por 2. O ângulo x é a metade de 64°.",
+          "expressao": "x = 64° ÷ 2 = 32°",
+          "foco": "64°",
+          "titulo": "Reparta o ângulo ao meio"
+        },
+        {
+          "explicacao": "As duas partes recompõem o ângulo dado: 32° + 32° = 64°. Portanto, x mede 32°.",
+          "expressao": "Alternativa A — 32°",
+          "foco": "32°",
+          "rotuloFigura": false,
+          "titulo": "Confira a soma e conclua"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Cálculos"
+      ],
+      "versao": 1
+    },
+    "mat01753791": {
+      "alternativas": {
+        "A": "29°",
+        "B": "39°",
+        "C": "49°",
+        "D": "78°"
+      },
+      "aprender": "mat40025157",
+      "atualizadaEm": "2026-12-21T18:45:06.129Z",
+      "chavesAntigas": {
+        "desempenho": "geometry-calculation-26",
+        "prova": "geometry-calculation-26"
+      },
+      "correta": "B",
+      "editadaPor": "agente",
+      "enunciado": "A bissetriz divide um ângulo de 78°. Calcule x.",
+      "explicacao": "A bissetriz divide em duas partes iguais: x = 78° ÷ 2 = 39°.",
+      "figura": {
+        "dados": {
+          "partes": [
+            "x",
+            "x"
+          ],
+          "total": "78°"
+        },
+        "origem": "questao",
+        "tipo": "bissetriz"
+      },
+      "nivel": "Fácil",
+      "resolucao": [
+        {
+          "explicacao": "Bissetriz é a linha que parte do vértice e separa o ângulo em duas partes iguais. Se dobrássemos o ângulo por essa linha, uma parte cairia exatamente sobre a outra. Cada uma delas mede x.",
+          "expressao": "partes do ângulo: x e x",
+          "foco": "x e x",
+          "titulo": "Reconheça os dois ângulos iguais"
+        },
+        {
+          "explicacao": "O ângulo inteiro, de 78°, é a soma das duas partes: x + x = 78°. Como x + x = 2x, o dobro de x é 78°.",
+          "expressao": "2x = 78°",
+          "foco": "78°",
+          "titulo": "Relacione as partes com o ângulo inteiro"
+        },
+        {
+          "explicacao": "Os 78° pertencem a dois ângulos iguais. Divida por 2 os dois lados da igualdade para obter a medida de um deles.",
+          "expressao": "x = 78° ÷ 2 = 39°",
+          "foco": "78°",
+          "titulo": "Reparta o ângulo ao meio"
+        },
+        {
+          "explicacao": "Somando as partes, 39° + 39° = 78°, a medida do ângulo inteiro. Logo, x mede 39°.",
+          "expressao": "Alternativa B — 39°",
+          "foco": "39°",
+          "rotuloFigura": false,
+          "titulo": "Confira a soma e conclua"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Cálculos"
+      ],
+      "versao": 1
+    },
+    "mat01754839": {
+      "alternativas": {
+        "A": "10 cm",
+        "B": "14 cm",
+        "C": "12 cm",
+        "D": "24 cm"
+      },
+      "aprender": "mat63308870",
+      "atualizadaEm": "2026-12-21T18:45:06.129Z",
+      "chavesAntigas": {
+        "desempenho": "geometry-calculation-23",
+        "prova": "geometry-calculation-23"
+      },
+      "correta": "C",
+      "editadaPor": "agente",
+      "enunciado": "A mediana encontra o ponto médio de um lado de 24 cm. Quanto mede x?",
+      "explicacao": "A mediana divide o lado ao meio: 24 ÷ 2 = 12 cm.",
+      "figura": {
+        "dados": {
+          "partes": [
+            "x",
+            "x"
+          ],
+          "total": "24 cm"
+        },
+        "origem": "questao",
+        "tipo": "mediana"
+      },
+      "nivel": "Fácil",
+      "resolucao": [
+        {
+          "explicacao": "Ponto médio é o ponto que divide um segmento em duas partes de mesma medida. A mediana encontra o lado justamente nesse ponto; então, cada parte do lado mede x, como mostra a figura.",
+          "expressao": "partes do lado: x e x",
+          "foco": "x e x",
+          "titulo": "Reconheça as duas partes iguais"
+        },
+        {
+          "explicacao": "Uma parte mais a outra completam os 24 cm do lado: x + x = 24 cm. Os dois x juntos formam 2x.",
+          "expressao": "2x = 24 cm",
+          "foco": "24 cm",
+          "titulo": "Relacione as partes com o lado inteiro"
+        },
+        {
+          "explicacao": "Se o dobro de x é 24 cm, então x é a metade de 24 cm. Por isso, divida os dois lados da igualdade por 2.",
+          "expressao": "x = 24 cm ÷ 2 = 12 cm",
+          "foco": "24 cm",
+          "titulo": "Reparta o lado ao meio"
+        },
+        {
+          "explicacao": "As duas partes encontradas dão 12 cm + 12 cm = 24 cm, exatamente o lado dado. Assim, x mede 12 cm.",
+          "expressao": "Alternativa C — 12 cm",
+          "foco": "12 cm",
+          "titulo": "Confira a soma e conclua"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Cálculos"
+      ],
+      "versao": 1
+    },
+    "mat01758800": {
+      "alternativas": {
+        "A": "6 cm",
+        "B": "4 cm",
+        "C": "8 cm",
+        "D": "12 cm"
+      },
+      "aprender": "mat63308870",
+      "atualizadaEm": "2026-12-21T18:45:06.129Z",
+      "chavesAntigas": {
+        "desempenho": "geometry-calculation-21",
+        "prova": "geometry-calculation-21"
+      },
+      "correta": "A",
+      "editadaPor": "agente",
+      "enunciado": "A mediana encontra o ponto médio de um lado de 12 cm. Quanto mede x?",
+      "explicacao": "A mediana divide o lado ao meio: 12 ÷ 2 = 6 cm.",
+      "figura": {
+        "dados": {
+          "partes": [
+            "x",
+            "x"
+          ],
+          "total": "12 cm"
+        },
+        "origem": "questao",
+        "tipo": "mediana"
+      },
+      "nivel": "Fácil",
+      "resolucao": [
+        {
+          "explicacao": "O ponto médio é o ponto que fica exatamente no meio do lado. Como a mediana chega a esse ponto, ela separa o lado em duas partes de mesma medida, as duas indicadas por x na figura.",
+          "expressao": "partes do lado: x e x",
+          "foco": "x e x",
+          "titulo": "Reconheça as duas partes iguais"
+        },
+        {
+          "explicacao": "As duas partes juntas formam o lado de 12 cm: x + x = 12 cm. Escrevendo x + x como 2x, vemos que o dobro de x é 12 cm.",
+          "expressao": "2x = 12 cm",
+          "foco": "12 cm",
+          "titulo": "Relacione as partes com o lado inteiro"
+        },
+        {
+          "explicacao": "Para encontrar só uma das partes, divida os dois lados da igualdade por 2. Assim, x é a metade de 12 cm.",
+          "expressao": "x = 12 cm ÷ 2 = 6 cm",
+          "foco": "12 cm",
+          "titulo": "Reparta o lado ao meio"
+        },
+        {
+          "explicacao": "Duas partes de 6 cm recompõem o lado: 6 cm + 6 cm = 12 cm. Portanto, x mede 6 cm.",
+          "expressao": "Alternativa A — 6 cm",
+          "foco": "6 cm",
+          "titulo": "Confira a soma e conclua"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Cálculos"
+      ],
+      "versao": 1
+    },
+    "mat01760403": {
+      "alternativas": {
+        "A": "45°",
+        "B": "65°",
+        "C": "110°",
+        "D": "55°"
+      },
+      "aprender": "mat40025157",
+      "atualizadaEm": "2026-12-21T18:45:06.131Z",
+      "chavesAntigas": {
+        "desempenho": "geometry-calculation-28",
+        "prova": "geometry-calculation-28"
+      },
+      "correta": "D",
+      "editadaPor": "agente",
+      "enunciado": "A bissetriz divide um ângulo de 110°. Calcule x.",
+      "explicacao": "A bissetriz divide em duas partes iguais: x = 110° ÷ 2 = 55°.",
+      "figura": {
+        "dados": {
+          "partes": [
+            "x",
+            "x"
+          ],
+          "total": "110°"
+        },
+        "origem": "questao",
+        "tipo": "bissetriz"
+      },
+      "nivel": "Fácil",
+      "resolucao": [
+        {
+          "explicacao": "A bissetriz divide um ângulo em duas partes de mesma medida. Isso vale também quando o ângulo é maior que 90°, como neste caso. As duas partes estão indicadas por x na figura.",
+          "expressao": "partes do ângulo: x e x",
+          "foco": "x e x",
+          "titulo": "Reconheça os dois ângulos iguais"
+        },
+        {
+          "explicacao": "As duas partes, lado a lado, formam o ângulo de 110°: x + x = 110°. Como são duas medidas iguais a x, podemos escrever 2x.",
+          "expressao": "2x = 110°",
+          "foco": "110°",
+          "titulo": "Relacione as partes com o ângulo inteiro"
+        },
+        {
+          "explicacao": "Os 110° são a medida das duas partes juntas, e x é apenas uma delas. Divida os dois lados da igualdade por 2.",
+          "expressao": "x = 110° ÷ 2 = 55°",
+          "foco": "110°",
+          "titulo": "Reparta o ângulo ao meio"
+        },
+        {
+          "explicacao": "De fato, 55° + 55° = 110°, que é o ângulo inteiro. Então, x mede 55°.",
+          "expressao": "Alternativa D — 55°",
+          "foco": "55°",
+          "rotuloFigura": false,
+          "titulo": "Confira a soma e conclua"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Cálculos"
+      ],
+      "versao": 1
+    },
+    "mat01760938": {
+      "alternativas": {
+        "A": "Altura",
+        "B": "Mediana",
+        "C": "Bissetriz",
+        "D": "Mediatriz"
+      },
+      "aprender": "mat76133378",
+      "atualizadaEm": "2026-12-21T18:45:06.121Z",
+      "chavesAntigas": {
+        "desempenho": "Geometria — 8º ano|||Capítulo 9 — Segmentos e pontos notáveis nos triângulos|||Segmentos e pontos notáveis nos triângulos|||O segmento que liga um vértice ao ponto médio do lado oposto é a:",
+        "prova": "O segmento que liga um vértice ao ponto médio do lado oposto é a:"
+      },
+      "correta": "B",
+      "editadaPor": "agente",
+      "enunciado": "O segmento que liga um vértice ao ponto médio do lado oposto é a:",
+      "explicacao": "Mediana parte do vértice e termina no ponto médio do lado oposto.",
+      "figura": {
+        "origem": "modelo",
+        "tipo": "triangulo-segmentos"
+      },
+      "nivel": "Fácil",
+      "resolucao": [
+        {
+          "explicacao": "O segmento começa em um vértice e termina no lado oposto, que é o lado que não passa por esse vértice. A chegada acontece no ponto médio, o ponto que divide o lado em duas partes de mesma medida. Na figura, o lado de 12 cm fica dividido em duas partes de 6 cm.",
+          "expressao": "6 cm + 6 cm = 12 cm",
+          "foco": "6 cm + 6 cm",
+          "titulo": "Siga o segmento de uma ponta à outra"
+        },
+        {
+          "explicacao": "O enunciado não diz que o segmento forma 90° com o lado nem que divide o ângulo do vértice em duas partes iguais. A única exigência sobre a chegada é que ela aconteça no meio do lado.",
+          "expressao": "chegada no meio, com qualquer ângulo",
+          "foco": "qualquer ângulo",
+          "titulo": "Veja o que a descrição não exige"
+        },
+        {
+          "explicacao": "O segmento que vai de um vértice ao ponto médio do lado oposto é a mediana. O nome parecido pode confundir, mas a mediatriz é outra linha: ela também passa pelo meio do lado, só que precisa formar 90° com ele e não precisa passar por um vértice.",
+          "expressao": "Alternativa B — Mediana",
+          "foco": "Mediana",
+          "titulo": "Dê o nome ao segmento"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Conceitos"
+      ],
+      "versao": 1
+    },
+    "mat01761087": {
+      "alternativas": {
+        "A": "Ortocentro",
+        "B": "Baricentro",
+        "C": "Circuncentro",
+        "D": "Incentro"
+      },
+      "aprender": "mat15467887",
+      "atualizadaEm": "2026-12-21T18:45:06.126Z",
+      "chavesAntigas": {
+        "desempenho": "geometry-material-17",
+        "prova": "geometry-material-17"
+      },
+      "correta": "C",
+      "editadaPor": "agente",
+      "enunciado": "Qual ponto notável é equidistante dos três vértices?",
+      "explicacao": "O circuncentro é o encontro das mediatrizes e o centro da circunferência circunscrita.",
+      "figura": {
+        "origem": "modelo",
+        "tipo": "triangulo-centros"
+      },
+      "nivel": "Difícil",
+      "resolucao": [
+        {
+          "explicacao": "Equidistante significa estar à mesma distância. Se P é o ponto procurado, então suas distâncias aos três vértices são iguais.",
+          "expressao": "PA = PB = PC",
+          "foco": "PA = PB = PC",
+          "titulo": "Interprete a palavra equidistante"
+        },
+        {
+          "explicacao": "Pontos da mediatriz de um lado ficam à mesma distância das extremidades desse lado. Assim, P deve estar no encontro das mediatrizes dos três lados.",
+          "expressao": "encontro das mediatrizes",
+          "foco": "mediatrizes",
+          "titulo": "Relacione a propriedade às mediatrizes"
+        },
+        {
+          "explicacao": "O encontro das mediatrizes chama-se circuncentro. Ele é o centro da circunferência que passa pelos três vértices.",
+          "expressao": "Alternativa C — Circuncentro",
+          "foco": "Circuncentro",
+          "titulo": "Dê o nome ao ponto"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Conceitos"
+      ],
+      "versao": 1
+    },
+    "mat01761405": {
+      "alternativas": {
+        "A": "5",
+        "B": "9",
+        "C": "7",
+        "D": "14"
+      },
+      "aprender": "mat98952076",
+      "atualizadaEm": "2026-12-21T18:45:06.131Z",
+      "chavesAntigas": {
+        "desempenho": "geometry-calculation-39",
+        "prova": "geometry-calculation-39"
+      },
+      "correta": "C",
+      "editadaPor": "agente",
+      "enunciado": "O ponto P está na mediatriz de AB, portanto PA = PB. Calcule x.",
+      "explicacao": "Iguale as distâncias: 4x − 5 = 2x + 9. Resolvendo a equação, x = 7.",
+      "figura": {
+        "dados": {
+          "distancias": [
+            "4x − 5",
+            "2x + 9"
+          ]
+        },
+        "origem": "questao",
+        "tipo": "mediatriz"
+      },
+      "nivel": "Difícil",
+      "resolucao": [
+        {
+          "explicacao": "A mediatriz é a reta tracejada: ela passa pelo meio de AB e forma ângulo reto com esse segmento. Ela funciona como uma linha de dobra que leva A até B sem mover P; por isso, PA e PB têm a mesma medida. Iguale, então, as expressões 4x − 5 e 2x + 9.",
+          "expressao": "4x − 5 = 2x + 9",
+          "foco": "4x − 5 = 2x + 9",
+          "titulo": "Iguale as distâncias PA e PB"
+        },
+        {
+          "explicacao": "Há 2x do lado direito. Subtraia 2x dos dois lados da igualdade: à esquerda, 4x − 2x = 2x; à direita, resta 9.",
+          "expressao": "2x − 5 = 9",
+          "foco": "2x − 5 = 9",
+          "titulo": "Deixe x em um só lado da igualdade"
+        },
+        {
+          "explicacao": "Some 5 aos dois lados da igualdade. Com isso, 2x fica sozinho e passa a ser igual a 9 + 5 = 14.",
+          "expressao": "2x = 9 + 5 = 14",
+          "foco": "9 + 5",
+          "titulo": "Desfaça a subtração de 5"
+        },
+        {
+          "explicacao": "Se o dobro de x é 14, então x é a metade de 14. Divida os dois lados da igualdade por 2.",
+          "expressao": "x = 14 ÷ 2 = 7",
+          "foco": "14",
+          "titulo": "Encontre o valor de x"
+        },
+        {
+          "explicacao": "Para x = 7, PA = 4 · 7 − 5 = 23 e PB = 2 · 7 + 9 = 23. As duas distâncias coincidem, então x vale 7.",
+          "expressao": "Alternativa C — 7",
+          "foco": "7",
+          "titulo": "Confira as duas distâncias e conclua"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Cálculos"
+      ],
+      "versao": 1
+    },
+    "mat01766194": {
+      "alternativas": {
+        "A": "Sempre no centro",
+        "B": "No ponto médio da hipotenusa",
+        "C": "Fora do triângulo",
+        "D": "Em um vértice agudo"
+      },
+      "aprender": "mat19183107",
+      "atualizadaEm": "2026-12-21T18:45:06.126Z",
+      "chavesAntigas": {
+        "desempenho": "geometry-material-18",
+        "prova": "geometry-material-18"
+      },
+      "correta": "C",
+      "editadaPor": "agente",
+      "enunciado": "Onde fica o ortocentro de um triângulo obtusângulo?",
+      "explicacao": "No obtusângulo, é necessário prolongar alturas; o encontro ocorre fora da figura.",
+      "figura": {
+        "origem": "modelo",
+        "tipo": "triangulo-centros"
+      },
+      "nivel": "Difícil",
+      "resolucao": [
+        {
+          "explicacao": "O ortocentro é o encontro das três alturas. Cada altura forma 90° com o lado oposto ou com a continuação desse lado.",
+          "expressao": "ortocentro = encontro das alturas",
+          "foco": "alturas",
+          "titulo": "Retome a definição de ortocentro"
+        },
+        {
+          "explicacao": "Como existe um ângulo maior que 90°, duas alturas só alcançam os lados opostos quando esses lados são prolongados. Por isso, essas alturas seguem para fora da figura.",
+          "expressao": "alturas nos prolongamentos",
+          "foco": "prolongamentos",
+          "titulo": "Observe o que ocorre no obtusângulo"
+        },
+        {
+          "explicacao": "As alturas se cruzam na região externa do triângulo. Portanto, o ortocentro do triângulo obtusângulo fica fora.",
+          "expressao": "Alternativa C — Fora do triângulo",
+          "foco": "Fora do triângulo",
+          "titulo": "Localize o encontro"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Conceitos"
+      ],
+      "versao": 1
+    },
+    "mat01768480": {
+      "alternativas": {
+        "A": "Nunca coincidem",
+        "B": "Coincidem em cada direção",
+        "C": "Existem apenas duas",
+        "D": "São sempre paralelas"
+      },
+      "aprender": "mat68899974",
+      "atualizadaEm": "2026-12-21T18:45:06.122Z",
+      "chavesAntigas": {
+        "desempenho": "Geometria — 8º ano|||Capítulo 9 — Segmentos e pontos notáveis nos triângulos|||Segmentos e pontos notáveis nos triângulos|||No triângulo equilátero, mediana, altura, bissetriz e mediatriz:",
+        "prova": "No triângulo equilátero, mediana, altura, bissetriz e mediatriz:"
+      },
+      "correta": "B",
+      "editadaPor": "agente",
+      "enunciado": "No triângulo equilátero, mediana, altura, bissetriz e mediatriz:",
+      "explicacao": "A simetria do equilátero faz esses quatro segmentos coincidirem em cada vértice.",
+      "figura": {
+        "origem": "modelo",
+        "tipo": "mediatriz"
+      },
+      "nivel": "Médio",
+      "resolucao": [
+        {
+          "explicacao": "Como os três lados e os três ângulos são iguais, uma linha traçada de um vértice ao meio do lado oposto divide o triângulo em duas partes iguais.",
+          "expressao": "duas partes iguais",
+          "foco": "partes iguais",
+          "titulo": "Observe a simetria do triângulo equilátero"
+        },
+        {
+          "explicacao": "Ela chega ao ponto médio, divide o ângulo do vértice ao meio e forma 90° com o lado oposto. Portanto, funciona ao mesmo tempo como mediana, bissetriz, altura e mediatriz.",
+          "expressao": "ponto médio, ângulos iguais e 90°",
+          "foco": "90°",
+          "titulo": "Identifique as propriedades dessa linha"
+        },
+        {
+          "explicacao": "A mesma simetria existe nas três direções do triângulo equilátero. Assim, as quatro linhas ficam sobre a mesma reta em cada direção.",
+          "expressao": "Alternativa B — Coincidem em cada direção",
+          "foco": "Coincidem em cada direção",
+          "titulo": "Estenda a conclusão aos três vértices"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Conceitos"
+      ],
+      "versao": 1
+    },
+    "mat01768698": {
+      "alternativas": {
+        "A": "7",
+        "B": "11",
+        "C": "18",
+        "D": "9"
+      },
+      "aprender": "mat98952076",
+      "atualizadaEm": "2026-12-21T18:45:06.131Z",
+      "chavesAntigas": {
+        "desempenho": "geometry-calculation-40",
+        "prova": "geometry-calculation-40"
+      },
+      "correta": "D",
+      "editadaPor": "agente",
+      "enunciado": "O ponto P está na mediatriz de AB, portanto PA = PB. Calcule x.",
+      "explicacao": "Iguale as distâncias: 5x − 8 = 3x + 10. Resolvendo a equação, x = 9.",
+      "figura": {
+        "dados": {
+          "distancias": [
+            "5x − 8",
+            "3x + 10"
+          ]
+        },
+        "origem": "questao",
+        "tipo": "mediatriz"
+      },
+      "nivel": "Difícil",
+      "resolucao": [
+        {
+          "explicacao": "A reta tracejada é a mediatriz de AB: ela corta AB ao meio, formando ângulo reto. Se a figura for dobrada por ela, A encontra B, P continua no mesmo lugar e PA se sobrepõe a PB. Portanto, 5x − 8 e 3x + 10 são medidas iguais.",
+          "expressao": "5x − 8 = 3x + 10",
+          "foco": "5x − 8 = 3x + 10",
+          "titulo": "Iguale as distâncias PA e PB"
+        },
+        {
+          "explicacao": "Subtraia 3x dos dois lados da igualdade. À esquerda, 5x − 3x = 2x; à direita, fica somente 10.",
+          "expressao": "2x − 8 = 10",
+          "foco": "2x − 8 = 10",
+          "titulo": "Deixe x em um só lado da igualdade"
+        },
+        {
+          "explicacao": "Some 8 aos dois lados da igualdade. À esquerda sobra 2x, e à direita temos 10 + 8 = 18.",
+          "expressao": "2x = 10 + 8 = 18",
+          "foco": "10 + 8",
+          "titulo": "Desfaça a subtração de 8"
+        },
+        {
+          "explicacao": "Cuidado: 18 é o valor de 2x. Para chegar a x, divida os dois lados da igualdade por 2.",
+          "expressao": "x = 18 ÷ 2 = 9",
+          "foco": "18",
+          "titulo": "Encontre o valor de x"
+        },
+        {
+          "explicacao": "Usando x = 9, PA = 5 · 9 − 8 = 37 e PB = 3 · 9 + 10 = 37. As medidas são iguais, como deve ocorrer na mediatriz. Logo, x vale 9.",
+          "expressao": "Alternativa D — 9",
+          "foco": "9",
+          "titulo": "Confira as duas distâncias e conclua"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Cálculos"
+      ],
+      "versao": 1
+    },
+    "mat01772512": {
+      "alternativas": {
+        "A": "12 cm",
+        "B": "16 cm",
+        "C": "18 cm",
+        "D": "24 cm"
+      },
+      "aprender": "mat84721841",
+      "atualizadaEm": "2026-12-21T18:45:06.127Z",
+      "chavesAntigas": {
+        "desempenho": "geometry-material-36",
+        "prova": "geometry-material-36"
+      },
+      "correta": "C",
+      "editadaPor": "agente",
+      "enunciado": "O trecho do baricentro ao ponto médio mede 6 cm. Qual é o comprimento total da mediana?",
+      "explicacao": "Esse trecho corresponde a 1/3 da mediana. Logo, a mediana mede 3 × 6 = 18 cm.",
+      "figura": {
+        "dados": {
+          "gm": "6 cm",
+          "vg": "2 partes"
+        },
+        "origem": "questao",
+        "tipo": "baricentro"
+      },
+      "nivel": "Médio",
+      "resolucao": [
+        {
+          "explicacao": "O baricentro é o ponto em que as três medianas do triângulo se encontram. Em todo triângulo, o trecho da mediana entre o vértice e o baricentro é o dobro do trecho entre o baricentro e o ponto médio do lado. Então, o primeiro tem 2 partes iguais e o segundo tem 1 parte.",
+          "expressao": "mediana = 2 partes + 1 parte",
+          "foco": "2 partes",
+          "titulo": "Entenda como o baricentro divide a mediana"
+        },
+        {
+          "explicacao": "O trecho dado, do baricentro ao ponto médio, é 1 parte e mede 6 cm. A mediana inteira tem 2 + 1 = 3 partes iguais a essa; por isso, multiplique 6 cm por 3.",
+          "expressao": "mediana = 3 · 6 cm = 18 cm",
+          "foco": "6 cm",
+          "titulo": "Calcule as três partes juntas"
+        },
+        {
+          "explicacao": "Tirando os 6 cm da mediana, sobram 18 cm − 6 cm = 12 cm para o trecho junto ao vértice, que é mesmo o dobro de 6 cm. Assim, o comprimento total da mediana é 18 cm.",
+          "expressao": "Alternativa C — 18 cm",
+          "foco": "18 cm",
+          "titulo": "Confira os dois trechos e conclua"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Cálculos"
+      ],
+      "versao": 1
+    },
+    "mat01773274": {
+      "alternativas": {
+        "A": "7 cm",
+        "B": "10,5 cm",
+        "C": "18 cm",
+        "D": "14 cm"
+      },
+      "aprender": "mat84721841",
+      "atualizadaEm": "2026-12-21T18:45:06.131Z",
+      "chavesAntigas": {
+        "desempenho": "geometry-calculation-32",
+        "prova": "geometry-calculation-32"
+      },
+      "correta": "D",
+      "editadaPor": "agente",
+      "enunciado": "A mediana inteira mede 21 cm. Calcule o trecho do vértice ao baricentro.",
+      "explicacao": "Do vértice ao baricentro há 2/3 da mediana: 21 × 2 ÷ 3 = 14 cm.",
+      "figura": {
+        "dados": {
+          "gm": "1 parte",
+          "total": "21 cm",
+          "vg": "x"
+        },
+        "origem": "questao",
+        "tipo": "baricentro"
+      },
+      "nivel": "Médio",
+      "resolucao": [
+        {
+          "explicacao": "O baricentro é o ponto em que as três medianas do triângulo se encontram. Em qualquer triângulo, ele divide a mediana em um trecho maior, junto ao vértice, e um menor, até o ponto médio do lado. O maior é o dobro do menor; por isso, o trecho x tem 2 partes iguais, e o outro tem 1 parte.",
+          "expressao": "mediana = 2 partes + 1 parte",
+          "foco": "mediana",
+          "titulo": "Entenda como o baricentro divide a mediana"
+        },
+        {
+          "explicacao": "Ao todo, a mediana tem 2 + 1 = 3 partes iguais, e seu comprimento é 21 cm.",
+          "expressao": "3 partes = 21 cm",
+          "foco": "21 cm",
+          "titulo": "Conte as partes da mediana inteira"
+        },
+        {
+          "explicacao": "Divida 21 cm por 3 para encontrar cada parte. Esse é o comprimento do trecho menor, do baricentro ao ponto médio.",
+          "expressao": "1 parte = 21 cm ÷ 3 = 7 cm",
+          "foco": "21 cm",
+          "titulo": "Descubra quanto mede uma parte"
+        },
+        {
+          "explicacao": "O trecho x é o maior e tem 2 partes de 7 cm. Multiplique 7 cm por 2.",
+          "expressao": "x = 2 · 7 cm = 14 cm",
+          "foco": "7 cm",
+          "titulo": "Calcule o trecho junto ao vértice"
+        },
+        {
+          "explicacao": "O trecho maior e o menor somam 14 cm + 7 cm = 21 cm, o comprimento da mediana inteira. Assim, do vértice ao baricentro há 14 cm.",
+          "expressao": "Alternativa D — 14 cm",
+          "foco": "14 cm",
+          "titulo": "Confira a soma dos trechos e conclua"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Cálculos"
+      ],
+      "versao": 1
+    },
+    "mat01774401": {
+      "alternativas": {
+        "A": "Altura",
+        "B": "Mediana",
+        "C": "Bissetriz",
+        "D": "Diagonal"
+      },
+      "aprender": "mat76133378",
+      "atualizadaEm": "2026-12-21T18:45:06.121Z",
+      "chavesAntigas": {
+        "desempenho": "Geometria — 8º ano|||Capítulo 9 — Segmentos e pontos notáveis nos triângulos|||Segmentos e pontos notáveis nos triângulos|||O segmento que parte de um vértice e forma 90° com o lado oposto é a:",
+        "prova": "O segmento que parte de um vértice e forma 90° com o lado oposto é a:"
+      },
+      "correta": "A",
+      "editadaPor": "agente",
+      "enunciado": "O segmento que parte de um vértice e forma 90° com o lado oposto é a:",
+      "explicacao": "A altura é perpendicular ao lado oposto ou ao seu prolongamento.",
+      "figura": {
+        "dados": {
+          "nome": "?",
+          "rotulo": "90°"
+        },
+        "origem": "questao",
+        "tipo": "triangulo-altura"
+      },
+      "nivel": "Fácil",
+      "resolucao": [
+        {
+          "explicacao": "Na figura, o segmento tracejado sai do vértice A e chega ao lado oposto, BC, formando um ângulo de 90°. Duas linhas que formam 90° são chamadas de perpendiculares.",
+          "expressao": "de A até BC, formando 90°",
+          "foco": "90°",
+          "titulo": "Observe a saída e a chegada do segmento"
+        },
+        {
+          "explicacao": "Imagine outro segmento, inclinado, também saindo de A e chegando a BC. Ele seria o lado em frente aos 90° de um triângulo retângulo, que é sempre o maior lado. Por isso, o segmento perpendicular é o caminho mais curto: seu comprimento é a distância do vértice A até a reta BC.",
+          "expressao": "menor caminho de A até a reta BC",
+          "foco": "menor caminho",
+          "titulo": "Descubra o que esse segmento mede"
+        },
+        {
+          "explicacao": "Com BC como base, essa distância diz quanto o vértice A está acima dela. Por isso, o segmento é chamado de altura. A mediana e a bissetriz também saem de um vértice, mas são definidas por outra condição: a mediana chega ao meio do lado, e a bissetriz divide o ângulo em partes iguais. Nenhuma delas precisa formar 90° com o lado.",
+          "expressao": "Alternativa A — Altura",
+          "foco": "Altura",
+          "titulo": "Dê o nome ao segmento"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Conceitos"
+      ],
+      "versao": 1
+    },
+    "mat01774928": {
+      "alternativas": {
+        "A": "Ortocentro",
+        "B": "Incentro",
+        "C": "Baricentro",
+        "D": "Circuncentro"
+      },
+      "aprender": "mat40258156",
+      "atualizadaEm": "2026-12-21T18:45:06.121Z",
+      "chavesAntigas": {
+        "desempenho": "Geometria — 8º ano|||Capítulo 9 — Segmentos e pontos notáveis nos triângulos|||Segmentos e pontos notáveis nos triângulos|||O encontro das três alturas é o:",
+        "prova": "O encontro das três alturas é o:"
+      },
+      "correta": "A",
+      "editadaPor": "agente",
+      "enunciado": "O encontro das três alturas é o:",
+      "explicacao": "As alturas, ou seus prolongamentos, encontram-se no ortocentro.",
+      "figura": {
+        "origem": "modelo",
+        "tipo": "triangulo-segmentos"
+      },
+      "nivel": "Fácil",
+      "resolucao": [
+        {
+          "explicacao": "A altura sai de um vértice e forma 90° com a reta que contém o lado oposto.",
+          "expressao": "altura → 90°",
+          "foco": "90°",
+          "titulo": "Retome o que é uma altura"
+        },
+        {
+          "explicacao": "Todo triângulo possui três alturas, e as retas que as contêm passam por um mesmo ponto.",
+          "expressao": "encontro das três alturas",
+          "foco": "três alturas",
+          "titulo": "Identifique o ponto comum"
+        },
+        {
+          "explicacao": "O encontro das alturas chama-se ortocentro. A palavra \"orto\" ajuda a lembrar os ângulos retos formados pelas alturas.",
+          "expressao": "Alternativa A — Ortocentro",
+          "foco": "Ortocentro",
+          "titulo": "Dê o nome ao encontro"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Conceitos"
+      ],
+      "versao": 1
+    },
+    "mat01777368": {
+      "alternativas": {
+        "A": "Incentro",
+        "B": "Baricentro",
+        "C": "Circuncentro",
+        "D": "Ortocentro"
+      },
+      "aprender": "mat91402900",
+      "atualizadaEm": "2026-12-21T18:45:06.126Z",
+      "chavesAntigas": {
+        "desempenho": "geometry-material-15",
+        "prova": "geometry-material-15"
+      },
+      "correta": "B",
+      "editadaPor": "agente",
+      "enunciado": "O ponto de encontro das três medianas é chamado:",
+      "explicacao": "As medianas concorrem no baricentro, que divide cada uma na razão 2:1.",
+      "figura": {
+        "origem": "modelo",
+        "tipo": "triangulo-baricentro"
+      },
+      "nivel": "Médio",
+      "resolucao": [
+        {
+          "explicacao": "A mediana liga um vértice ao ponto médio do lado oposto. O triângulo possui três medianas, uma para cada vértice.",
+          "expressao": "vértice → ponto médio",
+          "foco": "ponto médio",
+          "titulo": "Identifique as linhas citadas"
+        },
+        {
+          "explicacao": "As três medianas passam por um mesmo ponto, que também é o centro de equilíbrio do triângulo.",
+          "expressao": "encontro das medianas",
+          "foco": "medianas",
+          "titulo": "Localize o ponto comum"
+        },
+        {
+          "explicacao": "O encontro das três medianas chama-se baricentro.",
+          "expressao": "Alternativa B — Baricentro",
+          "foco": "Baricentro",
+          "titulo": "Dê o nome ao encontro"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Conceitos"
+      ],
+      "versao": 1
+    },
+    "mat01779955": {
+      "alternativas": {
+        "A": "5",
+        "B": "6",
+        "C": "7",
+        "D": "11"
+      },
+      "aprender": "mat83006689",
+      "atualizadaEm": "2026-12-21T18:45:06.127Z",
+      "chavesAntigas": {
+        "desempenho": "geometry-material-38",
+        "prova": "geometry-material-38"
+      },
+      "correta": "C",
+      "editadaPor": "agente",
+      "enunciado": "O incentro I está a igual distância dos três lados. Se duas dessas distâncias medem x + 2 e 9 cm, quanto vale x?",
+      "explicacao": "As distâncias do incentro aos lados são iguais: x + 2 = 9, então x = 7.",
+      "figura": {
+        "dados": {
+          "distancias": [
+            "x + 2",
+            "9 cm"
+          ]
+        },
+        "origem": "questao",
+        "tipo": "incentro-distancias"
+      },
+      "nivel": "Difícil",
+      "resolucao": [
+        {
+          "explicacao": "O incentro é o encontro das três bissetrizes, as linhas que dividem cada ângulo do triângulo ao meio. Dobrando o ângulo pela bissetriz, um lado cai sobre o outro; por isso, cada ponto dela fica à mesma distância dos dois lados. Como I está nas três bissetrizes, suas distâncias aos três lados são iguais. Então, x + 2 e 9 representam a mesma medida, em centímetros.",
+          "expressao": "x + 2 = 9",
+          "foco": "x + 2 = 9",
+          "titulo": "Iguale as duas distâncias"
+        },
+        {
+          "explicacao": "À esquerda, 2 está somado a x. Subtraia 2 dos dois lados da igualdade: ela continua verdadeira, e sobra apenas x.",
+          "expressao": "x = 9 − 2 = 7",
+          "foco": "9 − 2",
+          "titulo": "Deixe x sozinho na igualdade"
+        },
+        {
+          "explicacao": "Trocando x por 7, a primeira distância fica 7 + 2 = 9 cm, igual à outra distância dada. Logo, x vale 7.",
+          "expressao": "Alternativa C — 7",
+          "foco": "7",
+          "titulo": "Confira as distâncias e conclua"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Cálculos"
+      ],
+      "versao": 1
+    },
+    "mat01780484": {
+      "alternativas": {
+        "A": "No ponto médio da hipotenusa",
+        "B": "No vértice do ângulo reto",
+        "C": "Sempre fora do triângulo",
+        "D": "No incentro"
+      },
+      "aprender": "mat19183107",
+      "atualizadaEm": "2026-12-21T18:45:06.122Z",
+      "chavesAntigas": {
+        "desempenho": "Geometria — 8º ano|||Capítulo 9 — Segmentos e pontos notáveis nos triângulos|||Segmentos e pontos notáveis nos triângulos|||Em um triângulo retângulo, onde fica o ortocentro?",
+        "prova": "Em um triângulo retângulo, onde fica o ortocentro?"
+      },
+      "correta": "B",
+      "editadaPor": "agente",
+      "enunciado": "Em um triângulo retângulo, onde fica o ortocentro?",
+      "explicacao": "Os dois catetos já são alturas e se encontram no vértice do ângulo de 90°.",
+      "figura": {
+        "origem": "modelo",
+        "tipo": "triangulo-centros"
+      },
+      "nivel": "Médio",
+      "resolucao": [
+        {
+          "explicacao": "O ortocentro é o ponto em que as três alturas se encontram. Cada altura forma 90° com o lado oposto ou com sua continuação.",
+          "expressao": "ortocentro = encontro das alturas",
+          "foco": "alturas",
+          "titulo": "Retome a definição de ortocentro"
+        },
+        {
+          "explicacao": "Os dois lados que formam o ângulo reto já são perpendiculares. Por isso, cada um deles também funciona como uma altura.",
+          "expressao": "dois lados = duas alturas",
+          "foco": "duas alturas",
+          "titulo": "Observe o triângulo retângulo"
+        },
+        {
+          "explicacao": "Esses dois lados se encontram justamente no vértice do ângulo de 90°. Portanto, é ali que fica o ortocentro.",
+          "expressao": "Alternativa B — No vértice do ângulo reto",
+          "foco": "vértice do ângulo reto",
+          "titulo": "Localize o encontro"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Conceitos"
+      ],
+      "versao": 1
+    },
+    "mat01784137": {
+      "alternativas": {
+        "A": "Circuncentro",
+        "B": "Incentro",
+        "C": "Baricentro",
+        "D": "Ortocentro"
+      },
+      "aprender": "mat15467887",
+      "atualizadaEm": "2026-12-21T18:45:06.122Z",
+      "chavesAntigas": {
+        "desempenho": "Geometria — 8º ano|||Capítulo 9 — Segmentos e pontos notáveis nos triângulos|||Segmentos e pontos notáveis nos triângulos|||Qual ponto notável está à mesma distância dos três vértices?",
+        "prova": "Qual ponto notável está à mesma distância dos três vértices?"
+      },
+      "correta": "A",
+      "editadaPor": "agente",
+      "enunciado": "Qual ponto notável está à mesma distância dos três vértices?",
+      "explicacao": "O circuncentro é o centro da circunferência que passa pelos três vértices.",
+      "figura": {
+        "origem": "modelo",
+        "tipo": "triangulo-segmentos"
+      },
+      "nivel": "Médio",
+      "resolucao": [
+        {
+          "explicacao": "Estar à mesma distância dos três vértices significa que os segmentos até eles têm a mesma medida.",
+          "expressao": "PA = PB = PC",
+          "foco": "PA = PB = PC",
+          "titulo": "Traduza a condição dada"
+        },
+        {
+          "explicacao": "Todo ponto da mediatriz de um lado fica à mesma distância das extremidades desse lado. Assim, o ponto procurado está no encontro das mediatrizes dos três lados.",
+          "expressao": "encontro das mediatrizes",
+          "foco": "mediatrizes",
+          "titulo": "Relacione essa condição às mediatrizes"
+        },
+        {
+          "explicacao": "O encontro das mediatrizes chama-se circuncentro. Ele é o centro da circunferência que passa pelos três vértices.",
+          "expressao": "Alternativa A — Circuncentro",
+          "foco": "Circuncentro",
+          "titulo": "Dê o nome ao ponto"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Conceitos"
+      ],
+      "versao": 1
+    },
+    "mat01785487": {
+      "alternativas": {
+        "A": "7 cm",
+        "B": "9 cm",
+        "C": "11 cm",
+        "D": "18 cm"
+      },
+      "aprender": "mat63308870",
+      "atualizadaEm": "2026-12-21T18:45:06.129Z",
+      "chavesAntigas": {
+        "desempenho": "geometry-calculation-22",
+        "prova": "geometry-calculation-22"
+      },
+      "correta": "B",
+      "editadaPor": "agente",
+      "enunciado": "A mediana encontra o ponto médio de um lado de 18 cm. Quanto mede x?",
+      "explicacao": "A mediana divide o lado ao meio: 18 ÷ 2 = 9 cm.",
+      "figura": {
+        "dados": {
+          "partes": [
+            "x",
+            "x"
+          ],
+          "total": "18 cm"
+        },
+        "origem": "questao",
+        "tipo": "mediana"
+      },
+      "nivel": "Fácil",
+      "resolucao": [
+        {
+          "explicacao": "A mediana chega ao ponto médio do lado, que está à mesma distância das duas pontas desse lado. Por isso, as duas partes formadas são iguais, e a figura usa a mesma letra, x, para cada uma.",
+          "expressao": "partes do lado: x e x",
+          "foco": "x e x",
+          "titulo": "Reconheça as duas partes iguais"
+        },
+        {
+          "explicacao": "O lado inteiro mede 18 cm e é formado pelas duas partes: x + x = 18 cm. Como x + x = 2x, o dobro de x é 18 cm.",
+          "expressao": "2x = 18 cm",
+          "foco": "18 cm",
+          "titulo": "Relacione as partes com o lado inteiro"
+        },
+        {
+          "explicacao": "Os 18 cm correspondem a duas partes de mesma medida. Divida por 2 os dois lados da igualdade para obter uma delas.",
+          "expressao": "x = 18 cm ÷ 2 = 9 cm",
+          "foco": "18 cm",
+          "titulo": "Reparta o lado ao meio"
+        },
+        {
+          "explicacao": "Somando as duas partes, 9 cm + 9 cm = 18 cm, a medida do lado inteiro. Logo, x mede 9 cm.",
+          "expressao": "Alternativa B — 9 cm",
+          "foco": "9 cm",
+          "titulo": "Confira a soma e conclua"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Cálculos"
+      ],
+      "versao": 1
+    },
+    "mat01785866": {
+      "alternativas": {
+        "A": "Parte obrigatoriamente do vértice",
+        "B": "Corta o lado ao meio formando 90°",
+        "C": "Divide um ângulo ao meio",
+        "D": "É paralela ao lado"
+      },
+      "aprender": "mat64218125",
+      "atualizadaEm": "2026-12-21T18:45:06.121Z",
+      "chavesAntigas": {
+        "desempenho": "Geometria — 8º ano|||Capítulo 9 — Segmentos e pontos notáveis nos triângulos|||Segmentos e pontos notáveis nos triângulos|||A mediatriz de um lado:",
+        "prova": "A mediatriz de um lado:"
+      },
+      "correta": "B",
+      "editadaPor": "agente",
+      "enunciado": "A mediatriz de um lado:",
+      "explicacao": "A mediatriz é perpendicular ao segmento e passa por seu ponto médio; não precisa passar por um vértice.",
+      "figura": {
+        "origem": "modelo",
+        "tipo": "mediatriz"
+      },
+      "nivel": "Fácil",
+      "resolucao": [
+        {
+          "explicacao": "A mediatriz de um lado é uma reta definida por duas condições. A primeira é passar pelo ponto médio do lado. Na figura, ela é a reta tracejada e divide AB em duas partes de 6 cm.",
+          "expressao": "partes de AB: 6 cm e 6 cm",
+          "foco": "6 cm e 6 cm",
+          "titulo": "Veja em que ponto a reta cruza o lado"
+        },
+        {
+          "explicacao": "Muitas retas passam pelo ponto médio de AB, cada uma com uma inclinação. A segunda condição escolhe uma delas: a mediatriz é perpendicular ao lado. É isso que indica o quadradinho laranja da figura.",
+          "expressao": "ângulo entre a reta e AB = 90°",
+          "foco": "90°",
+          "titulo": "Observe a inclinação da reta"
+        },
+        {
+          "explicacao": "A mediatriz passa pelo meio do lado e é perpendicular a ele. Na figura, ela também passa pelo vértice de cima, mas isso só acontece porque esse vértice está à mesma distância de A e de B. Quando essas distâncias são diferentes, a mediatriz não passa por ele; portanto, partir do vértice não é obrigatório.",
+          "expressao": "Alternativa B — Corta o lado ao meio formando 90°",
+          "foco": "Corta o lado ao meio",
+          "titulo": "Reúna as duas condições"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Conceitos"
+      ],
+      "versao": 1
+    },
+    "mat01787625": {
+      "alternativas": {
+        "A": "1:1",
+        "B": "2:1, com a parte maior junto ao vértice",
+        "C": "3:1",
+        "D": "1:2, com a parte maior junto ao lado"
+      },
+      "aprender": "mat24116546",
+      "atualizadaEm": "2026-12-21T18:45:06.122Z",
+      "chavesAntigas": {
+        "desempenho": "Geometria — 8º ano|||Capítulo 9 — Segmentos e pontos notáveis nos triângulos|||Segmentos e pontos notáveis nos triângulos|||O baricentro divide cada mediana na razão:",
+        "prova": "O baricentro divide cada mediana na razão:"
+      },
+      "correta": "B",
+      "editadaPor": "agente",
+      "enunciado": "O baricentro divide cada mediana na razão:",
+      "explicacao": "Do vértice ao baricentro há 2/3 da mediana; do baricentro ao lado há 1/3. A razão é 2:1.",
+      "figura": {
+        "origem": "modelo",
+        "tipo": "triangulo-baricentro"
+      },
+      "nivel": "Médio",
+      "resolucao": [
+        {
+          "explicacao": "O baricentro divide cada mediana em dois trechos. O trecho entre o vértice e o baricentro mede o dobro do trecho entre o baricentro e o lado.",
+          "expressao": "vértice–baricentro = 2 · baricentro–lado",
+          "foco": "2 ·",
+          "titulo": "Retome a propriedade do baricentro"
+        },
+        {
+          "explicacao": "A mediana está dividida em 10 cm junto ao vértice e 5 cm junto ao lado. Como 10 é o dobro de 5, a figura segue essa propriedade.",
+          "expressao": "10 cm : 5 cm = 2 : 1",
+          "foco": "2 : 1",
+          "titulo": "Confira na figura"
+        },
+        {
+          "explicacao": "Começando pelo trecho maior, que fica junto ao vértice, a razão é 2 para 1.",
+          "expressao": "Alternativa B — 2:1, com a parte maior junto ao vértice",
+          "foco": "parte maior junto ao vértice",
+          "titulo": "Escreva a razão na ordem pedida"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Conceitos"
+      ],
+      "versao": 1
+    },
+    "mat01788139": {
+      "alternativas": {
+        "A": "20 cm",
+        "B": "30 cm",
+        "C": "12 cm",
+        "D": "40 cm"
+      },
+      "aprender": "mat84721841",
+      "atualizadaEm": "2026-12-21T18:45:06.131Z",
+      "chavesAntigas": {
+        "desempenho": "geometry-calculation-34",
+        "prova": "geometry-calculation-34"
+      },
+      "correta": "B",
+      "editadaPor": "agente",
+      "enunciado": "O trecho do baricentro ao ponto médio mede 10 cm. Qual é a mediana inteira?",
+      "explicacao": "Esse trecho é 1/3 da mediana. Portanto, a mediana mede 10 × 3 = 30 cm.",
+      "figura": {
+        "dados": {
+          "gm": "10 cm",
+          "total": "?",
+          "vg": "2 partes"
+        },
+        "origem": "questao",
+        "tipo": "baricentro"
+      },
+      "nivel": "Médio",
+      "resolucao": [
+        {
+          "explicacao": "As três medianas de um triângulo se cruzam em um ponto chamado baricentro. Em cada mediana, o trecho do vértice até esse ponto é o dobro do trecho desse ponto até o meio do lado. Assim, o trecho de cima da figura tem 2 partes iguais e o de baixo tem 1 parte.",
+          "expressao": "mediana = 2 partes + 1 parte",
+          "foco": "2 partes",
+          "titulo": "Entenda como o baricentro divide a mediana"
+        },
+        {
+          "explicacao": "O trecho de baixo mostra que 1 parte mede 10 cm. A mediana inteira reúne 2 + 1 = 3 partes iguais; então, multiplique 10 cm por 3.",
+          "expressao": "mediana = 3 · 10 cm = 30 cm",
+          "foco": "10 cm",
+          "titulo": "Calcule as três partes juntas"
+        },
+        {
+          "explicacao": "Com 2 partes de 10 cm, o trecho de cima mede 20 cm. Juntando o de baixo, 20 cm + 10 cm = 30 cm. Logo, a mediana inteira mede 30 cm.",
+          "expressao": "Alternativa B — 30 cm",
+          "foco": "30 cm",
+          "titulo": "Confira os dois trechos e conclua"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Cálculos"
+      ],
+      "versao": 1
+    },
+    "mat01789267": {
+      "alternativas": {
+        "A": "8 cm",
+        "B": "12 cm",
+        "C": "16 cm",
+        "D": "18 cm"
+      },
+      "aprender": "mat84721841",
+      "atualizadaEm": "2026-12-21T18:45:06.127Z",
+      "chavesAntigas": {
+        "desempenho": "geometry-material-37",
+        "prova": "geometry-material-37"
+      },
+      "correta": "C",
+      "editadaPor": "agente",
+      "enunciado": "Uma mediana inteira mede 24 cm. Quanto mede o trecho entre o vértice e o baricentro?",
+      "explicacao": "Do vértice ao baricentro há 2/3 da mediana: 24 × 2/3 = 16 cm.",
+      "figura": {
+        "dados": {
+          "gm": "1 parte",
+          "total": "24 cm",
+          "vg": "x"
+        },
+        "origem": "questao",
+        "tipo": "baricentro"
+      },
+      "nivel": "Difícil",
+      "resolucao": [
+        {
+          "explicacao": "O baricentro é o ponto em que as três medianas do triângulo se cruzam. Em qualquer triângulo, o trecho da mediana que sai do vértice é o dobro do trecho que chega ao ponto médio do lado. Assim, o trecho x, junto ao vértice, tem 2 partes iguais, e o outro tem 1 parte.",
+          "expressao": "mediana = 2 partes + 1 parte",
+          "foco": "1 parte",
+          "titulo": "Entenda como o baricentro divide a mediana"
+        },
+        {
+          "explicacao": "Os dois trechos reúnem 2 + 1 = 3 partes iguais, que formam a mediana inteira, de 24 cm.",
+          "expressao": "3 partes = 24 cm",
+          "foco": "24 cm",
+          "titulo": "Conte as partes da mediana inteira"
+        },
+        {
+          "explicacao": "Como as 3 partes são iguais, divida 24 cm por 3. O resultado é o trecho do baricentro ao ponto médio; ainda não é o trecho pedido.",
+          "expressao": "1 parte = 24 cm ÷ 3 = 8 cm",
+          "foco": "24 cm",
+          "titulo": "Descubra quanto mede uma parte"
+        },
+        {
+          "explicacao": "O trecho pedido vai do vértice ao baricentro e tem 2 partes. Então, multiplique a medida de uma parte por 2.",
+          "expressao": "x = 2 · 8 cm = 16 cm",
+          "foco": "8 cm",
+          "titulo": "Calcule o trecho junto ao vértice"
+        },
+        {
+          "explicacao": "Os dois trechos juntos medem 16 cm + 8 cm = 24 cm, que é a mediana inteira. Portanto, do vértice ao baricentro há 16 cm.",
+          "expressao": "Alternativa C — 16 cm",
+          "foco": "16 cm",
+          "titulo": "Confira a soma dos trechos e conclua"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Cálculos"
+      ],
+      "versao": 1
+    },
+    "mat01789999": {
+      "alternativas": {
+        "A": "28 cm",
+        "B": "16 cm",
+        "C": "42 cm",
+        "D": "56 cm"
+      },
+      "aprender": "mat84721841",
+      "atualizadaEm": "2026-12-21T18:45:06.131Z",
+      "chavesAntigas": {
+        "desempenho": "geometry-calculation-35",
+        "prova": "geometry-calculation-35"
+      },
+      "correta": "C",
+      "editadaPor": "agente",
+      "enunciado": "O trecho do baricentro ao ponto médio mede 14 cm. Qual é a mediana inteira?",
+      "explicacao": "Esse trecho é 1/3 da mediana. Portanto, a mediana mede 14 × 3 = 42 cm.",
+      "figura": {
+        "dados": {
+          "gm": "14 cm",
+          "total": "?",
+          "vg": "2 partes"
+        },
+        "origem": "questao",
+        "tipo": "baricentro"
+      },
+      "nivel": "Médio",
+      "resolucao": [
+        {
+          "explicacao": "O baricentro é o ponto por onde passam as três medianas do triângulo. Em qualquer triângulo, ele separa a mediana em um trecho maior, junto ao vértice, e um menor, junto ao ponto médio do lado. O maior é o dobro do menor; por isso, são 2 partes iguais em um e 1 parte no outro.",
+          "expressao": "mediana = 2 partes + 1 parte",
+          "foco": "2 partes",
+          "titulo": "Entenda como o baricentro divide a mediana"
+        },
+        {
+          "explicacao": "O trecho dado é o menor: ele tem 1 parte e mede 14 cm. A mediana inteira tem 2 + 1 = 3 partes iguais a essa, ou seja, três vezes 14 cm.",
+          "expressao": "mediana = 3 · 14 cm = 42 cm",
+          "foco": "14 cm",
+          "titulo": "Calcule as três partes juntas"
+        },
+        {
+          "explicacao": "Retirando o trecho menor, sobram 42 cm − 14 cm = 28 cm para o maior, e 28 cm é o dobro de 14 cm. A relação entre os trechos está correta, então a mediana inteira mede 42 cm.",
+          "expressao": "Alternativa C — 42 cm",
+          "foco": "42 cm",
+          "titulo": "Confira os dois trechos e conclua"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Cálculos"
+      ],
+      "versao": 1
+    },
+    "mat01791396": {
+      "alternativas": {
+        "A": "24 cm",
+        "B": "16 cm",
+        "C": "10 cm",
+        "D": "32 cm"
+      },
+      "aprender": "mat84721841",
+      "atualizadaEm": "2026-12-21T18:45:06.131Z",
+      "chavesAntigas": {
+        "desempenho": "geometry-calculation-33",
+        "prova": "geometry-calculation-33"
+      },
+      "correta": "A",
+      "editadaPor": "agente",
+      "enunciado": "O trecho do baricentro ao ponto médio mede 8 cm. Qual é a mediana inteira?",
+      "explicacao": "Esse trecho é 1/3 da mediana. Portanto, a mediana mede 8 × 3 = 24 cm.",
+      "figura": {
+        "dados": {
+          "gm": "8 cm",
+          "total": "?",
+          "vg": "2 partes"
+        },
+        "origem": "questao",
+        "tipo": "baricentro"
+      },
+      "nivel": "Médio",
+      "resolucao": [
+        {
+          "explicacao": "O baricentro é o ponto de encontro das três medianas do triângulo. Em todo triângulo, o trecho da mediana que sai do vértice é o dobro do trecho que vai do baricentro ao ponto médio do lado. Então, o primeiro tem 2 partes iguais e o segundo tem 1 parte.",
+          "expressao": "mediana = 2 partes + 1 parte",
+          "foco": "2 partes",
+          "titulo": "Entenda como o baricentro divide a mediana"
+        },
+        {
+          "explicacao": "O trecho de 8 cm é 1 parte. Como a mediana inteira tem 2 + 1 = 3 partes iguais, seu comprimento é o triplo de 8 cm.",
+          "expressao": "mediana = 3 · 8 cm = 24 cm",
+          "foco": "8 cm",
+          "titulo": "Calcule as três partes juntas"
+        },
+        {
+          "explicacao": "O trecho junto ao vértice mede 2 · 8 cm = 16 cm. Esse ainda não é o total: somando o outro trecho, 16 cm + 8 cm = 24 cm. Portanto, a mediana inteira mede 24 cm.",
+          "expressao": "Alternativa A — 24 cm",
+          "foco": "24 cm",
+          "titulo": "Confira os dois trechos e conclua"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Cálculos"
+      ],
+      "versao": 1
+    },
+    "mat01792681": {
+      "alternativas": {
+        "A": "20 cm",
+        "B": "15 cm",
+        "C": "10 cm",
+        "D": "17 cm"
+      },
+      "aprender": "mat84721841",
+      "atualizadaEm": "2026-12-21T18:45:06.131Z",
+      "chavesAntigas": {
+        "desempenho": "geometry-calculation-31",
+        "prova": "geometry-calculation-31"
+      },
+      "correta": "C",
+      "editadaPor": "agente",
+      "enunciado": "A mediana inteira mede 30 cm. Calcule o trecho do baricentro ao ponto médio.",
+      "explicacao": "Do baricentro ao ponto médio há 1/3 da mediana: 30 ÷ 3 = 10 cm.",
+      "figura": {
+        "dados": {
+          "gm": "x",
+          "total": "30 cm",
+          "vg": "2 partes"
+        },
+        "origem": "questao",
+        "tipo": "baricentro"
+      },
+      "nivel": "Médio",
+      "resolucao": [
+        {
+          "explicacao": "O baricentro é o ponto comum às três medianas do triângulo. Ele não fica no meio da mediana: em qualquer triângulo, o trecho até o vértice é o dobro do trecho até o ponto médio do lado. Assim, o trecho junto ao vértice tem 2 partes iguais e o trecho x tem 1 parte.",
+          "expressao": "mediana = 2 partes + 1 parte",
+          "foco": "2 partes",
+          "titulo": "Entenda como o baricentro divide a mediana"
+        },
+        {
+          "explicacao": "Juntando os trechos, temos 2 + 1 = 3 partes iguais. A mediana inteira, de 30 cm, é o total dessas 3 partes.",
+          "expressao": "3 partes = 30 cm",
+          "foco": "30 cm",
+          "titulo": "Conte as partes da mediana inteira"
+        },
+        {
+          "explicacao": "O trecho x corresponde a 1 das 3 partes. Portanto, divida os 30 cm por 3, e não por 2.",
+          "expressao": "x = 30 cm ÷ 3 = 10 cm",
+          "foco": "30 cm",
+          "titulo": "Calcule uma das três partes"
+        },
+        {
+          "explicacao": "O trecho junto ao vértice mede 2 · 10 cm = 20 cm. Com os 10 cm do outro trecho, a soma é 20 cm + 10 cm = 30 cm, como no enunciado. Então, do baricentro ao ponto médio há 10 cm.",
+          "expressao": "Alternativa C — 10 cm",
+          "foco": "10 cm",
+          "titulo": "Confira os dois trechos e conclua"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Cálculos"
+      ],
+      "versao": 1
+    },
+    "mat01796009": {
+      "alternativas": {
+        "A": "Divide o lado ao meio",
+        "B": "Forma sempre 90°",
+        "C": "Divide o ângulo em duas partes iguais",
+        "D": "Liga dois pontos médios"
+      },
+      "aprender": "mat64218125",
+      "atualizadaEm": "2026-12-21T18:45:06.121Z",
+      "chavesAntigas": {
+        "desempenho": "Geometria — 8º ano|||Capítulo 9 — Segmentos e pontos notáveis nos triângulos|||Segmentos e pontos notáveis nos triângulos|||A bissetriz de um ângulo:",
+        "prova": "A bissetriz de um ângulo:"
+      },
+      "correta": "C",
+      "editadaPor": "agente",
+      "enunciado": "A bissetriz de um ângulo:",
+      "explicacao": "A bissetriz divide um ângulo em dois ângulos congruentes.",
+      "figura": {
+        "origem": "modelo",
+        "tipo": "triangulo-segmentos"
+      },
+      "nivel": "Fácil",
+      "resolucao": [
+        {
+          "explicacao": "O enunciado fala da bissetriz de um ângulo. Ela é uma semirreta, isto é, uma linha que tem começo e segue em um só sentido. Começa no vértice do ângulo e passa entre os dois lados dele.",
+          "expressao": "sai do vértice, entre os lados do ângulo",
+          "foco": "entre os lados do ângulo",
+          "titulo": "Veja de onde sai a bissetriz"
+        },
+        {
+          "explicacao": "Ao passar entre os lados, a bissetriz separa o ângulo em dois menores, e esses dois têm a mesma medida. Em um ângulo de 80°, por exemplo, cada um mede 80° ÷ 2 = 40°.",
+          "expressao": "80° = 40° + 40°",
+          "foco": "40° + 40°",
+          "titulo": "Compare as aberturas em um exemplo"
+        },
+        {
+          "explicacao": "O que define a bissetriz é a divisão da abertura, e não a de um lado. O segmento da figura, que termina no meio do lado, mostra outra ideia: a da mediana. Também não é preciso aparecer um ângulo de 90°: no exemplo, a bissetriz forma 40° com cada lado do ângulo.",
+          "expressao": "Alternativa C — Divide o ângulo em duas partes iguais",
+          "foco": "duas partes iguais",
+          "titulo": "Escreva a propriedade da bissetriz"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Conceitos"
+      ],
+      "versao": 1
+    }
+  },
+  "textos": {}
+}

@@ -1,0 +1,77 @@
+{
+  "assunto": "mat020",
+  "atualizadaEm": "2026-12-21T18:45:06.123Z",
+  "cards": [
+    {
+      "apoio": {
+        "figura": {
+          "origem": "modelo",
+          "tipo": "hexagono-inscrito-angulos"
+        }
+      },
+      "destaque": "α = 360° ÷ 6 = 60°;   β = (180° − α) ÷ 2 = 60°",
+      "id": "c1",
+      "papel": "ideia",
+      "texto": "Num hexágono regular inscrito, os seis vértices ficam sobre a circunferência, e os segmentos do centro até os vértices são raios. Eles formam seis ângulos centrais iguais que completam uma volta; se α é cada ângulo central, α = 360° ÷ 6 = 60°. Agora olhe o triângulo formado pelo centro e por dois vértices vizinhos. Os dois lados que partem do centro são raios, logo têm a mesma medida, e os ângulos opostos a eles, chamados β, são iguais. Como os ângulos do triângulo somam 180°, β = (180° − α) ÷ 2 = 60°. As medidas ficam em graus, e o método serve para qualquer polígono regular inscrito. Por exemplo, num quadrado inscrito, α = 360° ÷ 4 = 90° e β = (180° − 90°) ÷ 2 = 45°.",
+      "tipo": "texto",
+      "titulo": "A ideia que você precisa"
+    },
+    {
+      "alternativas": {
+        "A": "30°",
+        "B": "60°",
+        "C": "90°",
+        "D": "120°"
+      },
+      "correta": "B",
+      "feedbackCorreto": "Correto. Os seis ângulos centrais iguais completam os 360 graus de uma volta.",
+      "feedbackErro": "Divida os 360 graus da volta completa igualmente pelos seis setores.",
+      "id": "c2",
+      "papel": "pratica",
+      "pergunta": "Um hexágono regular divide a circunferência em seis setores centrais iguais. Qual é a medida de cada ângulo central?",
+      "tipo": "questao",
+      "titulo": "Teste a ideia"
+    },
+    {
+      "id": "c3",
+      "itens": [
+        {
+          "titulo": "seis setores iguais"
+        },
+        {
+          "titulo": "ângulo central"
+        },
+        {
+          "titulo": "dois raios"
+        },
+        {
+          "titulo": "ângulos do triângulo central"
+        }
+      ],
+      "modelo": "etapas",
+      "papel": "explicacao",
+      "texto": "Use os seis setores centrais e o triângulo formado pelo centro e por dois vértices consecutivos.",
+      "tipo": "esquema",
+      "titulo": "Caminho do raciocínio"
+    },
+    {
+      "id": "c4",
+      "papel": "explicacao",
+      "texto": "Divida 360° pelos seis setores; depois, use os dois raios iguais e a soma angular do triângulo para determinar os ângulos da base.",
+      "tipo": "texto",
+      "titulo": "Estratégia"
+    },
+    {
+      "id": "c5",
+      "papel": "armadilha",
+      "texto": "Erro comum: confundir o diâmetro com o segmento entre vértices consecutivos. Parece plausível porque ambos ligam pontos da circunferência. Está errado porque o diâmetro une vértices opostos, mas o lado do hexágono une vértices vizinhos. O raciocínio correto é identificar o ângulo central correspondente antes de analisar o triângulo formado.",
+      "tipo": "texto",
+      "titulo": "Cuidado com esta armadilha"
+    }
+  ],
+  "editadaPor": "agente",
+  "materia": "mat",
+  "status": "publicada",
+  "titulo": "Reconheça as medidas no hexágono regular inscrito",
+  "versao": 1
+}

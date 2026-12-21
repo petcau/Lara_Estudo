@@ -1,0 +1,106 @@
+{
+  "assunto": "mat042",
+  "atualizadaEm": "2026-12-21T18:45:06.125Z",
+  "cards": [
+    {
+      "apoio": {
+        "figura": {
+          "origem": "modelo",
+          "tipo": "triangulo-congruencia"
+        }
+      },
+      "destaque": "A′B′ = k · AB e Â′ = Â",
+      "id": "c1",
+      "papel": "ideia",
+      "texto": "Ampliar um triângulo ABC com fator k é multiplicar todos os seus lados pelo mesmo número k, que não tem unidade. Surge um triângulo A′B′C′ com A′B′ = k · AB, B′C′ = k · BC e C′A′ = k · CA. Os ângulos continuam os mesmos: Â′ = Â, B̂′ = B̂ e Ĉ′ = Ĉ. Se k > 1, a figura cresce; se k fica entre 0 e 1, ela diminui. Como numa foto ampliada, os lados crescem na mesma proporção, e a abertura de cada vértice não depende do comprimento dos lados. Os lados ficam em unidades de comprimento, e os ângulos, em graus. Por exemplo, lados de 5 cm, 6 cm e 8 cm com k = 2 viram 10 cm, 12 cm e 16 cm, com os mesmos três ângulos.",
+      "tipo": "texto",
+      "titulo": "A ideia que você precisa"
+    },
+    {
+      "alternativas": {
+        "A": "Lados de 6, 9 e 12 cm; ângulos iguais aos originais",
+        "B": "Lados de 6, 9 e 12 cm; ângulos multiplicados por 3",
+        "C": "Lados de 5, 6 e 7 cm; ângulos iguais aos originais",
+        "D": "Lados iguais aos originais; ângulos multiplicados por 3"
+      },
+      "correta": "A",
+      "feedbackCorreto": "Correto: cada lado é multiplicado por 3 (2 · 3 = 6, 3 · 3 = 9, 4 · 3 = 12) e, pela relação Â′ = Â, os ângulos não mudam.",
+      "feedbackErro": "A ampliação multiplica os lados por k (não soma k) e não altera os ângulos: A′B′ = k · AB e Â′ = Â.",
+      "id": "c2",
+      "papel": "pratica",
+      "pergunta": "Um triângulo de lados 2 cm, 3 cm e 4 cm é ampliado com fator k = 3. Como fica o novo triângulo?",
+      "tipo": "questao",
+      "titulo": "Teste a ideia"
+    },
+    {
+      "id": "c3",
+      "itens": [
+        {
+          "titulo": "Escolha um fator k"
+        },
+        {
+          "titulo": "Multiplique os lados"
+        },
+        {
+          "titulo": "Compare os ângulos"
+        },
+        {
+          "titulo": "Compare os tamanhos"
+        }
+      ],
+      "modelo": "etapas",
+      "papel": "explicacao",
+      "texto": "Uma ampliação ou redução multiplica todos os comprimentos pelo mesmo fator e deixa as aberturas dos ângulos intactas.",
+      "tipo": "esquema",
+      "titulo": "Caminho do raciocínio"
+    },
+    {
+      "id": "c4",
+      "papel": "explicacao",
+      "texto": "Teste a informação 'três ângulos iguais' com um triângulo qualquer e uma ampliação de fator k ≠ 1: compare os ângulos e os lados dos dois triângulos e veja o que a lista de ângulos deixa de controlar. Depois confira cada alternativa com esse teste.",
+      "tipo": "texto",
+      "titulo": "Estratégia"
+    },
+    {
+      "id": "c5",
+      "itens": [
+        {
+          "exemplo": "3, 4 e 5 cm nos dois triângulos → LLL",
+          "texto": "Os três lados de um triângulo são respectivamente iguais aos três lados do outro.",
+          "titulo": "LLL"
+        },
+        {
+          "exemplo": "5 cm, 60° e 7 cm nos dois → LAL",
+          "texto": "Dois lados e o ângulo compreendido entre eles são respectivamente iguais.",
+          "titulo": "LAL"
+        },
+        {
+          "exemplo": "45°, 8 cm e 70° nos dois → ALA",
+          "texto": "Um lado e os dois ângulos junto a ele são respectivamente iguais.",
+          "titulo": "ALA"
+        },
+        {
+          "exemplo": "6, 8 e 10 cm → mesma forma e tamanho",
+          "texto": "Mesma forma e mesmo tamanho; lados e ângulos correspondentes possuem medidas iguais.",
+          "titulo": "O que congruência garante"
+        }
+      ],
+      "modelo": "comparacao",
+      "papel": "explicacao",
+      "tipo": "esquema",
+      "titulo": "Quadro de consulta"
+    },
+    {
+      "id": "c6",
+      "papel": "armadilha",
+      "texto": "Erro comum: pensar que, ao ampliar um triângulo com fator k, os ângulos também são multiplicados por k. Parece plausível porque todos os lados crescem e a figura inteira fica maior. Está errado porque a abertura de um ângulo não depende do comprimento dos lados que o formam: se os três ângulos dobrassem, a soma passaria de 180° para 360°, o que nenhum triângulo admite. O raciocínio correto é multiplicar apenas os lados por k e manter os ângulos: Â′ = Â.",
+      "tipo": "texto",
+      "titulo": "Cuidado com esta armadilha"
+    }
+  ],
+  "editadaPor": "agente",
+  "materia": "mat",
+  "status": "publicada",
+  "titulo": "Ampliar muda os lados, mas não os ângulos",
+  "versao": 1
+}

@@ -1,0 +1,101 @@
+{
+  "assunto": "mat016",
+  "atualizadaEm": "2026-12-21T18:45:06.120Z",
+  "cards": [
+    {
+      "apoio": {
+        "figura": {
+          "origem": "modelo",
+          "tipo": "triangulo-angulos"
+        }
+      },
+      "destaque": "M = maior ângulo interno: M < 90°, M = 90° ou M > 90°",
+      "id": "c1",
+      "papel": "ideia",
+      "texto": "Chame de M a medida, em graus, do maior ângulo interno do triângulo. Para classificar o triângulo pelos ângulos, basta comparar M com 90°: ou M < 90°, ou M = 90°, ou M > 90°, e cada caso tem um nome próprio. Um ângulo menor que 90° é agudo, um de 90° é reto e um maior que 90° é obtuso. Basta olhar o maior porque os três ângulos somam 180°. Se um deles medisse 90° ou mais, os outros dois somariam 90° ou menos, e cada um seria menor que 90°. Então no máximo um ângulo é reto ou obtuso, e ele é sempre o maior. Por exemplo, com ângulos de 30°, 40° e 110°, M = 110° > 90°, e o triângulo é obtusângulo.",
+      "tipo": "texto",
+      "titulo": "A ideia que você precisa"
+    },
+    {
+      "alternativas": {
+        "A": "M < 90°",
+        "B": "M = 90°",
+        "C": "M > 90°",
+        "D": "M = 180°"
+      },
+      "correta": "C",
+      "feedbackCorreto": "Correto: o maior ângulo é 110°, e 110° > 90°. Esse triângulo é obtusângulo.",
+      "feedbackErro": "Identifique primeiro o maior dos três ângulos e só então compare essa medida com 90°.",
+      "id": "c2",
+      "papel": "pratica",
+      "pergunta": "Um triângulo tem ângulos de 25°, 45° e 110°. Qual comparação vale para o maior ângulo M?",
+      "tipo": "questao",
+      "titulo": "Teste a ideia"
+    },
+    {
+      "id": "c3",
+      "itens": [
+        {
+          "titulo": "Ache o maior ângulo M"
+        },
+        {
+          "titulo": "Compare M com 90°"
+        },
+        {
+          "titulo": "Escolha o caso"
+        },
+        {
+          "titulo": "Confira a soma"
+        }
+      ],
+      "modelo": "etapas",
+      "papel": "explicacao",
+      "texto": "Para classificar pelos ângulos, basta comparar o maior ângulo interno com 90°.",
+      "tipo": "esquema",
+      "titulo": "Caminho do raciocínio"
+    },
+    {
+      "id": "c4",
+      "papel": "explicacao",
+      "texto": "Leia o dado angular do enunciado, identifique ou deduza o maior ângulo, compare-o com 90° e só então associe ao nome. Descarte nomes que se referem aos lados.",
+      "tipo": "texto",
+      "titulo": "Estratégia"
+    },
+    {
+      "id": "c5",
+      "itens": [
+        {
+          "exemplo": "50° · 60° · 70° → acutângulo",
+          "texto": "Os três ângulos são agudos, isto é, todos são menores que 90°.",
+          "titulo": "Acutângulo"
+        },
+        {
+          "exemplo": "30° · 60° · 90° → retângulo",
+          "texto": "Possui um ângulo reto, de exatamente 90°. O lado oposto é a hipotenusa.",
+          "titulo": "Retângulo"
+        },
+        {
+          "exemplo": "25° · 35° · 120° → obtusângulo",
+          "texto": "Possui um ângulo obtuso, maior que 90°. Os outros dois precisam ser agudos.",
+          "titulo": "Obtusângulo"
+        }
+      ],
+      "modelo": "comparacao",
+      "papel": "explicacao",
+      "tipo": "esquema",
+      "titulo": "Quadro de consulta"
+    },
+    {
+      "id": "c6",
+      "papel": "armadilha",
+      "texto": "Erro comum: responder com equilátero ou escaleno. Parece plausível porque também são nomes de triângulos. Está errado porque esses termos comparam lados, e a pergunta fala de ângulos. O raciocínio correto é comparar o maior ângulo com 90° e escolher entre os três nomes da classificação angular.",
+      "tipo": "texto",
+      "titulo": "Cuidado com esta armadilha"
+    }
+  ],
+  "editadaPor": "agente",
+  "materia": "mat",
+  "status": "publicada",
+  "titulo": "Classifique o triângulo pelo maior ângulo",
+  "versao": 1
+}

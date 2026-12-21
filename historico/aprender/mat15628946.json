@@ -1,0 +1,106 @@
+{
+  "assunto": "mat034",
+  "atualizadaEm": "2026-12-21T18:45:06.128Z",
+  "cards": [
+    {
+      "apoio": {
+        "figura": {
+          "origem": "modelo",
+          "tipo": "construcao-angulos"
+        }
+      },
+      "destaque": "Se X está no arco de centro K e abertura r, então KX = r",
+      "id": "c1",
+      "papel": "ideia",
+      "texto": "Um arco de centro K e abertura r é um pedaço da circunferência de centro K e raio r. Todos os seus pontos estão à distância r de K. Isso acontece porque, ao girar o compasso sem mudar a abertura, a ponta do lápis fica sempre a r da ponta seca. Assim, um ponto X marcado no arco satisfaz KX = r, com as duas medidas na mesma unidade. O arco garante apenas distâncias até o seu centro, e não entre dois pontos do próprio arco. Na construção de 60°, o objetivo é um triângulo de três lados iguais, cujos ângulos medem 180° ÷ 3 = 60°, e cada um desses lados precisa ser garantido por um arco. Por exemplo, com centro K e abertura 4 cm, todo ponto X do arco fica a 4 cm de K.",
+      "tipo": "texto",
+      "titulo": "A ideia que você precisa"
+    },
+    {
+      "alternativas": {
+        "A": "XY = 5 cm",
+        "B": "KX = KY = 5 cm",
+        "C": "KX + KY = 5 cm",
+        "D": "XY = KX + KY"
+      },
+      "correta": "B",
+      "feedbackCorreto": "Correto: X e Y estão no arco de centro K e abertura 5 cm, então cada um está a 5 cm do centro: KX = KY = 5 cm. A distância XY depende de onde os pontos foram marcados.",
+      "feedbackErro": "O arco só garante a distância até o seu centro. Pergunte: de qual ponto o compasso estava a 5 cm? Esse ponto é K, então as igualdades garantidas envolvem K. XY pode ser maior ou menor que 5 cm, conforme a posição dos pontos.",
+      "id": "c2",
+      "papel": "pratica",
+      "pergunta": "Os pontos X e Y foram marcados no mesmo arco de centro K e abertura 5 cm. Qual igualdade é garantida?",
+      "tipo": "questao",
+      "titulo": "Teste a ideia"
+    },
+    {
+      "id": "c3",
+      "itens": [
+        {
+          "titulo": "Ache o centro de cada arco"
+        },
+        {
+          "titulo": "Leia a distância garantida"
+        },
+        {
+          "titulo": "Compare com o objetivo"
+        },
+        {
+          "titulo": "Escolha a ação que falta"
+        }
+      ],
+      "modelo": "etapas",
+      "papel": "explicacao",
+      "texto": "Numa construção com régua e compasso, cada traço garante uma distância. Para decidir o próximo passo, compare o que já está garantido com o que o objetivo exige.",
+      "tipo": "esquema",
+      "titulo": "Caminho do raciocínio"
+    },
+    {
+      "id": "c4",
+      "papel": "explicacao",
+      "texto": "Liste as distâncias que os traços já feitos garantem, lembrando que cada arco garante apenas distâncias até o seu centro. Escreva as três igualdades de lados que o triângulo-alvo exige e veja qual delas ainda não está garantida. O próximo passo é a ação que garante essa igualdade sem desfazer as anteriores; descarte as ações que não criam nenhuma distância igual à já usada.",
+      "tipo": "texto",
+      "titulo": "Estratégia"
+    },
+    {
+      "id": "c5",
+      "itens": [
+        {
+          "exemplo": "quatro ângulos de 90° no encontro",
+          "texto": "Construa duas retas perpendiculares.",
+          "titulo": "90°"
+        },
+        {
+          "exemplo": "cada ângulo interno mede 60°",
+          "texto": "Use a construção de um triângulo equilátero.",
+          "titulo": "60°"
+        },
+        {
+          "exemplo": "90° ÷ 2 = 45°",
+          "texto": "Construa 90° e trace sua bissetriz.",
+          "titulo": "45°"
+        },
+        {
+          "exemplo": "60° ÷ 2 = 30°",
+          "texto": "Construa 60° e trace sua bissetriz.",
+          "titulo": "30°"
+        }
+      ],
+      "modelo": "comparacao",
+      "papel": "explicacao",
+      "tipo": "esquema",
+      "titulo": "Quadro de consulta"
+    },
+    {
+      "id": "c6",
+      "papel": "armadilha",
+      "texto": "Erro comum: dividir a semirreta em seis partes iguais. Parece plausível porque 60° = 360° ÷ 6 e porque o número 6 aparece na construção do hexágono regular. Está errado porque as divisões marcam comprimentos sobre uma mesma linha: todos os pontos continuam alinhados com O, então nenhum novo lado de ângulo surge e não se obtém 60°. O raciocínio correto é obter um ponto fora da semirreta que forme, com O e com um ponto da semirreta, um triângulo de três lados iguais.",
+      "tipo": "texto",
+      "titulo": "Cuidado com esta armadilha"
+    }
+  ],
+  "editadaPor": "agente",
+  "materia": "mat",
+  "status": "publicada",
+  "titulo": "Escolha o passo que garante a distância que falta",
+  "versao": 1
+}

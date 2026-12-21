@@ -1,0 +1,106 @@
+{
+  "assunto": "mat017",
+  "atualizadaEm": "2026-12-21T18:45:06.122Z",
+  "cards": [
+    {
+      "apoio": {
+        "figura": {
+          "origem": "modelo",
+          "tipo": "triangulo-centros"
+        }
+      },
+      "destaque": "B̂ < 90° e Ĉ < 90°: D entre B e C;  B̂ = 90°: D = B;  B̂ > 90°: D além de B",
+      "id": "c1",
+      "papel": "ideia",
+      "texto": "A altura por A passa por A e forma 90° com a reta BC; o ponto D em que a encontra é o pé da altura. A posição de D depende dos ângulos B̂ e Ĉ, nas pontas do lado BC. O motivo: o triângulo ABD tem ângulo reto em D, e nenhum triângulo tem dois ângulos de 90° ou mais. Se B̂ e Ĉ são menores que 90°, D fica entre B e C. Se B̂ = 90°, o próprio lado BA é a altura, e D = B. Se B̂ passa de 90°, D cai no prolongamento do lado, além de B. O mesmo vale para as outras alturas. Por exemplo, com B̂ = 115°, o pé D fica além de B, e o triângulo ABD tem em B um ângulo de 180° − 115° = 65°.",
+      "tipo": "texto",
+      "titulo": "A ideia que você precisa"
+    },
+    {
+      "alternativas": {
+        "A": "Entre B e C",
+        "B": "Exatamente em B",
+        "C": "Exatamente em C",
+        "D": "No prolongamento de BC"
+      },
+      "correta": "A",
+      "feedbackCorreto": "Correto: os dois ângulos do lado BC são menores que 90°, então D fica entre B e C.",
+      "feedbackErro": "Compare B̂ e Ĉ com 90°: D só sai do lado BC quando um desses ângulos é maior que 90°, e só coincide com uma extremidade quando um deles mede 90°.",
+      "id": "c2",
+      "papel": "pratica",
+      "pergunta": "No triângulo ABC, B̂ = 60° e Ĉ = 70°. Onde fica o pé D da altura traçada por A?",
+      "tipo": "questao",
+      "titulo": "Teste a ideia"
+    },
+    {
+      "id": "c3",
+      "itens": [
+        {
+          "titulo": "Escolha a altura"
+        },
+        {
+          "titulo": "Olhe os ângulos do lado"
+        },
+        {
+          "titulo": "Ache o pé D"
+        },
+        {
+          "titulo": "Cruze as alturas"
+        }
+      ],
+      "modelo": "etapas",
+      "papel": "explicacao",
+      "texto": "O ponto em que cada altura encontra a reta do lado oposto depende de os ângulos desse lado serem agudos, retos ou maiores que 90°; daí sai a posição do encontro das alturas.",
+      "tipo": "esquema",
+      "titulo": "Caminho do raciocínio"
+    },
+    {
+      "id": "c4",
+      "papel": "explicacao",
+      "texto": "Desenhe um triângulo do tipo pedido, localize com a relação os pés de duas alturas e veja onde as retas dessas alturas se cruzam. Observe também se alguma dessas retas toca o triângulo em um único ponto: o encontro com outra altura não pode estar dentro da figura sobre essa reta, a não ser nesse ponto.",
+      "tipo": "texto",
+      "titulo": "Estratégia"
+    },
+    {
+      "id": "c5",
+      "itens": [
+        {
+          "exemplo": "mediana 18 cm → 12 cm + 6 cm",
+          "texto": "Encontro das medianas. É o centro de equilíbrio e divide cada mediana na razão 2:1.",
+          "titulo": "Baricentro"
+        },
+        {
+          "exemplo": "cada altura forma 90° com o lado oposto; as três se cruzam no ortocentro",
+          "texto": "Encontro das alturas ou de seus prolongamentos.",
+          "titulo": "Ortocentro"
+        },
+        {
+          "exemplo": "ângulo 70° → 35° + 35°",
+          "texto": "Encontro das bissetrizes. Fica à mesma distância dos lados e centra a circunferência inscrita.",
+          "titulo": "Incentro"
+        },
+        {
+          "exemplo": "raio 5 cm → 5 cm até cada vértice",
+          "texto": "Encontro das mediatrizes. Fica à mesma distância dos vértices e centra a circunferência circunscrita.",
+          "titulo": "Circuncentro"
+        }
+      ],
+      "modelo": "comparacao",
+      "papel": "explicacao",
+      "tipo": "esquema",
+      "titulo": "Quadro de consulta"
+    },
+    {
+      "id": "c6",
+      "papel": "armadilha",
+      "texto": "Erro comum: colocar o encontro das alturas do triângulo retângulo no ponto médio da hipotenusa. Parece plausível porque esse ponto é notável no triângulo retângulo: é o centro da circunferência que passa pelos três vértices. Está errado porque esse ponto vem das mediatrizes, e não das alturas, e em geral nenhuma altura passa por ele. O raciocínio correto é localizar os pés das alturas com a relação e verificar onde elas se cruzam.",
+      "tipo": "texto",
+      "titulo": "Cuidado com esta armadilha"
+    }
+  ],
+  "editadaPor": "agente",
+  "materia": "mat",
+  "status": "publicada",
+  "titulo": "Localize o pé de cada altura pelos ângulos do lado",
+  "versao": 1
+}

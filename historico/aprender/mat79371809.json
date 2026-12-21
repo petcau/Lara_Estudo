@@ -1,0 +1,101 @@
+{
+  "assunto": "mat018",
+  "atualizadaEm": "2026-12-21T18:45:06.128Z",
+  "cards": [
+    {
+      "apoio": {
+        "figura": {
+          "origem": "modelo",
+          "tipo": "losango"
+        }
+      },
+      "destaque": "△AOB ≅ △BOC ≅ △COD ≅ △DOA, então 4 · φ = 360° e φ = 360° ÷ 4",
+      "id": "c1",
+      "papel": "ideia",
+      "texto": "Quando as diagonais AC e BD de um losango se cruzam no ponto O, formam quatro ângulos em volta de O: AOB, BOC, COD e DOA. Chame de φ a medida de cada um, em graus. Os quatro têm a mesma medida porque o losango tem os quatro lados iguais e, como todo paralelogramo, suas diagonais se cortam ao meio em O. Assim, os triângulos AOB, BOC, COD e DOA têm os mesmos três lados e, pelo caso LLL, são congruentes (símbolo ≅), isto é, têm todas as medidas iguais. Esses quatro ângulos rodeiam O sem sobrar espaço nem se sobrepor, então juntos completam uma volta de 360°. Vale para qualquer losango, inclusive o quadrado. Por exemplo, quando 12 ângulos iguais completam a volta em torno de um ponto, cada um mede 360° ÷ 12 = 30°.",
+      "tipo": "texto",
+      "titulo": "A ideia que você precisa"
+    },
+    {
+      "alternativas": {
+        "A": "18°",
+        "B": "36°",
+        "C": "54°",
+        "D": "144°"
+      },
+      "correta": "B",
+      "feedbackCorreto": "Correto: como os 10 ângulos iguais completam 360°, cada um mede 360° ÷ 10 = 36°.",
+      "feedbackErro": "Os 10 ângulos ao redor do ponto somam uma volta completa de 360°. Divida 360° por 10 para achar a medida de cada um.",
+      "id": "c2",
+      "papel": "pratica",
+      "pergunta": "Dez segmentos partem de um mesmo ponto central formando 10 ângulos de mesma medida que completam uma volta de 360°. Quanto mede cada ângulo?",
+      "tipo": "questao",
+      "titulo": "Teste a ideia"
+    },
+    {
+      "id": "c3",
+      "itens": [
+        {
+          "titulo": "Marque os quatro lados iguais"
+        },
+        {
+          "titulo": "Ligue ao ponto médio O"
+        },
+        {
+          "titulo": "Compare os quatro triângulos"
+        },
+        {
+          "titulo": "Divida 360° por 4"
+        }
+      ],
+      "modelo": "etapas",
+      "papel": "explicacao",
+      "texto": "Os quatro lados iguais do losango e o ponto médio de suas diagonais criam quatro triângulos idênticos ao redor do centro, dividindo a volta completa igualmente.",
+      "tipo": "esquema",
+      "titulo": "Caminho do raciocínio"
+    },
+    {
+      "id": "c4",
+      "papel": "explicacao",
+      "texto": "Para justificar o ângulo de cruzamento das diagonais de um losango, observe os quatro triângulos formados no centro, verifique que eles são congruentes pelo caso LLL e divida a volta completa de 360° pelos 4 ângulos iguais em torno de O.",
+      "tipo": "texto",
+      "titulo": "Estratégia"
+    },
+    {
+      "id": "c5",
+      "itens": [
+        {
+          "exemplo": "quatro lados de 5 cm",
+          "texto": "Os quatro lados possuem a mesma medida.",
+          "titulo": "Lados"
+        },
+        {
+          "exemplo": "D = 8 cm e d = 6 cm; cruzamento de 90°",
+          "texto": "São perpendiculares, cortam-se ao meio e bissetam os ângulos do losango.",
+          "titulo": "Diagonais"
+        },
+        {
+          "exemplo": "D = 8 e d = 6 → área 24",
+          "texto": "Multiplique a diagonal maior pela menor e divida por 2.",
+          "titulo": "Área"
+        }
+      ],
+      "modelo": "comparacao",
+      "papel": "explicacao",
+      "tipo": "esquema",
+      "titulo": "Quadro de consulta"
+    },
+    {
+      "id": "c6",
+      "papel": "armadilha",
+      "texto": "Erro comum: pensar que o ângulo no cruzamento das diagonais varia quando o losango é mais fino ou mais largo, ou confundir os ângulos do centro com os ângulos dos vértices. Parece plausível porque os ângulos dos vértices do losango realmente variam (podem ser agudos ou obtusos conforme o formato). Está errado porque, qualquer que seja o alongamento do losango, os quatro lados continuam iguais entre si e os quatro triângulos centrais permanecem congruentes, mantendo os quatro ângulos no centro exatamente iguais dentro dos 360° da volta completa. O raciocínio correto é dividir a volta de 360° por 4.",
+      "tipo": "texto",
+      "titulo": "Cuidado com esta armadilha"
+    }
+  ],
+  "editadaPor": "agente",
+  "materia": "mat",
+  "status": "publicada",
+  "titulo": "Use a simetria do losango para dividir a volta central em quatro ângulos iguais",
+  "versao": 1
+}

@@ -1,0 +1,101 @@
+{
+  "assunto": "mat018",
+  "atualizadaEm": "2026-12-21T18:45:06.122Z",
+  "cards": [
+    {
+      "apoio": {
+        "figura": {
+          "origem": "modelo",
+          "tipo": "losango"
+        }
+      },
+      "destaque": "(M) AO = OC e BO = OD ; (I) AC = BD ; (P) ângulo AOB = 90° ; (B) ângulo BAC = ângulo DAC",
+      "id": "c1",
+      "papel": "ideia",
+      "texto": "Quatro testes comparam as diagonais AC e BD do quadrilátero ABCD, que se cruzam no ponto O. No teste M, O é o ponto médio das duas: AO = OC e BO = OD. No teste I, elas têm a mesma medida: AC = BD. No teste P, elas formam ângulo reto em O. No teste B, cada diagonal divide ao meio os ângulos de suas pontas. Comprimentos ficam em cm, ângulos em graus, e a letra m antes de um ângulo indica a medida dele. Cada teste se prova comparando triângulos de mesmas medidas: AOB e COD no teste M, ABC e BAD no teste I, AOB e COB nos testes P e B. Uma afirmação com 'sempre' cai com um único contraexemplo. Por exemplo, na pipa ABCD com AB = AD = 4 cm e CB = CD = 7 cm, vale o teste P. Mas O é ponto médio só de BD, e não de AC.",
+      "tipo": "texto",
+      "titulo": "A ideia que você precisa"
+    },
+    {
+      "alternativas": {
+        "A": "AC = BD",
+        "B": "O é ponto médio de AC e de BD",
+        "C": "m(∠AOB) = 90°",
+        "D": "AC divide Â em duas partes iguais"
+      },
+      "correta": "B",
+      "feedbackCorreto": "Correto: AO = OC e BO = OD é exatamente o teste (M). Já AC = 6 cm e BD = 14 cm são diferentes, e nenhum ângulo foi informado.",
+      "feedbackErro": "Use só o que foi medido: compare AO com OC e BO com OD, e calcule AC = AO + OC e BD = BO + OD. Nenhum ângulo foi informado.",
+      "id": "c2",
+      "papel": "pratica",
+      "pergunta": "As diagonais de ABCD cruzam-se em O, com AO = 3 cm, OC = 3 cm, BO = 7 cm e OD = 7 cm. Qual relação esses dados garantem?",
+      "tipo": "questao",
+      "titulo": "Teste a ideia"
+    },
+    {
+      "id": "c3",
+      "itens": [
+        {
+          "titulo": "Marque O"
+        },
+        {
+          "titulo": "Escolha o teste"
+        },
+        {
+          "titulo": "Compare triângulos"
+        },
+        {
+          "titulo": "Procure contraexemplo"
+        }
+      ],
+      "modelo": "etapas",
+      "papel": "explicacao",
+      "texto": "As propriedades das diagonais AC e BD são afirmações sobre o ponto O em que elas se cruzam e se verificam comparando triângulos.",
+      "tipo": "esquema",
+      "titulo": "Caminho do raciocínio"
+    },
+    {
+      "id": "c4",
+      "papel": "explicacao",
+      "texto": "Escreva as relações (M), (I), (P) e (B), use somente as exigências da família (lados paralelos, lados iguais ou ângulos retos) para comparar os triângulos indicados e teste cada alternativa com um exemplo numérico simples da família.",
+      "tipo": "texto",
+      "titulo": "Estratégia"
+    },
+    {
+      "id": "c5",
+      "itens": [
+        {
+          "exemplo": "quatro lados de 5 cm",
+          "texto": "Os quatro lados possuem a mesma medida.",
+          "titulo": "Lados"
+        },
+        {
+          "exemplo": "D = 8 cm e d = 6 cm; cruzamento de 90°",
+          "texto": "São perpendiculares, cortam-se ao meio e bissetam os ângulos do losango.",
+          "titulo": "Diagonais"
+        },
+        {
+          "exemplo": "D = 8 e d = 6 → área 24",
+          "texto": "Multiplique a diagonal maior pela menor e divida por 2.",
+          "titulo": "Área"
+        }
+      ],
+      "modelo": "comparacao",
+      "papel": "explicacao",
+      "tipo": "esquema",
+      "titulo": "Quadro de consulta"
+    },
+    {
+      "id": "c6",
+      "papel": "armadilha",
+      "texto": "Erro comum: concluir uma propriedade das diagonais só pela aparência do desenho, ou porque outra propriedade valeu. Parece plausível porque, em desenhos 'bem comportados', as diagonais parecem iguais ou parecem cruzar em ângulo reto. Está errado porque cada teste exige prova própria: na pipa do exemplo, as diagonais são perpendiculares, mas O não é ponto médio de AC. O raciocínio correto é provar o teste com triângulos usando apenas as exigências da família e, para 'sempre', procurar um contraexemplo.",
+      "tipo": "texto",
+      "titulo": "Cuidado com esta armadilha"
+    }
+  ],
+  "editadaPor": "agente",
+  "materia": "mat",
+  "status": "publicada",
+  "titulo": "Teste as diagonais pelo ponto de cruzamento",
+  "versao": 1
+}

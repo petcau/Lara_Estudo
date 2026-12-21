@@ -1,0 +1,145 @@
+{
+  "area": "Ciências Humanas e suas Tecnologias",
+  "ativo": true,
+  "itens": {
+    "soc001": {
+      "ativo": true,
+      "nome": "Direitos humanos",
+      "oficial": false,
+      "ordem": 1,
+      "pai": "soc18323344",
+      "tipo": "assunto"
+    },
+    "soc002": {
+      "ativo": true,
+      "nome": "Movimentos sociais",
+      "oficial": false,
+      "ordem": 2,
+      "pai": "soc18323344",
+      "tipo": "assunto"
+    },
+    "soc003": {
+      "ativo": true,
+      "nome": "Lutas das mulheres",
+      "oficial": false,
+      "ordem": 3,
+      "pai": "soc18323344",
+      "tipo": "assunto"
+    },
+    "soc004": {
+      "ativo": true,
+      "nome": "Constituições do Brasil",
+      "oficial": false,
+      "ordem": 1,
+      "pai": "soc55151145",
+      "tipo": "assunto"
+    },
+    "soc005": {
+      "ativo": true,
+      "nome": "Constituição de 1988",
+      "oficial": false,
+      "ordem": 2,
+      "pai": "soc55151145",
+      "tipo": "assunto"
+    },
+    "soc006": {
+      "ativo": true,
+      "nome": "Cotas",
+      "oficial": false,
+      "ordem": 1,
+      "pai": "soc36343656",
+      "tipo": "assunto"
+    },
+    "soc007": {
+      "ativo": true,
+      "nome": "Igualdade racial e de gênero",
+      "oficial": false,
+      "ordem": 2,
+      "pai": "soc36343656",
+      "tipo": "assunto"
+    },
+    "soc008": {
+      "ativo": true,
+      "nome": "Inclusão social",
+      "oficial": false,
+      "ordem": 3,
+      "pai": "soc36343656",
+      "tipo": "assunto"
+    },
+    "soc009": {
+      "ativo": true,
+      "nome": "Fordismo e taylorismo",
+      "oficial": false,
+      "ordem": 1,
+      "pai": "soc41361806",
+      "tipo": "assunto"
+    },
+    "soc010": {
+      "ativo": true,
+      "nome": "Toyotismo",
+      "oficial": false,
+      "ordem": 2,
+      "pai": "soc41361806",
+      "tipo": "assunto"
+    },
+    "soc011": {
+      "ativo": true,
+      "nome": "Trabalho por aplicativo e precarização",
+      "oficial": false,
+      "ordem": 3,
+      "pai": "soc41361806",
+      "tipo": "assunto"
+    },
+    "soc18323344": {
+      "ativo": true,
+      "nome": "Luta pela conquista de direitos pelos cidadãos: direitos civis, humanos, políticos e sociais",
+      "oficial": true,
+      "ordem": 1,
+      "pai": "soc41914472",
+      "tipo": "conteudo"
+    },
+    "soc36343656": {
+      "ativo": true,
+      "nome": "Políticas afirmativas",
+      "oficial": true,
+      "ordem": 3,
+      "pai": "soc41914472",
+      "tipo": "conteudo"
+    },
+    "soc41361806": {
+      "ativo": true,
+      "nome": "Transformações na estrutura produtiva no século XX: fordismo, toyotismo, novas técnicas de produção e seus impactos",
+      "oficial": true,
+      "ordem": 1,
+      "pai": "soc99404181",
+      "tipo": "conteudo"
+    },
+    "soc41914472": {
+      "ativo": true,
+      "nome": "Formas de organização social, movimentos sociais, pensamento político e ação do Estado",
+      "oficial": true,
+      "ordem": 1,
+      "pai": "soc",
+      "tipo": "capitulo"
+    },
+    "soc55151145": {
+      "ativo": true,
+      "nome": "Direitos sociais nas constituições brasileiras",
+      "oficial": true,
+      "ordem": 2,
+      "pai": "soc41914472",
+      "tipo": "conteudo"
+    },
+    "soc99404181": {
+      "ativo": true,
+      "nome": "Características e transformações das estruturas produtivas",
+      "oficial": true,
+      "ordem": 2,
+      "pai": "soc",
+      "tipo": "capitulo"
+    }
+  },
+  "matriz": "Inep 2026",
+  "nome": "Sociologia",
+  "ordem": 12
+}

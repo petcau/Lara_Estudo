@@ -1,0 +1,106 @@
+{
+  "assunto": "mat017",
+  "atualizadaEm": "2026-12-21T18:45:06.126Z",
+  "cards": [
+    {
+      "apoio": {
+        "figura": {
+          "origem": "modelo",
+          "tipo": "triangulo-centros"
+        }
+      },
+      "destaque": "Se AB = AC e BM = MC, então △ABM ≅ △ACM (caso LLL)",
+      "id": "c1",
+      "papel": "ideia",
+      "texto": "Num triângulo ABC com AB = AC, seja M o ponto médio da base BC, de modo que BM = MC. Os triângulos ABM e ACM têm AB = AC, BM = MC e o lado AM em comum. Pelo caso LLL, três lados respectivamente iguais garantem triângulos congruentes: △ABM ≅ △ACM. O símbolo ≅ significa 'é congruente a', isto é, tem a mesma forma e o mesmo tamanho. A ordem das letras mostra quem corresponde a quem: A↔A, B↔C e M↔M. Lados correspondentes têm o mesmo comprimento, e ângulos correspondentes, a mesma medida em graus. No isósceles, isso vale para a linha que sai do vértice entre os lados iguais; no equilátero, qualquer lado serve de base. Por exemplo, o lado AB de △ABM corresponde ao lado AC de △ACM, o que confere com AB = AC.",
+      "tipo": "texto",
+      "titulo": "A ideia que você precisa"
+    },
+    {
+      "alternativas": {
+        "A": "∠CAM",
+        "B": "∠ACM",
+        "C": "∠AMC",
+        "D": "∠BAC"
+      },
+      "correta": "B",
+      "feedbackCorreto": "Correto: na correspondência A↔A, B↔C, M↔M, o ângulo ∠ABM corresponde a ∠ACM.",
+      "feedbackErro": "Use a ordem das letras: A corresponde a A, B a C e M a M. Troque B por C em ∠ABM.",
+      "id": "c2",
+      "papel": "pratica",
+      "pergunta": "Com AB = AC e M ponto médio de BC, vale △ABM ≅ △ACM. Qual ângulo de △ACM corresponde a ∠ABM?",
+      "tipo": "questao",
+      "titulo": "Teste a ideia"
+    },
+    {
+      "id": "c3",
+      "itens": [
+        {
+          "titulo": "Marque M na base"
+        },
+        {
+          "titulo": "Compare as metades"
+        },
+        {
+          "titulo": "Aplique LLL"
+        },
+        {
+          "titulo": "Leia as correspondências"
+        }
+      ],
+      "modelo": "etapas",
+      "papel": "explicacao",
+      "texto": "Dois lados iguais e o ponto médio da base bastam para dividir o triângulo em duas metades congruentes.",
+      "tipo": "esquema",
+      "titulo": "Caminho do raciocínio"
+    },
+    {
+      "id": "c4",
+      "papel": "explicacao",
+      "texto": "Escreva a congruência das duas metades e leia, uma a uma, as igualdades de ângulos que ela fornece no vértice A e no ponto M. Compare cada igualdade com as definições de bissetriz e altura. No equilátero, repita o argumento em cada vértice e pergunte por quais pontos passam as três linhas obtidas.",
+      "tipo": "texto",
+      "titulo": "Estratégia"
+    },
+    {
+      "id": "c5",
+      "itens": [
+        {
+          "exemplo": "mediana 18 cm → 12 cm + 6 cm",
+          "texto": "Encontro das medianas. É o centro de equilíbrio e divide cada mediana na razão 2:1.",
+          "titulo": "Baricentro"
+        },
+        {
+          "exemplo": "cada altura forma 90° com o lado oposto; as três se cruzam no ortocentro",
+          "texto": "Encontro das alturas ou de seus prolongamentos.",
+          "titulo": "Ortocentro"
+        },
+        {
+          "exemplo": "ângulo 70° → 35° + 35°",
+          "texto": "Encontro das bissetrizes. Fica à mesma distância dos lados e centra a circunferência inscrita.",
+          "titulo": "Incentro"
+        },
+        {
+          "exemplo": "raio 5 cm → 5 cm até cada vértice",
+          "texto": "Encontro das mediatrizes. Fica à mesma distância dos vértices e centra a circunferência circunscrita.",
+          "titulo": "Circuncentro"
+        }
+      ],
+      "modelo": "comparacao",
+      "papel": "explicacao",
+      "tipo": "esquema",
+      "titulo": "Quadro de consulta"
+    },
+    {
+      "id": "c6",
+      "papel": "armadilha",
+      "texto": "Erro comum: achar que somente alguns dos centros, ou nenhum, coincidem. Parece plausível porque em um triângulo escaleno os quatro centros são pontos diferentes. Está errado porque, no equilátero, o argumento LLL vale a partir de cada vértice, e cada uma das três linhas obtidas acumula várias propriedades ao mesmo tempo. O raciocínio correto é verificar, para cada família de linhas, se ela é formada pelas mesmas três retas.",
+      "tipo": "texto",
+      "titulo": "Cuidado com esta armadilha"
+    }
+  ],
+  "editadaPor": "agente",
+  "materia": "mat",
+  "status": "publicada",
+  "titulo": "Prove a simetria do isósceles por congruência",
+  "versao": 1
+}

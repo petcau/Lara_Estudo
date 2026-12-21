@@ -1,0 +1,106 @@
+{
+  "assunto": "mat018",
+  "atualizadaEm": "2026-12-21T18:45:06.122Z",
+  "cards": [
+    {
+      "apoio": {
+        "figura": {
+          "origem": "modelo",
+          "tipo": "quadrilateros-tipos"
+        }
+      },
+      "destaque": "p = número de pares de lados paralelos, com 0 ≤ p ≤ 2 ;  na mesma lateral AD: Â + D̂ = 1 ângulo raso",
+      "id": "c1",
+      "papel": "ideia",
+      "texto": "Seja p o número de pares de lados paralelos de um quadrilátero. Ele só tem dois pares de lados opostos, e lados vizinhos se encontram num vértice, então p vale 0, 1 ou 2. Com p = 2, a figura é um paralelogramo. Na convenção inclusiva, basta p valer pelo menos 1, e todo paralelogramo também seria trapézio; na exclusiva, adotada neste material, a figura com p = 2 não é trapézio. Os dois lados não paralelos do trapézio são as laterais; compará-las e procurar ângulos de 90° dá o tipo do trapézio, com nomes parecidos com os dos triângulos. Cada lateral corta as duas retas paralelas; assim, os dois ângulos internos junto a uma mesma lateral são colaterais internos e, juntos, formam um ângulo raso, meia volta. Por exemplo, num trapézio ABCD com AB ∥ CD e Â = 58°, o ângulo D̂, na mesma lateral AD, completa o ângulo raso e mede 122°.",
+      "tipo": "texto",
+      "titulo": "A ideia que você precisa"
+    },
+    {
+      "alternativas": {
+        "A": "p = 0",
+        "B": "p = 2",
+        "C": "p = 3",
+        "D": "p = 4"
+      },
+      "correta": "B",
+      "feedbackCorreto": "Correto: há dois pares de lados opostos paralelos, AB com CD e AD com BC. Com p = 2, pela convenção exclusiva, a figura é um paralelogramo, e não um trapézio.",
+      "feedbackErro": "Conte pares, não lados: cada par é formado por dois lados opostos, e um quadrilátero tem apenas dois pares de lados opostos.",
+      "id": "c2",
+      "papel": "pratica",
+      "pergunta": "Um quadrilátero ABCD tem AB ∥ CD e AD ∥ BC. Qual é o valor de p?",
+      "tipo": "questao",
+      "titulo": "Teste a ideia"
+    },
+    {
+      "id": "c3",
+      "itens": [
+        {
+          "titulo": "Conte os pares p"
+        },
+        {
+          "titulo": "Aplique a convenção"
+        },
+        {
+          "titulo": "Compare as laterais"
+        },
+        {
+          "titulo": "Relacione os ângulos"
+        }
+      ],
+      "modelo": "etapas",
+      "papel": "explicacao",
+      "texto": "Primeiro conte os pares de lados paralelos; depois compare os dois lados não paralelos e procure ângulos de 90°.",
+      "tipo": "esquema",
+      "titulo": "Caminho do raciocínio"
+    },
+    {
+      "id": "c4",
+      "papel": "explicacao",
+      "texto": "Marque os lados paralelos e conte p; aplique a convenção exclusiva; depois compare as laterais (iguais ou diferentes) e procure um ângulo de 90°. Para ângulos, confira se estão junto à mesma lateral.",
+      "tipo": "texto",
+      "titulo": "Estratégia"
+    },
+    {
+      "id": "c5",
+      "itens": [
+        {
+          "exemplo": "lado 5 cm e quatro ângulos de 90°",
+          "texto": "Quatro lados iguais, quatro ângulos de 90° e dois pares de lados paralelos.",
+          "titulo": "Quadrado"
+        },
+        {
+          "exemplo": "base 8 cm, altura 5 cm e ângulos de 90°",
+          "texto": "Quatro ângulos de 90° e lados opostos iguais e paralelos.",
+          "titulo": "Retângulo"
+        },
+        {
+          "exemplo": "lado 5 cm; diagonais 8 cm e 6 cm",
+          "texto": "Quatro lados iguais; ângulos opostos iguais. Não precisa ter ângulos retos.",
+          "titulo": "Losango"
+        },
+        {
+          "exemplo": "bases 10 cm e 6 cm; altura 4 cm",
+          "texto": "Possui um par de lados paralelos, chamados base maior e base menor.",
+          "titulo": "Trapézio"
+        }
+      ],
+      "modelo": "comparacao",
+      "papel": "explicacao",
+      "tipo": "esquema",
+      "titulo": "Quadro de consulta"
+    },
+    {
+      "id": "c6",
+      "papel": "armadilha",
+      "texto": "Erro comum: responder com a soma dos quatro ângulos internos do quadrilátero. Parece plausível porque a pergunta fala de ângulos internos do trapézio. Está errado porque ela pede apenas os dois ângulos junto a uma mesma lateral, que são colaterais internos entre as retas paralelas. O raciocínio correto é ver a lateral como transversal e reconhecer que os dois ângulos juntos formam um ângulo raso, a metade da volta completa.",
+      "tipo": "texto",
+      "titulo": "Cuidado com esta armadilha"
+    }
+  ],
+  "editadaPor": "agente",
+  "materia": "mat",
+  "status": "publicada",
+  "titulo": "Classifique o trapézio pelos lados paralelos e pelas laterais",
+  "versao": 1
+}

@@ -1,0 +1,357 @@
+{
+  "materia": "mat",
+  "questoes": {
+    "mat02520564": {
+      "alternativas": {
+        "A": "200 L",
+        "B": "1.000 L",
+        "C": "2.000 L",
+        "D": "20.000 L"
+      },
+      "aprender": "mat59701550",
+      "atualizadaEm": "2026-12-21T18:45:06.124Z",
+      "chavesAntigas": {
+        "desempenho": "Geometria — 8º ano|||Revisão complementar — Áreas, capacidade e volume|||Áreas, capacidade e volume|||Um reservatório possui 2 m³. Quantos litros ele comporta?",
+        "prova": "Um reservatório possui 2 m³. Quantos litros ele comporta?"
+      },
+      "correta": "C",
+      "editadaPor": "agente",
+      "enunciado": "Um reservatório possui 2 m³. Quantos litros ele comporta?",
+      "explicacao": "Cada metro cúbico corresponde a 1.000 L. Portanto, 2 m³ = 2.000 L.",
+      "figura": {
+        "dados": {
+          "capacidade": "? L",
+          "volume": "2 m³"
+        },
+        "origem": "questao",
+        "tipo": "recipiente-capacidade"
+      },
+      "nivel": "Médio",
+      "resolucao": [
+        {
+          "explicacao": "Um litro é exatamente o que cabe em um cubo de 1 dm de aresta, ou seja, em 1 dm³. Por isso, vamos escrever o metro cúbico em decímetros cúbicos. Deci significa décima parte: dividindo o metro em 10 partes iguais, cada parte é 1 dm. Então, 1 m = 10 dm.",
+          "expressao": "1 L = 1 dm³ e 1 m = 10 dm",
+          "foco": "1 m = 10 dm",
+          "titulo": "Ligue o litro ao decímetro"
+        },
+        {
+          "explicacao": "Um metro cúbico é um cubo de 1 m de aresta, e cada aresta mede 10 dm. Cabem 10 cubinhos de 1 dm³ em cada fileira, 10 fileiras em cada camada e 10 camadas: 10 × 10 × 10 = 1.000. O fator 10 entra três vezes, uma para cada dimensão. Como cada dm³ comporta 1 L, o número fica o mesmo ao trocar dm³ por L.",
+          "expressao": "1 m³ = 1.000 dm³ = 1.000 L",
+          "foco": "1.000 dm³ = 1.000 L",
+          "titulo": "Converta um metro cúbico em litros"
+        },
+        {
+          "explicacao": "O reservatório tem 2 m³, e cada metro cúbico comporta 1.000 L. Então, multiplicamos 2 por 1.000. O litro é bem menor que o metro cúbico; por isso, o número de litros tem de ser maior que o de metros cúbicos, e dividir por 1.000 seria um erro.",
+          "expressao": "2 × 1.000 L = 2.000 L",
+          "foco": "2 × 1.000 L",
+          "titulo": "Multiplique pelo volume do reservatório"
+        },
+        {
+          "explicacao": "Dividindo a capacidade pelos 1.000 L de cada metro cúbico, 2.000 ÷ 1.000 = 2, e reaparecem os 2 m³ do enunciado. O reservatório comporta 2.000 L.",
+          "expressao": "Alternativa C — 2.000 L",
+          "foco": "2.000 L",
+          "titulo": "Volte para m³ e conclua"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Cálculos",
+        "Problemas"
+      ],
+      "versao": 1
+    },
+    "mat02525530": {
+      "alternativas": {
+        "A": "10 L",
+        "B": "100 L",
+        "C": "1.000 L",
+        "D": "10.000 L"
+      },
+      "aprender": "mat53088175",
+      "atualizadaEm": "2026-12-21T18:45:06.124Z",
+      "chavesAntigas": {
+        "desempenho": "Geometria — 8º ano|||Revisão complementar — Áreas, capacidade e volume|||Áreas, capacidade e volume|||Um metro cúbico corresponde a:",
+        "prova": "Um metro cúbico corresponde a:"
+      },
+      "correta": "C",
+      "editadaPor": "agente",
+      "enunciado": "Um metro cúbico corresponde a:",
+      "explicacao": "Como 1 m = 10 dm, então 1 m³ = 1.000 dm³ = 1.000 L.",
+      "figura": {
+        "dados": {
+          "aresta": "1 m",
+          "interno": "capacidade = ?"
+        },
+        "origem": "questao",
+        "tipo": "cubo"
+      },
+      "nivel": "Fácil",
+      "resolucao": [
+        {
+          "explicacao": "Um litro é exatamente o que cabe em um cubo de 1 dm de aresta, ou seja, em 1 dm³. Então, basta descobrir quantos cubinhos de 1 dm de aresta cabem no cubo de 1 m da figura. Deci significa décima parte: dividindo o metro em 10 partes iguais, cada parte é 1 dm. Por isso, cada aresta de 1 m mede 10 dm.",
+          "expressao": "1 dm³ = 1 L e 1 m = 10 dm",
+          "foco": "1 m = 10 dm",
+          "titulo": "Ligue o litro ao decímetro"
+        },
+        {
+          "explicacao": "Na base do cubo grande, cabem 10 cubinhos de 1 dm em cada fileira, porque a aresta mede 10 dm. A outra aresta da base também mede 10 dm, então há 10 fileiras.",
+          "expressao": "10 × 10 = 100 por camada",
+          "foco": "100 por camada",
+          "titulo": "Conte os cubinhos de uma camada"
+        },
+        {
+          "explicacao": "A altura do cubo também mede 10 dm, e cada camada tem 1 dm de altura; logo, são 10 camadas de 100 cubinhos. O fator 10 aparece nas três dimensões. Usá-lo só em uma ou em duas delas daria 10 ou 100, quantidades pequenas demais.",
+          "expressao": "1 m³ = 10 × 100 = 1.000 dm³",
+          "foco": "1.000 dm³",
+          "titulo": "Empilhe as camadas"
+        },
+        {
+          "explicacao": "Cada um dos 1.000 cubinhos de 1 dm³ comporta 1 L. Portanto, um metro cúbico corresponde a 1.000 litros.",
+          "expressao": "Alternativa C — 1.000 L",
+          "foco": "1.000 L",
+          "titulo": "Passe para litros e conclua"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Conceitos"
+      ],
+      "versao": 1
+    },
+    "mat02529036": {
+      "alternativas": {
+        "A": "1 cm³",
+        "B": "10 cm³",
+        "C": "1 dm³",
+        "D": "1 m³"
+      },
+      "aprender": "mat66019170",
+      "atualizadaEm": "2026-12-21T18:45:06.123Z",
+      "chavesAntigas": {
+        "desempenho": "Geometria — 8º ano|||Revisão complementar — Áreas, capacidade e volume|||Áreas, capacidade e volume|||Um litro corresponde a:",
+        "prova": "Um litro corresponde a:"
+      },
+      "correta": "C",
+      "editadaPor": "agente",
+      "enunciado": "Um litro corresponde a:",
+      "explicacao": "A equivalência fundamental é 1 L = 1 dm³.",
+      "figura": {
+        "dados": {
+          "aresta": "1 dm",
+          "interno": "capacidade = ?"
+        },
+        "origem": "questao",
+        "tipo": "cubo"
+      },
+      "nivel": "Fácil",
+      "resolucao": [
+        {
+          "explicacao": "O litro mede capacidade, isto é, quanto cabe em um recipiente. Para descobrir quanto cabe no cubo da figura, vamos enchê-lo com cubinhos de 1 cm de aresta. Deci significa décima parte do metro, e 1 m = 100 cm; então, a aresta de 1 dm mede 100 cm ÷ 10 = 10 cm.",
+          "expressao": "1 dm = 10 cm",
+          "foco": "1 dm",
+          "titulo": "Escreva a aresta em centímetros"
+        },
+        {
+          "explicacao": "Com 10 cm em cada aresta, cabem 10 cubinhos em cada fileira e 10 fileiras em cada camada, ou seja, 100 cubinhos por camada. Como a altura também mede 10 cm, são 10 camadas. Cada cubinho tem volume de 1 cm³.",
+          "expressao": "10 × 10 × 10 = 1.000 cm³",
+          "foco": "10 × 10 × 10",
+          "titulo": "Conte os cubinhos de 1 cm³"
+        },
+        {
+          "explicacao": "Em um cubinho de 1 cm de aresta cabe exatamente 1 mililitro (mL). Mili significa milésima parte, então 1.000 mL formam 1 L. Assim, o cubo da figura comporta exatamente um litro.",
+          "expressao": "1.000 cm³ → 1.000 mL = 1 L",
+          "foco": "1.000 mL = 1 L",
+          "titulo": "Passe de cubinhos para litros"
+        },
+        {
+          "explicacao": "Medindo o mesmo cubo em decímetros, seu volume é 1 dm × 1 dm × 1 dm = 1 dm³, um decímetro cúbico. Esse é o volume que comporta 1 L. Os volumes de 1 cm³ e 10 cm³ comportam só 1 mL e 10 mL, e 1 m³ é muito maior: comporta 1.000 L.",
+          "expressao": "Alternativa C — 1 dm³",
+          "foco": "1 dm³",
+          "titulo": "Escreva o volume em decímetros e conclua"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Conceitos"
+      ],
+      "versao": 1
+    },
+    "mat02535005": {
+      "alternativas": {
+        "A": "1,2 dm³",
+        "B": "12 dm³",
+        "C": "120 dm³",
+        "D": "1.200 dm³"
+      },
+      "aprender": "mat81199307",
+      "atualizadaEm": "2026-12-21T18:45:06.124Z",
+      "chavesAntigas": {
+        "desempenho": "Geometria — 8º ano|||Revisão complementar — Áreas, capacidade e volume|||Áreas, capacidade e volume|||Uma caixa comporta 12 L. Qual é seu volume em dm³?",
+        "prova": "Uma caixa comporta 12 L. Qual é seu volume em dm³?"
+      },
+      "correta": "B",
+      "editadaPor": "agente",
+      "enunciado": "Uma caixa comporta 12 L. Qual é seu volume em dm³?",
+      "explicacao": "A equivalência é direta: 1 L = 1 dm³; logo, 12 L = 12 dm³.",
+      "figura": {
+        "dados": {
+          "capacidade": "12 L",
+          "volume": "? dm³"
+        },
+        "origem": "questao",
+        "tipo": "recipiente-capacidade"
+      },
+      "nivel": "Médio",
+      "resolucao": [
+        {
+          "explicacao": "Mili significa milésima parte, então 1 L = 1.000 mililitros (mL). Cada mL ocupa o espaço de um cubinho de 1 cm de aresta, isto é, 1 cm³.",
+          "expressao": "1 L = 1.000 mL = 1.000 cm³",
+          "foco": "1.000 cm³",
+          "titulo": "Escreva 1 litro em cm³"
+        },
+        {
+          "explicacao": "Um decímetro cúbico (dm³) é o volume de um cubo de 1 dm de aresta. Como deci é a décima parte do metro, 1 dm = 100 cm ÷ 10 = 10 cm. Esse cubo tem 10 × 10 × 10 = 1.000 cubinhos de 1 cm³, o mesmo espaço ocupado por 1 L.",
+          "expressao": "1 dm³ = 1.000 cm³ = 1 L",
+          "foco": "1 dm³ = 1.000 cm³",
+          "titulo": "Compare com 1 dm³"
+        },
+        {
+          "explicacao": "A caixa comporta 12 L, e cada litro ocupa 1 dm³. Multiplicar por 1 mantém o número e só troca a unidade; por isso, não se acrescentam zeros nem se desloca a vírgula.",
+          "expressao": "12 × 1 dm³ = 12 dm³",
+          "foco": "12 × 1 dm³",
+          "titulo": "Aplique à capacidade da caixa"
+        },
+        {
+          "explicacao": "Em cada dm³ cabe 1 L; então, em 12 dm³ cabem 12 × 1 L = 12 L, a capacidade do enunciado. O volume da caixa é 12 dm³.",
+          "expressao": "Alternativa B — 12 dm³",
+          "foco": "12 dm³",
+          "titulo": "Volte para litros e conclua"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Cálculos",
+        "Problemas"
+      ],
+      "versao": 1
+    },
+    "mat02568022": {
+      "alternativas": {
+        "A": "0,5 L",
+        "B": "5 L",
+        "C": "50 L",
+        "D": "500 L"
+      },
+      "aprender": "mat81199307",
+      "atualizadaEm": "2026-12-21T18:45:06.124Z",
+      "chavesAntigas": {
+        "desempenho": "Geometria — 8º ano|||Revisão complementar — Áreas, capacidade e volume|||Áreas, capacidade e volume|||Uma caixa com volume de 5 dm³ comporta:",
+        "prova": "Uma caixa com volume de 5 dm³ comporta:"
+      },
+      "correta": "B",
+      "editadaPor": "agente",
+      "enunciado": "Uma caixa com volume de 5 dm³ comporta:",
+      "explicacao": "Como 1 dm³ = 1 L, então 5 dm³ = 5 L.",
+      "figura": {
+        "dados": {
+          "capacidade": "? L",
+          "volume": "5 dm³"
+        },
+        "origem": "questao",
+        "tipo": "recipiente-capacidade"
+      },
+      "nivel": "Fácil",
+      "resolucao": [
+        {
+          "explicacao": "Um decímetro cúbico (dm³) é o volume de um cubo de 1 dm de aresta. Deci significa décima parte do metro, e 1 m = 100 cm; então, 1 dm = 100 cm ÷ 10 = 10 cm. Nesse cubo, cabem 10 cubinhos de 1 cm³ em cada fileira, 10 fileiras em cada camada e 10 camadas.",
+          "expressao": "1 dm³ = 10 × 10 × 10 = 1.000 cm³",
+          "foco": "1.000 cm³",
+          "titulo": "Conte os cubinhos de 1 cm³ em 1 dm³"
+        },
+        {
+          "explicacao": "Em cada cubinho de 1 cm³ cabe 1 mililitro (mL). Mili significa milésima parte, então 1.000 mL formam 1 L. Assim, cada dm³ de espaço interno comporta exatamente 1 L.",
+          "expressao": "1 dm³ → 1.000 mL = 1 L",
+          "foco": "1.000 mL = 1 L",
+          "titulo": "Passe de cubinhos para litros"
+        },
+        {
+          "explicacao": "A caixa tem 5 dm³, ou seja, 5 espaços de 1 dm³, e cada um comporta 1 L. Multiplicar por 1 mantém o número e só troca a unidade. Não há fator 10, 100 ou 1.000 entre dm³ e L; por isso, não se acrescentam zeros nem se desloca a vírgula.",
+          "expressao": "5 × 1 L = 5 L",
+          "foco": "5 × 1 L",
+          "titulo": "Aplique ao volume da caixa"
+        },
+        {
+          "explicacao": "Cada litro ocupa 1 dm³; então, 5 L ocupam 5 × 1 dm³ = 5 dm³, o volume do enunciado. A caixa comporta 5 L.",
+          "expressao": "Alternativa B — 5 L",
+          "foco": "5 L",
+          "titulo": "Volte para dm³ e conclua"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Cálculos",
+        "Problemas"
+      ],
+      "versao": 1
+    },
+    "mat02577496": {
+      "alternativas": {
+        "A": "6 L",
+        "B": "60 L",
+        "C": "600 L",
+        "D": "6.000 L"
+      },
+      "aprender": "mat45729813",
+      "atualizadaEm": "2026-12-21T18:45:06.125Z",
+      "chavesAntigas": {
+        "desempenho": "Geometria — 8º ano|||Revisão complementar — Áreas, capacidade e volume|||Áreas, capacidade e volume|||60.000 cm³ correspondem a quantos litros?",
+        "prova": "60.000 cm³ correspondem a quantos litros?"
+      },
+      "correta": "B",
+      "editadaPor": "agente",
+      "enunciado": "60.000 cm³ correspondem a quantos litros?",
+      "explicacao": "1 L = 1.000 cm³. Então, 60.000 ÷ 1.000 = 60 L.",
+      "figura": {
+        "dados": {
+          "capacidade": "? L",
+          "volume": "60.000 cm³"
+        },
+        "origem": "questao",
+        "tipo": "recipiente-capacidade"
+      },
+      "nivel": "Médio",
+      "resolucao": [
+        {
+          "explicacao": "Um litro é exatamente o que cabe em um cubo de 1 dm de aresta, ou seja, em 1 dm³. Como o volume dado está em cm³, escreva o decímetro em centímetros. Deci significa décima parte do metro, e 1 m = 100 cm; então, 1 dm = 100 cm ÷ 10 = 10 cm.",
+          "expressao": "1 L = 1 dm³ e 1 dm = 10 cm",
+          "foco": "1 dm = 10 cm",
+          "titulo": "Ligue o litro ao centímetro"
+        },
+        {
+          "explicacao": "O cubo de 1 dm de aresta tem 10 cm em cada aresta. Cabem 10 cubinhos de 1 cm³ em cada fileira, 10 fileiras em cada camada e 10 camadas: 10 × 10 × 10 = 1.000. O fator 10 entra três vezes, uma para cada dimensão.",
+          "expressao": "1 L = 1.000 cm³",
+          "foco": "1.000 cm³",
+          "titulo": "Converta um litro em cm³"
+        },
+        {
+          "explicacao": "Cada grupo de 1.000 cm³ forma 1 L. Para saber quantos grupos cabem em 60.000 cm³, divida por 1.000, o que equivale a retirar três zeros. O litro é maior que o centímetro cúbico; por isso, o número de litros tem de ser menor, e multiplicar por 1.000 seria um erro.",
+          "expressao": "60.000 ÷ 1.000 = 60 L",
+          "foco": "60.000",
+          "titulo": "Conte quantos litros há no volume"
+        },
+        {
+          "explicacao": "Multiplicando, 60 × 1.000 cm³ = 60.000 cm³, o volume do enunciado. Portanto, 60.000 cm³ correspondem a 60 L.",
+          "expressao": "Alternativa B — 60 L",
+          "foco": "60 L",
+          "titulo": "Volte para cm³ e conclua"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Cálculos"
+      ],
+      "versao": 1
+    }
+  },
+  "textos": {}
+}

@@ -1,0 +1,96 @@
+{
+  "assunto": "mat016",
+  "atualizadaEm": "2026-12-21T18:45:06.126Z",
+  "cards": [
+    {
+      "apoio": {
+        "figura": {
+          "origem": "modelo",
+          "tipo": "triangulo-externo"
+        }
+      },
+      "destaque": "ê₁ + ê₂ + ê₃ = 360°",
+      "id": "c1",
+      "papel": "ideia",
+      "texto": "Tome um ângulo externo em cada vértice de um triângulo e chame-os de ê₁, ê₂ e ê₃. A soma deles é sempre ê₁ + ê₂ + ê₃ = 360°, uma volta completa. Funciona porque cada externo é suplementar do interno do mesmo vértice, isto é, os dois juntos somam 180°. Os três pares somam 3 × 180° = 540°; retirando os 180° dos três internos, sobram 540° − 180° = 360° para os externos. A relação vale em qualquer triângulo, com um único externo por vértice e medidas em graus, e permite achar um valor desconhecido nessa soma. Por exemplo, com externos x, x + 30° e x + 60°, temos 3x + 90° = 360°, 3x = 270° e x = 90°; conferindo, 90° + 120° + 150° = 360°.",
+      "tipo": "texto",
+      "titulo": "A ideia que você precisa"
+    },
+    {
+      "alternativas": {
+        "A": "20°",
+        "B": "40°",
+        "C": "60°",
+        "D": "120°"
+      },
+      "correta": "B",
+      "feedbackCorreto": "Correto: 2x + 3x + 4x = 9x = 360°, então x = 360° ÷ 9 = 40°. Os externos medem 80°, 120° e 160°, que somam 360°.",
+      "feedbackErro": "Os externos somam 360°, não 180°: monte 2x + 3x + 4x = 360°. 20° vem de usar 180°; 120° vem de dividir 360° por 3 sem considerar os coeficientes.",
+      "id": "c2",
+      "papel": "pratica",
+      "pergunta": "Os três ângulos externos de um triângulo medem 2x, 3x e 4x. Quanto vale x?",
+      "tipo": "questao",
+      "titulo": "Teste a ideia"
+    },
+    {
+      "id": "c3",
+      "itens": [
+        {
+          "titulo": "Some os externos"
+        },
+        {
+          "titulo": "Iguale a 360°"
+        },
+        {
+          "titulo": "Isole x"
+        },
+        {
+          "titulo": "Confira"
+        }
+      ],
+      "modelo": "etapas",
+      "papel": "explicacao",
+      "texto": "Tomando um ângulo externo em cada vértice, a soma é sempre uma volta completa.",
+      "tipo": "esquema",
+      "titulo": "Caminho do raciocínio"
+    },
+    {
+      "id": "c4",
+      "papel": "explicacao",
+      "texto": "Some as três expressões dos externos, iguale a 360°, junte os termos em x e as constantes, isole x e confira somando os três externos.",
+      "tipo": "texto",
+      "titulo": "Estratégia"
+    },
+    {
+      "id": "c5",
+      "itens": [
+        {
+          "exemplo": "? = 180° − 70° = 110°",
+          "texto": "O externo e o interno vizinho formam uma linha reta e somam 180°.",
+          "titulo": "Par suplementar"
+        },
+        {
+          "exemplo": "? = 45° + 65° = 110°",
+          "texto": "O ângulo externo equivale à soma dos dois internos não adjacentes.",
+          "titulo": "Teorema do externo"
+        }
+      ],
+      "modelo": "comparacao",
+      "papel": "explicacao",
+      "tipo": "esquema",
+      "titulo": "Quadro de consulta"
+    },
+    {
+      "id": "c6",
+      "papel": "armadilha",
+      "texto": "Erro comum: dividir 360° por 3, como se os três externos fossem iguais. Parece plausível porque há três ângulos e 360° se divide bem por 3, e esse quociente aparece entre as alternativas. Está errado porque os externos têm acréscimos diferentes em relação a x, então não são iguais. O raciocínio correto é montar a soma completa das três expressões, igualar a 360° e resolver a equação.",
+      "tipo": "texto",
+      "titulo": "Cuidado com esta armadilha"
+    }
+  ],
+  "editadaPor": "agente",
+  "materia": "mat",
+  "status": "publicada",
+  "titulo": "Some os três ângulos externos",
+  "versao": 1
+}

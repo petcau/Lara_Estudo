@@ -1,0 +1,77 @@
+{
+  "assunto": "mat017",
+  "atualizadaEm": "2026-12-21T18:45:06.121Z",
+  "cards": [
+    {
+      "apoio": {
+        "figura": {
+          "origem": "modelo",
+          "tipo": "triangulo-segmentos"
+        }
+      },
+      "destaque": "assinatura = (origem O, divisão D, perpendicularidade P)",
+      "id": "c1",
+      "papel": "ideia",
+      "texto": "Para reconhecer um segmento notável do triângulo ABC, escreva sua assinatura (O, D, P). O é a origem: um vértice ou o ponto médio de um lado. D é o que ele divide em duas medidas iguais: o lado oposto, o ângulo do vértice ou nada. P diz se ele é perpendicular a um lado: sim ou não. Cada nome corresponde a uma única assinatura, porque as definições dos segmentos notáveis diferem em pelo menos uma dessas três características. As divisões comparam comprimentos, em cm, ou ângulos, em graus; a letra m antes de um ângulo indica a medida dele. Vários segmentos saem do mesmo vértice, e só D e P os distinguem. Por exemplo, a bissetriz de um ângulo de 64° tem assinatura (vértice, ângulo, não) e cria 32° + 32°; a mediatriz tem assinatura (ponto médio, lado, sim) e não precisa passar por vértice algum.",
+      "tipo": "texto",
+      "titulo": "A ideia que você precisa"
+    },
+    {
+      "alternativas": {
+        "A": "Mediatriz",
+        "B": "Bissetriz",
+        "C": "Base média",
+        "D": "Diagonal"
+      },
+      "correta": "B",
+      "feedbackCorreto": "Correto: a assinatura de AP é (vértice, ângulo, não). Ela corta o ângulo Â = 50° em 25° + 25°.",
+      "feedbackErro": "Escreva a assinatura de AP: de onde ela sai, o que ela divide em medidas iguais e se forma 90° com algum lado. Depois procure o nome cuja raiz indica um corte em dois.",
+      "id": "c2",
+      "papel": "pratica",
+      "pergunta": "No triângulo ABC, a semirreta AP sai do vértice A e corta o lado BC no ponto P, com m(∠BAP) = m(∠PAC) = 25°. Qual é o nome de AP?",
+      "tipo": "questao",
+      "titulo": "Teste a ideia"
+    },
+    {
+      "id": "c3",
+      "itens": [
+        {
+          "titulo": "De onde sai?"
+        },
+        {
+          "titulo": "O que divide?"
+        },
+        {
+          "titulo": "Forma 90°?"
+        },
+        {
+          "titulo": "Associe ao nome"
+        }
+      ],
+      "modelo": "etapas",
+      "papel": "explicacao",
+      "texto": "Cada segmento notável do triângulo é definido por três características: de onde sai, o que divide em duas medidas iguais e se forma ângulo reto com um lado.",
+      "tipo": "esquema",
+      "titulo": "Caminho do raciocínio"
+    },
+    {
+      "id": "c4",
+      "papel": "explicacao",
+      "texto": "Preencha O, D e P apenas com o que o enunciado afirma. Depois teste cada alternativa: descarte as que exigem uma propriedade que o enunciado não deu ou que contrariam uma que ele deu. Lembre que o triângulo não tem diagonais, pois quaisquer dois de seus vértices são ligados por um lado.",
+      "tipo": "texto",
+      "titulo": "Estratégia"
+    },
+    {
+      "id": "c5",
+      "papel": "armadilha",
+      "texto": "Erro comum: escolher mediatriz quando o enunciado fala em ponto médio. Parece plausível porque a mediatriz também passa pelo ponto médio de um lado. Está errado porque a mediatriz é traçada a partir do lado, perpendicular a ele, e em geral não passa pelo vértice oposto. O raciocínio correto é conferir a origem e a perpendicularidade: um segmento que sai de um vértice e termina no ponto médio do lado oposto, sem exigência de 90°, não é a mediatriz.",
+      "tipo": "texto",
+      "titulo": "Cuidado com esta armadilha"
+    }
+  ],
+  "editadaPor": "agente",
+  "materia": "mat",
+  "status": "publicada",
+  "titulo": "Reconheça o segmento pela sua assinatura",
+  "versao": 1
+}

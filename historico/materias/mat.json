@@ -1,0 +1,969 @@
+{
+  "area": "Matemática e suas Tecnologias",
+  "ativo": true,
+  "itens": {
+    "mat001": {
+      "ativo": true,
+      "nome": "Números naturais e inteiros",
+      "oficial": false,
+      "ordem": 1,
+      "pai": "mat99603556",
+      "tipo": "assunto"
+    },
+    "mat002": {
+      "ativo": true,
+      "nome": "Frações e decimais",
+      "oficial": false,
+      "ordem": 2,
+      "pai": "mat99603556",
+      "tipo": "assunto"
+    },
+    "mat003": {
+      "ativo": true,
+      "nome": "Potências e raízes",
+      "oficial": false,
+      "ordem": 3,
+      "pai": "mat99603556",
+      "tipo": "assunto"
+    },
+    "mat004": {
+      "ativo": true,
+      "nome": "Números reais",
+      "oficial": false,
+      "ordem": 4,
+      "pai": "mat99603556",
+      "tipo": "assunto"
+    },
+    "mat005": {
+      "ativo": true,
+      "nome": "Múltiplos, divisores, MMC e MDC",
+      "oficial": false,
+      "ordem": 1,
+      "pai": "mat31847876",
+      "tipo": "assunto"
+    },
+    "mat006": {
+      "ativo": true,
+      "nome": "Razão e proporção",
+      "oficial": false,
+      "ordem": 2,
+      "pai": "mat31847876",
+      "tipo": "assunto"
+    },
+    "mat007": {
+      "ativo": true,
+      "nome": "Regra de três",
+      "oficial": false,
+      "ordem": 3,
+      "pai": "mat31847876",
+      "tipo": "assunto"
+    },
+    "mat008": {
+      "ativo": true,
+      "nome": "Porcentagem",
+      "oficial": false,
+      "ordem": 4,
+      "pai": "mat31847876",
+      "tipo": "assunto"
+    },
+    "mat009": {
+      "ativo": true,
+      "nome": "Juros simples e compostos",
+      "oficial": false,
+      "ordem": 5,
+      "pai": "mat31847876",
+      "tipo": "assunto"
+    },
+    "mat010": {
+      "ativo": true,
+      "nome": "Grandezas direta e inversamente proporcionais",
+      "oficial": false,
+      "ordem": 1,
+      "pai": "mat90214842",
+      "tipo": "assunto"
+    },
+    "mat011": {
+      "ativo": true,
+      "nome": "Sequências",
+      "oficial": false,
+      "ordem": 2,
+      "pai": "mat90214842",
+      "tipo": "assunto"
+    },
+    "mat012": {
+      "ativo": true,
+      "nome": "Progressão aritmética",
+      "oficial": false,
+      "ordem": 3,
+      "pai": "mat90214842",
+      "tipo": "assunto"
+    },
+    "mat013": {
+      "ativo": true,
+      "nome": "Progressão geométrica",
+      "oficial": false,
+      "ordem": 4,
+      "pai": "mat90214842",
+      "tipo": "assunto"
+    },
+    "mat014": {
+      "ativo": true,
+      "nome": "Princípio multiplicativo",
+      "oficial": false,
+      "ordem": 5,
+      "pai": "mat90214842",
+      "tipo": "assunto"
+    },
+    "mat015": {
+      "ativo": true,
+      "nome": "Permutação, arranjo e combinação",
+      "oficial": false,
+      "ordem": 6,
+      "pai": "mat90214842",
+      "tipo": "assunto"
+    },
+    "mat016": {
+      "ativo": true,
+      "nome": "Triângulos: classificação e ângulos",
+      "oficial": false,
+      "ordem": 1,
+      "pai": "mat97199178",
+      "tipo": "assunto"
+    },
+    "mat017": {
+      "ativo": true,
+      "nome": "Triângulos: mediana, bissetriz, altura e mediatriz",
+      "oficial": false,
+      "ordem": 2,
+      "pai": "mat97199178",
+      "tipo": "assunto"
+    },
+    "mat018": {
+      "ativo": true,
+      "nome": "Quadriláteros",
+      "oficial": false,
+      "ordem": 3,
+      "pai": "mat97199178",
+      "tipo": "assunto"
+    },
+    "mat019": {
+      "ativo": true,
+      "nome": "Polígonos: ângulos e diagonais",
+      "oficial": false,
+      "ordem": 4,
+      "pai": "mat97199178",
+      "tipo": "assunto"
+    },
+    "mat020": {
+      "ativo": true,
+      "nome": "Polígonos inscritos e circunscritos",
+      "oficial": false,
+      "ordem": 5,
+      "pai": "mat97199178",
+      "tipo": "assunto"
+    },
+    "mat021": {
+      "ativo": true,
+      "nome": "Poliedros e relação de Euler",
+      "oficial": false,
+      "ordem": 6,
+      "pai": "mat97199178",
+      "tipo": "assunto"
+    },
+    "mat022": {
+      "ativo": true,
+      "nome": "Planificações",
+      "oficial": false,
+      "ordem": 7,
+      "pai": "mat97199178",
+      "tipo": "assunto"
+    },
+    "mat023": {
+      "ativo": true,
+      "nome": "Vistas e projeções",
+      "oficial": false,
+      "ordem": 8,
+      "pai": "mat97199178",
+      "tipo": "assunto"
+    },
+    "mat024": {
+      "ativo": true,
+      "nome": "Unidades e conversões",
+      "oficial": false,
+      "ordem": 1,
+      "pai": "mat20792873",
+      "tipo": "assunto"
+    },
+    "mat025": {
+      "ativo": true,
+      "nome": "Litro, massa, tempo e velocidade",
+      "oficial": false,
+      "ordem": 2,
+      "pai": "mat20792873",
+      "tipo": "assunto"
+    },
+    "mat026": {
+      "ativo": true,
+      "nome": "Escalas",
+      "oficial": false,
+      "ordem": 3,
+      "pai": "mat20792873",
+      "tipo": "assunto"
+    },
+    "mat027": {
+      "ativo": true,
+      "nome": "Precisão e arredondamento",
+      "oficial": false,
+      "ordem": 4,
+      "pai": "mat20792873",
+      "tipo": "assunto"
+    },
+    "mat028": {
+      "ativo": true,
+      "nome": "Áreas de figuras planas",
+      "oficial": false,
+      "ordem": 1,
+      "pai": "mat87987740",
+      "tipo": "assunto"
+    },
+    "mat029": {
+      "ativo": true,
+      "nome": "Figuras compostas",
+      "oficial": false,
+      "ordem": 2,
+      "pai": "mat87987740",
+      "tipo": "assunto"
+    },
+    "mat030": {
+      "ativo": true,
+      "nome": "Prismas e cubo",
+      "oficial": false,
+      "ordem": 3,
+      "pai": "mat87987740",
+      "tipo": "assunto"
+    },
+    "mat031": {
+      "ativo": true,
+      "nome": "Pirâmides",
+      "oficial": false,
+      "ordem": 4,
+      "pai": "mat87987740",
+      "tipo": "assunto"
+    },
+    "mat032": {
+      "ativo": true,
+      "nome": "Cilindro, cone e esfera",
+      "oficial": false,
+      "ordem": 5,
+      "pai": "mat87987740",
+      "tipo": "assunto"
+    },
+    "mat033": {
+      "ativo": true,
+      "nome": "Troncos e sólidos compostos",
+      "oficial": false,
+      "ordem": 6,
+      "pai": "mat87987740",
+      "tipo": "assunto"
+    },
+    "mat034": {
+      "ativo": true,
+      "nome": "Construção com régua e compasso",
+      "oficial": false,
+      "ordem": 1,
+      "pai": "mat55825989",
+      "tipo": "assunto"
+    },
+    "mat035": {
+      "ativo": true,
+      "nome": "Classificação dos ângulos",
+      "oficial": false,
+      "ordem": 2,
+      "pai": "mat55825989",
+      "tipo": "assunto"
+    },
+    "mat036": {
+      "ativo": true,
+      "nome": "Complementares, suplementares e opostos pelo vértice",
+      "oficial": false,
+      "ordem": 3,
+      "pai": "mat55825989",
+      "tipo": "assunto"
+    },
+    "mat037": {
+      "ativo": true,
+      "nome": "Paralelas, perpendiculares e concorrentes",
+      "oficial": false,
+      "ordem": 1,
+      "pai": "mat39479441",
+      "tipo": "assunto"
+    },
+    "mat038": {
+      "ativo": true,
+      "nome": "Paralelas cortadas por transversal",
+      "oficial": false,
+      "ordem": 2,
+      "pai": "mat39479441",
+      "tipo": "assunto"
+    },
+    "mat039": {
+      "ativo": true,
+      "nome": "Reflexão",
+      "oficial": false,
+      "ordem": 1,
+      "pai": "mat48738718",
+      "tipo": "assunto"
+    },
+    "mat040": {
+      "ativo": true,
+      "nome": "Rotação",
+      "oficial": false,
+      "ordem": 2,
+      "pai": "mat48738718",
+      "tipo": "assunto"
+    },
+    "mat041": {
+      "ativo": true,
+      "nome": "Translação",
+      "oficial": false,
+      "ordem": 3,
+      "pai": "mat48738718",
+      "tipo": "assunto"
+    },
+    "mat042": {
+      "ativo": true,
+      "nome": "Congruência",
+      "oficial": false,
+      "ordem": 1,
+      "pai": "mat58132998",
+      "tipo": "assunto"
+    },
+    "mat043": {
+      "ativo": true,
+      "nome": "Semelhança",
+      "oficial": false,
+      "ordem": 2,
+      "pai": "mat58132998",
+      "tipo": "assunto"
+    },
+    "mat044": {
+      "ativo": true,
+      "nome": "Razão entre áreas e volumes",
+      "oficial": false,
+      "ordem": 3,
+      "pai": "mat58132998",
+      "tipo": "assunto"
+    },
+    "mat045": {
+      "ativo": true,
+      "nome": "Feixe de retas paralelas",
+      "oficial": false,
+      "ordem": 1,
+      "pai": "mat50822604",
+      "tipo": "assunto"
+    },
+    "mat046": {
+      "ativo": true,
+      "nome": "Teorema de Pitágoras",
+      "oficial": false,
+      "ordem": 1,
+      "pai": "mat90511981",
+      "tipo": "assunto"
+    },
+    "mat047": {
+      "ativo": true,
+      "nome": "Relações métricas no triângulo retângulo",
+      "oficial": false,
+      "ordem": 2,
+      "pai": "mat90511981",
+      "tipo": "assunto"
+    },
+    "mat048": {
+      "ativo": true,
+      "nome": "Leis dos senos e dos cossenos",
+      "oficial": false,
+      "ordem": 3,
+      "pai": "mat90511981",
+      "tipo": "assunto"
+    },
+    "mat049": {
+      "ativo": true,
+      "nome": "Comprimento e área do círculo",
+      "oficial": false,
+      "ordem": 1,
+      "pai": "mat90274396",
+      "tipo": "assunto"
+    },
+    "mat050": {
+      "ativo": true,
+      "nome": "Elementos da circunferência",
+      "oficial": false,
+      "ordem": 2,
+      "pai": "mat90274396",
+      "tipo": "assunto"
+    },
+    "mat051": {
+      "ativo": true,
+      "nome": "Ângulo central e inscrito",
+      "oficial": false,
+      "ordem": 3,
+      "pai": "mat90274396",
+      "tipo": "assunto"
+    },
+    "mat052": {
+      "ativo": true,
+      "nome": "Seno, cosseno e tangente",
+      "oficial": false,
+      "ordem": 1,
+      "pai": "mat10017072",
+      "tipo": "assunto"
+    },
+    "mat053": {
+      "ativo": true,
+      "nome": "Ângulos notáveis",
+      "oficial": false,
+      "ordem": 2,
+      "pai": "mat10017072",
+      "tipo": "assunto"
+    },
+    "mat054": {
+      "ativo": true,
+      "nome": "Tabelas",
+      "oficial": false,
+      "ordem": 1,
+      "pai": "mat20876661",
+      "tipo": "assunto"
+    },
+    "mat055": {
+      "ativo": true,
+      "nome": "Gráficos de barras, linhas e setores",
+      "oficial": false,
+      "ordem": 2,
+      "pai": "mat20876661",
+      "tipo": "assunto"
+    },
+    "mat056": {
+      "ativo": true,
+      "nome": "Histogramas",
+      "oficial": false,
+      "ordem": 3,
+      "pai": "mat20876661",
+      "tipo": "assunto"
+    },
+    "mat057": {
+      "ativo": true,
+      "nome": "Infográficos",
+      "oficial": false,
+      "ordem": 4,
+      "pai": "mat20876661",
+      "tipo": "assunto"
+    },
+    "mat058": {
+      "ativo": true,
+      "nome": "Média aritmética",
+      "oficial": false,
+      "ordem": 1,
+      "pai": "mat94960032",
+      "tipo": "assunto"
+    },
+    "mat059": {
+      "ativo": true,
+      "nome": "Média ponderada",
+      "oficial": false,
+      "ordem": 2,
+      "pai": "mat94960032",
+      "tipo": "assunto"
+    },
+    "mat060": {
+      "ativo": true,
+      "nome": "Moda",
+      "oficial": false,
+      "ordem": 3,
+      "pai": "mat94960032",
+      "tipo": "assunto"
+    },
+    "mat061": {
+      "ativo": true,
+      "nome": "Mediana",
+      "oficial": false,
+      "ordem": 4,
+      "pai": "mat94960032",
+      "tipo": "assunto"
+    },
+    "mat062": {
+      "ativo": true,
+      "nome": "Desvio médio",
+      "oficial": false,
+      "ordem": 1,
+      "pai": "mat15249852",
+      "tipo": "assunto"
+    },
+    "mat063": {
+      "ativo": true,
+      "nome": "Variância",
+      "oficial": false,
+      "ordem": 2,
+      "pai": "mat15249852",
+      "tipo": "assunto"
+    },
+    "mat064": {
+      "ativo": true,
+      "nome": "Desvio padrão",
+      "oficial": false,
+      "ordem": 3,
+      "pai": "mat15249852",
+      "tipo": "assunto"
+    },
+    "mat065": {
+      "ativo": true,
+      "nome": "Probabilidade simples",
+      "oficial": false,
+      "ordem": 1,
+      "pai": "mat34829256",
+      "tipo": "assunto"
+    },
+    "mat066": {
+      "ativo": true,
+      "nome": "Eventos independentes",
+      "oficial": false,
+      "ordem": 2,
+      "pai": "mat34829256",
+      "tipo": "assunto"
+    },
+    "mat067": {
+      "ativo": true,
+      "nome": "Probabilidade condicional",
+      "oficial": false,
+      "ordem": 3,
+      "pai": "mat34829256",
+      "tipo": "assunto"
+    },
+    "mat068": {
+      "ativo": true,
+      "nome": "Conceito de função",
+      "oficial": false,
+      "ordem": 1,
+      "pai": "mat81652350",
+      "tipo": "assunto"
+    },
+    "mat069": {
+      "ativo": true,
+      "nome": "Leitura de gráficos",
+      "oficial": false,
+      "ordem": 2,
+      "pai": "mat81652350",
+      "tipo": "assunto"
+    },
+    "mat070": {
+      "ativo": true,
+      "nome": "Crescimento e decrescimento",
+      "oficial": false,
+      "ordem": 3,
+      "pai": "mat81652350",
+      "tipo": "assunto"
+    },
+    "mat071": {
+      "ativo": true,
+      "nome": "Função do 1º grau",
+      "oficial": false,
+      "ordem": 1,
+      "pai": "mat40176214",
+      "tipo": "assunto"
+    },
+    "mat072": {
+      "ativo": true,
+      "nome": "Função do 2º grau",
+      "oficial": false,
+      "ordem": 2,
+      "pai": "mat40176214",
+      "tipo": "assunto"
+    },
+    "mat073": {
+      "ativo": true,
+      "nome": "Polinômios",
+      "oficial": false,
+      "ordem": 3,
+      "pai": "mat40176214",
+      "tipo": "assunto"
+    },
+    "mat074": {
+      "ativo": true,
+      "nome": "Função racional",
+      "oficial": false,
+      "ordem": 4,
+      "pai": "mat40176214",
+      "tipo": "assunto"
+    },
+    "mat075": {
+      "ativo": true,
+      "nome": "Função exponencial",
+      "oficial": false,
+      "ordem": 5,
+      "pai": "mat40176214",
+      "tipo": "assunto"
+    },
+    "mat076": {
+      "ativo": true,
+      "nome": "Função logarítmica",
+      "oficial": false,
+      "ordem": 6,
+      "pai": "mat40176214",
+      "tipo": "assunto"
+    },
+    "mat077": {
+      "ativo": true,
+      "nome": "Equação do 1º grau",
+      "oficial": false,
+      "ordem": 1,
+      "pai": "mat28656160",
+      "tipo": "assunto"
+    },
+    "mat078": {
+      "ativo": true,
+      "nome": "Equação do 2º grau",
+      "oficial": false,
+      "ordem": 2,
+      "pai": "mat28656160",
+      "tipo": "assunto"
+    },
+    "mat079": {
+      "ativo": true,
+      "nome": "Inequações",
+      "oficial": false,
+      "ordem": 3,
+      "pai": "mat28656160",
+      "tipo": "assunto"
+    },
+    "mat080": {
+      "ativo": true,
+      "nome": "Ciclo trigonométrico",
+      "oficial": false,
+      "ordem": 1,
+      "pai": "mat84128164",
+      "tipo": "assunto"
+    },
+    "mat081": {
+      "ativo": true,
+      "nome": "Função seno e função cosseno",
+      "oficial": false,
+      "ordem": 2,
+      "pai": "mat84128164",
+      "tipo": "assunto"
+    },
+    "mat082": {
+      "ativo": true,
+      "nome": "Coordenadas e localização",
+      "oficial": false,
+      "ordem": 1,
+      "pai": "mat92717906",
+      "tipo": "assunto"
+    },
+    "mat083": {
+      "ativo": true,
+      "nome": "Distância entre pontos",
+      "oficial": false,
+      "ordem": 2,
+      "pai": "mat92717906",
+      "tipo": "assunto"
+    },
+    "mat084": {
+      "ativo": true,
+      "nome": "Ponto médio",
+      "oficial": false,
+      "ordem": 3,
+      "pai": "mat92717906",
+      "tipo": "assunto"
+    },
+    "mat085": {
+      "ativo": true,
+      "nome": "Equação da reta",
+      "oficial": false,
+      "ordem": 1,
+      "pai": "mat54810315",
+      "tipo": "assunto"
+    },
+    "mat086": {
+      "ativo": true,
+      "nome": "Coeficiente angular",
+      "oficial": false,
+      "ordem": 2,
+      "pai": "mat54810315",
+      "tipo": "assunto"
+    },
+    "mat087": {
+      "ativo": true,
+      "nome": "Equação da circunferência",
+      "oficial": false,
+      "ordem": 1,
+      "pai": "mat67540498",
+      "tipo": "assunto"
+    },
+    "mat088": {
+      "ativo": true,
+      "nome": "Retas paralelas e perpendiculares",
+      "oficial": false,
+      "ordem": 1,
+      "pai": "mat66757061",
+      "tipo": "assunto"
+    },
+    "mat089": {
+      "ativo": true,
+      "nome": "Sistemas de equações",
+      "oficial": false,
+      "ordem": 2,
+      "pai": "mat66757061",
+      "tipo": "assunto"
+    },
+    "mat10017072": {
+      "ativo": true,
+      "nome": "Trigonometria do ângulo agudo",
+      "oficial": true,
+      "ordem": 11,
+      "pai": "mat43783220",
+      "tipo": "conteudo"
+    },
+    "mat15249852": {
+      "ativo": true,
+      "nome": "Desvios e variância",
+      "oficial": true,
+      "ordem": 3,
+      "pai": "mat36326532",
+      "tipo": "conteudo"
+    },
+    "mat20792873": {
+      "ativo": true,
+      "nome": "Grandezas, unidades de medida e escalas",
+      "oficial": true,
+      "ordem": 2,
+      "pai": "mat43783220",
+      "tipo": "conteudo"
+    },
+    "mat20876661": {
+      "ativo": true,
+      "nome": "Representação e análise de dados",
+      "oficial": true,
+      "ordem": 1,
+      "pai": "mat36326532",
+      "tipo": "conteudo"
+    },
+    "mat25943639": {
+      "ativo": true,
+      "nome": "Conhecimentos numéricos",
+      "oficial": true,
+      "ordem": 1,
+      "pai": "mat",
+      "tipo": "capitulo"
+    },
+    "mat28656160": {
+      "ativo": true,
+      "nome": "Equações e inequações",
+      "oficial": true,
+      "ordem": 3,
+      "pai": "mat29464352",
+      "tipo": "conteudo"
+    },
+    "mat29464352": {
+      "ativo": true,
+      "nome": "Conhecimentos algébricos",
+      "oficial": true,
+      "ordem": 4,
+      "pai": "mat",
+      "tipo": "capitulo"
+    },
+    "mat31847876": {
+      "ativo": true,
+      "nome": "Desigualdades, divisibilidade, fatoração, razões e proporções, porcentagem e juros",
+      "oficial": true,
+      "ordem": 2,
+      "pai": "mat25943639",
+      "tipo": "conteudo"
+    },
+    "mat32857003": {
+      "ativo": true,
+      "nome": "Conhecimentos algébricos/geométricos",
+      "oficial": true,
+      "ordem": 5,
+      "pai": "mat",
+      "tipo": "capitulo"
+    },
+    "mat34829256": {
+      "ativo": true,
+      "nome": "Noções de probabilidade",
+      "oficial": true,
+      "ordem": 4,
+      "pai": "mat36326532",
+      "tipo": "conteudo"
+    },
+    "mat36326532": {
+      "ativo": true,
+      "nome": "Conhecimentos de estatística e probabilidade",
+      "oficial": true,
+      "ordem": 3,
+      "pai": "mat",
+      "tipo": "capitulo"
+    },
+    "mat39479441": {
+      "ativo": true,
+      "nome": "Posições de retas",
+      "oficial": true,
+      "ordem": 5,
+      "pai": "mat43783220",
+      "tipo": "conteudo"
+    },
+    "mat40176214": {
+      "ativo": true,
+      "nome": "Funções algébricas do 1º e do 2º graus, polinomiais, racionais, exponenciais e logarítmicas",
+      "oficial": true,
+      "ordem": 2,
+      "pai": "mat29464352",
+      "tipo": "conteudo"
+    },
+    "mat43783220": {
+      "ativo": true,
+      "nome": "Conhecimentos geométricos",
+      "oficial": true,
+      "ordem": 2,
+      "pai": "mat",
+      "tipo": "capitulo"
+    },
+    "mat48738718": {
+      "ativo": true,
+      "nome": "Simetrias de figuras planas ou espaciais",
+      "oficial": true,
+      "ordem": 6,
+      "pai": "mat43783220",
+      "tipo": "conteudo"
+    },
+    "mat50822604": {
+      "ativo": true,
+      "nome": "Teorema de Tales",
+      "oficial": true,
+      "ordem": 8,
+      "pai": "mat43783220",
+      "tipo": "conteudo"
+    },
+    "mat54810315": {
+      "ativo": true,
+      "nome": "Retas",
+      "oficial": true,
+      "ordem": 2,
+      "pai": "mat32857003",
+      "tipo": "conteudo"
+    },
+    "mat55825989": {
+      "ativo": true,
+      "nome": "Ângulos",
+      "oficial": true,
+      "ordem": 4,
+      "pai": "mat43783220",
+      "tipo": "conteudo"
+    },
+    "mat58132998": {
+      "ativo": true,
+      "nome": "Congruência e semelhança de triângulos",
+      "oficial": true,
+      "ordem": 7,
+      "pai": "mat43783220",
+      "tipo": "conteudo"
+    },
+    "mat66757061": {
+      "ativo": true,
+      "nome": "Paralelismo e perpendicularidade, sistemas de equações",
+      "oficial": true,
+      "ordem": 4,
+      "pai": "mat32857003",
+      "tipo": "conteudo"
+    },
+    "mat67540498": {
+      "ativo": true,
+      "nome": "Circunferências",
+      "oficial": true,
+      "ordem": 3,
+      "pai": "mat32857003",
+      "tipo": "conteudo"
+    },
+    "mat81652350": {
+      "ativo": true,
+      "nome": "Gráficos e funções",
+      "oficial": true,
+      "ordem": 1,
+      "pai": "mat29464352",
+      "tipo": "conteudo"
+    },
+    "mat84128164": {
+      "ativo": true,
+      "nome": "Relações no ciclo trigonométrico e funções trigonométricas",
+      "oficial": true,
+      "ordem": 4,
+      "pai": "mat29464352",
+      "tipo": "conteudo"
+    },
+    "mat87987740": {
+      "ativo": true,
+      "nome": "Comprimentos, áreas e volumes",
+      "oficial": true,
+      "ordem": 3,
+      "pai": "mat43783220",
+      "tipo": "conteudo"
+    },
+    "mat90214842": {
+      "ativo": true,
+      "nome": "Relações de dependência entre grandezas, sequências e progressões, princípios de contagem",
+      "oficial": true,
+      "ordem": 3,
+      "pai": "mat25943639",
+      "tipo": "conteudo"
+    },
+    "mat90274396": {
+      "ativo": true,
+      "nome": "Circunferências",
+      "oficial": true,
+      "ordem": 10,
+      "pai": "mat43783220",
+      "tipo": "conteudo"
+    },
+    "mat90511981": {
+      "ativo": true,
+      "nome": "Relações métricas nos triângulos",
+      "oficial": true,
+      "ordem": 9,
+      "pai": "mat43783220",
+      "tipo": "conteudo"
+    },
+    "mat92717906": {
+      "ativo": true,
+      "nome": "Plano cartesiano",
+      "oficial": true,
+      "ordem": 1,
+      "pai": "mat32857003",
+      "tipo": "conteudo"
+    },
+    "mat94960032": {
+      "ativo": true,
+      "nome": "Medidas de tendência central (médias, moda e mediana)",
+      "oficial": true,
+      "ordem": 2,
+      "pai": "mat36326532",
+      "tipo": "conteudo"
+    },
+    "mat97199178": {
+      "ativo": true,
+      "nome": "Características das figuras geométricas planas e espaciais",
+      "oficial": true,
+      "ordem": 1,
+      "pai": "mat43783220",
+      "tipo": "conteudo"
+    },
+    "mat99603556": {
+      "ativo": true,
+      "nome": "Operações em conjuntos numéricos (naturais, inteiros, racionais e reais)",
+      "oficial": true,
+      "ordem": 1,
+      "pai": "mat25943639",
+      "tipo": "conteudo"
+    }
+  },
+  "matriz": "Inep 2026",
+  "nome": "Matemática",
+  "ordem": 13
+}

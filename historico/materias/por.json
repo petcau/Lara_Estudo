@@ -1,0 +1,473 @@
+{
+  "area": "Linguagens, Códigos e suas Tecnologias",
+  "ativo": true,
+  "itens": {
+    "por001": {
+      "ativo": true,
+      "nome": "Narração",
+      "oficial": false,
+      "ordem": 1,
+      "pai": "por76126841",
+      "tipo": "assunto"
+    },
+    "por002": {
+      "ativo": true,
+      "nome": "Descrição",
+      "oficial": false,
+      "ordem": 2,
+      "pai": "por76126841",
+      "tipo": "assunto"
+    },
+    "por003": {
+      "ativo": true,
+      "nome": "Exposição",
+      "oficial": false,
+      "ordem": 3,
+      "pai": "por76126841",
+      "tipo": "assunto"
+    },
+    "por004": {
+      "ativo": true,
+      "nome": "Argumentação",
+      "oficial": false,
+      "ordem": 4,
+      "pai": "por76126841",
+      "tipo": "assunto"
+    },
+    "por005": {
+      "ativo": true,
+      "nome": "Injunção (textos de instrução)",
+      "oficial": false,
+      "ordem": 5,
+      "pai": "por76126841",
+      "tipo": "assunto"
+    },
+    "por006": {
+      "ativo": true,
+      "nome": "Notícia e reportagem",
+      "oficial": false,
+      "ordem": 1,
+      "pai": "por61227874",
+      "tipo": "assunto"
+    },
+    "por007": {
+      "ativo": true,
+      "nome": "Crônica",
+      "oficial": false,
+      "ordem": 2,
+      "pai": "por61227874",
+      "tipo": "assunto"
+    },
+    "por008": {
+      "ativo": true,
+      "nome": "Artigo de opinião e editorial",
+      "oficial": false,
+      "ordem": 3,
+      "pai": "por61227874",
+      "tipo": "assunto"
+    },
+    "por009": {
+      "ativo": true,
+      "nome": "Carta e e-mail",
+      "oficial": false,
+      "ordem": 4,
+      "pai": "por61227874",
+      "tipo": "assunto"
+    },
+    "por010": {
+      "ativo": true,
+      "nome": "Charge, tirinha e quadrinhos",
+      "oficial": false,
+      "ordem": 5,
+      "pai": "por61227874",
+      "tipo": "assunto"
+    },
+    "por011": {
+      "ativo": true,
+      "nome": "Anúncio e campanha",
+      "oficial": false,
+      "ordem": 6,
+      "pai": "por61227874",
+      "tipo": "assunto"
+    },
+    "por012": {
+      "ativo": true,
+      "nome": "Textos científicos e de divulgação",
+      "oficial": false,
+      "ordem": 7,
+      "pai": "por61227874",
+      "tipo": "assunto"
+    },
+    "por013": {
+      "ativo": true,
+      "nome": "Leis, avisos e instruções",
+      "oficial": false,
+      "ordem": 8,
+      "pai": "por61227874",
+      "tipo": "assunto"
+    },
+    "por014": {
+      "ativo": true,
+      "nome": "Tema e ideia principal",
+      "oficial": false,
+      "ordem": 1,
+      "pai": "por77127562",
+      "tipo": "assunto"
+    },
+    "por015": {
+      "ativo": true,
+      "nome": "Informações explícitas e implícitas",
+      "oficial": false,
+      "ordem": 2,
+      "pai": "por77127562",
+      "tipo": "assunto"
+    },
+    "por016": {
+      "ativo": true,
+      "nome": "Causa, consequência, condição e oposição",
+      "oficial": false,
+      "ordem": 3,
+      "pai": "por77127562",
+      "tipo": "assunto"
+    },
+    "por017": {
+      "ativo": true,
+      "nome": "Figuras de linguagem",
+      "oficial": false,
+      "ordem": 4,
+      "pai": "por77127562",
+      "tipo": "assunto"
+    },
+    "por018": {
+      "ativo": true,
+      "nome": "Funções da linguagem",
+      "oficial": false,
+      "ordem": 5,
+      "pai": "por77127562",
+      "tipo": "assunto"
+    },
+    "por019": {
+      "ativo": true,
+      "nome": "Ambiguidade, ironia e humor",
+      "oficial": false,
+      "ordem": 6,
+      "pai": "por77127562",
+      "tipo": "assunto"
+    },
+    "por020": {
+      "ativo": true,
+      "nome": "Tese e argumentos",
+      "oficial": false,
+      "ordem": 1,
+      "pai": "por75873783",
+      "tipo": "assunto"
+    },
+    "por021": {
+      "ativo": true,
+      "nome": "Fato e opinião",
+      "oficial": false,
+      "ordem": 2,
+      "pai": "por75873783",
+      "tipo": "assunto"
+    },
+    "por022": {
+      "ativo": true,
+      "nome": "Contra-argumentação",
+      "oficial": false,
+      "ordem": 3,
+      "pai": "por75873783",
+      "tipo": "assunto"
+    },
+    "por023": {
+      "ativo": true,
+      "nome": "Citação e discurso de autoridade",
+      "oficial": false,
+      "ordem": 4,
+      "pai": "por75873783",
+      "tipo": "assunto"
+    },
+    "por024": {
+      "ativo": true,
+      "nome": "Introdução, desenvolvimento e conclusão",
+      "oficial": false,
+      "ordem": 1,
+      "pai": "por40666796",
+      "tipo": "assunto"
+    },
+    "por025": {
+      "ativo": true,
+      "nome": "Progressão do tema",
+      "oficial": false,
+      "ordem": 2,
+      "pai": "por40666796",
+      "tipo": "assunto"
+    },
+    "por026": {
+      "ativo": true,
+      "nome": "Autor, leitor e objetivo do texto",
+      "oficial": false,
+      "ordem": 1,
+      "pai": "por51840922",
+      "tipo": "assunto"
+    },
+    "por027": {
+      "ativo": true,
+      "nome": "Contexto de produção",
+      "oficial": false,
+      "ordem": 2,
+      "pai": "por51840922",
+      "tipo": "assunto"
+    },
+    "por028": {
+      "ativo": true,
+      "nome": "Estratégias de convencimento",
+      "oficial": false,
+      "ordem": 3,
+      "pai": "por51840922",
+      "tipo": "assunto"
+    },
+    "por029": {
+      "ativo": true,
+      "nome": "Tipos de sujeito",
+      "oficial": false,
+      "ordem": 1,
+      "pai": "por53955279",
+      "tipo": "assunto"
+    },
+    "por030": {
+      "ativo": true,
+      "nome": "Tipos de predicado",
+      "oficial": false,
+      "ordem": 2,
+      "pai": "por53955279",
+      "tipo": "assunto"
+    },
+    "por031": {
+      "ativo": true,
+      "nome": "Transitividade verbal",
+      "oficial": false,
+      "ordem": 3,
+      "pai": "por53955279",
+      "tipo": "assunto"
+    },
+    "por032": {
+      "ativo": true,
+      "nome": "Complementos verbais",
+      "oficial": false,
+      "ordem": 4,
+      "pai": "por53955279",
+      "tipo": "assunto"
+    },
+    "por033": {
+      "ativo": true,
+      "nome": "Vozes verbais",
+      "oficial": false,
+      "ordem": 5,
+      "pai": "por53955279",
+      "tipo": "assunto"
+    },
+    "por034": {
+      "ativo": true,
+      "nome": "Variação linguística",
+      "oficial": false,
+      "ordem": 6,
+      "pai": "por53955279",
+      "tipo": "assunto"
+    },
+    "por035": {
+      "ativo": true,
+      "nome": "Linguagem formal e informal",
+      "oficial": false,
+      "ordem": 7,
+      "pai": "por53955279",
+      "tipo": "assunto"
+    },
+    "por036": {
+      "ativo": true,
+      "nome": "Tempos e modos verbais",
+      "oficial": false,
+      "ordem": 8,
+      "pai": "por53955279",
+      "tipo": "assunto"
+    },
+    "por037": {
+      "ativo": true,
+      "nome": "Pronomes e referência",
+      "oficial": false,
+      "ordem": 9,
+      "pai": "por53955279",
+      "tipo": "assunto"
+    },
+    "por038": {
+      "ativo": true,
+      "nome": "Escolha das palavras",
+      "oficial": false,
+      "ordem": 10,
+      "pai": "por53955279",
+      "tipo": "assunto"
+    },
+    "por039": {
+      "ativo": true,
+      "nome": "Coordenação e subordinação",
+      "oficial": false,
+      "ordem": 1,
+      "pai": "por92384275",
+      "tipo": "assunto"
+    },
+    "por040": {
+      "ativo": true,
+      "nome": "Orações coordenadas",
+      "oficial": false,
+      "ordem": 2,
+      "pai": "por92384275",
+      "tipo": "assunto"
+    },
+    "por041": {
+      "ativo": true,
+      "nome": "Orações subordinadas substantivas",
+      "oficial": false,
+      "ordem": 3,
+      "pai": "por92384275",
+      "tipo": "assunto"
+    },
+    "por042": {
+      "ativo": true,
+      "nome": "Orações subordinadas adjetivas",
+      "oficial": false,
+      "ordem": 4,
+      "pai": "por92384275",
+      "tipo": "assunto"
+    },
+    "por043": {
+      "ativo": true,
+      "nome": "Orações subordinadas adverbiais",
+      "oficial": false,
+      "ordem": 5,
+      "pai": "por92384275",
+      "tipo": "assunto"
+    },
+    "por044": {
+      "ativo": true,
+      "nome": "Conjunções e conectivos",
+      "oficial": false,
+      "ordem": 6,
+      "pai": "por92384275",
+      "tipo": "assunto"
+    },
+    "por045": {
+      "ativo": true,
+      "nome": "Retomada de termos no texto",
+      "oficial": false,
+      "ordem": 7,
+      "pai": "por92384275",
+      "tipo": "assunto"
+    },
+    "por046": {
+      "ativo": true,
+      "nome": "Pontuação",
+      "oficial": false,
+      "ordem": 8,
+      "pai": "por92384275",
+      "tipo": "assunto"
+    },
+    "por20735499": {
+      "ativo": true,
+      "nome": "Estudo do texto argumentativo, seus gêneros e recursos linguísticos: argumentação — tipo, gêneros e usos em Língua Portuguesa",
+      "oficial": true,
+      "ordem": 3,
+      "pai": "por",
+      "tipo": "capitulo"
+    },
+    "por34294938": {
+      "ativo": true,
+      "nome": "Estudo dos aspectos linguísticos da Língua Portuguesa: usos da língua — norma culta e variação linguística",
+      "oficial": true,
+      "ordem": 4,
+      "pai": "por",
+      "tipo": "capitulo"
+    },
+    "por40666796": {
+      "ativo": true,
+      "nome": "Organização e progressão textual",
+      "oficial": true,
+      "ordem": 2,
+      "pai": "por20735499",
+      "tipo": "conteudo"
+    },
+    "por48702512": {
+      "ativo": true,
+      "nome": "Estudo do texto: as sequências discursivas e os gêneros textuais no sistema de comunicação e informação",
+      "oficial": true,
+      "ordem": 1,
+      "pai": "por",
+      "tipo": "capitulo"
+    },
+    "por51840922": {
+      "ativo": true,
+      "nome": "Papéis sociais e comunicativos dos interlocutores, relação entre usos e propósitos comunicativos, função sociocomunicativa do gênero, aspectos da dimensão espaçotemporal em que se produz o texto",
+      "oficial": true,
+      "ordem": 3,
+      "pai": "por20735499",
+      "tipo": "conteudo"
+    },
+    "por53955279": {
+      "ativo": true,
+      "nome": "Uso dos recursos linguísticos em relação ao contexto em que o texto é constituído: elementos de referência pessoal, temporal, espacial, registro linguístico, grau de formalidade, seleção lexical, tempos e modos verbais",
+      "oficial": true,
+      "ordem": 1,
+      "pai": "por34294938",
+      "tipo": "conteudo"
+    },
+    "por55078774": {
+      "ativo": true,
+      "nome": "Estudo dos aspectos linguísticos em diferentes textos: recursos expressivos da língua, procedimentos de construção e recepção de textos",
+      "oficial": true,
+      "ordem": 2,
+      "pai": "por",
+      "tipo": "capitulo"
+    },
+    "por61227874": {
+      "ativo": true,
+      "nome": "Atividades de produção escrita e de leitura de textos gerados nas diferentes esferas sociais — públicas e privadas",
+      "oficial": true,
+      "ordem": 2,
+      "pai": "por48702512",
+      "tipo": "conteudo"
+    },
+    "por75873783": {
+      "ativo": true,
+      "nome": "Formas de apresentação de diferentes pontos de vista",
+      "oficial": true,
+      "ordem": 1,
+      "pai": "por20735499",
+      "tipo": "conteudo"
+    },
+    "por76126841": {
+      "ativo": true,
+      "nome": "Modos de organização da composição textual",
+      "oficial": true,
+      "ordem": 1,
+      "pai": "por48702512",
+      "tipo": "conteudo"
+    },
+    "por77127562": {
+      "ativo": true,
+      "nome": "Organização da macroestrutura semântica e a articulação entre ideias e proposições (relações lógico-semânticas)",
+      "oficial": true,
+      "ordem": 1,
+      "pai": "por55078774",
+      "tipo": "conteudo"
+    },
+    "por92384275": {
+      "ativo": true,
+      "nome": "Uso dos recursos linguísticos em processo de coesão textual: elementos de articulação das sequências dos textos ou à construção da microestrutura do texto",
+      "oficial": true,
+      "ordem": 2,
+      "pai": "por34294938",
+      "tipo": "conteudo"
+    }
+  },
+  "matriz": "Inep 2026",
+  "nome": "Língua Portuguesa",
+  "ordem": 1
+}

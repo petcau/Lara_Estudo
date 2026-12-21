@@ -1,0 +1,2595 @@
+{
+  "materia": "mat",
+  "questoes": {
+    "mat01911778": {
+      "alternativas": {
+        "A": "12 diagonais",
+        "B": "28 diagonais",
+        "C": "14 diagonais",
+        "D": "22 diagonais"
+      },
+      "aprender": "mat16103626",
+      "atualizadaEm": "2026-12-21T18:45:06.132Z",
+      "chavesAntigas": {
+        "desempenho": "geometry-calculation-75",
+        "prova": "geometry-calculation-75"
+      },
+      "correta": "C",
+      "editadaPor": "agente",
+      "enunciado": "Quantas diagonais possui o polígono de 7 lados?",
+      "explicacao": "D = n(n − 3) ÷ 2 = 7 × 4 ÷ 2 = 14.",
+      "figura": {
+        "dados": {
+          "centro": "7 lados",
+          "detalhe": "D = ?",
+          "n": 7
+        },
+        "origem": "questao",
+        "tipo": "poligono-calculo"
+      },
+      "nivel": "Médio",
+      "resolucao": [
+        {
+          "explicacao": "As diagonais são os segmentos que ligam vértices não vizinhos. O polígono de 7 lados tem 7 vértices. A partir de um deles, ficam de fora o próprio vértice e os 2 vizinhos, que já estão ligados a ele pelos lados. Cada um dos outros vértices recebe uma diagonal.",
+          "expressao": "7 − 3 = 4 por vértice",
+          "foco": "7",
+          "titulo": "Conte as diagonais de um vértice"
+        },
+        {
+          "explicacao": "Repetindo essa contagem nos 7 vértices, com 4 diagonais em cada um, o resultado é 7 vezes 4.",
+          "expressao": "7 · 4 = 28 na contagem",
+          "foco": "7",
+          "titulo": "Faça a contagem em todos os vértices"
+        },
+        {
+          "explicacao": "A mesma diagonal foi contada no vértice em que começa e no vértice em que termina. Assim, 28 é o dobro do número D de diagonais, e precisamos da metade.",
+          "expressao": "D = 28 ÷ 2 = 14",
+          "foco": "28 ÷ 2",
+          "titulo": "Desconte as repetições"
+        },
+        {
+          "explicacao": "Anote, em ordem, só as diagonais novas: 4 + 4 + 3 + 2 + 1 = 14. As do segundo vértice são todas novas, porque ele é vizinho do primeiro. Depois, cada vértice traz uma nova a menos, até não restar nenhuma. O polígono possui 14 diagonais.",
+          "expressao": "Alternativa C — 14 diagonais",
+          "foco": "14 diagonais",
+          "titulo": "Reconte sem repetir"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Cálculos"
+      ],
+      "versao": 1
+    },
+    "mat01911801": {
+      "alternativas": {
+        "A": "60°",
+        "B": "120°",
+        "C": "102°",
+        "D": "138°"
+      },
+      "aprender": "mat93102774",
+      "atualizadaEm": "2026-12-21T18:45:06.132Z",
+      "chavesAntigas": {
+        "desempenho": "geometry-calculation-70",
+        "prova": "geometry-calculation-70"
+      },
+      "correta": "B",
+      "editadaPor": "agente",
+      "enunciado": "Calcule cada ângulo interno do polígono regular de 6 lados.",
+      "explicacao": "O externo mede 360° ÷ 6 = 60°. O interno é 180° − 60° = 120°.",
+      "figura": {
+        "dados": {
+          "centro": "6 lados",
+          "detalhe": "interno = x",
+          "n": 6
+        },
+        "origem": "questao",
+        "tipo": "poligono-calculo"
+      },
+      "nivel": "Médio",
+      "resolucao": [
+        {
+          "explicacao": "Pense em uma formiga que percorre o contorno do polígono. Em cada canto, ela gira para entrar no lado seguinte, e a medida do giro é o ângulo externo. Quando termina o percurso e retoma a direção inicial, ela girou 360° ao todo. O polígono regular tem ângulos iguais, então os 6 giros são iguais. Divida 360° por 6.",
+          "expressao": "externo = 360° ÷ 6 = 60°",
+          "foco": "6",
+          "titulo": "Calcule primeiro o ângulo externo"
+        },
+        {
+          "explicacao": "Prolongue em linha reta o lado por onde a formiga chega ao canto. O ângulo externo fica entre esse prolongamento e o próximo lado, encostado no ângulo interno. Juntos, os dois formam um ângulo de meia-volta, de 180°. Então, x é o que falta a 60° para completar 180°.",
+          "expressao": "x = 180° − 60° = 120°",
+          "foco": "180° − 60°",
+          "titulo": "Passe do externo para o interno"
+        },
+        {
+          "explicacao": "Os 6 ângulos juntos somam 6 · 120° = 720°. Dividindo o polígono pelas diagonais de um vértice, são 6 − 2 = 4 triângulos, e 4 · 180° = 720°, o mesmo total. Cada ângulo interno mede 120°; 60° é o externo.",
+          "expressao": "Alternativa B — 120°",
+          "foco": "120°",
+          "titulo": "Confira a soma e conclua"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Cálculos"
+      ],
+      "versao": 1
+    },
+    "mat01912967": {
+      "alternativas": {
+        "A": "10",
+        "B": "12",
+        "C": "15",
+        "D": "18"
+      },
+      "aprender": "mat61284660",
+      "atualizadaEm": "2026-12-21T18:45:06.123Z",
+      "chavesAntigas": {
+        "desempenho": "Geometria — 8º ano|||Capítulo 12 — Polígonos|||Polígonos: classificação, ângulos, diagonais e construções|||Cada ângulo externo de um polígono regular mede 30°. Quantos lados ele tem?",
+        "prova": "Cada ângulo externo de um polígono regular mede 30°. Quantos lados ele tem?"
+      },
+      "correta": "B",
+      "editadaPor": "agente",
+      "enunciado": "Cada ângulo externo de um polígono regular mede 30°. Quantos lados ele tem?",
+      "explicacao": "O total externo é 360°. Logo, n = 360° ÷ 30° = 12 lados.",
+      "figura": {
+        "dados": {
+          "centro": "n lados",
+          "detalhe": "externo = 30°",
+          "n": 12,
+          "ocultarLados": true
+        },
+        "origem": "questao",
+        "tipo": "poligono-calculo"
+      },
+      "nivel": "Difícil",
+      "resolucao": [
+        {
+          "explicacao": "Imagine uma caminhada pelo contorno do polígono. O ângulo externo é o quanto você gira em cada canto para seguir pelo próximo lado. Ao voltar ao início, na mesma direção da partida, você completou uma volta de 360°. No polígono regular, todos os giros são iguais. Chamando de n o número de lados, são n cantos e n giros de 30°.",
+          "expressao": "n · 30° = 360°",
+          "foco": "30°",
+          "titulo": "Monte a volta com os ângulos externos"
+        },
+        {
+          "explicacao": "Precisamos saber quantas vezes 30° cabe em 360°. Divida os dois lados da igualdade por 30°.",
+          "expressao": "n = 360° ÷ 30° = 12",
+          "foco": "360° ÷ 30°",
+          "titulo": "Descubra quantos giros há na volta"
+        },
+        {
+          "explicacao": "Com 12 giros de 30°, a volta se completa: 12 · 30° = 360°. Como há um giro por canto e o número de cantos é igual ao de lados, o polígono tem 12 lados.",
+          "expressao": "Alternativa B — 12",
+          "foco": "12",
+          "titulo": "Confira a volta e conclua"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Cálculos"
+      ],
+      "versao": 1
+    },
+    "mat01913714": {
+      "alternativas": {
+        "A": "7 diagonais",
+        "B": "9 diagonais",
+        "C": "18 diagonais",
+        "D": "16 diagonais"
+      },
+      "aprender": "mat16103626",
+      "atualizadaEm": "2026-12-21T18:45:06.132Z",
+      "chavesAntigas": {
+        "desempenho": "geometry-calculation-74",
+        "prova": "geometry-calculation-74"
+      },
+      "correta": "B",
+      "editadaPor": "agente",
+      "enunciado": "Quantas diagonais possui o polígono de 6 lados?",
+      "explicacao": "D = n(n − 3) ÷ 2 = 6 × 3 ÷ 2 = 9.",
+      "figura": {
+        "dados": {
+          "centro": "6 lados",
+          "detalhe": "D = ?",
+          "n": 6
+        },
+        "origem": "questao",
+        "tipo": "poligono-calculo"
+      },
+      "nivel": "Médio",
+      "resolucao": [
+        {
+          "explicacao": "Uma diagonal liga dois vértices que não são vizinhos. No polígono de 6 lados há 6 vértices. De um vértice, não podemos traçar diagonal até ele mesmo nem até os 2 vizinhos, porque a ligação com cada vizinho já é um lado. Então, descontamos 3 vértices.",
+          "expressao": "6 − 3 = 3 por vértice",
+          "foco": "6",
+          "titulo": "Conte as diagonais de um vértice"
+        },
+        {
+          "explicacao": "Como saem 3 diagonais de cada um dos 6 vértices, multiplicamos 6 por 3.",
+          "expressao": "6 · 3 = 18 na contagem",
+          "foco": "6",
+          "titulo": "Faça a contagem em todos os vértices"
+        },
+        {
+          "explicacao": "Toda diagonal tem duas pontas e, por isso, entrou na contagem duas vezes, uma em cada vértice. Para achar o número D de diagonais, contando cada uma só uma vez, divida 18 por 2.",
+          "expressao": "D = 18 ÷ 2 = 9",
+          "foco": "18 ÷ 2",
+          "titulo": "Desconte as repetições"
+        },
+        {
+          "explicacao": "Conte em ordem só as diagonais novas: 3 + 3 + 2 + 1 = 9. O segundo vértice é vizinho do primeiro, por isso não repete nenhuma. A partir do terceiro, há sempre uma nova a menos, até não restar nenhuma. O polígono possui 9 diagonais.",
+          "expressao": "Alternativa B — 9 diagonais",
+          "foco": "9 diagonais",
+          "titulo": "Reconte sem repetir"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Cálculos"
+      ],
+      "versao": 1
+    },
+    "mat01918680": {
+      "alternativas": {
+        "A": "44",
+        "B": "48",
+        "C": "54",
+        "D": "60"
+      },
+      "aprender": "mat16103626",
+      "atualizadaEm": "2026-12-21T18:45:06.128Z",
+      "chavesAntigas": {
+        "desempenho": "geometry-material-77",
+        "prova": "geometry-material-77"
+      },
+      "correta": "C",
+      "editadaPor": "agente",
+      "enunciado": "Quantas diagonais possui um dodecágono?",
+      "explicacao": "D = 12(12 − 3)/2 = 12 × 9/2 = 54.",
+      "figura": {
+        "dados": {
+          "centro": "12 lados",
+          "detalhe": "diagonais = ?",
+          "n": 12
+        },
+        "origem": "questao",
+        "tipo": "poligono-calculo"
+      },
+      "nivel": "Difícil",
+      "resolucao": [
+        {
+          "explicacao": "Dodecágono é o polígono de 12 lados, como mostra a figura, e ele tem também 12 vértices. Uma diagonal liga dois vértices não vizinhos. Assim, de um vértice não sai diagonal para ele mesmo nem para os 2 vizinhos, porque a ligação com cada vizinho já é um lado. Descontamos esses 3 vértices.",
+          "expressao": "12 − 3 = 9 por vértice",
+          "foco": "12",
+          "titulo": "Conte as diagonais de um vértice"
+        },
+        {
+          "explicacao": "De cada um dos 12 vértices saem 9 diagonais. Multiplique para contar o que sai de todos eles.",
+          "expressao": "12 · 9 = 108 na contagem",
+          "foco": "12",
+          "titulo": "Faça a contagem em todos os vértices"
+        },
+        {
+          "explicacao": "Cada diagonal foi contada duas vezes, uma em cada vértice que ela liga. Por isso, o total de diagonais, que chamaremos de D, é a metade de 108.",
+          "expressao": "D = 108 ÷ 2 = 54",
+          "foco": "108",
+          "titulo": "Desconte as repetições"
+        },
+        {
+          "explicacao": "Cada um dos 12 vértices pode ser ligado aos outros 11. Como cada ligação aparece duas vezes, há 12 · 11 ÷ 2 = 66 segmentos. Desses, 12 são os lados do polígono, e 66 − 12 = 54. O dodecágono possui 54 diagonais.",
+          "expressao": "Alternativa C — 54",
+          "foco": "54",
+          "titulo": "Confira por outra contagem"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Cálculos"
+      ],
+      "versao": 1
+    },
+    "mat01918686": {
+      "alternativas": {
+        "A": "180° ÷ n",
+        "B": "360° ÷ n",
+        "C": "(n − 2) × 180°",
+        "D": "n × 360°"
+      },
+      "aprender": "mat50438127",
+      "atualizadaEm": "2026-12-21T18:45:06.128Z",
+      "chavesAntigas": {
+        "desempenho": "geometry-material-59",
+        "prova": "geometry-material-59"
+      },
+      "correta": "B",
+      "editadaPor": "agente",
+      "enunciado": "Em um polígono regular, o ângulo central mede:",
+      "explicacao": "Os n ângulos centrais congruentes completam 360°.",
+      "figura": {
+        "origem": "modelo",
+        "tipo": "poligono-regular"
+      },
+      "nivel": "Difícil",
+      "resolucao": [
+        {
+          "explicacao": "O centro de um polígono regular é o ponto que está à mesma distância de todos os vértices. A figura não mostra esse ponto, mas você pode imaginá-lo no meio do hexágono, ligado a cada vértice por um segmento. O ângulo central é o que se forma no centro, entre os segmentos que vão até as duas pontas de um mesmo lado. Por isso, há um ângulo central para cada lado.",
+          "expressao": "n lados → n ângulos centrais",
+          "foco": "n ângulos centrais",
+          "titulo": "Imagine os ângulos no centro"
+        },
+        {
+          "explicacao": "Os segmentos que você imaginou até os vértices dividem o polígono em n triângulos. Em cada um, dois lados vão do centro a um vértice, sempre com a mesma medida, e o terceiro é um lado do polígono, também de mesma medida em todos. Quando os três lados de um triângulo têm as mesmas medidas dos três lados de outro, os ângulos também são os mesmos; logo, todos os ângulos centrais são iguais.",
+          "expressao": "ângulos centrais iguais entre si",
+          "foco": "iguais entre si",
+          "titulo": "Compare os ângulos centrais"
+        },
+        {
+          "explicacao": "Um ao lado do outro, os n ângulos centrais dão uma volta completa em torno do centro, sem sobras. Uma volta completa mede 360°.",
+          "expressao": "n × central = 360°",
+          "foco": "360°",
+          "titulo": "Some os ângulos em volta do centro"
+        },
+        {
+          "explicacao": "Para achar um ângulo, divida a volta pelas n partes iguais: 360° ÷ n. No hexágono da figura, n = 6 e cada ângulo central mede 360° ÷ 6 = 60°; de fato, 6 × 60° = 360°. Com 180° ÷ n, os ângulos juntos completariam só meia-volta.",
+          "expressao": "Alternativa B — 360° ÷ n",
+          "foco": "360° ÷ n",
+          "titulo": "Reparta a volta em n partes"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Conceitos"
+      ],
+      "versao": 1
+    },
+    "mat01919584": {
+      "alternativas": {
+        "A": "12 lados",
+        "B": "18 lados",
+        "C": "15 lados",
+        "D": "24 lados"
+      },
+      "aprender": "mat93102774",
+      "atualizadaEm": "2026-12-21T18:45:06.132Z",
+      "chavesAntigas": {
+        "desempenho": "geometry-calculation-79",
+        "prova": "geometry-calculation-79"
+      },
+      "correta": "C",
+      "editadaPor": "agente",
+      "enunciado": "Cada ângulo interno mede 156°. Quantos lados tem o polígono regular?",
+      "explicacao": "O externo mede 180° − 156° = 24°. Logo, n = 360° ÷ 24° = 15.",
+      "figura": {
+        "dados": {
+          "centro": "n lados",
+          "detalhe": "interno = 156°",
+          "n": 15,
+          "ocultarLados": true
+        },
+        "origem": "questao",
+        "tipo": "poligono-calculo"
+      },
+      "nivel": "Difícil",
+      "resolucao": [
+        {
+          "explicacao": "Quando prolongamos um lado do polígono, o ângulo entre o prolongamento e o lado seguinte é o ângulo externo. Ele e o ângulo interno ficam lado a lado sobre uma linha reta; por isso, somam 180°. O externo é o que falta a 156° para chegar a 180°.",
+          "expressao": "externo = 180° − 156° = 24°",
+          "foco": "156°",
+          "titulo": "Encontre o ângulo externo"
+        },
+        {
+          "explicacao": "Imagine uma caminhada pelo contorno: em cada canto, você gira a medida do ângulo externo. Ao voltar ao início, na mesma direção da partida, completou 360°. No polígono regular, os ângulos são iguais, então cada giro mede 24°. Chame de n o número de lados, igual ao número de giros.",
+          "expressao": "n · 24° = 360°",
+          "foco": "360°",
+          "titulo": "Monte a volta com os ângulos externos"
+        },
+        {
+          "explicacao": "Para saber quantos giros de 24° cabem na volta, divida os dois lados da igualdade por 24°.",
+          "expressao": "n = 360° ÷ 24° = 15",
+          "foco": "360° ÷ 24°",
+          "titulo": "Descubra quantos giros há na volta"
+        },
+        {
+          "explicacao": "Quinze ângulos de 156° somam 15 · 156° = 2.340°. As diagonais de um vértice dividem o polígono em 15 − 2 = 13 triângulos, e 13 · 180° também dá 2.340°. O polígono regular tem 15 lados.",
+          "expressao": "Alternativa C — 15 lados",
+          "foco": "lados",
+          "titulo": "Confira a soma interna e conclua"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Cálculos"
+      ],
+      "versao": 1
+    },
+    "mat01919719": {
+      "alternativas": {
+        "A": "Pentágono",
+        "B": "Hexágono",
+        "C": "Octógono",
+        "D": "Decágono"
+      },
+      "aprender": "mat94431623",
+      "atualizadaEm": "2026-12-21T18:45:06.123Z",
+      "chavesAntigas": {
+        "desempenho": "Geometria — 8º ano|||Capítulo 12 — Polígonos|||Polígonos: classificação, ângulos, diagonais e construções|||Um polígono de seis lados chama-se:",
+        "prova": "Um polígono de seis lados chama-se:"
+      },
+      "correta": "B",
+      "editadaPor": "agente",
+      "enunciado": "Um polígono de seis lados chama-se:",
+      "explicacao": "Hexa indica seis; por isso, a figura é um hexágono.",
+      "figura": {
+        "origem": "modelo",
+        "tipo": "poligonos-nomes"
+      },
+      "nivel": "Fácil",
+      "resolucao": [
+        {
+          "explicacao": "Para dar nome a um polígono, conte os lados e procure o começo de palavra que indica essa quantidade. O triângulo da figura é só um exemplo: ele tem 3 lados, e tri indica três. O polígono do enunciado tem seis lados, e o começo que indica seis é hexa.",
+          "expressao": "6 lados → hexa",
+          "foco": "hexa",
+          "titulo": "Relacione o número 6 ao começo do nome"
+        },
+        {
+          "explicacao": "Com a terminação -gono, hexa forma a palavra hexágono. Nas outras alternativas, o começo da palavra indica outra quantidade: penta é usado para 5 lados, octo para 8 e deca para 10.",
+          "expressao": "Alternativa B — Hexágono",
+          "foco": "Hexágono",
+          "titulo": "Complete o nome do polígono"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Conceitos"
+      ],
+      "versao": 1
+    },
+    "mat01919896": {
+      "alternativas": {
+        "A": "72°",
+        "B": "60°",
+        "C": "90°",
+        "D": "108°"
+      },
+      "aprender": "mat61284660",
+      "atualizadaEm": "2026-12-21T18:45:06.132Z",
+      "chavesAntigas": {
+        "desempenho": "geometry-calculation-65",
+        "prova": "geometry-calculation-65"
+      },
+      "correta": "A",
+      "editadaPor": "agente",
+      "enunciado": "Quanto mede cada ângulo externo do polígono regular de 5 lados?",
+      "explicacao": "Cada externo = 360° ÷ 5 = 72°.",
+      "figura": {
+        "dados": {
+          "centro": "5 lados",
+          "detalhe": "externo = x",
+          "n": 5
+        },
+        "origem": "questao",
+        "tipo": "poligono-calculo"
+      },
+      "nivel": "Fácil",
+      "resolucao": [
+        {
+          "explicacao": "Imagine que você caminha pelo contorno do polígono. Em cada canto, gira para seguir pelo próximo lado; a medida desse giro é o ângulo externo. Todos os giros são para o mesmo lado. Ao chegar ao ponto de partida e voltar à direção inicial, você completou uma volta inteira, de 360°.",
+          "expressao": "soma dos externos = 360°",
+          "foco": "360°",
+          "titulo": "Descubra a soma dos ângulos externos"
+        },
+        {
+          "explicacao": "O polígono de 5 lados tem 5 cantos. Por ser regular, ele tem todos os ângulos iguais, e os 5 giros também são iguais. Cada giro x é a volta dividida por 5.",
+          "expressao": "x = 360° ÷ 5 = 72°",
+          "foco": "5",
+          "titulo": "Reparta a volta entre os 5 cantos"
+        },
+        {
+          "explicacao": "Cinco giros de 72° completam a volta: 5 · 72° = 360°. Já 108° é o ângulo interno, que forma 180° com o externo. Cada ângulo externo mede 72°.",
+          "expressao": "Alternativa A — 72°",
+          "foco": "72°",
+          "titulo": "Confira a volta e conclua"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Cálculos"
+      ],
+      "versao": 1
+    },
+    "mat01926500": {
+      "alternativas": {
+        "A": "48°",
+        "B": "60°",
+        "C": "78°",
+        "D": "120°"
+      },
+      "aprender": "mat61284660",
+      "atualizadaEm": "2026-12-21T18:45:06.132Z",
+      "chavesAntigas": {
+        "desempenho": "geometry-calculation-66",
+        "prova": "geometry-calculation-66"
+      },
+      "correta": "B",
+      "editadaPor": "agente",
+      "enunciado": "Quanto mede cada ângulo externo do polígono regular de 6 lados?",
+      "explicacao": "Cada externo = 360° ÷ 6 = 60°.",
+      "figura": {
+        "dados": {
+          "centro": "6 lados",
+          "detalhe": "externo = x",
+          "n": 6
+        },
+        "origem": "questao",
+        "tipo": "poligono-calculo"
+      },
+      "nivel": "Fácil",
+      "resolucao": [
+        {
+          "explicacao": "Pense em uma formiga que anda pelo contorno do polígono. No fim de cada lado, ela gira para entrar no lado seguinte, e esse giro é o ângulo externo. Ela gira sempre para o mesmo lado. Quando volta ao início e fica de novo na direção da partida, deu uma volta completa, de 360°.",
+          "expressao": "soma dos externos = 360°",
+          "foco": "360°",
+          "titulo": "Descubra a soma dos ângulos externos"
+        },
+        {
+          "explicacao": "São 6 lados e, portanto, 6 cantos com um giro em cada um. Como o polígono é regular, seus ângulos são todos iguais, e os giros também. Divida 360° por 6 para encontrar x.",
+          "expressao": "x = 360° ÷ 6 = 60°",
+          "foco": "6",
+          "titulo": "Reparta a volta entre os 6 cantos"
+        },
+        {
+          "explicacao": "Seis giros de 60° formam a volta inteira: 6 · 60° = 360°. A medida de 120° é a do ângulo interno, pois 180° − 60° = 120°. Cada ângulo externo mede 60°.",
+          "expressao": "Alternativa B — 60°",
+          "foco": "60°",
+          "titulo": "Confira a volta e conclua"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Cálculos"
+      ],
+      "versao": 1
+    },
+    "mat01929866": {
+      "alternativas": {
+        "A": "n × 180°",
+        "B": "(n − 2) × 180°",
+        "C": "(n + 2) × 90°",
+        "D": "360° ÷ n"
+      },
+      "aprender": "mat58996982",
+      "atualizadaEm": "2026-12-21T18:45:06.123Z",
+      "chavesAntigas": {
+        "desempenho": "Geometria — 8º ano|||Capítulo 12 — Polígonos|||Polígonos: classificação, ângulos, diagonais e construções|||Qual fórmula fornece a soma dos ângulos internos de um polígono de n lados?",
+        "prova": "Qual fórmula fornece a soma dos ângulos internos de um polígono de n lados?"
+      },
+      "correta": "B",
+      "editadaPor": "agente",
+      "enunciado": "Qual fórmula fornece a soma dos ângulos internos de um polígono de n lados?",
+      "explicacao": "Traçando diagonais de um vértice, o polígono é dividido em n − 2 triângulos. Cada um soma 180°.",
+      "figura": {
+        "origem": "modelo",
+        "tipo": "poligono-angulos"
+      },
+      "nivel": "Fácil",
+      "resolucao": [
+        {
+          "explicacao": "Sabemos quanto somam os ângulos de um triângulo; por isso, vale a pena dividir o polígono em triângulos. No hexágono da figura, escolha um vértice e imagine todas as diagonais que saem dele, pois elas não estão desenhadas. Dois dos 6 lados tocam o vértice escolhido. Cada um dos outros 4 lados forma um triângulo com esse vértice.",
+          "expressao": "hexágono: 6 − 2 = 4 triângulos",
+          "foco": "6",
+          "titulo": "Divida o hexágono em triângulos"
+        },
+        {
+          "explicacao": "A contagem é a mesma em qualquer polígono convexo, aquele que não tem nenhum canto voltado para dentro. Sempre há 2 lados que tocam o vértice escolhido, e cada um dos outros forma um triângulo. Então, com n lados, são n − 2 triângulos. Um polígono não convexo também pode ser dividido em n − 2 triângulos, mas nem sempre com diagonais que saem todas do mesmo vértice.",
+          "expressao": "n lados → n − 2 triângulos",
+          "foco": "n lados",
+          "titulo": "Conte os triângulos para n lados"
+        },
+        {
+          "explicacao": "Os triângulos preenchem o polígono sem sobras e sem ficar um sobre o outro, e todos os cantos deles estão nos vértices do polígono. Por isso, os ângulos dos triângulos, juntos, formam os ângulos internos do polígono. Como cada triângulo soma 180°, basta multiplicar a quantidade de triângulos por 180°.",
+          "expressao": "soma = triângulos × 180°",
+          "foco": "180°",
+          "titulo": "Use a soma dos ângulos de cada triângulo"
+        },
+        {
+          "explicacao": "Troque a quantidade de triângulos por n − 2: a soma é (n − 2) × 180°. Para conferir, use n = 3: (3 − 2) × 180° = 180°, a soma de um triângulo. Para n = 6, temos 4 × 180° = 720°, como na figura. Multiplicar n por 180° contaria dois triângulos a mais.",
+          "expressao": "Alternativa B — (n − 2) × 180°",
+          "foco": "Alternativa B",
+          "titulo": "Escreva a fórmula e confira"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Conceitos"
+      ],
+      "versao": 1
+    },
+    "mat01931748": {
+      "alternativas": {
+        "A": "9 lados",
+        "B": "7 lados",
+        "C": "8 lados",
+        "D": "10 lados"
+      },
+      "aprender": "mat62964578",
+      "atualizadaEm": "2026-12-21T18:45:06.132Z",
+      "chavesAntigas": {
+        "desempenho": "geometry-calculation-77",
+        "prova": "geometry-calculation-77"
+      },
+      "correta": "A",
+      "editadaPor": "agente",
+      "enunciado": "A soma interna é 1.260°. Quantos lados tem o polígono?",
+      "explicacao": "(n − 2) × 180 = 1.260. Então n − 2 = 7 e n = 9.",
+      "figura": {
+        "dados": {
+          "centro": "n lados",
+          "detalhe": "S = 1.260°",
+          "n": 9,
+          "ocultarLados": true
+        },
+        "origem": "questao",
+        "tipo": "poligono-calculo"
+      },
+      "nivel": "Difícil",
+      "resolucao": [
+        {
+          "explicacao": "Chame de n o número de lados. Se o polígono é convexo, ou seja, sem cantos voltados para dentro, as diagonais que ligam um vértice aos não vizinhos o dividem em triângulos. Cada triângulo tem, em frente ao vértice escolhido, um lado do polígono. Os 2 lados que tocam esse vértice ficam de fora; há, então, n − 2 triângulos, e cada um soma 180°. Juntos, eles formam a soma interna, de 1.260°.",
+          "expressao": "(n − 2) · 180° = 1.260°",
+          "foco": "1.260°",
+          "titulo": "Relacione a soma com os lados"
+        },
+        {
+          "explicacao": "Divida os dois lados da igualdade por 180°. Como 7 · 180° = 1.260°, a soma interna corresponde a 7 triângulos.",
+          "expressao": "n − 2 = 1.260° ÷ 180° = 7",
+          "foco": "1.260°",
+          "titulo": "Descubra quantos triângulos há"
+        },
+        {
+          "explicacao": "O polígono tem 2 lados a mais do que triângulos: são os lados que tocam o vértice escolhido. Some 2 aos dois lados da igualdade.",
+          "expressao": "n = 7 + 2 = 9",
+          "foco": "7",
+          "titulo": "Passe de triângulos para lados"
+        },
+        {
+          "explicacao": "Com 9 lados, há 9 − 2 = 7 triângulos, que somam 7 · 180° = 1.260°. O polígono tem 9 lados.",
+          "expressao": "Alternativa A — 9 lados",
+          "foco": "9 lados",
+          "titulo": "Confira a soma e conclua"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Cálculos"
+      ],
+      "versao": 1
+    },
+    "mat01932007": {
+      "alternativas": {
+        "A": "7",
+        "B": "8",
+        "C": "9",
+        "D": "10"
+      },
+      "aprender": "mat62964578",
+      "atualizadaEm": "2026-12-21T18:45:06.123Z",
+      "chavesAntigas": {
+        "desempenho": "Geometria — 8º ano|||Capítulo 12 — Polígonos|||Polígonos: classificação, ângulos, diagonais e construções|||A soma dos ângulos internos de um polígono é 1260°. Quantos lados ele possui?",
+        "prova": "A soma dos ângulos internos de um polígono é 1260°. Quantos lados ele possui?"
+      },
+      "correta": "C",
+      "editadaPor": "agente",
+      "enunciado": "A soma dos ângulos internos de um polígono é 1260°. Quantos lados ele possui?",
+      "explicacao": "(n − 2) × 180 = 1260. Então n − 2 = 7 e n = 9.",
+      "figura": {
+        "dados": {
+          "centro": "n lados",
+          "detalhe": "S = 1260°",
+          "n": 9,
+          "ocultarLados": true
+        },
+        "origem": "questao",
+        "tipo": "poligono-calculo"
+      },
+      "nivel": "Difícil",
+      "resolucao": [
+        {
+          "explicacao": "Chame de n o número de lados. Em um polígono convexo, isto é, sem cantos voltados para dentro, trace de um vértice todas as diagonais, os segmentos que o ligam aos vértices não vizinhos. Formam-se triângulos, cada um com um lado do polígono em frente ao vértice escolhido. Como os 2 lados que tocam esse vértice não entram, são n − 2 triângulos. Cada um soma 180°, e juntos eles somam os 1260° do enunciado.",
+          "expressao": "(n − 2) · 180° = 1260°",
+          "foco": "1260°",
+          "titulo": "Relacione a soma com os lados"
+        },
+        {
+          "explicacao": "Para saber quantas vezes 180° cabe em 1260°, divida os dois lados da igualdade por 180°. O resultado é o número de triângulos, que ainda não é o número de lados.",
+          "expressao": "n − 2 = 1260° ÷ 180° = 7",
+          "foco": "1260°",
+          "titulo": "Descubra quantos triângulos há"
+        },
+        {
+          "explicacao": "O número de triângulos tem 2 unidades a menos que o número de lados. Some 2 aos dois lados da igualdade para voltar ao número de lados.",
+          "expressao": "n = 7 + 2 = 9",
+          "foco": "7",
+          "titulo": "Passe de triângulos para lados"
+        },
+        {
+          "explicacao": "Um polígono de 9 lados se divide em 9 − 2 = 7 triângulos, e 7 · 180° = 1260°, como diz o enunciado. A alternativa com 7 indica os triângulos, não os lados. O polígono possui 9 lados.",
+          "expressao": "Alternativa C — 9",
+          "foco": "9",
+          "titulo": "Confira a soma e conclua"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Cálculos"
+      ],
+      "versao": 1
+    },
+    "mat01935893": {
+      "alternativas": {
+        "A": "Octodecágono",
+        "B": "Eneadecágono",
+        "C": "Icoságono",
+        "D": "Dodecágono"
+      },
+      "aprender": "mat41636845",
+      "atualizadaEm": "2026-12-21T18:45:06.127Z",
+      "chavesAntigas": {
+        "desempenho": "geometry-material-56",
+        "prova": "geometry-material-56"
+      },
+      "correta": "C",
+      "editadaPor": "agente",
+      "enunciado": "Qual é o nome do polígono de 20 lados?",
+      "explicacao": "Icoságono é o nome do polígono de 20 lados.",
+      "figura": {
+        "origem": "modelo",
+        "tipo": "poligonos-nomes"
+      },
+      "nivel": "Médio",
+      "resolucao": [
+        {
+          "explicacao": "Nos nomes dos polígonos de 11 a 19 lados, deca indica dez, e o começo diz quanto falta somar: dodeca é 2 + 10 = 12, octodeca é 8 + 10 = 18 e eneadeca é 9 + 10 = 19. O 19 é o último caso. Com 20 lados já são duas dezenas completas, e o nome usa outro começo, que não tem deca. O triângulo da figura é só um exemplo de contagem de lados.",
+          "expressao": "começo + deca: 11 a 19 lados",
+          "foco": "começo + deca",
+          "titulo": "Veja até onde vão os nomes com deca"
+        },
+        {
+          "explicacao": "O começo que indica vinte é icosa. Esse vale a pena memorizar, porque não é formado pelos nomes das quantidades menores. Com a terminação -gono, ele forma icoságono, o nome do polígono de 20 lados.",
+          "expressao": "Alternativa C — Icoságono",
+          "foco": "Icoságono",
+          "titulo": "Use o começo que indica vinte"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Conceitos"
+      ],
+      "versao": 1
+    },
+    "mat01937373": {
+      "alternativas": {
+        "A": "Pentadecágono",
+        "B": "Hexadecágono",
+        "C": "Eneadecágono",
+        "D": "Icoságono"
+      },
+      "aprender": "mat41636845",
+      "atualizadaEm": "2026-12-21T18:45:06.127Z",
+      "chavesAntigas": {
+        "desempenho": "geometry-material-55",
+        "prova": "geometry-material-55"
+      },
+      "correta": "A",
+      "editadaPor": "agente",
+      "enunciado": "Um polígono de 15 lados é chamado:",
+      "explicacao": "Pentadecágono possui 15 lados.",
+      "figura": {
+        "origem": "modelo",
+        "tipo": "poligonos-nomes"
+      },
+      "nivel": "Médio",
+      "resolucao": [
+        {
+          "explicacao": "De 11 a 19 lados, o nome do polígono começa pela parte que passa de dez e continua com deca, que indica dez. Quinze são cinco mais dez. Cinco é indicado por penta, o mesmo começo do nome do polígono de 5 lados. O triângulo da figura serve só de exemplo de contagem de lados.",
+          "expressao": "5 + 10 → penta + deca",
+          "foco": "penta + deca",
+          "titulo": "Separe o 15 em 5 + 10"
+        },
+        {
+          "explicacao": "Unindo penta, deca e a terminação -gono, o nome fica pentadecágono. Duas das outras alternativas também têm deca, mas começam com outra quantidade: hexa indica 6, para 16 lados, e enea indica 9, para 19 lados. Icoságono é o nome usado para 20 lados.",
+          "expressao": "Alternativa A — Pentadecágono",
+          "foco": "Pentadecágono",
+          "titulo": "Complete o nome do polígono"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Conceitos"
+      ],
+      "versao": 1
+    },
+    "mat01937499": {
+      "alternativas": {
+        "A": "30°",
+        "B": "45°",
+        "C": "60°",
+        "D": "90°"
+      },
+      "aprender": "mat61284660",
+      "atualizadaEm": "2026-12-21T18:45:06.123Z",
+      "chavesAntigas": {
+        "desempenho": "Geometria — 8º ano|||Capítulo 12 — Polígonos|||Polígonos: classificação, ângulos, diagonais e construções|||Quanto mede cada ângulo externo de um octógono regular?",
+        "prova": "Quanto mede cada ângulo externo de um octógono regular?"
+      },
+      "correta": "B",
+      "editadaPor": "agente",
+      "enunciado": "Quanto mede cada ângulo externo de um octógono regular?",
+      "explicacao": "Em um polígono regular, cada ângulo externo mede 360° ÷ n. Assim, 360° ÷ 8 = 45°.",
+      "figura": {
+        "origem": "modelo",
+        "tipo": "poligono-angulos"
+      },
+      "nivel": "Médio",
+      "resolucao": [
+        {
+          "explicacao": "A figura mostra um hexágono. Imagine, no lugar dele, um octógono regular e caminhe pelo seu contorno. Em cada canto, precisa girar para seguir pelo próximo lado, e a medida desse giro é o ângulo externo. Os giros são todos para o mesmo lado. Quando você volta ao ponto de partida, olhando para a direção em que começou, completou uma volta inteira, ou seja, 360°.",
+          "expressao": "soma dos externos = 360°",
+          "foco": "360°",
+          "titulo": "Descubra a soma dos ângulos externos"
+        },
+        {
+          "explicacao": "O octógono tem 8 lados e, portanto, 8 cantos. Como ele é regular, isto é, tem todos os lados iguais e todos os ângulos iguais, os 8 giros também são iguais. Divida a volta por 8.",
+          "expressao": "360° ÷ 8 = 45°",
+          "foco": "360°",
+          "titulo": "Reparta a volta entre os cantos"
+        },
+        {
+          "explicacao": "Oito giros de 45° completam a volta: 8 · 45° = 360°. Portanto, cada ângulo externo do octógono regular mede 45°.",
+          "expressao": "Alternativa B — 45°",
+          "foco": "45°",
+          "titulo": "Confira a volta e conclua"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Cálculos"
+      ],
+      "versao": 1
+    },
+    "mat01941186": {
+      "alternativas": {
+        "A": "180°",
+        "B": "270°",
+        "C": "360°",
+        "D": "Depende do número de lados"
+      },
+      "aprender": "mat41142757",
+      "atualizadaEm": "2026-12-21T18:45:06.123Z",
+      "chavesAntigas": {
+        "desempenho": "Geometria — 8º ano|||Capítulo 12 — Polígonos|||Polígonos: classificação, ângulos, diagonais e construções|||A soma dos ângulos externos, um em cada vértice de um polígono convexo, é:",
+        "prova": "A soma dos ângulos externos, um em cada vértice de um polígono convexo, é:"
+      },
+      "correta": "C",
+      "editadaPor": "agente",
+      "enunciado": "A soma dos ângulos externos, um em cada vértice de um polígono convexo, é:",
+      "explicacao": "Uma volta completa corresponde a 360°, independentemente da quantidade de lados.",
+      "figura": {
+        "origem": "modelo",
+        "tipo": "poligono-convexidade"
+      },
+      "nivel": "Fácil",
+      "resolucao": [
+        {
+          "explicacao": "O ângulo externo aparece quando prolongamos um lado do polígono: ele fica entre esse prolongamento e o lado seguinte. A figura não mostra o prolongamento, mas você pode imaginá-lo em um vértice do polígono verde, que é convexo. O laranja não é convexo e não entra nesta questão. O ângulo interno e o externo ficam lado a lado sobre uma linha reta e, juntos, medem 180°. Como isso se repete nos n vértices, o total é n × 180°.",
+          "expressao": "internos + externos = n × 180°",
+          "foco": "internos + externos",
+          "titulo": "Junte o ângulo interno e o externo"
+        },
+        {
+          "explicacao": "As diagonais que saem de um mesmo vértice dividem um polígono convexo de n lados em n − 2 triângulos: os 2 lados que tocam esse vértice não formam triângulo com ele, e cada um dos outros forma um. Como os ângulos de cada triângulo somam 180°, os ângulos internos do polígono somam (n − 2) × 180°.",
+          "expressao": "internos = (n − 2) × 180°",
+          "foco": "internos",
+          "titulo": "Descubra a parte dos ângulos internos"
+        },
+        {
+          "explicacao": "O total é formado por n parcelas de 180°, e os ângulos internos usam n − 2 delas. Sobram 2 parcelas para os ângulos externos, seja qual for o valor de n.",
+          "expressao": "externos = 2 × 180°",
+          "foco": "externos",
+          "titulo": "Retire os internos do total"
+        },
+        {
+          "explicacao": "Fazendo a conta, 2 × 180° = 360°, uma volta completa. O n não aparece no resultado; por isso, a soma não depende do número de lados. Veja em dois casos: no quadrado, cada externo mede 180° − 90° = 90°, e 4 × 90° = 360°; no triângulo equilátero, cada um mede 180° − 60° = 120°, e 3 × 120° = 360°.",
+          "expressao": "Alternativa C — 360°",
+          "foco": "360°",
+          "titulo": "Calcule a soma e confira"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Conceitos"
+      ],
+      "versao": 1
+    },
+    "mat01941688": {
+      "alternativas": {
+        "A": "45°",
+        "B": "117°",
+        "C": "135°",
+        "D": "153°"
+      },
+      "aprender": "mat93102774",
+      "atualizadaEm": "2026-12-21T18:45:06.132Z",
+      "chavesAntigas": {
+        "desempenho": "geometry-calculation-71",
+        "prova": "geometry-calculation-71"
+      },
+      "correta": "C",
+      "editadaPor": "agente",
+      "enunciado": "Calcule cada ângulo interno do polígono regular de 8 lados.",
+      "explicacao": "O externo mede 360° ÷ 8 = 45°. O interno é 180° − 45° = 135°.",
+      "figura": {
+        "dados": {
+          "centro": "8 lados",
+          "detalhe": "interno = x",
+          "n": 8
+        },
+        "origem": "questao",
+        "tipo": "poligono-calculo"
+      },
+      "nivel": "Médio",
+      "resolucao": [
+        {
+          "explicacao": "Imagine um carrinho que anda pelo contorno do polígono e vira em cada canto para seguir pelo próximo lado. O quanto ele vira é o ângulo externo. No fim do percurso, de novo na direção inicial, ele virou 360° ao todo. O polígono é regular, com ângulos iguais; logo, ele vira a mesma medida nos 8 cantos. Divida 360° por 8.",
+          "expressao": "externo = 360° ÷ 8 = 45°",
+          "foco": "8",
+          "titulo": "Calcule primeiro o ângulo externo"
+        },
+        {
+          "explicacao": "Se o carrinho seguisse em frente no canto, andaria pelo prolongamento do lado. O ângulo externo vai desse prolongamento até o próximo lado, e o interno completa a linha reta. Por isso, os dois somam 180°. Tire 45° de 180° para achar x.",
+          "expressao": "x = 180° − 45° = 135°",
+          "foco": "180° − 45°",
+          "titulo": "Passe do externo para o interno"
+        },
+        {
+          "explicacao": "Um polígono de 8 lados se divide em 8 − 2 = 6 triângulos pelas diagonais de um vértice, e 6 · 180° = 1080°. Com os 8 ângulos encontrados, 8 · 135° = 1080°. As somas coincidem: cada ângulo interno mede 135°, e 45° é o externo.",
+          "expressao": "Alternativa C — 135°",
+          "foco": "135°",
+          "titulo": "Confira a soma e conclua"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Cálculos"
+      ],
+      "versao": 1
+    },
+    "mat01944663": {
+      "alternativas": {
+        "A": "900°",
+        "B": "1260°",
+        "C": "1440°",
+        "D": "1080°"
+      },
+      "aprender": "mat62964578",
+      "atualizadaEm": "2026-12-21T18:45:06.132Z",
+      "chavesAntigas": {
+        "desempenho": "geometry-calculation-64",
+        "prova": "geometry-calculation-64"
+      },
+      "correta": "D",
+      "editadaPor": "agente",
+      "enunciado": "Calcule a soma dos ângulos internos do polígono de 8 lados.",
+      "explicacao": "S = (n − 2) × 180° = (8 − 2) × 180° = 1080°.",
+      "figura": {
+        "dados": {
+          "centro": "8 lados",
+          "detalhe": "S = ?",
+          "n": 8
+        },
+        "origem": "questao",
+        "tipo": "poligono-calculo"
+      },
+      "nivel": "Fácil",
+      "resolucao": [
+        {
+          "explicacao": "Os três ângulos internos de um triângulo somam 180°. Escolha um vértice do polígono da figura e imagine as diagonais que partem dele, ligando-o aos vértices não vizinhos. O polígono fica dividido em triângulos, e cada um tem um dos 8 lados em frente ao vértice escolhido. Os 2 lados que tocam esse vértice ficam de fora da conta.",
+          "expressao": "8 − 2 = 6 triângulos",
+          "foco": "8",
+          "titulo": "Divida o polígono em triângulos"
+        },
+        {
+          "explicacao": "Cada ângulo do polígono está inteiro em um triângulo ou repartido entre triângulos, sem sobra nem repetição. Assim, a soma S é igual à dos 6 triângulos juntos: 6 vezes 180°.",
+          "expressao": "S = 6 · 180° = 1080°",
+          "foco": "6 · 180°",
+          "titulo": "Some os ângulos dos triângulos"
+        },
+        {
+          "explicacao": "Ligando um ponto de dentro do polígono aos 8 vértices, formam-se 8 triângulos, com soma 8 · 180° = 1440°. É preciso tirar os 360° em torno desse ponto, que não são ângulos do polígono: 1440° − 360° = 1080°, a mesma soma.",
+          "expressao": "Alternativa D — 1080°",
+          "foco": "1080°",
+          "titulo": "Confira por outra divisão"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Cálculos"
+      ],
+      "versao": 1
+    },
+    "mat01944869": {
+      "alternativas": {
+        "A": "3",
+        "B": "5",
+        "C": "7",
+        "D": "10"
+      },
+      "aprender": "mat16103626",
+      "atualizadaEm": "2026-12-21T18:45:06.123Z",
+      "chavesAntigas": {
+        "desempenho": "Geometria — 8º ano|||Capítulo 12 — Polígonos|||Polígonos: classificação, ângulos, diagonais e construções|||Quantas diagonais possui um pentágono?",
+        "prova": "Quantas diagonais possui um pentágono?"
+      },
+      "correta": "B",
+      "editadaPor": "agente",
+      "enunciado": "Quantas diagonais possui um pentágono?",
+      "explicacao": "D = n(n − 3)/2 = 5 × 2 ÷ 2 = 5 diagonais.",
+      "figura": {
+        "origem": "modelo",
+        "tipo": "poligonos-nomes"
+      },
+      "nivel": "Médio",
+      "resolucao": [
+        {
+          "explicacao": "Uma diagonal liga dois vértices que não são vizinhos. A figura mostra um triângulo. Imagine, no lugar dele, um pentágono, que tem 5 lados e 5 vértices, e escolha um desses cantos. Dele não sai diagonal para ele mesmo nem para os 2 vizinhos, porque a ligação com cada vizinho já é um lado. Dos 5 vértices, descontamos esses 3.",
+          "expressao": "5 − 3 = 2 por vértice",
+          "foco": "por vértice",
+          "titulo": "Conte as diagonais de um vértice"
+        },
+        {
+          "explicacao": "O mesmo acontece em cada um dos 5 vértices: de todos eles saem 2 diagonais. Somando o que sai de cada vértice, a contagem chega a 10.",
+          "expressao": "5 · 2 = 10 na contagem",
+          "foco": "10 na contagem",
+          "titulo": "Faça a contagem em todos os vértices"
+        },
+        {
+          "explicacao": "Cada diagonal tem duas pontas, então foi contada duas vezes: uma em cada vértice que ela liga. O número verdadeiro de diagonais, que chamaremos de D, é a metade da contagem.",
+          "expressao": "D = 10 ÷ 2 = 5",
+          "foco": "10 ÷ 2",
+          "titulo": "Desconte as repetições"
+        },
+        {
+          "explicacao": "Percorra os vértices em ordem e anote só as diagonais novas: 2 no primeiro, 2 no segundo, 1 no terceiro, pois a outra já saiu do primeiro, e nenhuma nos dois últimos. São 2 + 2 + 1 = 5. O pentágono tem 5 diagonais.",
+          "expressao": "Alternativa B — 5",
+          "foco": "5",
+          "titulo": "Reconte sem repetir"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Cálculos"
+      ],
+      "versao": 1
+    },
+    "mat01945114": {
+      "alternativas": {
+        "A": "33°",
+        "B": "63°",
+        "C": "45°",
+        "D": "135°"
+      },
+      "aprender": "mat61284660",
+      "atualizadaEm": "2026-12-21T18:45:06.132Z",
+      "chavesAntigas": {
+        "desempenho": "geometry-calculation-67",
+        "prova": "geometry-calculation-67"
+      },
+      "correta": "C",
+      "editadaPor": "agente",
+      "enunciado": "Quanto mede cada ângulo externo do polígono regular de 8 lados?",
+      "explicacao": "Cada externo = 360° ÷ 8 = 45°.",
+      "figura": {
+        "dados": {
+          "centro": "8 lados",
+          "detalhe": "externo = x",
+          "n": 8
+        },
+        "origem": "questao",
+        "tipo": "poligono-calculo"
+      },
+      "nivel": "Fácil",
+      "resolucao": [
+        {
+          "explicacao": "Imagine um carrinho que percorre o contorno do polígono. Em cada canto, ele vira para seguir pelo próximo lado, e o quanto ele vira é o ângulo externo. O carrinho vira sempre para o mesmo lado. Ao terminar o percurso, apontando para a direção em que começou, ele virou 360° no total, que é uma volta completa.",
+          "expressao": "soma dos externos = 360°",
+          "foco": "360°",
+          "titulo": "Descubra a soma dos ângulos externos"
+        },
+        {
+          "explicacao": "Com 8 lados, o polígono tem 8 cantos. Ele é regular, ou seja, tem lados iguais e ângulos iguais; por isso, o carrinho vira a mesma medida x em todos os cantos. Divida a volta por 8.",
+          "expressao": "x = 360° ÷ 8 = 45°",
+          "foco": "8",
+          "titulo": "Reparta a volta entre os 8 cantos"
+        },
+        {
+          "explicacao": "Juntando os 8 cantos, 8 · 45° = 360°, a volta completa. O valor 135° corresponde ao ângulo interno, porque 135° + 45° = 180°. Cada ângulo externo mede 45°.",
+          "expressao": "Alternativa C — 45°",
+          "foco": "45°",
+          "titulo": "Confira a volta e conclua"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Cálculos"
+      ],
+      "versao": 1
+    },
+    "mat01946375": {
+      "alternativas": {
+        "A": "12 lados",
+        "B": "15 lados",
+        "C": "18 lados",
+        "D": "24 lados"
+      },
+      "aprender": "mat61284660",
+      "atualizadaEm": "2026-12-21T18:45:06.132Z",
+      "chavesAntigas": {
+        "desempenho": "geometry-calculation-78",
+        "prova": "geometry-calculation-78"
+      },
+      "correta": "B",
+      "editadaPor": "agente",
+      "enunciado": "Cada ângulo externo mede 24°. Quantos lados tem o polígono regular?",
+      "explicacao": "n = 360° ÷ 24° = 15 lados.",
+      "figura": {
+        "dados": {
+          "centro": "n lados",
+          "detalhe": "externo = 24°",
+          "n": 15,
+          "ocultarLados": true
+        },
+        "origem": "questao",
+        "tipo": "poligono-calculo"
+      },
+      "nivel": "Difícil",
+      "resolucao": [
+        {
+          "explicacao": "O ângulo externo mostra quanto gira, em cada canto, quem caminha pelo contorno e passa para o próximo lado. No fim do percurso, de volta à direção inicial, os giros completam 360°. Como o polígono é regular, todos medem 24°. Chame de n o número de lados, que é também o número de cantos e de giros.",
+          "expressao": "n · 24° = 360°",
+          "foco": "24°",
+          "titulo": "Monte a volta com os ângulos externos"
+        },
+        {
+          "explicacao": "Divida os dois lados da igualdade por 24°. Para fazer a conta, observe que 10 giros dão 240° e faltam 120°, que são mais 5 giros de 24°.",
+          "expressao": "n = 360° ÷ 24° = 15",
+          "foco": "360° ÷ 24°",
+          "titulo": "Descubra quantos giros há na volta"
+        },
+        {
+          "explicacao": "Com 15 giros, 15 · 24° = 360°, exatamente uma volta. O 24 que aparece na última alternativa é a medida do ângulo, não a quantidade de lados. O polígono regular tem 15 lados.",
+          "expressao": "Alternativa B — 15 lados",
+          "foco": "15 lados",
+          "titulo": "Confira a volta e conclua"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Cálculos"
+      ],
+      "versao": 1
+    },
+    "mat01948714": {
+      "alternativas": {
+        "A": "60°",
+        "B": "90°",
+        "C": "120°",
+        "D": "135°"
+      },
+      "aprender": "mat93102774",
+      "atualizadaEm": "2026-12-21T18:45:06.123Z",
+      "chavesAntigas": {
+        "desempenho": "Geometria — 8º ano|||Capítulo 12 — Polígonos|||Polígonos: classificação, ângulos, diagonais e construções|||Quanto mede cada ângulo interno de um hexágono regular?",
+        "prova": "Quanto mede cada ângulo interno de um hexágono regular?"
+      },
+      "correta": "C",
+      "editadaPor": "agente",
+      "enunciado": "Quanto mede cada ângulo interno de um hexágono regular?",
+      "explicacao": "A soma é 720°. Como os seis ângulos são iguais, 720° ÷ 6 = 120°.",
+      "figura": {
+        "origem": "modelo",
+        "tipo": "poligono-angulos"
+      },
+      "nivel": "Médio",
+      "resolucao": [
+        {
+          "explicacao": "O hexágono tem 6 lados. Imagine todas as diagonais que saem de um mesmo vértice, isto é, os segmentos que ligam esse canto aos que não são vizinhos dele. Elas dividem o hexágono em triângulos, e cada triângulo tem um lado do hexágono em frente ao vértice escolhido. Os 2 lados que tocam esse vértice não ficam em frente a ele; por isso, descontamos 2.",
+          "expressao": "6 − 2 = 4 triângulos",
+          "foco": "6",
+          "titulo": "Divida o hexágono em triângulos"
+        },
+        {
+          "explicacao": "Em cada triângulo, os ângulos internos somam 180°. Juntos, os 4 triângulos reúnem exatamente os ângulos internos do hexágono, sem sobra nem repetição. Assim, encontramos a soma S que aparece na figura.",
+          "expressao": "S = 4 · 180° = 720°",
+          "foco": "4 · 180°",
+          "titulo": "Some os ângulos dos triângulos"
+        },
+        {
+          "explicacao": "O hexágono é regular: todos os seus lados têm a mesma medida, e todos os seus ângulos também. Como os 6 ângulos internos são iguais e somam 720°, divida essa soma por 6 para achar um deles.",
+          "expressao": "720° ÷ 6 = 120°",
+          "foco": "720°",
+          "titulo": "Reparta a soma entre os ângulos"
+        },
+        {
+          "explicacao": "Quem anda pelo contorno gira o mesmo tanto em cada canto, até completar uma volta: 360° ÷ 6 = 60°. Esse giro é o ângulo externo, que forma 180° com o interno: 60° + 120° = 180°. Cada ângulo interno mede 120°.",
+          "expressao": "Alternativa C — 120°",
+          "foco": "120°",
+          "titulo": "Confira por outro caminho"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Cálculos"
+      ],
+      "versao": 1
+    },
+    "mat01949882": {
+      "alternativas": {
+        "A": "O não convexo tem uma reentrância e algum ângulo interno maior que 180°",
+        "B": "O convexo sempre possui quatro lados",
+        "C": "O não convexo possui lados curvos",
+        "D": "O convexo não possui diagonais"
+      },
+      "aprender": "mat65593824",
+      "atualizadaEm": "2026-12-21T18:45:06.123Z",
+      "chavesAntigas": {
+        "desempenho": "Geometria — 8º ano|||Capítulo 12 — Polígonos|||Polígonos: classificação, ângulos, diagonais e construções|||O que diferencia um polígono não convexo de um convexo?",
+        "prova": "O que diferencia um polígono não convexo de um convexo?"
+      },
+      "correta": "A",
+      "editadaPor": "agente",
+      "enunciado": "O que diferencia um polígono não convexo de um convexo?",
+      "explicacao": "No polígono não convexo existe uma reentrância; pelo menos um ângulo interno é maior que 180°.",
+      "figura": {
+        "origem": "modelo",
+        "tipo": "poligono-convexidade"
+      },
+      "nivel": "Médio",
+      "resolucao": [
+        {
+          "explicacao": "No polígono verde da figura, todos os cantos apontam para fora. Em cada um deles, o ângulo interno, medido do lado de dentro, é menor que 180°, que é a medida de meia-volta. É assim em todo polígono convexo.",
+          "expressao": "convexo: todos < 180°",
+          "foco": "180°",
+          "titulo": "Observe os cantos do polígono convexo"
+        },
+        {
+          "explicacao": "No polígono laranja, um dos cantos aponta para dentro da figura. Nesse canto, a abertura do lado de dentro passa de meia-volta: ela mede 270°. O valor pode ser outro em outras figuras, mas um canto voltado para dentro sempre tem ângulo interno maior que meia-volta.",
+          "expressao": "canto para dentro: 270° > 180°",
+          "foco": "270°",
+          "titulo": "Procure o canto voltado para dentro"
+        },
+        {
+          "explicacao": "A parte do contorno que entra na figura é chamada de reentrância. É ela, com seu ângulo interno maior que 180°, que torna o polígono não convexo. O número de lados não decide isso, e os lados são retos nos dois casos.",
+          "expressao": "Alternativa A — O não convexo tem uma reentrância e algum ângulo interno maior que 180°",
+          "foco": "reentrância",
+          "titulo": "Escreva a diferença entre os dois"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Conceitos"
+      ],
+      "versao": 1
+    },
+    "mat01951706": {
+      "alternativas": {
+        "A": "2.520°",
+        "B": "2.700°",
+        "C": "2.880°",
+        "D": "3.060°"
+      },
+      "aprender": "mat62964578",
+      "atualizadaEm": "2026-12-21T18:45:06.128Z",
+      "chavesAntigas": {
+        "desempenho": "geometry-material-76",
+        "prova": "geometry-material-76"
+      },
+      "correta": "C",
+      "editadaPor": "agente",
+      "enunciado": "Qual é a soma dos ângulos internos de um polígono de 18 lados?",
+      "explicacao": "S = (18 − 2) × 180° = 16 × 180° = 2.880°.",
+      "figura": {
+        "dados": {
+          "centro": "18 lados",
+          "detalhe": "S = ?",
+          "n": 18
+        },
+        "origem": "questao",
+        "tipo": "poligono-calculo"
+      },
+      "nivel": "Médio",
+      "resolucao": [
+        {
+          "explicacao": "Os ângulos internos de um triângulo somam 180°, e podemos dividir o polígono da figura em triângulos. Escolha um vértice e imagine todas as suas diagonais, que são os segmentos até os vértices não vizinhos. Cada triângulo formado tem, em frente ao vértice escolhido, um dos 18 lados do polígono. Só os 2 lados que tocam esse vértice não ficam em frente a ele; por isso, descontamos 2.",
+          "expressao": "18 − 2 = 16 triângulos",
+          "foco": "18",
+          "titulo": "Divida o polígono em triângulos"
+        },
+        {
+          "explicacao": "As diagonais repartem os ângulos do polígono entre os 16 triângulos, sem sobra nem repetição. Então, a soma S é 16 vezes 180°. Para facilitar, faça 10 · 180° = 1.800° e 6 · 180° = 1.080° e depois some os dois resultados.",
+          "expressao": "S = 16 · 180° = 2.880°",
+          "foco": "16 · 180°",
+          "titulo": "Some os ângulos dos triângulos"
+        },
+        {
+          "explicacao": "Ligando um ponto de dentro do polígono aos 18 vértices, surgem 18 triângulos, que somam 18 · 180° = 3.240°. Os 360° em torno desse ponto não fazem parte dos ângulos do polígono; tirando-os, 3.240° − 360° = 2.880°. Os dois caminhos dão a mesma soma.",
+          "expressao": "Alternativa C — 2.880°",
+          "foco": "2.880°",
+          "titulo": "Confira por outra divisão"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Cálculos"
+      ],
+      "versao": 1
+    },
+    "mat01955382": {
+      "alternativas": {
+        "A": "Quadrilátero",
+        "B": "Pentágono",
+        "C": "Hexágono",
+        "D": "Heptágono"
+      },
+      "aprender": "mat94431623",
+      "atualizadaEm": "2026-12-21T18:45:06.123Z",
+      "chavesAntigas": {
+        "desempenho": "Geometria — 8º ano|||Capítulo 12 — Polígonos|||Polígonos: classificação, ângulos, diagonais e construções|||Um polígono de cinco lados chama-se:",
+        "prova": "Um polígono de cinco lados chama-se:"
+      },
+      "correta": "B",
+      "editadaPor": "agente",
+      "enunciado": "Um polígono de cinco lados chama-se:",
+      "explicacao": "Penta indica cinco; portanto, um polígono de cinco lados é um pentágono.",
+      "figura": {
+        "origem": "modelo",
+        "tipo": "poligonos-nomes"
+      },
+      "nivel": "Fácil",
+      "resolucao": [
+        {
+          "explicacao": "O nome de um polígono indica quantos lados ele tem, e essa informação está no começo da palavra. A figura traz um exemplo com outra quantidade: o polígono de 3 lados é o triângulo, e tri indica três. Para cinco lados, o começo usado é penta.",
+          "expressao": "5 lados → penta",
+          "foco": "penta",
+          "titulo": "Relacione o número 5 ao começo do nome"
+        },
+        {
+          "explicacao": "Juntando penta à terminação -gono, usada em muitos nomes de polígonos, temos pentágono. Os outros nomes indicam quantidades diferentes: quadri indica 4 lados, hexa indica 6 e hepta indica 7.",
+          "expressao": "Alternativa B — Pentágono",
+          "foco": "Pentágono",
+          "titulo": "Complete o nome do polígono"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Conceitos"
+      ],
+      "versao": 1
+    },
+    "mat01960006": {
+      "alternativas": {
+        "A": "15",
+        "B": "16",
+        "C": "18",
+        "D": "20"
+      },
+      "aprender": "mat56373724",
+      "atualizadaEm": "2026-12-21T18:45:06.128Z",
+      "chavesAntigas": {
+        "desempenho": "geometry-material-74",
+        "prova": "geometry-material-74"
+      },
+      "correta": "C",
+      "editadaPor": "agente",
+      "enunciado": "O ângulo central de um polígono regular mede 20°. Quantos lados ele possui?",
+      "explicacao": "n = 360° ÷ 20° = 18 lados.",
+      "figura": {
+        "dados": {
+          "centro": "n lados",
+          "detalhe": "central = 20°",
+          "n": 18,
+          "ocultarLados": true
+        },
+        "origem": "questao",
+        "tipo": "poligono-calculo"
+      },
+      "nivel": "Médio",
+      "resolucao": [
+        {
+          "explicacao": "O ângulo central tem o vértice no centro do polígono, e seus lados passam por dois vértices vizinhos. Por isso, há um ângulo central para cada lado. Ligando o centro aos vértices de um polígono regular, os triângulos formados têm as mesmas medidas; por isso, os ângulos centrais são todos iguais. Juntos, eles completam os 360° em torno do centro. Chamando de n o número de lados, temos n ângulos de 20°.",
+          "expressao": "n · 20° = 360°",
+          "foco": "20°",
+          "titulo": "Monte a volta com os ângulos centrais"
+        },
+        {
+          "explicacao": "Queremos saber quantas vezes 20° cabe em 360°. Divida os dois lados da igualdade por 20°.",
+          "expressao": "n = 360° ÷ 20° = 18",
+          "foco": "360° ÷ 20°",
+          "titulo": "Descubra quantos ângulos há na volta"
+        },
+        {
+          "explicacao": "Com 18 ângulos de 20°, a volta se completa: 18 · 20° = 360°. O número 20 da última alternativa repete a medida do ângulo, mas não conta os lados. O polígono possui 18 lados.",
+          "expressao": "Alternativa C — 18",
+          "foco": "18",
+          "titulo": "Confira a volta e conclua"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Cálculos"
+      ],
+      "versao": 1
+    },
+    "mat01961683": {
+      "alternativas": {
+        "A": "36°",
+        "B": "126°",
+        "C": "162°",
+        "D": "144°"
+      },
+      "aprender": "mat93102774",
+      "atualizadaEm": "2026-12-21T18:45:06.132Z",
+      "chavesAntigas": {
+        "desempenho": "geometry-calculation-72",
+        "prova": "geometry-calculation-72"
+      },
+      "correta": "D",
+      "editadaPor": "agente",
+      "enunciado": "Calcule cada ângulo interno do polígono regular de 10 lados.",
+      "explicacao": "O externo mede 360° ÷ 10 = 36°. O interno é 180° − 36° = 144°.",
+      "figura": {
+        "dados": {
+          "centro": "10 lados",
+          "detalhe": "interno = x",
+          "n": 10
+        },
+        "origem": "questao",
+        "tipo": "poligono-calculo"
+      },
+      "nivel": "Médio",
+      "resolucao": [
+        {
+          "explicacao": "Imagine-se andando pelo contorno do polígono. Em cada canto, você gira para seguir pelo próximo lado, e esse giro é o ângulo externo. De volta ao começo e à direção inicial, você completou uma volta de 360°. Como o polígono é regular, os 10 ângulos são iguais, e os 10 giros também. Reparta a volta por 10.",
+          "expressao": "externo = 360° ÷ 10 = 36°",
+          "foco": "10",
+          "titulo": "Calcule primeiro o ângulo externo"
+        },
+        {
+          "explicacao": "O ângulo externo fica entre o prolongamento de um lado e o lado seguinte. Encostado nele está o ângulo interno, e os dois juntos completam uma linha reta, ou seja, 180°. Para encontrar x, tire 36° de 180°.",
+          "expressao": "x = 180° − 36° = 144°",
+          "foco": "180° − 36°",
+          "titulo": "Passe do externo para o interno"
+        },
+        {
+          "explicacao": "Dez ângulos de 144° somam 10 · 144° = 1440°. Pelas diagonais de um vértice, o polígono se divide em 10 − 2 = 8 triângulos, e 8 · 180° = 1440° também. Cada ângulo interno mede 144°; 36° é o externo.",
+          "expressao": "Alternativa D — 144°",
+          "foco": "144°",
+          "titulo": "Confira a soma e conclua"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Cálculos"
+      ],
+      "versao": 1
+    },
+    "mat01961880": {
+      "alternativas": {
+        "A": "5 diagonais",
+        "B": "3 diagonais",
+        "C": "10 diagonais",
+        "D": "11 diagonais"
+      },
+      "aprender": "mat16103626",
+      "atualizadaEm": "2026-12-21T18:45:06.132Z",
+      "chavesAntigas": {
+        "desempenho": "geometry-calculation-73",
+        "prova": "geometry-calculation-73"
+      },
+      "correta": "A",
+      "editadaPor": "agente",
+      "enunciado": "Quantas diagonais possui o polígono de 5 lados?",
+      "explicacao": "D = n(n − 3) ÷ 2 = 5 × 2 ÷ 2 = 5.",
+      "figura": {
+        "dados": {
+          "centro": "5 lados",
+          "detalhe": "D = ?",
+          "n": 5
+        },
+        "origem": "questao",
+        "tipo": "poligono-calculo"
+      },
+      "nivel": "Médio",
+      "resolucao": [
+        {
+          "explicacao": "Diagonal é o segmento que liga dois vértices não vizinhos. O polígono de 5 lados tem 5 vértices. Escolha um deles: não há diagonal dele para ele mesmo nem para os 2 vizinhos, aos quais já está ligado por lados. Descontamos, então, 3 vértices.",
+          "expressao": "5 − 3 = 2 por vértice",
+          "foco": "5",
+          "titulo": "Conte as diagonais de um vértice"
+        },
+        {
+          "explicacao": "Em cada um dos 5 vértices acontece o mesmo: saem 2 diagonais. Multiplique para reunir a contagem de todos.",
+          "expressao": "5 · 2 = 10 na contagem",
+          "foco": "5",
+          "titulo": "Faça a contagem em todos os vértices"
+        },
+        {
+          "explicacao": "Uma diagonal que liga dois vértices foi contada em um e depois no outro. Como todas aparecem duas vezes, o número D de diagonais é a metade de 10.",
+          "expressao": "D = 10 ÷ 2 = 5",
+          "foco": "10 ÷ 2",
+          "titulo": "Desconte as repetições"
+        },
+        {
+          "explicacao": "Siga os vértices em ordem e conte só as diagonais novas: 2 no primeiro, 2 no segundo e 1 no terceiro, pois a outra já saiu do primeiro. Os dois últimos não trazem nenhuma nova: 2 + 2 + 1 = 5. O polígono possui 5 diagonais.",
+          "expressao": "Alternativa A — 5 diagonais",
+          "foco": "diagonais",
+          "titulo": "Reconte sem repetir"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Cálculos"
+      ],
+      "versao": 1
+    },
+    "mat01963032": {
+      "alternativas": {
+        "A": "540°",
+        "B": "360°",
+        "C": "720°",
+        "D": "900°"
+      },
+      "aprender": "mat62964578",
+      "atualizadaEm": "2026-12-21T18:45:06.132Z",
+      "chavesAntigas": {
+        "desempenho": "geometry-calculation-61",
+        "prova": "geometry-calculation-61"
+      },
+      "correta": "A",
+      "editadaPor": "agente",
+      "enunciado": "Calcule a soma dos ângulos internos do polígono de 5 lados.",
+      "explicacao": "S = (n − 2) × 180° = (5 − 2) × 180° = 540°.",
+      "figura": {
+        "dados": {
+          "centro": "5 lados",
+          "detalhe": "S = ?",
+          "n": 5
+        },
+        "origem": "questao",
+        "tipo": "poligono-calculo"
+      },
+      "nivel": "Fácil",
+      "resolucao": [
+        {
+          "explicacao": "Sabemos que os ângulos internos de um triângulo somam 180°. Então, escolha um vértice do polígono da figura e imagine as diagonais que saem dele, isto é, os segmentos até os vértices não vizinhos. Cada triângulo formado tem, em frente ao vértice escolhido, um dos 5 lados do polígono. Os 2 lados que tocam esse vértice não ficam em frente a ele; por isso, descontamos 2.",
+          "expressao": "5 − 2 = 3 triângulos",
+          "foco": "5",
+          "titulo": "Divida o polígono em triângulos"
+        },
+        {
+          "explicacao": "Os ângulos dos 3 triângulos, reunidos, formam exatamente os ângulos internos do polígono, sem sobra nem repetição. A soma S é, portanto, 3 vezes 180°.",
+          "expressao": "S = 3 · 180° = 540°",
+          "foco": "3 · 180°",
+          "titulo": "Some os ângulos dos triângulos"
+        },
+        {
+          "explicacao": "Ligando um ponto de dentro do polígono aos 5 vértices, surgem 5 triângulos, que somam 5 · 180° = 900°. Esse valor inclui os 360° em torno desse ponto, que não são ângulos do polígono. Tirando-os, 900° − 360° = 540°, a mesma soma.",
+          "expressao": "Alternativa A — 540°",
+          "foco": "540°",
+          "titulo": "Confira por outra divisão"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Cálculos"
+      ],
+      "versao": 1
+    },
+    "mat01967629": {
+      "alternativas": {
+        "A": "720°",
+        "B": "1080°",
+        "C": "900°",
+        "D": "1260°"
+      },
+      "aprender": "mat62964578",
+      "atualizadaEm": "2026-12-21T18:45:06.132Z",
+      "chavesAntigas": {
+        "desempenho": "geometry-calculation-63",
+        "prova": "geometry-calculation-63"
+      },
+      "correta": "C",
+      "editadaPor": "agente",
+      "enunciado": "Calcule a soma dos ângulos internos do polígono de 7 lados.",
+      "explicacao": "S = (n − 2) × 180° = (7 − 2) × 180° = 900°.",
+      "figura": {
+        "dados": {
+          "centro": "7 lados",
+          "detalhe": "S = ?",
+          "n": 7
+        },
+        "origem": "questao",
+        "tipo": "poligono-calculo"
+      },
+      "nivel": "Fácil",
+      "resolucao": [
+        {
+          "explicacao": "A soma dos ângulos internos de um triângulo é 180°, e o polígono da figura pode ser dividido em triângulos. De um de seus vértices, imagine todas as diagonais, que são os segmentos até os vértices não vizinhos. Em frente ao vértice escolhido, cada triângulo tem um dos 7 lados do polígono. Só não contam os 2 lados que tocam esse vértice.",
+          "expressao": "7 − 2 = 5 triângulos",
+          "foco": "7",
+          "titulo": "Divida o polígono em triângulos"
+        },
+        {
+          "explicacao": "Juntando os ângulos dos 5 triângulos, recompomos todos os ângulos internos do polígono, sem repetir nenhuma parte. Então, a soma S é 5 vezes 180°.",
+          "expressao": "S = 5 · 180° = 900°",
+          "foco": "5 · 180°",
+          "titulo": "Some os ângulos dos triângulos"
+        },
+        {
+          "explicacao": "Com um ponto de dentro do polígono ligado aos 7 vértices, há 7 triângulos, que somam 7 · 180° = 1260°. Esse total inclui a volta de 360° em torno desse ponto, que não faz parte dos ângulos do polígono. Sem ela, 1260° − 360° = 900°, como antes.",
+          "expressao": "Alternativa C — 900°",
+          "foco": "900°",
+          "titulo": "Confira por outra divisão"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Cálculos"
+      ],
+      "versao": 1
+    },
+    "mat01968265": {
+      "alternativas": {
+        "A": "24°",
+        "B": "30°",
+        "C": "36°",
+        "D": "45°"
+      },
+      "aprender": "mat87427971",
+      "atualizadaEm": "2026-12-21T18:45:06.128Z",
+      "chavesAntigas": {
+        "desempenho": "geometry-material-72",
+        "prova": "geometry-material-72"
+      },
+      "correta": "B",
+      "editadaPor": "agente",
+      "enunciado": "Um polígono regular tem 12 lados. Quanto mede seu ângulo central?",
+      "explicacao": "Ângulo central = 360° ÷ 12 = 30°.",
+      "figura": {
+        "dados": {
+          "centro": "12 lados",
+          "detalhe": "central = x",
+          "n": 12
+        },
+        "origem": "questao",
+        "tipo": "poligono-calculo"
+      },
+      "nivel": "Médio",
+      "resolucao": [
+        {
+          "explicacao": "O ângulo central tem o vértice no centro do polígono, e seus lados passam por dois vértices vizinhos. Imagine o centro ligado aos 12 vértices: formam-se 12 triângulos. Como o polígono é regular, o centro está à mesma distância de todos os vértices e os lados são iguais. Então, os 12 triângulos têm as mesmas medidas, e os 12 ângulos centrais são iguais.",
+          "expressao": "12 ângulos centrais iguais",
+          "foco": "12",
+          "titulo": "Observe os ângulos em volta do centro"
+        },
+        {
+          "explicacao": "Lado a lado, os ângulos centrais dão a volta completa em torno do centro, que mede 360°. Divida essa volta em 12 partes iguais para encontrar x.",
+          "expressao": "x = 360° ÷ 12 = 30°",
+          "foco": "12",
+          "titulo": "Reparta a volta em 12 partes"
+        },
+        {
+          "explicacao": "Doze ângulos de 30° completam a volta: 12 · 30° = 360°. Portanto, o ângulo central desse polígono mede 30°.",
+          "expressao": "Alternativa B — 30°",
+          "foco": "30°",
+          "titulo": "Confira a volta e conclua"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Cálculos"
+      ],
+      "versao": 1
+    },
+    "mat01969119": {
+      "alternativas": {
+        "A": "7",
+        "B": "8",
+        "C": "9",
+        "D": "10"
+      },
+      "aprender": "mat16103626",
+      "atualizadaEm": "2026-12-21T18:45:06.123Z",
+      "chavesAntigas": {
+        "desempenho": "Geometria — 8º ano|||Capítulo 12 — Polígonos|||Polígonos: classificação, ângulos, diagonais e construções|||Um polígono possui 20 diagonais. Quantos lados ele tem?",
+        "prova": "Um polígono possui 20 diagonais. Quantos lados ele tem?"
+      },
+      "correta": "B",
+      "editadaPor": "agente",
+      "enunciado": "Um polígono possui 20 diagonais. Quantos lados ele tem?",
+      "explicacao": "Use n(n − 3)/2 = 20. Para n = 8: 8 × 5 ÷ 2 = 20.",
+      "figura": {
+        "dados": {
+          "centro": "n lados",
+          "detalhe": "D = 20",
+          "n": 8,
+          "ocultarLados": true
+        },
+        "origem": "questao",
+        "tipo": "poligono-calculo"
+      },
+      "nivel": "Difícil",
+      "resolucao": [
+        {
+          "explicacao": "Chame de n o número de lados, que é igual ao número de vértices. Uma diagonal liga dois vértices não vizinhos. Por isso, de um vértice não sai diagonal para ele mesmo nem para os seus 2 vizinhos. Dos n vértices, sobram n − 3 para ligar.",
+          "expressao": "de cada vértice saem n − 3",
+          "foco": "de cada vértice",
+          "titulo": "Conte as diagonais de um vértice"
+        },
+        {
+          "explicacao": "Se contarmos o que sai de todos os n vértices, obtemos n · (n − 3). Nessa contagem, cada diagonal aparece duas vezes, uma em cada ponta. Então, o resultado deve ser o dobro de 20.",
+          "expressao": "n · (n − 3) = 2 · 20 = 40",
+          "foco": "20",
+          "titulo": "Use as 20 diagonais do enunciado"
+        },
+        {
+          "explicacao": "Os números n e n − 3 têm diferença 3, e o produto deles precisa ser 40. Teste: 7 · 4 = 28 é pouco, 8 · 5 = 40 serve e 9 · 6 = 54 já passa. Quando n aumenta, os dois números aumentam e o produto também. Por isso, nenhum valor menor ou maior que 8 daria 40.",
+          "expressao": "8 · 5 = 40, então n = 8",
+          "foco": "8 · 5 = 40",
+          "titulo": "Procure dois números com diferença 3"
+        },
+        {
+          "explicacao": "Em um polígono de 8 lados, saem 8 − 3 = 5 diagonais de cada vértice. A contagem dá 8 · 5 = 40, e a metade é 20, exatamente o total informado. O polígono tem 8 lados.",
+          "expressao": "Alternativa B — 8",
+          "foco": "8",
+          "titulo": "Confira as diagonais e conclua"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Cálculos"
+      ],
+      "versao": 1
+    },
+    "mat01969502": {
+      "alternativas": {
+        "A": "8",
+        "B": "9",
+        "C": "10",
+        "D": "12"
+      },
+      "aprender": "mat16103626",
+      "atualizadaEm": "2026-12-21T18:45:06.128Z",
+      "chavesAntigas": {
+        "desempenho": "geometry-material-78",
+        "prova": "geometry-material-78"
+      },
+      "correta": "C",
+      "editadaPor": "agente",
+      "enunciado": "Um polígono possui 35 diagonais. Quantos lados ele tem?",
+      "explicacao": "Testando n = 10: 10(10 − 3)/2 = 10 × 7/2 = 35.",
+      "figura": {
+        "dados": {
+          "centro": "n lados",
+          "detalhe": "D = 35",
+          "n": 10,
+          "ocultarLados": true
+        },
+        "origem": "questao",
+        "tipo": "poligono-calculo"
+      },
+      "nivel": "Difícil",
+      "resolucao": [
+        {
+          "explicacao": "Chame de n o número de lados; o polígono tem também n vértices. Como uma diagonal liga vértices não vizinhos, de cada vértice não sai diagonal para ele mesmo nem para os 2 que estão ao seu lado. Restam n − 3 vértices para ligar.",
+          "expressao": "de cada vértice saem n − 3",
+          "foco": "de cada vértice",
+          "titulo": "Conte as diagonais de um vértice"
+        },
+        {
+          "explicacao": "Contando o que sai dos n vértices, chegamos a n · (n − 3). Mas cada diagonal tem duas pontas e entra nessa contagem duas vezes. Logo, o resultado é o dobro de 35.",
+          "expressao": "n · (n − 3) = 2 · 35 = 70",
+          "foco": "35",
+          "titulo": "Use as 35 diagonais do enunciado"
+        },
+        {
+          "explicacao": "Precisamos de dois números com diferença 3 e produto 70, sendo n o maior deles. Teste: 9 · 6 = 54 é pouco, 10 · 7 = 70 serve e 11 · 8 = 88 já passa. Se n aumenta, n − 3 também aumenta, e o produto fica sempre maior. Então, só n = 10 dá exatamente 70.",
+          "expressao": "10 · 7 = 70, então n = 10",
+          "foco": "10 · 7 = 70",
+          "titulo": "Procure dois números com diferença 3"
+        },
+        {
+          "explicacao": "Com 10 lados, saem 10 − 3 = 7 diagonais de cada vértice. São 10 · 7 = 70 na contagem e 70 ÷ 2 = 35 diagonais diferentes, como informa o enunciado. O polígono tem 10 lados.",
+          "expressao": "Alternativa C — 10",
+          "foco": "10",
+          "titulo": "Confira as diagonais e conclua"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Cálculos"
+      ],
+      "versao": 1
+    },
+    "mat01969914": {
+      "alternativas": {
+        "A": "108°",
+        "B": "72°",
+        "C": "90°",
+        "D": "126°"
+      },
+      "aprender": "mat93102774",
+      "atualizadaEm": "2026-12-21T18:45:06.132Z",
+      "chavesAntigas": {
+        "desempenho": "geometry-calculation-69",
+        "prova": "geometry-calculation-69"
+      },
+      "correta": "A",
+      "editadaPor": "agente",
+      "enunciado": "Calcule cada ângulo interno do polígono regular de 5 lados.",
+      "explicacao": "O externo mede 360° ÷ 5 = 72°. O interno é 180° − 72° = 108°.",
+      "figura": {
+        "dados": {
+          "centro": "5 lados",
+          "detalhe": "interno = x",
+          "n": 5
+        },
+        "origem": "questao",
+        "tipo": "poligono-calculo"
+      },
+      "nivel": "Médio",
+      "resolucao": [
+        {
+          "explicacao": "Imagine que você caminha pelo contorno do polígono e gira em cada canto para seguir pelo próximo lado. Esse giro é o ângulo externo. Ao voltar ao início, na mesma direção da partida, você girou 360° ao todo. São 5 cantos e, como o polígono é regular, os giros são iguais. Divida a volta por 5.",
+          "expressao": "externo = 360° ÷ 5 = 72°",
+          "foco": "5",
+          "titulo": "Calcule primeiro o ângulo externo"
+        },
+        {
+          "explicacao": "O giro é medido a partir do prolongamento do lado por onde você vinha. Por isso, em cada canto, o ângulo externo e o interno ficam lado a lado sobre uma linha reta e somam 180°. Para achar o interno x, tire 72° de 180°.",
+          "expressao": "x = 180° − 72° = 108°",
+          "foco": "180° − 72°",
+          "titulo": "Passe do externo para o interno"
+        },
+        {
+          "explicacao": "As diagonais de um vértice dividem o polígono em 5 − 2 = 3 triângulos, e 3 · 180° = 540°. Os 5 ângulos de 108° dão o mesmo total: 5 · 108° = 540°. Cada ângulo interno mede 108°; 72° é o externo.",
+          "expressao": "Alternativa A — 108°",
+          "foco": "108°",
+          "titulo": "Confira a soma e conclua"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Cálculos"
+      ],
+      "versao": 1
+    },
+    "mat01970618": {
+      "alternativas": {
+        "A": "Somente os lados são iguais",
+        "B": "Lados e ângulos são congruentes",
+        "C": "Não existem diagonais",
+        "D": "Todos os ângulos são retos"
+      },
+      "aprender": "mat27089651",
+      "atualizadaEm": "2026-12-21T18:45:06.123Z",
+      "chavesAntigas": {
+        "desempenho": "Geometria — 8º ano|||Capítulo 12 — Polígonos|||Polígonos: classificação, ângulos, diagonais e construções|||Em um polígono regular:",
+        "prova": "Em um polígono regular:"
+      },
+      "correta": "B",
+      "editadaPor": "agente",
+      "enunciado": "Em um polígono regular:",
+      "explicacao": "Regular significa possuir todos os lados e todos os ângulos internos congruentes.",
+      "figura": {
+        "origem": "modelo",
+        "tipo": "poligono-regular"
+      },
+      "nivel": "Fácil",
+      "resolucao": [
+        {
+          "explicacao": "Um polígono é chamado de regular quando atende a duas condições ao mesmo tempo: todos os seus lados têm a mesma medida, e todos os seus ângulos internos, que são as aberturas dos cantos, também têm a mesma medida. O hexágono da figura traz escrita só a primeira condição: 6 lados iguais, de 4 cm.",
+          "expressao": "lados iguais e ângulos iguais",
+          "foco": "lados iguais e ângulos iguais",
+          "titulo": "Lembre o que a palavra regular exige"
+        },
+        {
+          "explicacao": "Um losango pode ter quatro lados de 4 cm e ângulos de 60° e 120°: os lados são iguais, mas os ângulos não. Já um retângulo de 4 cm por 7 cm tem quatro ângulos de 90°, mas seus lados não são todos iguais. Nenhum dos dois é regular, porque em cada um falta uma das condições.",
+          "expressao": "só uma condição: não é regular",
+          "foco": "não é regular",
+          "titulo": "Veja por que uma condição só não basta"
+        },
+        {
+          "explicacao": "Em geometria, lados ou ângulos de mesma medida são chamados de congruentes. É isso que acontece com os lados e com os ângulos de um polígono regular. Os ângulos não precisam ser retos: no triângulo equilátero, que é regular, cada um mede 60°. E um polígono regular pode ter diagonais, como as duas do quadrado.",
+          "expressao": "Alternativa B — Lados e ângulos são congruentes",
+          "foco": "congruentes",
+          "titulo": "Reúna as duas condições"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Conceitos"
+      ],
+      "versao": 1
+    },
+    "mat01971821": {
+      "alternativas": {
+        "A": "10",
+        "B": "12",
+        "C": "15",
+        "D": "18"
+      },
+      "aprender": "mat93102774",
+      "atualizadaEm": "2026-12-21T18:45:06.123Z",
+      "chavesAntigas": {
+        "desempenho": "Geometria — 8º ano|||Capítulo 12 — Polígonos|||Polígonos: classificação, ângulos, diagonais e construções|||Cada ângulo interno de um polígono regular mede 150°. Quantos lados ele possui?",
+        "prova": "Cada ângulo interno de um polígono regular mede 150°. Quantos lados ele possui?"
+      },
+      "correta": "B",
+      "editadaPor": "agente",
+      "enunciado": "Cada ângulo interno de um polígono regular mede 150°. Quantos lados ele possui?",
+      "explicacao": "O externo correspondente mede 180° − 150° = 30°. Assim, n = 360° ÷ 30° = 12.",
+      "figura": {
+        "dados": {
+          "centro": "n lados",
+          "detalhe": "interno = 150°",
+          "n": 12,
+          "ocultarLados": true
+        },
+        "origem": "questao",
+        "tipo": "poligono-calculo"
+      },
+      "nivel": "Difícil",
+      "resolucao": [
+        {
+          "explicacao": "Prolongue um lado do polígono em linha reta a partir de um vértice. O ângulo entre esse prolongamento e o lado seguinte é o ângulo externo. Ele fica encostado no ângulo interno, e os dois juntos formam um ângulo de meia-volta, que mede 180°. Para achar o externo, tire 150° de 180°.",
+          "expressao": "externo = 180° − 150° = 30°",
+          "foco": "150°",
+          "titulo": "Encontre o ângulo externo"
+        },
+        {
+          "explicacao": "Quem caminha pelo contorno gira, em cada canto, a medida do ângulo externo. Ao voltar ao início, na mesma direção da partida, completou 360°. Como o polígono é regular, os ângulos são todos iguais e cada giro mede 30°. Chame de n o número de lados, que é também o número de giros.",
+          "expressao": "n · 30° = 360°",
+          "foco": "360°",
+          "titulo": "Monte a volta com os ângulos externos"
+        },
+        {
+          "explicacao": "Divida os dois lados da igualdade por 30° para saber quantos giros de 30° completam 360°.",
+          "expressao": "n = 360° ÷ 30° = 12",
+          "foco": "360° ÷ 30°",
+          "titulo": "Descubra quantos giros há na volta"
+        },
+        {
+          "explicacao": "Doze ângulos de 150° somam 12 · 150° = 1.800°. Dividindo o polígono em triângulos pelas diagonais de um vértice, são 12 − 2 = 10 triângulos, e 10 · 180° também dá 1.800°. O polígono possui 12 lados.",
+          "expressao": "Alternativa B — 12",
+          "foco": "12",
+          "titulo": "Confira a soma interna e conclua"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Cálculos"
+      ],
+      "versao": 1
+    },
+    "mat01972636": {
+      "alternativas": {
+        "A": "24°",
+        "B": "54°",
+        "C": "144°",
+        "D": "36°"
+      },
+      "aprender": "mat61284660",
+      "atualizadaEm": "2026-12-21T18:45:06.132Z",
+      "chavesAntigas": {
+        "desempenho": "geometry-calculation-68",
+        "prova": "geometry-calculation-68"
+      },
+      "correta": "D",
+      "editadaPor": "agente",
+      "enunciado": "Quanto mede cada ângulo externo do polígono regular de 10 lados?",
+      "explicacao": "Cada externo = 360° ÷ 10 = 36°.",
+      "figura": {
+        "dados": {
+          "centro": "10 lados",
+          "detalhe": "externo = x",
+          "n": 10
+        },
+        "origem": "questao",
+        "tipo": "poligono-calculo"
+      },
+      "nivel": "Fácil",
+      "resolucao": [
+        {
+          "explicacao": "Imagine-se andando pelo contorno do polígono. Para passar de um lado ao próximo, você gira no canto, e a medida desse giro é o ângulo externo. Os giros são sempre para o mesmo lado. No fim do percurso, de volta à posição e à direção do começo, os giros somam uma volta completa: 360°.",
+          "expressao": "soma dos externos = 360°",
+          "foco": "360°",
+          "titulo": "Descubra a soma dos ângulos externos"
+        },
+        {
+          "explicacao": "O polígono tem 10 lados e 10 cantos. Sendo regular, tem todos os ângulos iguais, e os 10 giros medem o mesmo valor x. Basta dividir a volta por 10.",
+          "expressao": "x = 360° ÷ 10 = 36°",
+          "foco": "10",
+          "titulo": "Reparta a volta entre os 10 cantos"
+        },
+        {
+          "explicacao": "Dez giros de 36° somam 10 · 36° = 360°, uma volta. Não confunda com 144°, que é o ângulo interno: 180° − 36° = 144°. Cada ângulo externo mede 36°.",
+          "expressao": "Alternativa D — 36°",
+          "foco": "36°",
+          "titulo": "Confira a volta e conclua"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Cálculos"
+      ],
+      "versao": 1
+    },
+    "mat01977977": {
+      "alternativas": {
+        "A": "8 lados",
+        "B": "9 lados",
+        "C": "12 lados",
+        "D": "10 lados"
+      },
+      "aprender": "mat16103626",
+      "atualizadaEm": "2026-12-21T18:45:06.132Z",
+      "chavesAntigas": {
+        "desempenho": "geometry-calculation-80",
+        "prova": "geometry-calculation-80"
+      },
+      "correta": "D",
+      "editadaPor": "agente",
+      "enunciado": "O polígono possui 35 diagonais. Quantos lados ele tem?",
+      "explicacao": "Resolva n(n − 3) ÷ 2 = 35. Para n = 10: 10 × 7 ÷ 2 = 35.",
+      "figura": {
+        "dados": {
+          "centro": "n lados",
+          "detalhe": "D = 35",
+          "n": 10,
+          "ocultarLados": true
+        },
+        "origem": "questao",
+        "tipo": "poligono-calculo"
+      },
+      "nivel": "Difícil",
+      "resolucao": [
+        {
+          "explicacao": "Chame de n o número de lados, que é também o número de vértices. As diagonais ligam vértices não vizinhos. Então, a partir de um vértice, não contamos ele mesmo nem os seus 2 vizinhos, aos quais já está ligado por lados. Ficam n − 3 diagonais.",
+          "expressao": "de cada vértice saem n − 3",
+          "foco": "de cada vértice",
+          "titulo": "Conte as diagonais de um vértice"
+        },
+        {
+          "explicacao": "Somando o que sai dos n vértices, a contagem é n · (n − 3). Ela inclui cada diagonal duas vezes, uma em cada vértice que a diagonal liga. Como há 35 diagonais, a contagem precisa dar o dobro disso.",
+          "expressao": "n · (n − 3) = 2 · 35 = 70",
+          "foco": "35",
+          "titulo": "Use as 35 diagonais do enunciado"
+        },
+        {
+          "explicacao": "O número n e o número n − 3 têm diferença 3, e seu produto é 70. Experimente: 8 · 5 = 40, 9 · 6 = 54, 10 · 7 = 70 e 11 · 8 = 88. Os produtos crescem sempre que n cresce, porque os dois números ficam maiores. Por isso, 70 aparece uma única vez, com n igual a 10.",
+          "expressao": "10 · 7 = 70, então n = 10",
+          "foco": "10 · 7 = 70",
+          "titulo": "Procure dois números com diferença 3"
+        },
+        {
+          "explicacao": "De cada um dos 10 vértices saem 10 − 3 = 7 diagonais. A contagem dá 70, e a metade, 35, é o número de diagonais do enunciado. O polígono tem 10 lados.",
+          "expressao": "Alternativa D — 10 lados",
+          "foco": "10 lados",
+          "titulo": "Confira as diagonais e conclua"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Cálculos"
+      ],
+      "versao": 1
+    },
+    "mat01978968": {
+      "alternativas": {
+        "A": "360°",
+        "B": "540°",
+        "C": "720°",
+        "D": "900°"
+      },
+      "aprender": "mat62964578",
+      "atualizadaEm": "2026-12-21T18:45:06.123Z",
+      "chavesAntigas": {
+        "desempenho": "Geometria — 8º ano|||Capítulo 12 — Polígonos|||Polígonos: classificação, ângulos, diagonais e construções|||Qual é a soma dos ângulos internos de um pentágono?",
+        "prova": "Qual é a soma dos ângulos internos de um pentágono?"
+      },
+      "correta": "B",
+      "editadaPor": "agente",
+      "enunciado": "Qual é a soma dos ângulos internos de um pentágono?",
+      "explicacao": "S = (5 − 2) × 180° = 3 × 180° = 540°.",
+      "figura": {
+        "origem": "modelo",
+        "tipo": "poligono-angulos"
+      },
+      "nivel": "Médio",
+      "resolucao": [
+        {
+          "explicacao": "Os três ângulos internos de um triângulo somam 180°. A figura mostra um hexágono. Imagine, no lugar dele, um pentágono convexo, isto é, um polígono de 5 lados sem cantos voltados para dentro. Ligue um de seus vértices (cantos) aos que não são vizinhos dele. Esses segmentos, chamados diagonais, dividem o pentágono em triângulos. Cada triângulo tem, em frente ao vértice escolhido, um lado do pentágono. Só os 2 lados que tocam esse vértice não ficam em frente a ele; por isso, descontamos 2.",
+          "expressao": "5 − 2 = 3 triângulos",
+          "foco": "3 triângulos",
+          "titulo": "Divida o pentágono em triângulos"
+        },
+        {
+          "explicacao": "As diagonais só repartem os ângulos do pentágono entre os triângulos: nada sobra e nada é contado duas vezes. Então, os ângulos internos do pentágono somam o mesmo que os ângulos dos 3 triângulos juntos.",
+          "expressao": "S = 3 · 180° = 540°",
+          "foco": "540°",
+          "titulo": "Some os ângulos dos triângulos"
+        },
+        {
+          "explicacao": "Um quadrilátero se divide em 2 triângulos e soma 360°; o hexágono da figura se divide em 4 e soma 720°. O pentágono, com 5 lados, fica entre os dois: 360° + 180° = 540°. Essa é a soma dos seus ângulos internos.",
+          "expressao": "Alternativa B — 540°",
+          "foco": "540°",
+          "titulo": "Compare e conclua"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Cálculos"
+      ],
+      "versao": 1
+    },
+    "mat01980736": {
+      "alternativas": {
+        "A": "Decágono",
+        "B": "Undecágono",
+        "C": "Dodecágono",
+        "D": "Icoságono"
+      },
+      "aprender": "mat41636845",
+      "atualizadaEm": "2026-12-21T18:45:06.127Z",
+      "chavesAntigas": {
+        "desempenho": "geometry-material-54",
+        "prova": "geometry-material-54"
+      },
+      "correta": "C",
+      "editadaPor": "agente",
+      "enunciado": "Um polígono de 12 lados é chamado:",
+      "explicacao": "Dodecágono é o polígono de 12 lados.",
+      "figura": {
+        "origem": "modelo",
+        "tipo": "poligonos-nomes"
+      },
+      "nivel": "Médio",
+      "resolucao": [
+        {
+          "explicacao": "Nos nomes dos polígonos de 11 a 19 lados, aparece primeiro a parte que passa de dez e depois deca, que indica dez. Como 12 = 2 + 10, o nome começa com do, que indica dois, e continua com deca. O triângulo da figura é só um exemplo de contagem de lados; não é o polígono do enunciado.",
+          "expressao": "2 + 10 → do + deca",
+          "foco": "do + deca",
+          "titulo": "Separe o 12 em 2 + 10"
+        },
+        {
+          "explicacao": "Com a terminação -gono, as partes do e deca formam dodecágono. Compare com os nomes parecidos: decágono tem só deca, que indica 10 lados, e undecágono começa com un, que indica um, para 1 + 10 = 11 lados. Icoságono é o nome usado para 20 lados.",
+          "expressao": "Alternativa C — Dodecágono",
+          "foco": "Dodecágono",
+          "titulo": "Complete o nome do polígono"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Conceitos"
+      ],
+      "versao": 1
+    },
+    "mat01980935": {
+      "alternativas": {
+        "A": "Porque cada diagonal tem metade de um lado",
+        "B": "Porque cada diagonal foi contada a partir de seus dois extremos",
+        "C": "Porque todo polígono possui dois centros",
+        "D": "Porque somente metade dos vértices forma diagonais"
+      },
+      "aprender": "mat81397559",
+      "atualizadaEm": "2026-12-21T18:45:06.128Z",
+      "chavesAntigas": {
+        "desempenho": "geometry-material-58",
+        "prova": "geometry-material-58"
+      },
+      "correta": "B",
+      "editadaPor": "agente",
+      "enunciado": "Por que a fórmula das diagonais divide n(n − 3) por 2?",
+      "explicacao": "Ao contar a partir de todos os vértices, cada diagonal aparece duas vezes; por isso divide-se por 2.",
+      "figura": {
+        "origem": "modelo",
+        "tipo": "poligono-diagonais"
+      },
+      "nivel": "Difícil",
+      "resolucao": [
+        {
+          "explicacao": "Escolha um dos n vértices. Uma diagonal que sai dele não pode chegar a ele mesmo nem aos dois vizinhos, porque os segmentos até os vizinhos são lados. Descontados esses 3 vértices, saem dele n − 3 diagonais. Repetindo a contagem em cada um dos n vértices, obtemos n × (n − 3).",
+          "expressao": "n vértices: n(n − 3) contagens",
+          "foco": "contagens",
+          "titulo": "Entenda o que n(n − 3) conta"
+        },
+        {
+          "explicacao": "Na figura, chame de P o vértice com a bolinha verde e de Q a outra ponta do segmento laranja. Ao contar as diagonais que saem de P, incluímos PQ. Ao contar as que saem de Q, incluímos QP. São duas contagens, mas o segmento é o mesmo. Isso acontece com toda diagonal, porque ela sempre tem um vértice em cada ponta.",
+          "expressao": "PQ e QP são a mesma diagonal",
+          "foco": "a mesma diagonal",
+          "titulo": "Acompanhe a contagem de uma diagonal"
+        },
+        {
+          "explicacao": "Cada diagonal entrou duas vezes no total, uma por extremo, isto é, por ponta. Dividir por 2 faz cada uma valer uma vez só. No pentágono, são 5 × (5 − 3) = 10 contagens e 10 ÷ 2 = 5 diagonais; a figura mostra só uma delas.",
+          "expressao": "Alternativa B — Porque cada diagonal foi contada a partir de seus dois extremos",
+          "foco": "dois extremos",
+          "titulo": "Explique a divisão por 2"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Conceitos"
+      ],
+      "versao": 1
+    },
+    "mat01983620": {
+      "alternativas": {
+        "A": "Permanece totalmente dentro da figura",
+        "B": "Sempre passa por fora",
+        "C": "É necessariamente uma diagonal",
+        "D": "Forma um ângulo de 90°"
+      },
+      "aprender": "mat65593824",
+      "atualizadaEm": "2026-12-21T18:45:06.127Z",
+      "chavesAntigas": {
+        "desempenho": "geometry-material-57",
+        "prova": "geometry-material-57"
+      },
+      "correta": "A",
+      "editadaPor": "agente",
+      "enunciado": "Em um polígono convexo, um segmento que liga dois pontos internos:",
+      "explicacao": "Essa é uma caracterização da convexidade: o segmento permanece na região do polígono.",
+      "figura": {
+        "origem": "modelo",
+        "tipo": "poligono-convexidade"
+      },
+      "nivel": "Difícil",
+      "resolucao": [
+        {
+          "explicacao": "No polígono verde da figura, escolha um lado e imagine a reta que passa por ele. Como nenhum canto do polígono convexo é voltado para dentro, a figura inteira fica de um só lado dessa reta. Isso acontece com qualquer lado que você escolher.",
+          "expressao": "figura toda de um lado da reta",
+          "foco": "de um lado da reta",
+          "titulo": "Prolongue um lado do polígono convexo"
+        },
+        {
+          "explicacao": "Chame de P e Q dois pontos quaisquer do interior. Os dois estão do mesmo lado da reta que você imaginou. Um segmento é um caminho reto: para atravessar essa reta, ele precisaria ter uma ponta de cada lado dela. Então PQ não a atravessa. Como isso vale para as retas de todos os lados, PQ não cruza o contorno.",
+          "expressao": "PQ não cruza o contorno",
+          "foco": "PQ",
+          "titulo": "Ligue dois pontos internos"
+        },
+        {
+          "explicacao": "Se começa dentro e não cruza o contorno, o segmento fica todo dentro do polígono. No polígono laranja, que não é convexo, isso pode falhar: um segmento que liga a parte da esquerda à parte de baixo pode passar por fora. PQ também não é uma diagonal, porque P e Q são pontos do interior, e não vértices.",
+          "expressao": "Alternativa A — Permanece totalmente dentro da figura",
+          "foco": "dentro da figura",
+          "titulo": "Conclua onde fica o segmento"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Conceitos"
+      ],
+      "versao": 1
+    },
+    "mat01983880": {
+      "alternativas": {
+        "A": "25 diagonais",
+        "B": "54 diagonais",
+        "C": "37 diagonais",
+        "D": "27 diagonais"
+      },
+      "aprender": "mat16103626",
+      "atualizadaEm": "2026-12-21T18:45:06.132Z",
+      "chavesAntigas": {
+        "desempenho": "geometry-calculation-76",
+        "prova": "geometry-calculation-76"
+      },
+      "correta": "D",
+      "editadaPor": "agente",
+      "enunciado": "Quantas diagonais possui o polígono de 9 lados?",
+      "explicacao": "D = n(n − 3) ÷ 2 = 9 × 6 ÷ 2 = 27.",
+      "figura": {
+        "dados": {
+          "centro": "9 lados",
+          "detalhe": "D = ?",
+          "n": 9
+        },
+        "origem": "questao",
+        "tipo": "poligono-calculo"
+      },
+      "nivel": "Médio",
+      "resolucao": [
+        {
+          "explicacao": "Chamamos de diagonal o segmento que une dois vértices não vizinhos. Este polígono tem 9 lados e 9 vértices. De um vértice não sai diagonal para ele próprio nem para os 2 vizinhos, pois os segmentos até os vizinhos já são lados. Retiramos, então, 3 dos 9 vértices.",
+          "expressao": "9 − 3 = 6 por vértice",
+          "foco": "9",
+          "titulo": "Conte as diagonais de um vértice"
+        },
+        {
+          "explicacao": "Os 9 vértices estão na mesma situação, com 6 diagonais saindo de cada um. Multiplique 9 por 6.",
+          "expressao": "9 · 6 = 54 na contagem",
+          "foco": "9",
+          "titulo": "Faça a contagem em todos os vértices"
+        },
+        {
+          "explicacao": "Como cada diagonal liga dois vértices, ela foi contada nos dois. O valor 54 é, portanto, o dobro do número D de diagonais. Divida 54 por 2.",
+          "expressao": "D = 54 ÷ 2 = 27",
+          "foco": "54 ÷ 2",
+          "titulo": "Desconte as repetições"
+        },
+        {
+          "explicacao": "Contando em ordem só as diagonais novas, 6 + 6 + 5 + 4 + 3 + 2 + 1 = 27. O segundo vértice não repete nenhuma, pois é vizinho do primeiro; do terceiro em diante, há uma nova a menos a cada vértice, até zerar. O polígono possui 27 diagonais.",
+          "expressao": "Alternativa D — 27 diagonais",
+          "foco": "27 diagonais",
+          "titulo": "Reconte sem repetir"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Cálculos"
+      ],
+      "versao": 1
+    },
+    "mat01985674": {
+      "alternativas": {
+        "A": "20°",
+        "B": "24°",
+        "C": "30°",
+        "D": "36°"
+      },
+      "aprender": "mat87427971",
+      "atualizadaEm": "2026-12-21T18:45:06.128Z",
+      "chavesAntigas": {
+        "desempenho": "geometry-material-73",
+        "prova": "geometry-material-73"
+      },
+      "correta": "B",
+      "editadaPor": "agente",
+      "enunciado": "O ângulo central de um pentadecágono regular mede:",
+      "explicacao": "Pentadecágono tem 15 lados: 360° ÷ 15 = 24°.",
+      "figura": {
+        "dados": {
+          "centro": "15 lados",
+          "detalhe": "central = x",
+          "n": 15
+        },
+        "origem": "questao",
+        "tipo": "poligono-calculo"
+      },
+      "nivel": "Médio",
+      "resolucao": [
+        {
+          "explicacao": "Pentadecágono é o polígono de 15 lados, como mostra a figura. O ângulo central tem o vértice no centro, e seus lados passam por dois vértices vizinhos. Imagine o centro ligado aos 15 vértices: surgem 15 triângulos. Por ser regular, o polígono tem lados iguais e vértices à mesma distância do centro. Assim, os triângulos têm as mesmas medidas, e os ângulos centrais são iguais.",
+          "expressao": "15 ângulos centrais iguais",
+          "foco": "15",
+          "titulo": "Observe os ângulos em volta do centro"
+        },
+        {
+          "explicacao": "Os 15 ângulos centrais, lado a lado, completam os 360° em torno do centro. Como são iguais, cada um é a volta dividida por 15.",
+          "expressao": "x = 360° ÷ 15 = 24°",
+          "foco": "15",
+          "titulo": "Reparta a volta em 15 partes"
+        },
+        {
+          "explicacao": "Multiplicando de volta, 15 · 24° = 360°, a volta inteira em torno do centro. O ângulo central do pentadecágono regular mede 24°.",
+          "expressao": "Alternativa B — 24°",
+          "foco": "24°",
+          "titulo": "Confira a volta e conclua"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Cálculos"
+      ],
+      "versao": 1
+    },
+    "mat01993018": {
+      "alternativas": {
+        "A": "Dois vértices não consecutivos",
+        "B": "Dois lados paralelos",
+        "C": "Um vértice ao centro",
+        "D": "Dois pontos do mesmo lado"
+      },
+      "aprender": "mat18330473",
+      "atualizadaEm": "2026-12-21T18:45:06.123Z",
+      "chavesAntigas": {
+        "desempenho": "Geometria — 8º ano|||Capítulo 12 — Polígonos|||Polígonos: classificação, ângulos, diagonais e construções|||Uma diagonal liga:",
+        "prova": "Uma diagonal liga:"
+      },
+      "correta": "A",
+      "editadaPor": "agente",
+      "enunciado": "Uma diagonal liga:",
+      "explicacao": "Diagonal é o segmento que une dois vértices não vizinhos do polígono.",
+      "figura": {
+        "origem": "modelo",
+        "tipo": "poligono-diagonais"
+      },
+      "nivel": "Fácil",
+      "resolucao": [
+        {
+          "explicacao": "Vértices são os cantos do polígono, os pontos em que dois lados se encontram. Na figura, comece pelo vértice marcado com a bolinha verde. Os dois lados que saem dele terminam nos vértices vizinhos. Portanto, o segmento que liga dois vértices vizinhos é um lado, e não uma diagonal.",
+          "expressao": "vértices vizinhos → lado",
+          "foco": "lado",
+          "titulo": "Veja quais vértices os lados ligam"
+        },
+        {
+          "explicacao": "O segmento laranja também sai da bolinha verde e termina em um vértice, mas esse vértice não é vizinho do primeiro. Um segmento assim é uma diagonal. Vértices vizinhos também são chamados de consecutivos, porque um vem logo depois do outro no contorno; a diagonal liga dois vértices que não são consecutivos.",
+          "expressao": "Alternativa A — Dois vértices não consecutivos",
+          "foco": "não consecutivos",
+          "titulo": "Siga o segmento laranja"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Conceitos"
+      ],
+      "versao": 1
+    },
+    "mat01994836": {
+      "alternativas": {
+        "A": "120°",
+        "B": "135°",
+        "C": "150°",
+        "D": "160°"
+      },
+      "aprender": "mat56373724",
+      "atualizadaEm": "2026-12-21T18:45:06.128Z",
+      "chavesAntigas": {
+        "desempenho": "geometry-material-75",
+        "prova": "geometry-material-75"
+      },
+      "correta": "C",
+      "editadaPor": "agente",
+      "enunciado": "Em um polígono regular, o ângulo central mede 30°. Quanto mede cada ângulo interno?",
+      "explicacao": "O externo também mede 30°. Como interno e externo são suplementares, o interno mede 180° − 30° = 150°.",
+      "figura": {
+        "dados": {
+          "central": "30°",
+          "interno": "x",
+          "n": 12
+        },
+        "origem": "questao",
+        "tipo": "poligono-central-interno"
+      },
+      "nivel": "Médio",
+      "resolucao": [
+        {
+          "explicacao": "Em um polígono regular, os ângulos centrais iguais completam uma volta de 360°. Os ângulos externos também são iguais e completam uma volta de 360°. Como há um ângulo de cada tipo para cada lado, o central e o externo têm a mesma medida.",
+          "expressao": "ângulo externo = ângulo central = 30°",
+          "foco": "30°",
+          "titulo": "Relacione o ângulo central ao externo"
+        },
+        {
+          "explicacao": "Em cada vértice, o ângulo interno e o externo formam juntos um ângulo raso, de 180°. Portanto, subtraia o ângulo externo de 30° para encontrar o ângulo interno x.",
+          "expressao": "x = 180° − 30° = 150°",
+          "foco": "180° − 30°",
+          "titulo": "Calcule o ângulo interno"
+        },
+        {
+          "explicacao": "Como 360° ÷ 30° = 12, o polígono tem 12 lados e se divide em 12 − 2 = 10 triângulos. As somas coincidem: 10 · 180° = 1.800° e 12 · 150° = 1.800°. Cada ângulo interno mede 150°.",
+          "expressao": "Alternativa C — 150°",
+          "foco": "150°",
+          "titulo": "Confira com o número de lados"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Cálculos"
+      ],
+      "versao": 1
+    },
+    "mat01996213": {
+      "alternativas": {
+        "A": "O central é o dobro",
+        "B": "O externo é o dobro",
+        "C": "Eles têm a mesma medida",
+        "D": "Somam 360°"
+      },
+      "aprender": "mat77615377",
+      "atualizadaEm": "2026-12-21T18:45:06.128Z",
+      "chavesAntigas": {
+        "desempenho": "geometry-material-60",
+        "prova": "geometry-material-60"
+      },
+      "correta": "C",
+      "editadaPor": "agente",
+      "enunciado": "No polígono regular, qual relação existe entre o ângulo central e o ângulo externo?",
+      "explicacao": "Ambos medem 360° ÷ n.",
+      "figura": {
+        "origem": "modelo",
+        "tipo": "poligono-angulos"
+      },
+      "nivel": "Difícil",
+      "resolucao": [
+        {
+          "explicacao": "Imagine segmentos ligando o centro do polígono regular a cada vértice; eles não estão desenhados na figura. O ângulo central se forma no centro, entre os segmentos que vão até as pontas de um mesmo lado. Os n triângulos formados têm lados de mesmas medidas; por isso, os n ângulos centrais são iguais. Juntos, eles completam uma volta de 360°.",
+          "expressao": "central = 360° ÷ n",
+          "foco": "central",
+          "titulo": "Calcule o ângulo central"
+        },
+        {
+          "explicacao": "O ângulo externo fica entre um lado e o prolongamento do lado vizinho. Em cada vértice, o interno e o externo formam juntos meia-volta, 180°; nos n vértices, são n parcelas de 180°. As diagonais que saem de um só vértice dividem o polígono em n − 2 triângulos, e cada triângulo soma 180°. Assim, os internos usam n − 2 parcelas, e sobram 2 para os externos: 2 × 180° = 360°.",
+          "expressao": "soma dos externos = 360°",
+          "foco": "soma dos externos",
+          "titulo": "Encontre a soma dos ângulos externos"
+        },
+        {
+          "explicacao": "No polígono regular, todos os ângulos internos são iguais. Cada externo é o que falta ao interno para completar 180°; por isso, os n externos também são iguais. Divida a soma deles por n.",
+          "expressao": "externo = 360° ÷ n",
+          "foco": "externo",
+          "titulo": "Calcule um ângulo externo"
+        },
+        {
+          "explicacao": "O central e o externo resultam da mesma divisão; portanto, são iguais. Confira no hexágono regular: o central mede 360° ÷ 6 = 60°. Cada interno mede 720° ÷ 6 = 120°, e o externo mede 180° − 120° = 60°. Nenhum é o dobro do outro, e a soma dos dois é 120°, não 360°.",
+          "expressao": "Alternativa C — Eles têm a mesma medida",
+          "foco": "mesma medida",
+          "titulo": "Compare os dois ângulos"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Conceitos"
+      ],
+      "versao": 1
+    },
+    "mat01999539": {
+      "alternativas": {
+        "A": "540°",
+        "B": "720°",
+        "C": "900°",
+        "D": "1080°"
+      },
+      "aprender": "mat62964578",
+      "atualizadaEm": "2026-12-21T18:45:06.132Z",
+      "chavesAntigas": {
+        "desempenho": "geometry-calculation-62",
+        "prova": "geometry-calculation-62"
+      },
+      "correta": "B",
+      "editadaPor": "agente",
+      "enunciado": "Calcule a soma dos ângulos internos do polígono de 6 lados.",
+      "explicacao": "S = (n − 2) × 180° = (6 − 2) × 180° = 720°.",
+      "figura": {
+        "dados": {
+          "centro": "6 lados",
+          "detalhe": "S = ?",
+          "n": 6
+        },
+        "origem": "questao",
+        "tipo": "poligono-calculo"
+      },
+      "nivel": "Fácil",
+      "resolucao": [
+        {
+          "explicacao": "Em todo triângulo, os ângulos internos somam 180°. Para aproveitar isso, escolha um vértice do polígono da figura e imagine suas diagonais, os segmentos que o ligam aos vértices não vizinhos. Cada triângulo formado tem um dos 6 lados do polígono em frente ao vértice escolhido. Como 2 lados tocam esse vértice, eles não ficam em frente a ele e são descontados.",
+          "expressao": "6 − 2 = 4 triângulos",
+          "foco": "6",
+          "titulo": "Divida o polígono em triângulos"
+        },
+        {
+          "explicacao": "As diagonais apenas repartem os ângulos do polígono entre os 4 triângulos. Por isso, a soma S dos ângulos internos é 4 vezes 180°.",
+          "expressao": "S = 4 · 180° = 720°",
+          "foco": "4 · 180°",
+          "titulo": "Some os ângulos dos triângulos"
+        },
+        {
+          "explicacao": "Se ligarmos um ponto de dentro do polígono aos 6 vértices, teremos 6 triângulos e 6 · 180° = 1080°. Nesse total entram os 360° em torno desse ponto, que não pertencem aos ângulos do polígono. Sem eles, 1080° − 360° = 720°, o mesmo resultado.",
+          "expressao": "Alternativa B — 720°",
+          "foco": "720°",
+          "titulo": "Confira por outra divisão"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Cálculos"
+      ],
+      "versao": 1
+    }
+  },
+  "textos": {}
+}

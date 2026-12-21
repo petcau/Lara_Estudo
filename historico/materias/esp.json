@@ -1,0 +1,177 @@
+{
+  "area": "Linguagens, Códigos e suas Tecnologias",
+  "ativo": true,
+  "itens": {
+    "esp001": {
+      "ativo": true,
+      "nome": "Vocabulário do cotidiano",
+      "oficial": false,
+      "ordem": 1,
+      "pai": "esp33011341",
+      "tipo": "assunto"
+    },
+    "esp002": {
+      "ativo": true,
+      "nome": "Expressões idiomáticas",
+      "oficial": false,
+      "ordem": 2,
+      "pai": "esp33011341",
+      "tipo": "assunto"
+    },
+    "esp003": {
+      "ativo": true,
+      "nome": "Falsos cognatos",
+      "oficial": false,
+      "ordem": 3,
+      "pai": "esp33011341",
+      "tipo": "assunto"
+    },
+    "esp004": {
+      "ativo": true,
+      "nome": "Notícias e textos informativos",
+      "oficial": false,
+      "ordem": 1,
+      "pai": "esp41400838",
+      "tipo": "assunto"
+    },
+    "esp005": {
+      "ativo": true,
+      "nome": "Anúncios, charges e quadrinhos",
+      "oficial": false,
+      "ordem": 2,
+      "pai": "esp41400838",
+      "tipo": "assunto"
+    },
+    "esp006": {
+      "ativo": true,
+      "nome": "Textos literários e depoimentos",
+      "oficial": false,
+      "ordem": 3,
+      "pai": "esp41400838",
+      "tipo": "assunto"
+    },
+    "esp007": {
+      "ativo": true,
+      "nome": "Tempos verbais",
+      "oficial": false,
+      "ordem": 1,
+      "pai": "esp83157716",
+      "tipo": "assunto"
+    },
+    "esp008": {
+      "ativo": true,
+      "nome": "Pronomes",
+      "oficial": false,
+      "ordem": 2,
+      "pai": "esp83157716",
+      "tipo": "assunto"
+    },
+    "esp009": {
+      "ativo": true,
+      "nome": "Conectivos",
+      "oficial": false,
+      "ordem": 3,
+      "pai": "esp83157716",
+      "tipo": "assunto"
+    },
+    "esp010": {
+      "ativo": true,
+      "nome": "Tratamento formal e informal: tú, vos e usted",
+      "oficial": false,
+      "ordem": 4,
+      "pai": "esp83157716",
+      "tipo": "assunto"
+    },
+    "esp011": {
+      "ativo": true,
+      "nome": "Músicas e poemas",
+      "oficial": false,
+      "ordem": 1,
+      "pai": "esp88277022",
+      "tipo": "assunto"
+    },
+    "esp012": {
+      "ativo": true,
+      "nome": "Povos e culturas hispânicas",
+      "oficial": false,
+      "ordem": 2,
+      "pai": "esp88277022",
+      "tipo": "assunto"
+    },
+    "esp013": {
+      "ativo": true,
+      "nome": "Variedades do espanhol",
+      "oficial": false,
+      "ordem": 3,
+      "pai": "esp88277022",
+      "tipo": "assunto"
+    },
+    "esp17815471": {
+      "ativo": true,
+      "nome": "H7 – Relacionar um texto em LEM, as estruturas linguísticas, sua função e seu uso social.",
+      "oficial": true,
+      "ordem": 3,
+      "pai": "esp",
+      "tipo": "capitulo"
+    },
+    "esp27747355": {
+      "ativo": true,
+      "nome": "H6 – Utilizar os conhecimentos da LEM e de seus mecanismos como meio de ampliar as possibilidades de acesso a informações, tecnologias e culturas.",
+      "oficial": true,
+      "ordem": 2,
+      "pai": "esp",
+      "tipo": "capitulo"
+    },
+    "esp33011341": {
+      "ativo": true,
+      "nome": "Vocabulário e tema",
+      "oficial": false,
+      "ordem": 1,
+      "pai": "esp70520447",
+      "tipo": "conteudo"
+    },
+    "esp37761085": {
+      "ativo": true,
+      "nome": "H8 – Reconhecer a importância da produção cultural em LEM como representação da diversidade cultural e linguística.",
+      "oficial": true,
+      "ordem": 4,
+      "pai": "esp",
+      "tipo": "capitulo"
+    },
+    "esp41400838": {
+      "ativo": true,
+      "nome": "Leitura e acesso à informação",
+      "oficial": false,
+      "ordem": 1,
+      "pai": "esp27747355",
+      "tipo": "conteudo"
+    },
+    "esp70520447": {
+      "ativo": true,
+      "nome": "H5 – Associar vocábulos e expressões de um texto em LEM ao seu tema.",
+      "oficial": true,
+      "ordem": 1,
+      "pai": "esp",
+      "tipo": "capitulo"
+    },
+    "esp83157716": {
+      "ativo": true,
+      "nome": "Estruturas da língua e uso",
+      "oficial": false,
+      "ordem": 1,
+      "pai": "esp17815471",
+      "tipo": "conteudo"
+    },
+    "esp88277022": {
+      "ativo": true,
+      "nome": "Diversidade cultural",
+      "oficial": false,
+      "ordem": 1,
+      "pai": "esp37761085",
+      "tipo": "conteudo"
+    }
+  },
+  "matriz": "Inep 2026",
+  "nome": "Espanhol",
+  "ordem": 4
+}

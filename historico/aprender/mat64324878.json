@@ -1,0 +1,96 @@
+{
+  "assunto": "mat016",
+  "atualizadaEm": "2026-12-21T18:45:06.120Z",
+  "cards": [
+    {
+      "apoio": {
+        "figura": {
+          "origem": "modelo",
+          "tipo": "triangulo-soma"
+        }
+      },
+      "destaque": "Â + B̂ + x = 180°, então x = 180° − (Â + B̂)",
+      "id": "c1",
+      "papel": "ideia",
+      "texto": "Em todo triângulo, os três ângulos internos somam 180°. Se dois deles, Â e B̂, são conhecidos, o terceiro, x, é exatamente o que falta para completar esse total: x = 180° − (Â + B̂). Funciona porque, traçando por um vértice a reta paralela ao lado oposto, os três ângulos internos se encaixam lado a lado sobre essa reta e formam um ângulo raso, de 180°. Assim, conhecida a soma de dois deles, sobra um único valor para o terceiro. A relação vale em qualquer triângulo, desde que os três ângulos sejam internos, e tudo fica em graus. Por exemplo, com ângulos de 49° e 73°, temos 49° + 73° = 122° e x = 180° − 122° = 58°.",
+      "tipo": "texto",
+      "titulo": "A ideia que você precisa"
+    },
+    {
+      "alternativas": {
+        "A": "125°",
+        "B": "55°",
+        "C": "144°",
+        "D": "91°"
+      },
+      "correta": "B",
+      "feedbackCorreto": "Correto: 36° + 89° = 125° e 180° − 125° = 55°. Conferindo: 36° + 89° + 55° = 180°.",
+      "feedbackErro": "Some primeiro os dois ângulos conhecidos e depois subtraia essa soma de 180°. 125° é só a soma dos conhecidos; 144° e 91° vêm de subtrair apenas um deles.",
+      "id": "c2",
+      "papel": "pratica",
+      "pergunta": "Em um triângulo, dois ângulos internos medem 36° e 89°. Quanto mede o terceiro?",
+      "tipo": "questao",
+      "titulo": "Teste a ideia"
+    },
+    {
+      "id": "c3",
+      "itens": [
+        {
+          "titulo": "Some os conhecidos"
+        },
+        {
+          "titulo": "Monte a equação"
+        },
+        {
+          "titulo": "Isole x"
+        },
+        {
+          "titulo": "Confira 180°"
+        }
+      ],
+      "modelo": "etapas",
+      "papel": "explicacao",
+      "texto": "Quando dois ângulos internos de um triângulo são conhecidos, o terceiro fica determinado: ele é o que falta para completar a soma fixa.",
+      "tipo": "esquema",
+      "titulo": "Caminho do raciocínio"
+    },
+    {
+      "id": "c4",
+      "papel": "explicacao",
+      "texto": "Localize na figura os dois ângulos com medida e o ângulo marcado com x. Some os dois conhecidos, subtraia o resultado de 180° e confira se os três juntos dão 180°.",
+      "tipo": "texto",
+      "titulo": "Estratégia"
+    },
+    {
+      "id": "c5",
+      "itens": [
+        {
+          "exemplo": "45° + 55° + 80° → 180°",
+          "texto": "A soma dos três ângulos internos de qualquer triângulo é 180°.",
+          "titulo": "Regra fixa"
+        },
+        {
+          "exemplo": "35° + 65° = 100° → ? = 180° − 100° = 80°",
+          "texto": "Some os conhecidos e retire o resultado de 180°.",
+          "titulo": "Ângulo desconhecido"
+        }
+      ],
+      "modelo": "comparacao",
+      "papel": "explicacao",
+      "tipo": "esquema",
+      "titulo": "Quadro de consulta"
+    },
+    {
+      "id": "c6",
+      "papel": "armadilha",
+      "texto": "Erro comum: marcar como resposta a soma dos dois ângulos conhecidos. Parece plausível porque essa soma é a primeira conta feita e costuma aparecer entre as alternativas. Está errado porque essa soma é a parte dos 180° que os dois ângulos já ocupam, e não o ângulo que falta. O raciocínio correto é subtrair essa soma de 180°: x = 180° − (Â + B̂).",
+      "tipo": "texto",
+      "titulo": "Cuidado com esta armadilha"
+    }
+  ],
+  "editadaPor": "agente",
+  "materia": "mat",
+  "status": "publicada",
+  "titulo": "Encontre o ângulo que falta com a soma 180°",
+  "versao": 1
+}

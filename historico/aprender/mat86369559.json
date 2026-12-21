@@ -1,0 +1,106 @@
+{
+  "assunto": "mat030",
+  "atualizadaEm": "2026-12-21T18:45:06.124Z",
+  "cards": [
+    {
+      "apoio": {
+        "figura": {
+          "origem": "modelo",
+          "tipo": "volume-capacidade"
+        }
+      },
+      "destaque": "V = a³ = a · a · a",
+      "id": "c1",
+      "papel": "ideia",
+      "texto": "O cubo é um bloco retangular em que comprimento, largura e altura têm a mesma medida a, chamada aresta. Seu volume V, que conta quantos cubinhos de 1 unidade de aresta o preenchem, é V = a · a · a, que se escreve a³. O expoente 3 indica três fatores iguais a a; ele não manda multiplicar a aresta por 3. Isso funciona porque a base tem a · a cubinhos, formando uma camada, e há a camadas empilhadas. Se a está em cm, o volume fica em cm³; se está em m, fica em m³. Por exemplo, um cubo de aresta 6 cm tem 6 · 6 = 36 cubinhos por camada e 6 camadas, logo V = 36 · 6 = 216 cm³.",
+      "tipo": "texto",
+      "titulo": "A ideia que você precisa"
+    },
+    {
+      "alternativas": {
+        "A": "15 cm³",
+        "B": "25 cm³",
+        "C": "125 cm³",
+        "D": "150 cm³"
+      },
+      "correta": "C",
+      "feedbackCorreto": "Correto: multiplicando a aresta por ela mesma três vezes, V = 5³ = 5 · 5 · 5 = 25 · 5 = 125 cm³.",
+      "feedbackErro": "Em a³, o expoente 3 indica três fatores iguais a a: faça 5 · 5 = 25 e depois 25 · 5. Fazer 3 · 5 = 15 apenas soma três arestas, 25 é a área de uma face e 150 é a área total das seis faces.",
+      "id": "c2",
+      "papel": "pratica",
+      "pergunta": "Um cubo possui aresta medindo 5 cm. Qual é o seu volume?",
+      "tipo": "questao",
+      "titulo": "Teste a ideia"
+    },
+    {
+      "id": "c3",
+      "itens": [
+        {
+          "titulo": "Identifique a aresta a"
+        },
+        {
+          "titulo": "Escreva V = a³ = a · a · a"
+        },
+        {
+          "titulo": "Multiplique em duas etapas"
+        },
+        {
+          "titulo": "Registre a unidade cúbica"
+        }
+      ],
+      "modelo": "etapas",
+      "papel": "explicacao",
+      "texto": "O cubo é um prisma em que comprimento, largura e altura têm exatamente a mesma medida a; por isso, seu volume equivale ao produto de três fatores iguais à aresta.",
+      "tipo": "esquema",
+      "titulo": "Caminho do raciocínio"
+    },
+    {
+      "id": "c4",
+      "papel": "explicacao",
+      "texto": "Leia a medida da aresta a e escreva o produto explícito a · a · a para não confundir potência com multiplicação por 3. Multiplique os dois primeiros fatores, multiplique o resultado parcial pelo terceiro fator e registre a unidade elevada ao cubo.",
+      "tipo": "texto",
+      "titulo": "Estratégia"
+    },
+    {
+      "id": "c5",
+      "itens": [
+        {
+          "exemplo": "5 × 4 × 3 → 60 cm³",
+          "texto": "Volume = comprimento × largura × altura.",
+          "titulo": "Bloco retangular"
+        },
+        {
+          "exemplo": "aresta 3 cm → 27 cm³",
+          "texto": "As três dimensões são iguais: volume = aresta³.",
+          "titulo": "Cubo"
+        },
+        {
+          "exemplo": "5 dm³ → 5 L",
+          "texto": "1 L corresponde exatamente a 1 dm³.",
+          "titulo": "Litro e decímetro"
+        },
+        {
+          "exemplo": "20 000 cm³ → 20 L",
+          "texto": "1 L = 1000 cm³ e 1 m³ = 1000 L.",
+          "titulo": "Conversões"
+        }
+      ],
+      "modelo": "comparacao",
+      "papel": "explicacao",
+      "tipo": "esquema",
+      "titulo": "Quadro de consulta"
+    },
+    {
+      "id": "c6",
+      "papel": "armadilha",
+      "texto": "Erro comum: calcular 3 · a (triplo da aresta) ou a² (área de uma face) em vez de a³. Parece plausível porque o expoente 3 traz o algarismo 3 e multiplicar duas vezes já envolve a própria aresta. Está errado porque o volume ocupa três dimensões perpendiculares: um cubo de aresta 6 cm comporta 6 camadas de 6 · 6 = 36 cubinhos de 1 cm³, totalizando 36 · 6 = 216 cm³, muito mais do que 3 · 6 = 18 ou 6 · 6 = 36. O raciocínio correto é multiplicar a por a e depois multiplicar novamente por a.",
+      "tipo": "texto",
+      "titulo": "Cuidado com esta armadilha"
+    }
+  ],
+  "editadaPor": "agente",
+  "materia": "mat",
+  "status": "publicada",
+  "titulo": "Eleve a medida da aresta ao cubo para calcular o volume",
+  "versao": 1
+}

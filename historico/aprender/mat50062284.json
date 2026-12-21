@@ -1,0 +1,96 @@
+{
+  "assunto": "mat018",
+  "atualizadaEm": "2026-12-21T18:45:06.128Z",
+  "cards": [
+    {
+      "apoio": {
+        "figura": {
+          "origem": "modelo",
+          "tipo": "quadrado-area"
+        }
+      },
+      "destaque": "metade da diagonal: m = d ÷ 2 ;  partes do ângulo cortado pela diagonal: β = θ ÷ 2",
+      "id": "c1",
+      "papel": "ideia",
+      "texto": "Duas divisões ao meio aparecem no retângulo e no quadrado. No retângulo, como em todo paralelogramo, as diagonais se cruzam no ponto médio de cada uma; se d é a diagonal inteira, cada metade mede m = d ÷ 2. No quadrado, que é retângulo e losango ao mesmo tempo, cada diagonal divide o ângulo interno θ do vértice em duas partes iguais, de medida β = θ ÷ 2. O motivo: a diagonal corta o quadrado em dois triângulos com os mesmos três lados, por isso os dois ângulos formados junto ao vértice são iguais; o mesmo ocorre em qualquer losango. Os comprimentos d e m usam a mesma unidade, e θ e β, graus. Por exemplo, num retângulo com d = 22 cm, cada metade mede 11 cm; num losango com θ = 128°, cada parte mede 64°.",
+      "tipo": "texto",
+      "titulo": "A ideia que você precisa"
+    },
+    {
+      "alternativas": {
+        "A": "7 cm",
+        "B": "14 cm",
+        "C": "28 cm",
+        "D": "56 cm"
+      },
+      "correta": "B",
+      "feedbackCorreto": "Correto: as diagonais do retângulo se cruzam no ponto médio, então cada metade vale 28 ÷ 2 = 14 cm.",
+      "feedbackErro": "O ponto de encontro divide a diagonal exatamente em duas partes iguais. Divida 28 cm por 2.",
+      "id": "c2",
+      "papel": "pratica",
+      "pergunta": "A diagonal de um retângulo mede 28 cm. Quanto mede cada metade determinada pelo encontro das diagonais?",
+      "tipo": "questao",
+      "titulo": "Teste a ideia"
+    },
+    {
+      "id": "c3",
+      "itens": [
+        {
+          "titulo": "Identifique a figura"
+        },
+        {
+          "titulo": "Veja o que é dividido"
+        },
+        {
+          "titulo": "Divida a medida por 2"
+        },
+        {
+          "titulo": "Confira dobrando a metade"
+        }
+      ],
+      "modelo": "etapas",
+      "papel": "explicacao",
+      "texto": "Todo retângulo e todo quadrado herdam as propriedades dos paralelogramos e acrescentam características próprias sobre suas diagonais e ângulos internos.",
+      "tipo": "esquema",
+      "titulo": "Caminho do raciocínio"
+    },
+    {
+      "id": "c4",
+      "papel": "explicacao",
+      "texto": "Leia atentamente se a questão pede o comprimento de uma metade da diagonal (divida d por 2) ou a medida de uma das duas partes do ângulo interno dividido pela diagonal (identifique o ângulo interno θ do vértice e divida θ por 2). Em seguida, multiplique o resultado por 2 para confirmar que recupera o valor inteiro.",
+      "tipo": "texto",
+      "titulo": "Estratégia"
+    },
+    {
+      "id": "c5",
+      "itens": [
+        {
+          "exemplo": "lado 6 cm → 36 cm²",
+          "texto": "Multiplique o lado por ele mesmo: A = lado².",
+          "titulo": "Área"
+        },
+        {
+          "exemplo": "lado 6 cm → 24 cm",
+          "texto": "Some os quatro lados: P = 4 × lado.",
+          "titulo": "Perímetro"
+        }
+      ],
+      "modelo": "comparacao",
+      "papel": "explicacao",
+      "tipo": "esquema",
+      "titulo": "Quadro de consulta"
+    },
+    {
+      "id": "c6",
+      "papel": "armadilha",
+      "texto": "Erro comum: no retângulo, repetir a medida inteira d da diagonal ou dividi-la por 4 (achando que há quatro partes iguais sobre a mesma diagonal); no quadrado, responder a medida do ângulo interno inteiro sem dividir pela metade da bissetriz. Parece plausível porque os dois pares de diagonais formam quatro segmentos a partir do centro e o quadrado tem quatro ângulos internos. Está errado porque cada diagonal individual é cortada em apenas 2 metades pelo centro, e cada ângulo interno é dividido em apenas 2 partes pela diagonal que parte daquele vértice. O raciocínio correto é dividir sempre por 2.",
+      "tipo": "texto",
+      "titulo": "Cuidado com esta armadilha"
+    }
+  ],
+  "editadaPor": "agente",
+  "materia": "mat",
+  "status": "publicada",
+  "titulo": "Divida a diagonal do retângulo e o ângulo do quadrado em duas partes iguais",
+  "versao": 1
+}

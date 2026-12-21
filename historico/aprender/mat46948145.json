@@ -1,0 +1,101 @@
+{
+  "assunto": "mat028",
+  "atualizadaEm": "2026-12-21T18:45:06.122Z",
+  "cards": [
+    {
+      "apoio": {
+        "figura": {
+          "origem": "modelo",
+          "tipo": "quadrilatero-area"
+        }
+      },
+      "destaque": "h = A ÷ b; P = 2 · (b + h)",
+      "id": "c1",
+      "papel": "ideia",
+      "texto": "Em um retângulo de base b e altura h, a área é A = b · h, e o perímetro P é o comprimento do contorno. Quando a área e a base são conhecidas, a altura que falta é h = A ÷ b, porque a divisão desfaz a multiplicação. O contorno tem dois lados de medida b e dois de medida h, então P = b + h + b + h = 2 · (b + h). Com b e h em m, a área fica em m² e o perímetro, em m. Por exemplo, se A = 45 cm² e b = 9 cm, a altura é h = 45 ÷ 9 = 5 cm. Logo, P = 2 · (9 + 5) = 2 · 14 = 28 cm.",
+      "tipo": "texto",
+      "titulo": "A ideia que você precisa"
+    },
+    {
+      "alternativas": {
+        "A": "17 m",
+        "B": "24 m",
+        "C": "34 m",
+        "D": "80 m"
+      },
+      "correta": "C",
+      "feedbackCorreto": "Correto: a altura é h = 70 ÷ 10 = 7 m, e o perímetro vale P = 2 · (10 + 7) = 2 · 17 = 34 m.",
+      "feedbackErro": "Primeiro divida a área pela base para achar a altura (70 ÷ 10 = 7 m). Depois lembre que o retângulo tem quatro lados: some 10 + 7 e multiplique por 2 (17 m é apenas a metade do contorno).",
+      "id": "c2",
+      "papel": "pratica",
+      "pergunta": "Um retângulo tem área de 70 m² e base de 10 m. Qual é o seu perímetro?",
+      "tipo": "questao",
+      "titulo": "Teste a ideia"
+    },
+    {
+      "id": "c3",
+      "itens": [
+        {
+          "titulo": "Ache a altura h = A ÷ b"
+        },
+        {
+          "titulo": "Confirme os 4 lados"
+        },
+        {
+          "titulo": "Some b + h"
+        },
+        {
+          "titulo": "Dobre para achar P"
+        }
+      ],
+      "modelo": "etapas",
+      "papel": "explicacao",
+      "texto": "Área e perímetro medem grandezas diferentes: para ir da área ao perímetro de um retângulo, primeiro divida a área pela dimensão conhecida para achar a outra, e só então some os quatro lados.",
+      "tipo": "esquema",
+      "titulo": "Caminho do raciocínio"
+    },
+    {
+      "id": "c4",
+      "papel": "explicacao",
+      "texto": "Separe o problema em duas etapas claras: na primeira, use h = A ÷ b para descobrir a dimensão que falta; na segunda, aplique P = 2 · (b + h) somando primeiro b + h e depois dobrando. Confira verificando se b · h dá a área inicial e se b + h + b + h dá o perímetro.",
+      "tipo": "texto",
+      "titulo": "Estratégia"
+    },
+    {
+      "id": "c5",
+      "itens": [
+        {
+          "exemplo": "8 × 5 → 40 cm²",
+          "texto": "Área = base × altura.",
+          "titulo": "Retângulo"
+        },
+        {
+          "exemplo": "10 × 4 → 40 cm²",
+          "texto": "Também usa base × altura perpendicular; o lado inclinado não é a altura.",
+          "titulo": "Paralelogramo"
+        },
+        {
+          "exemplo": "b = 10 e h = 4 → ambos têm 40 cm²",
+          "texto": "Retângulo e paralelogramo com base e altura iguais possuem a mesma área.",
+          "titulo": "Mesma base e altura"
+        }
+      ],
+      "modelo": "comparacao",
+      "papel": "explicacao",
+      "tipo": "esquema",
+      "titulo": "Quadro de consulta"
+    },
+    {
+      "id": "c6",
+      "papel": "armadilha",
+      "texto": "Erro comum: parar no semiperímetro (b + h) ou somar apenas uma base e duas alturas. Parece plausível porque b + h já reúne as duas medidas da figura e o cálculo de h já exigiu uma etapa prévia. Está errado porque o retângulo possui quatro lados (duas bases e duas alturas), então b + h percorre apenas metade do contorno: no exemplo de base 9 cm e altura 5 cm, 9 + 5 = 14 cm deixa dois lados de fora, enquanto o contorno completo mede 2 · 14 = 28 cm. O raciocínio correto é multiplicar (b + h) por 2.",
+      "tipo": "texto",
+      "titulo": "Cuidado com esta armadilha"
+    }
+  ],
+  "editadaPor": "agente",
+  "materia": "mat",
+  "status": "publicada",
+  "titulo": "Use a área para descobrir o lado que falta antes de somar o contorno",
+  "versao": 1
+}

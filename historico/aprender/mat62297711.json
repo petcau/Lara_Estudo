@@ -1,0 +1,101 @@
+{
+  "assunto": "mat016",
+  "atualizadaEm": "2026-12-21T18:45:06.121Z",
+  "cards": [
+    {
+      "apoio": {
+        "figura": {
+          "origem": "modelo",
+          "tipo": "triangulo-existencia"
+        }
+      },
+      "destaque": "a ≤ b ≤ c: existe triângulo exatamente quando c < a + b",
+      "id": "c1",
+      "papel": "ideia",
+      "texto": "Ordene as três medidas de modo que c seja a maior: a ≤ b ≤ c. Existe triângulo exatamente quando c < a + b, isto é, quando o maior segmento é menor que a soma dos outros dois. As medidas a, b e c são comprimentos na mesma unidade. A regra funciona porque o caminho reto entre dois pontos é o mais curto, e ir pelos outros dois lados é um desvio mais longo. Quando c é o maior, as comparações a < b + c e b < a + c já valem sozinhas, então basta testar o maior lado. Por exemplo, com 5, 7 e 10, temos 5 + 7 = 12 e 10 < 12, e forma triângulo; com 2, 4 e 7, temos 2 + 4 = 6 e 7 > 6, e não forma.",
+      "tipo": "texto",
+      "titulo": "A ideia que você precisa"
+    },
+    {
+      "alternativas": {
+        "A": "3, 5 e 9",
+        "B": "2, 2 e 5",
+        "C": "4, 6 e 9",
+        "D": "1, 3 e 4"
+      },
+      "correta": "C",
+      "feedbackCorreto": "Correto: 4 + 6 = 10 e 9 < 10. Nos outros trios, 3 + 5 = 8 < 9, 2 + 2 = 4 < 5 e 1 + 3 = 4 = 4.",
+      "feedbackErro": "Em cada trio, some as duas menores medidas e verifique se o resultado é estritamente maior que a maior medida.",
+      "id": "c2",
+      "papel": "pratica",
+      "pergunta": "Qual trio de medidas, em centímetros, forma um triângulo?",
+      "tipo": "questao",
+      "titulo": "Teste a ideia"
+    },
+    {
+      "id": "c3",
+      "itens": [
+        {
+          "titulo": "Ordene as medidas"
+        },
+        {
+          "titulo": "Some as duas menores"
+        },
+        {
+          "titulo": "Compare com a maior"
+        },
+        {
+          "titulo": "Decida"
+        }
+      ],
+      "modelo": "etapas",
+      "papel": "explicacao",
+      "texto": "Três segmentos só fecham um triângulo se o maior deles for menor que a soma dos outros dois.",
+      "tipo": "esquema",
+      "titulo": "Caminho do raciocínio"
+    },
+    {
+      "id": "c4",
+      "papel": "explicacao",
+      "texto": "Para cada alternativa, identifique o maior segmento, some os dois menores e compare. A soma precisa ser estritamente maior; elimine as que falham.",
+      "tipo": "texto",
+      "titulo": "Estratégia"
+    },
+    {
+      "id": "c5",
+      "itens": [
+        {
+          "exemplo": "8 < 5 + 6 → consegue fechar",
+          "texto": "O maior lado precisa ser menor que a soma dos outros dois.",
+          "titulo": "Condição"
+        },
+        {
+          "exemplo": "9 ≥ 4 + 5 → fica alinhado ou aberto",
+          "texto": "Se o maior for igual ou maior que a soma dos menores, não existe região triangular.",
+          "titulo": "Não forma"
+        },
+        {
+          "exemplo": "2, 7, 6 → teste 7 < 2 + 6",
+          "texto": "Ordene as três medidas e teste apenas o maior lado contra os dois menores.",
+          "titulo": "Atalho seguro"
+        }
+      ],
+      "modelo": "comparacao",
+      "papel": "explicacao",
+      "tipo": "esquema",
+      "titulo": "Quadro de consulta"
+    },
+    {
+      "id": "c6",
+      "papel": "armadilha",
+      "texto": "Erro comum: testar um lado pequeno em vez do maior, por exemplo verificar 3 < 4 + 9 e concluir que 3, 4 e 9 formam triângulo. Parece plausível porque a desigualdade testada é verdadeira. Está errado porque a condição precisa valer para todos os lados, e o lado de 9 cm falha: 9 > 3 + 4. O raciocínio correto é sempre testar o maior lado, que é o único que pode falhar.",
+      "tipo": "texto",
+      "titulo": "Cuidado com esta armadilha"
+    }
+  ],
+  "editadaPor": "agente",
+  "materia": "mat",
+  "status": "publicada",
+  "titulo": "Teste o maior lado contra a soma dos outros dois",
+  "versao": 1
+}

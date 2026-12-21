@@ -1,0 +1,101 @@
+{
+  "assunto": "mat019",
+  "atualizadaEm": "2026-12-21T18:45:06.123Z",
+  "cards": [
+    {
+      "apoio": {
+        "figura": {
+          "origem": "modelo",
+          "tipo": "poligono-angulos"
+        }
+      },
+      "destaque": "ê₁ + ê₂ + … + êₙ = 1 volta completa",
+      "id": "c1",
+      "papel": "ideia",
+      "texto": "Imagine caminhar pela borda de um polígono convexo de n lados, sempre no mesmo sentido. Em cada vértice, você vira para seguir pelo próximo lado; esse giro é o ângulo externo, formado entre o prolongamento do lado em que você estava e o lado seguinte. Chame esses giros de ê₁, ê₂, …, êₙ, um por vértice, medidos em graus. Ao voltar ao ponto de partida, você aponta de novo para a direção inicial, então girou exatamente uma volta completa. Com mais lados, cada giro fica menor, mas o total não muda. Isso vale para qualquer polígono convexo, regular ou não, contando um ângulo externo em cada vértice. Por exemplo, num triângulo equilátero você faz 3 giros de 1/3 de volta, e num quadrado faz 4 giros de 1/4 de volta: nos dois casos, o total é uma volta.",
+      "tipo": "texto",
+      "titulo": "A ideia que você precisa"
+    },
+    {
+      "alternativas": {
+        "A": "Meia volta",
+        "B": "Uma volta completa",
+        "C": "Duas voltas completas",
+        "D": "Um valor que cresce com o número de lados"
+      },
+      "correta": "B",
+      "feedbackCorreto": "Correto: ao contornar a figura fechada uma vez e retornar à orientação inicial, o giro acumulado é exatamente uma volta completa.",
+      "feedbackErro": "Pense na direção para onde o robô aponta no início e no fim de uma volta pela borda: ele deu meia volta, uma volta inteira ou várias voltas?",
+      "id": "c2",
+      "papel": "pratica",
+      "pergunta": "Imagine um robô andando pela borda de um polígono convexo qualquer. Em cada vértice ele gira pelo ângulo externo até completar o contorno e apontar novamente para a direção inicial. No total, o robô girou:",
+      "tipo": "questao",
+      "titulo": "Teste a ideia"
+    },
+    {
+      "id": "c3",
+      "itens": [
+        {
+          "titulo": "Prolongue um lado"
+        },
+        {
+          "titulo": "Marque o giro externo"
+        },
+        {
+          "titulo": "Percorra os n vértices"
+        },
+        {
+          "titulo": "Feche a volta completa"
+        }
+      ],
+      "modelo": "etapas",
+      "papel": "explicacao",
+      "texto": "Em cada vértice de um polígono convexo, o ângulo externo mede o quanto você muda de direção ao seguir de um lado para o próximo.",
+      "tipo": "esquema",
+      "titulo": "Caminho do raciocínio"
+    },
+    {
+      "id": "c4",
+      "papel": "explicacao",
+      "texto": "Visualize o contorno como um trajeto fechado em que cada ângulo externo é uma curva até voltar à orientação original; lembre que a soma dessas curvas é constante e não depende de n.",
+      "tipo": "texto",
+      "titulo": "Estratégia"
+    },
+    {
+      "id": "c5",
+      "itens": [
+        {
+          "exemplo": "hexágono → 720°",
+          "texto": "S = (n − 2) × 180°, pois o polígono se divide em n − 2 triângulos.",
+          "titulo": "Soma dos internos"
+        },
+        {
+          "exemplo": "hexágono regular → 120°",
+          "texto": "Divida a soma interna por n.",
+          "titulo": "Cada interno regular"
+        },
+        {
+          "exemplo": "octógono regular → 45°",
+          "texto": "A soma é sempre 360°. No regular, cada externo mede 360° ÷ n.",
+          "titulo": "Ângulos externos"
+        }
+      ],
+      "modelo": "comparacao",
+      "papel": "explicacao",
+      "tipo": "esquema",
+      "titulo": "Quadro de consulta"
+    },
+    {
+      "id": "c6",
+      "papel": "armadilha",
+      "texto": "Erro comum: responder que a soma dos ângulos externos depende do número de lados n, ou confundi-la com meia volta. Parece plausível porque a soma dos ângulos internos realmente cresce quando n aumenta. Está errado porque, nos ângulos externos, mais lados implicam curvas proporcionalmente menores em cada vértice, de modo que a soma final fecha sempre uma única volta completa. O raciocínio correto é separar soma interna (que cresce com n) de soma externa (sempre constante).",
+      "tipo": "texto",
+      "titulo": "Cuidado com esta armadilha"
+    }
+  ],
+  "editadaPor": "agente",
+  "materia": "mat",
+  "status": "publicada",
+  "titulo": "Some os giros externos ao contornar o polígono inteiro",
+  "versao": 1
+}

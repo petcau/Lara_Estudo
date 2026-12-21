@@ -1,0 +1,106 @@
+{
+  "assunto": "mat030",
+  "atualizadaEm": "2026-12-21T18:45:06.125Z",
+  "cards": [
+    {
+      "apoio": {
+        "figura": {
+          "origem": "modelo",
+          "tipo": "volume-capacidade"
+        }
+      },
+      "destaque": "V = c · ℓ · h ;   C (em L) = V (em cm³) ÷ 1.000   ou   C (em L) = V (em m³) × 1.000",
+      "id": "c1",
+      "papel": "ideia",
+      "texto": "Para saber quantos litros cabem em um bloco, calcule o volume V = c · ℓ · h, com comprimento c, largura ℓ e altura h na mesma unidade. Ele conta os cubinhos de aresta 1: c · ℓ deles formam uma camada, e há h camadas. Depois converta V para a capacidade C, em litros. Se V está em cm³, divida por 1.000, porque 1 L = 1 dm³ = 10 · 10 · 10 cm³ = 1.000 cm³. Se V está em m³, multiplique por 1.000, porque 1 m³ = 10 · 10 · 10 dm³ = 1.000 dm³, ou 1.000 litros. Por exemplo, uma caixa de 40 cm × 35 cm × 10 cm tem 14.000 cm³, ou 14 L. Um tanque de 4 m × 2 m × 2 m tem 16 m³, ou 16.000 L.",
+      "tipo": "texto",
+      "titulo": "A ideia que você precisa"
+    },
+    {
+      "alternativas": {
+        "A": "1,8 L",
+        "B": "18 L",
+        "C": "180 L",
+        "D": "1.800 L"
+      },
+      "correta": "B",
+      "feedbackCorreto": "Correto: o volume é V = 45 · 20 · 20 = 900 · 20 = 18.000 cm³ e, dividindo por 1.000, obtemos 18.000 ÷ 1.000 = 18 L.",
+      "feedbackErro": "Calcule primeiro o volume em cm³ (45 · 20 = 900 e 900 · 20 = 18.000 cm³). Como 1 L = 1.000 cm³, divida por 1.000 (corte exatamente três zeros).",
+      "id": "c2",
+      "papel": "pratica",
+      "pergunta": "Uma caixa retangular mede 45 cm de comprimento, 20 cm de largura e 20 cm de altura. Qual é sua capacidade em litros?",
+      "tipo": "questao",
+      "titulo": "Teste a ideia"
+    },
+    {
+      "id": "c3",
+      "itens": [
+        {
+          "titulo": "Ache V = c · ℓ · h"
+        },
+        {
+          "titulo": "Observe se V está em cm³ ou m³"
+        },
+        {
+          "titulo": "cm³ ÷ 1.000  ou  m³ × 1.000"
+        },
+        {
+          "titulo": "Escreva a capacidade em L"
+        }
+      ],
+      "modelo": "etapas",
+      "papel": "explicacao",
+      "texto": "Problemas de capacidade em litros têm duas etapas fixas: primeiro achar o volume geométrico em cm³ ou m³, depois converter para litros pela equivalência correta.",
+      "tipo": "esquema",
+      "titulo": "Caminho do raciocínio"
+    },
+    {
+      "id": "c4",
+      "papel": "explicacao",
+      "texto": "Separe o problema em duas etapas: na etapa 1, multiplique as três dimensões (na mesma unidade) para encontrar V com sua unidade cúbica explícita (cm³ ou m³); na etapa 2, confira qual é a unidade de V para decidir se divide por 1.000 (cm³ → L) ou multiplica por 1.000 (m³ → L).",
+      "tipo": "texto",
+      "titulo": "Estratégia"
+    },
+    {
+      "id": "c5",
+      "itens": [
+        {
+          "exemplo": "5 × 4 × 3 → 60 cm³",
+          "texto": "Volume = comprimento × largura × altura.",
+          "titulo": "Bloco retangular"
+        },
+        {
+          "exemplo": "aresta 3 cm → 27 cm³",
+          "texto": "As três dimensões são iguais: volume = aresta³.",
+          "titulo": "Cubo"
+        },
+        {
+          "exemplo": "5 dm³ → 5 L",
+          "texto": "1 L corresponde exatamente a 1 dm³.",
+          "titulo": "Litro e decímetro"
+        },
+        {
+          "exemplo": "20 000 cm³ → 20 L",
+          "texto": "1 L = 1000 cm³ e 1 m³ = 1000 L.",
+          "titulo": "Conversões"
+        }
+      ],
+      "modelo": "comparacao",
+      "papel": "explicacao",
+      "tipo": "esquema",
+      "titulo": "Quadro de consulta"
+    },
+    {
+      "id": "c6",
+      "papel": "armadilha",
+      "texto": "Erro comum: dividir por 100 ou por 10.000 ao passar de cm³ para litros, ou inverter a operação (dividir m³ por 1.000 em vez de multiplicar). Parece plausível porque 1 m tem 100 cm e os zeros das contas confundem a posição da vírgula. Está errado porque volume varia nas três dimensões (10³ = 1.000): no exemplo de 14.000 cm³, dividir por 100 daria 140 L (dez vezes maior que os 14 L reais) e dividir por 10.000 daria 1,4 L (dez vezes menor). O raciocínio correto é fixar 1 L = 1.000 cm³ (cm³ é unidade pequena → divide por 1.000) e 1 m³ = 1.000 L (m³ é unidade grande → multiplica por 1.000).",
+      "tipo": "texto",
+      "titulo": "Cuidado com esta armadilha"
+    }
+  ],
+  "editadaPor": "agente",
+  "materia": "mat",
+  "status": "publicada",
+  "titulo": "Calcule o volume na unidade cúbica e converta para litros usando 1.000",
+  "versao": 1
+}

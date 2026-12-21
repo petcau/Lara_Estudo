@@ -1,0 +1,122 @@
+{
+  "materia": "mat",
+  "questoes": {
+    "mat02033702": {
+      "alternativas": {
+        "A": "3,5 cm",
+        "B": "7 cm",
+        "C": "14 cm",
+        "D": "21 cm"
+      },
+      "aprender": "mat14744414",
+      "atualizadaEm": "2026-12-21T18:45:06.128Z",
+      "chavesAntigas": {
+        "desempenho": "geometry-material-79",
+        "prova": "geometry-material-79"
+      },
+      "correta": "B",
+      "editadaPor": "agente",
+      "enunciado": "Na construção de um hexágono regular inscrito em uma circunferência de raio 7 cm, quanto mede cada lado?",
+      "explicacao": "No hexágono regular inscrito, cada lado tem a mesma medida do raio.",
+      "figura": {
+        "dados": {
+          "lado": "?",
+          "raio": "7 cm"
+        },
+        "origem": "questao",
+        "tipo": "hexagono-inscrito"
+      },
+      "nivel": "Difícil",
+      "resolucao": [
+        {
+          "explicacao": "O hexágono está inscrito: seus seis vértices ficam sobre a circunferência, cujo centro é O. Ligando O a todos os vértices, o hexágono se divide em seis triângulos; a figura mostra um deles, com dois lados verdes e um laranja. Os lados verdes vão do centro até a circunferência, então são raios. O laranja é um lado do hexágono. Como o hexágono é regular, todos os seus lados são iguais. Assim, os seis triângulos têm as mesmas três medidas e são cópias uns dos outros; por isso, os seis ângulos no centro são iguais e, juntos, completam uma volta.",
+          "expressao": "360° ÷ 6 = 60°",
+          "foco": "60°",
+          "titulo": "Reparta a volta em seis ângulos iguais"
+        },
+        {
+          "explicacao": "No triângulo destacado, os dois lados verdes são raios, portanto têm a mesma medida. Um triângulo com dois lados iguais é isósceles, e nele os ângulos em frente aos lados iguais também são iguais: são os dois ângulos nas pontas do lado laranja. Os três ângulos de um triângulo somam 180°. Tirando os 60° do centro, sobram 120°, que se repartem igualmente entre esses dois ângulos.",
+          "expressao": "(180° − 60°) ÷ 2 = 60°",
+          "foco": "(180° − 60°) ÷ 2",
+          "titulo": "Ache os ângulos nas pontas do lado laranja"
+        },
+        {
+          "explicacao": "Os três ângulos do triângulo medem 60°. Em um triângulo, em frente a ângulos iguais ficam lados iguais. Então o triângulo é equilátero, e o lado laranja, que é o lado do hexágono, mede o mesmo que os lados verdes, que são raios.",
+          "expressao": "lado = raio",
+          "foco": "lado = raio",
+          "titulo": "Compare o lado do hexágono com o raio"
+        },
+        {
+          "explicacao": "O raio mede 7 cm, então cada lado do hexágono também mede 7 cm. Cuidado com 14 cm: essa é a medida do diâmetro, que liga dois vértices opostos passando por O, e não a de um lado.",
+          "expressao": "Alternativa B — 7 cm",
+          "foco": "7 cm",
+          "titulo": "Use a medida do raio"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Cálculos"
+      ],
+      "versao": 1
+    },
+    "mat02072014": {
+      "alternativas": {
+        "A": "Ao diâmetro",
+        "B": "Ao raio",
+        "C": "À metade do raio",
+        "D": "Ao comprimento da circunferência"
+      },
+      "aprender": "mat97961864",
+      "atualizadaEm": "2026-12-21T18:45:06.123Z",
+      "chavesAntigas": {
+        "desempenho": "Geometria — 8º ano|||Capítulo 12 — Polígonos|||Polígonos: classificação, ângulos, diagonais e construções|||Ao construir um hexágono regular inscrito em uma circunferência, o lado tem medida igual:",
+        "prova": "Ao construir um hexágono regular inscrito em uma circunferência, o lado tem medida igual:"
+      },
+      "correta": "B",
+      "editadaPor": "agente",
+      "enunciado": "Ao construir um hexágono regular inscrito em uma circunferência, o lado tem medida igual:",
+      "explicacao": "No hexágono regular inscrito, cada lado é uma corda com a mesma medida do raio.",
+      "figura": {
+        "dados": {
+          "lado": "lado",
+          "raio": "r"
+        },
+        "origem": "questao",
+        "tipo": "hexagono-inscrito"
+      },
+      "nivel": "Fácil",
+      "resolucao": [
+        {
+          "explicacao": "O hexágono está inscrito: seus seis vértices ficam sobre a circunferência, cujo centro é O. Ligando O a todos os vértices, o hexágono se divide em seis triângulos; a figura mostra um deles, com dois lados verdes e um laranja. Os lados verdes vão do centro até a circunferência, então são raios e medem r. O laranja é um lado do hexágono. Como o hexágono é regular, todos os seus lados são iguais. Assim, os seis triângulos têm as mesmas três medidas e são cópias uns dos outros; por isso, os seis ângulos no centro são iguais e, juntos, completam uma volta.",
+          "expressao": "360° ÷ 6 = 60°",
+          "foco": "60°",
+          "titulo": "Reparta a volta em seis ângulos iguais"
+        },
+        {
+          "explicacao": "No triângulo destacado, os dois lados verdes medem r. Um triângulo com dois lados iguais é isósceles, e nele os ângulos em frente aos lados iguais também são iguais: são os dois ângulos nas pontas do lado laranja. Os três ângulos de um triângulo somam 180°. Tirando os 60° do centro, sobram 120°, que se repartem igualmente entre esses dois ângulos.",
+          "expressao": "(180° − 60°) ÷ 2 = 60°",
+          "foco": "(180° − 60°) ÷ 2",
+          "titulo": "Ache os ângulos nas pontas do lado laranja"
+        },
+        {
+          "explicacao": "Os três ângulos do triângulo medem 60°. Em um triângulo, em frente a ângulos iguais ficam lados iguais. Então os três lados também têm a mesma medida, e o triângulo é equilátero.",
+          "expressao": "60°, 60°, 60° → equilátero",
+          "foco": "equilátero",
+          "titulo": "Classifique o triângulo"
+        },
+        {
+          "explicacao": "O lado laranja é o lado do hexágono, e os verdes são raios. Como o triângulo é equilátero, os três medem o mesmo. O diâmetro, que liga dois vértices opostos passando por O, mede o dobro disso.",
+          "expressao": "Alternativa B — Ao raio",
+          "foco": "Ao raio",
+          "titulo": "Compare o lado com os segmentos verdes"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Conceitos"
+      ],
+      "versao": 1
+    }
+  },
+  "textos": {}
+}

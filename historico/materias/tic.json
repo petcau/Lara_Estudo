@@ -1,0 +1,113 @@
+{
+  "area": "Linguagens, Códigos e suas Tecnologias",
+  "ativo": true,
+  "itens": {
+    "tic001": {
+      "ativo": true,
+      "nome": "Fanfics e narrativas digitais",
+      "oficial": false,
+      "ordem": 1,
+      "pai": "tic28059723",
+      "tipo": "assunto"
+    },
+    "tic002": {
+      "ativo": true,
+      "nome": "Memes e vídeos curtos",
+      "oficial": false,
+      "ordem": 2,
+      "pai": "tic28059723",
+      "tipo": "assunto"
+    },
+    "tic003": {
+      "ativo": true,
+      "nome": "Redes sociais e comunidades virtuais",
+      "oficial": false,
+      "ordem": 1,
+      "pai": "tic67313792",
+      "tipo": "assunto"
+    },
+    "tic004": {
+      "ativo": true,
+      "nome": "Hipertexto e links",
+      "oficial": false,
+      "ordem": 1,
+      "pai": "tic74841542",
+      "tipo": "assunto"
+    },
+    "tic005": {
+      "ativo": true,
+      "nome": "Abreviações, emojis e linguagem da internet",
+      "oficial": false,
+      "ordem": 2,
+      "pai": "tic74841542",
+      "tipo": "assunto"
+    },
+    "tic006": {
+      "ativo": true,
+      "nome": "Inclusão digital",
+      "oficial": false,
+      "ordem": 1,
+      "pai": "tic11390178",
+      "tipo": "assunto"
+    },
+    "tic007": {
+      "ativo": true,
+      "nome": "Desinformação e checagem",
+      "oficial": false,
+      "ordem": 2,
+      "pai": "tic11390178",
+      "tipo": "assunto"
+    },
+    "tic008": {
+      "ativo": true,
+      "nome": "Privacidade e segurança",
+      "oficial": false,
+      "ordem": 3,
+      "pai": "tic11390178",
+      "tipo": "assunto"
+    },
+    "tic11390178": {
+      "ativo": true,
+      "nome": "Função social das novas tecnologias",
+      "oficial": true,
+      "ordem": 4,
+      "pai": "tic22610060",
+      "tipo": "conteudo"
+    },
+    "tic22610060": {
+      "ativo": true,
+      "nome": "Estudo dos gêneros digitais: tecnologia da comunicação e informação — impacto e função social",
+      "oficial": true,
+      "ordem": 1,
+      "pai": "tic",
+      "tipo": "capitulo"
+    },
+    "tic28059723": {
+      "ativo": true,
+      "nome": "Texto literário típico da cultura de massa: o suporte textual em gêneros digitais",
+      "oficial": true,
+      "ordem": 1,
+      "pai": "tic22610060",
+      "tipo": "conteudo"
+    },
+    "tic67313792": {
+      "ativo": true,
+      "nome": "Caracterização dos interlocutores na comunicação tecnológica",
+      "oficial": true,
+      "ordem": 2,
+      "pai": "tic22610060",
+      "tipo": "conteudo"
+    },
+    "tic74841542": {
+      "ativo": true,
+      "nome": "Recursos linguísticos e os gêneros digitais",
+      "oficial": true,
+      "ordem": 3,
+      "pai": "tic22610060",
+      "tipo": "conteudo"
+    }
+  },
+  "matriz": "Inep 2026",
+  "nome": "Tecnologias da Informação e Comunicação",
+  "ordem": 7
+}

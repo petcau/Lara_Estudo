@@ -1,0 +1,106 @@
+{
+  "assunto": "mat018",
+  "atualizadaEm": "2026-12-21T18:45:06.128Z",
+  "cards": [
+    {
+      "apoio": {
+        "figura": {
+          "origem": "modelo",
+          "tipo": "quadrilateros-tipos"
+        }
+      },
+      "destaque": "lados opostos: a = c;  ângulos opostos: α = γ;  ângulos consecutivos: α + β = 180°;  diagonais: AO = OC e BO = OD",
+      "id": "c1",
+      "papel": "ideia",
+      "texto": "Num paralelogramo ABCD, os lados opostos são paralelos, e isso gera relações que viram equações para achar x. Lados opostos têm a mesma medida (a = c), e ângulos opostos também (α = γ). Dois ângulos consecutivos, nas pontas de um mesmo lado, somam 180° (α + β = 180°): esse lado corta as duas paralelas, e ângulos internos do mesmo lado entre paralelas somam 180°. Como também β + γ = 180°, os ângulos opostos α e γ ficam iguais. As diagonais AC e BD se cruzam no ponto O, que é o meio de cada uma, então AO = OC e BO = OD. Essas relações valem em todo paralelogramo; lados e partes de diagonal ficam em cm ou m, e ângulos em graus. Por exemplo, se dois ângulos consecutivos medem 4x + 15° e 3x + 11°, então 7x + 26 = 180, 7x = 154 e x = 22.",
+      "tipo": "texto",
+      "titulo": "A ideia que você precisa"
+    },
+    {
+      "alternativas": {
+        "A": "7",
+        "B": "8",
+        "C": "9",
+        "D": "11"
+      },
+      "correta": "B",
+      "feedbackCorreto": "Correto: lados opostos de um paralelogramo têm a mesma medida, então 4x − 3 = 29, logo 4x = 32 e x = 8.",
+      "feedbackErro": "Lados opostos de um paralelogramo são congruentes: escreva 4x − 3 = 29, some 3 aos dois lados para obter 4x = 32 e só depois divida por 4.",
+      "id": "c2",
+      "papel": "pratica",
+      "pergunta": "Em um paralelogramo, dois lados opostos medem 4x − 3 cm e 29 cm. Quanto vale x?",
+      "tipo": "questao",
+      "titulo": "Teste a ideia"
+    },
+    {
+      "id": "c3",
+      "itens": [
+        {
+          "titulo": "Localize o par na figura"
+        },
+        {
+          "titulo": "Escolha igualdade ou 180°"
+        },
+        {
+          "titulo": "Substitua e reduza termos"
+        },
+        {
+          "titulo": "Isole x e confira os valores"
+        }
+      ],
+      "modelo": "etapas",
+      "papel": "explicacao",
+      "texto": "No paralelogramo, elementos opostos e metades de uma mesma diagonal são iguais, enquanto ângulos consecutivos completam meia volta de 180°.",
+      "tipo": "esquema",
+      "titulo": "Caminho do raciocínio"
+    },
+    {
+      "id": "c4",
+      "papel": "explicacao",
+      "texto": "Antes de escrever números, confira na figura qual par foi dado: se forem lados opostos, ângulos opostos ou as duas partes da mesma diagonal, iguale as duas expressões; se forem dois ângulos consecutivos (ligados por um mesmo lado), some as duas expressões e iguale a 180°. Resolva uma operação inversa por vez e substitua o x encontrado nas duas expressões para conferir.",
+      "tipo": "texto",
+      "titulo": "Estratégia"
+    },
+    {
+      "id": "c5",
+      "itens": [
+        {
+          "exemplo": "lado 5 cm e quatro ângulos de 90°",
+          "texto": "Quatro lados iguais, quatro ângulos de 90° e dois pares de lados paralelos.",
+          "titulo": "Quadrado"
+        },
+        {
+          "exemplo": "base 8 cm, altura 5 cm e ângulos de 90°",
+          "texto": "Quatro ângulos de 90° e lados opostos iguais e paralelos.",
+          "titulo": "Retângulo"
+        },
+        {
+          "exemplo": "lado 5 cm; diagonais 8 cm e 6 cm",
+          "texto": "Quatro lados iguais; ângulos opostos iguais. Não precisa ter ângulos retos.",
+          "titulo": "Losango"
+        },
+        {
+          "exemplo": "bases 10 cm e 6 cm; altura 4 cm",
+          "texto": "Possui um par de lados paralelos, chamados base maior e base menor.",
+          "titulo": "Trapézio"
+        }
+      ],
+      "modelo": "comparacao",
+      "papel": "explicacao",
+      "tipo": "esquema",
+      "titulo": "Quadro de consulta"
+    },
+    {
+      "id": "c6",
+      "papel": "armadilha",
+      "texto": "Erro comum: igualar dois ângulos consecutivos do paralelogramo (escrevendo α = β) em vez de somá-los igualando a 180°, ou somar as duas partes de uma diagonal igualando a algum valor fixo em vez de igualá-las entre si. Parece plausível porque muitas propriedades do paralelogramo usam igualdade entre duas expressões e apenas uma delas usa soma igual a 180°. Está errado porque ângulos consecutivos ficam do mesmo lado de uma transversal entre paralelas, sendo colaterais internos (suplementares), e só seriam iguais no caso particular do retângulo ou quadrado. O raciocínio correto é verificar sempre se os dois elementos são opostos/metades (iguale) ou ângulos consecutivos (some até 180°).",
+      "tipo": "texto",
+      "titulo": "Cuidado com esta armadilha"
+    }
+  ],
+  "editadaPor": "agente",
+  "materia": "mat",
+  "status": "publicada",
+  "titulo": "Identifique a posição dos elementos no paralelogramo antes de montar a equação",
+  "versao": 1
+}

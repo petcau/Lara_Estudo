@@ -1,0 +1,101 @@
+{
+  "assunto": "mat018",
+  "atualizadaEm": "2026-12-21T18:45:06.128Z",
+  "cards": [
+    {
+      "apoio": {
+        "figura": {
+          "origem": "modelo",
+          "tipo": "trapezio"
+        }
+      },
+      "destaque": "bases paralelas B ∥ b; no mesmo lado não base: α + β = 180°",
+      "id": "c1",
+      "papel": "ideia",
+      "texto": "Em todo trapézio, as duas bases são paralelas: a base maior B e a base menor b (escreve-se B ∥ b). Cada lado não base é uma transversal que corta essas paralelas. Por isso, os dois ângulos internos junto a um mesmo lado não base, um em cada base, são colaterais internos e, juntos, formam um ângulo raso. Chamando suas medidas de α e β, em graus, vale α + β = 180°, ou seja, β = 180° − α. Isso vale em todo tipo de trapézio; no isósceles, os dois ângulos de uma mesma base também são iguais. Com ângulos dados por expressões em x, a soma vira uma equação. Por exemplo, ângulos de x e x + 30° dão 2x + 30° = 180°, então 2x = 150° e x = 75°; o outro mede 105°.",
+      "tipo": "texto",
+      "titulo": "A ideia que você precisa"
+    },
+    {
+      "alternativas": {
+        "A": "65°",
+        "B": "115°",
+        "C": "125°",
+        "D": "295°"
+      },
+      "correta": "B",
+      "feedbackCorreto": "Correto: os ângulos do mesmo lado não base são colaterais internos entre as bases paralelas e somam 180°: 180° − 65° = 115°.",
+      "feedbackErro": "Ângulos junto ao mesmo lado não base não são iguais (salvo se ambos forem retos) nem somam 360°: eles somam 180°. Calcule 180° − 65°.",
+      "id": "c2",
+      "papel": "pratica",
+      "pergunta": "Em um trapézio, um ângulo interno junto a um lado não base mede 65°. Quanto mede o outro ângulo interno junto a esse mesmo lado?",
+      "tipo": "questao",
+      "titulo": "Teste a ideia"
+    },
+    {
+      "id": "c3",
+      "itens": [
+        {
+          "titulo": "Localize as bases paralelas"
+        },
+        {
+          "titulo": "Olhe o lado não base"
+        },
+        {
+          "titulo": "Monte α + β = 180°"
+        },
+        {
+          "titulo": "Resolva e confira a soma"
+        }
+      ],
+      "modelo": "etapas",
+      "papel": "explicacao",
+      "texto": "Em todo trapézio, as duas bases são retas paralelas cortadas por cada lado não base; por isso, os dois ângulos desse mesmo lado são suplementares.",
+      "tipo": "esquema",
+      "titulo": "Caminho do raciocínio"
+    },
+    {
+      "id": "c4",
+      "papel": "explicacao",
+      "texto": "Marque as duas bases paralelas e identifique o lado não base que liga os dois ângulos citados. Monte a soma igual a 180°, substitua o valor ou as expressões e resolva passo a passo (agrupando x, se houver). No fim, some os dois ângulos encontrados para confirmar que fecham em 180°.",
+      "tipo": "texto",
+      "titulo": "Estratégia"
+    },
+    {
+      "id": "c5",
+      "itens": [
+        {
+          "exemplo": "B = 10 cm e b = 6 cm",
+          "texto": "São os dois lados paralelos: base maior B e base menor b.",
+          "titulo": "Bases"
+        },
+        {
+          "exemplo": "h = 4 cm e forma 90° com as bases",
+          "texto": "É a distância perpendicular entre as bases.",
+          "titulo": "Altura"
+        },
+        {
+          "exemplo": "B = 10, b = 6, h = 4 → área 32",
+          "texto": "Some as bases, multiplique pela altura e divida por 2.",
+          "titulo": "Área"
+        }
+      ],
+      "modelo": "comparacao",
+      "papel": "explicacao",
+      "tipo": "esquema",
+      "titulo": "Quadro de consulta"
+    },
+    {
+      "id": "c6",
+      "papel": "armadilha",
+      "texto": "Erro comum: subtrair o ângulo dado de 360° (em vez de 180°) ou repetir o mesmo ângulo achando que ângulos de bases diferentes ligados pelo mesmo lado não base são iguais no trapézio isósceles. Parece plausível porque o trapézio tem quatro ângulos que somam 360° e porque o trapézio isósceles realmente possui pares de ângulos iguais. Está errado porque 360° é a soma dos quatro ângulos juntos, e os ângulos iguais no trapézio isósceles ficam sobre a mesma base (e não em bases diferentes ao longo do mesmo lado não base). O raciocínio correto é lembrar que os dois ângulos de um mesmo lado não base somam 180°.",
+      "tipo": "texto",
+      "titulo": "Cuidado com esta armadilha"
+    }
+  ],
+  "editadaPor": "agente",
+  "materia": "mat",
+  "status": "publicada",
+  "titulo": "Some 180° nos dois ângulos junto ao mesmo lado não base do trapézio",
+  "versao": 1
+}

@@ -1,0 +1,833 @@
+{
+  "area": "Ciências Humanas e suas Tecnologias",
+  "ativo": true,
+  "itens": {
+    "geo001": {
+      "ativo": true,
+      "nome": "Divisão regional do IBGE",
+      "oficial": false,
+      "ordem": 1,
+      "pai": "geo06232222",
+      "tipo": "assunto"
+    },
+    "geo002": {
+      "ativo": true,
+      "nome": "Características das regiões",
+      "oficial": false,
+      "ordem": 2,
+      "pai": "geo06232222",
+      "tipo": "assunto"
+    },
+    "geo003": {
+      "ativo": true,
+      "nome": "Planejamento regional",
+      "oficial": false,
+      "ordem": 1,
+      "pai": "geo54456268",
+      "tipo": "assunto"
+    },
+    "geo004": {
+      "ativo": true,
+      "nome": "Integração do território",
+      "oficial": false,
+      "ordem": 2,
+      "pai": "geo54456268",
+      "tipo": "assunto"
+    },
+    "geo005": {
+      "ativo": true,
+      "nome": "Imigração para o Brasil",
+      "oficial": false,
+      "ordem": 1,
+      "pai": "geo54474601",
+      "tipo": "assunto"
+    },
+    "geo006": {
+      "ativo": true,
+      "nome": "Migrações internas",
+      "oficial": false,
+      "ordem": 2,
+      "pai": "geo54474601",
+      "tipo": "assunto"
+    },
+    "geo007": {
+      "ativo": true,
+      "nome": "Emigração",
+      "oficial": false,
+      "ordem": 3,
+      "pai": "geo54474601",
+      "tipo": "assunto"
+    },
+    "geo008": {
+      "ativo": true,
+      "nome": "Blocos econômicos",
+      "oficial": false,
+      "ordem": 1,
+      "pai": "geo89245229",
+      "tipo": "assunto"
+    },
+    "geo009": {
+      "ativo": true,
+      "nome": "ONU e organismos internacionais",
+      "oficial": false,
+      "ordem": 2,
+      "pai": "geo89245229",
+      "tipo": "assunto"
+    },
+    "geo010": {
+      "ativo": true,
+      "nome": "Conflitos atuais",
+      "oficial": false,
+      "ordem": 3,
+      "pai": "geo89245229",
+      "tipo": "assunto"
+    },
+    "geo011": {
+      "ativo": true,
+      "nome": "Refugiados",
+      "oficial": false,
+      "ordem": 4,
+      "pai": "geo89245229",
+      "tipo": "assunto"
+    },
+    "geo012": {
+      "ativo": true,
+      "nome": "Rede e hierarquia urbana",
+      "oficial": false,
+      "ordem": 1,
+      "pai": "geo99760247",
+      "tipo": "assunto"
+    },
+    "geo013": {
+      "ativo": true,
+      "nome": "Metrópoles",
+      "oficial": false,
+      "ordem": 2,
+      "pai": "geo99760247",
+      "tipo": "assunto"
+    },
+    "geo014": {
+      "ativo": true,
+      "nome": "Segregação e moradia",
+      "oficial": false,
+      "ordem": 3,
+      "pai": "geo99760247",
+      "tipo": "assunto"
+    },
+    "geo01410255": {
+      "ativo": true,
+      "nome": "Características climáticas do território brasileiro",
+      "oficial": true,
+      "ordem": 15,
+      "pai": "geo69848764",
+      "tipo": "conteudo"
+    },
+    "geo015": {
+      "ativo": true,
+      "nome": "Mobilidade urbana",
+      "oficial": false,
+      "ordem": 4,
+      "pai": "geo99760247",
+      "tipo": "assunto"
+    },
+    "geo016": {
+      "ativo": true,
+      "nome": "Localização das indústrias",
+      "oficial": false,
+      "ordem": 1,
+      "pai": "geo42736139",
+      "tipo": "assunto"
+    },
+    "geo017": {
+      "ativo": true,
+      "nome": "Concentração e dispersão industrial",
+      "oficial": false,
+      "ordem": 2,
+      "pai": "geo42736139",
+      "tipo": "assunto"
+    },
+    "geo018": {
+      "ativo": true,
+      "nome": "Industrialização do Brasil",
+      "oficial": false,
+      "ordem": 1,
+      "pai": "geo23843583",
+      "tipo": "assunto"
+    },
+    "geo019": {
+      "ativo": true,
+      "nome": "Urbanização brasileira",
+      "oficial": false,
+      "ordem": 2,
+      "pai": "geo23843583",
+      "tipo": "assunto"
+    },
+    "geo020": {
+      "ativo": true,
+      "nome": "Fluxos globais",
+      "oficial": false,
+      "ordem": 1,
+      "pai": "geo83688549",
+      "tipo": "assunto"
+    },
+    "geo021": {
+      "ativo": true,
+      "nome": "Empresas transnacionais",
+      "oficial": false,
+      "ordem": 2,
+      "pai": "geo83688549",
+      "tipo": "assunto"
+    },
+    "geo022": {
+      "ativo": true,
+      "nome": "Desigualdade e exclusão digital",
+      "oficial": false,
+      "ordem": 3,
+      "pai": "geo83688549",
+      "tipo": "assunto"
+    },
+    "geo023": {
+      "ativo": true,
+      "nome": "Uso da terra",
+      "oficial": false,
+      "ordem": 1,
+      "pai": "geo96949281",
+      "tipo": "assunto"
+    },
+    "geo024": {
+      "ativo": true,
+      "nome": "Estrutura fundiária",
+      "oficial": false,
+      "ordem": 2,
+      "pai": "geo96949281",
+      "tipo": "assunto"
+    },
+    "geo025": {
+      "ativo": true,
+      "nome": "Revolução Verde",
+      "oficial": false,
+      "ordem": 1,
+      "pai": "geo68591739",
+      "tipo": "assunto"
+    },
+    "geo026": {
+      "ativo": true,
+      "nome": "Agricultura tradicional",
+      "oficial": false,
+      "ordem": 2,
+      "pai": "geo68591739",
+      "tipo": "assunto"
+    },
+    "geo027": {
+      "ativo": true,
+      "nome": "Agronegócio",
+      "oficial": false,
+      "ordem": 1,
+      "pai": "geo14581295",
+      "tipo": "assunto"
+    },
+    "geo028": {
+      "ativo": true,
+      "nome": "Agricultura familiar",
+      "oficial": false,
+      "ordem": 2,
+      "pai": "geo14581295",
+      "tipo": "assunto"
+    },
+    "geo029": {
+      "ativo": true,
+      "nome": "Reforma agrária e conflitos no campo",
+      "oficial": false,
+      "ordem": 3,
+      "pai": "geo14581295",
+      "tipo": "assunto"
+    },
+    "geo030": {
+      "ativo": true,
+      "nome": "Êxodo rural",
+      "oficial": false,
+      "ordem": 1,
+      "pai": "geo68808768",
+      "tipo": "assunto"
+    },
+    "geo031": {
+      "ativo": true,
+      "nome": "Interdependência entre campo e cidade",
+      "oficial": false,
+      "ordem": 2,
+      "pai": "geo68808768",
+      "tipo": "assunto"
+    },
+    "geo032": {
+      "ativo": true,
+      "nome": "Desmatamento",
+      "oficial": false,
+      "ordem": 1,
+      "pai": "geo78410888",
+      "tipo": "assunto"
+    },
+    "geo033": {
+      "ativo": true,
+      "nome": "Mineração",
+      "oficial": false,
+      "ordem": 2,
+      "pai": "geo78410888",
+      "tipo": "assunto"
+    },
+    "geo034": {
+      "ativo": true,
+      "nome": "Agropecuária",
+      "oficial": false,
+      "ordem": 3,
+      "pai": "geo78410888",
+      "tipo": "assunto"
+    },
+    "geo035": {
+      "ativo": true,
+      "nome": "Recursos minerais",
+      "oficial": false,
+      "ordem": 1,
+      "pai": "geo64092874",
+      "tipo": "assunto"
+    },
+    "geo036": {
+      "ativo": true,
+      "nome": "Fontes de energia renováveis e não renováveis",
+      "oficial": false,
+      "ordem": 2,
+      "pai": "geo64092874",
+      "tipo": "assunto"
+    },
+    "geo037": {
+      "ativo": true,
+      "nome": "Matriz energética",
+      "oficial": false,
+      "ordem": 3,
+      "pai": "geo64092874",
+      "tipo": "assunto"
+    },
+    "geo038": {
+      "ativo": true,
+      "nome": "Disponibilidade e consumo",
+      "oficial": false,
+      "ordem": 1,
+      "pai": "geo96518913",
+      "tipo": "assunto"
+    },
+    "geo039": {
+      "ativo": true,
+      "nome": "Escassez e conflitos pela água",
+      "oficial": false,
+      "ordem": 2,
+      "pai": "geo96518913",
+      "tipo": "assunto"
+    },
+    "geo040": {
+      "ativo": true,
+      "nome": "Bacias brasileiras",
+      "oficial": false,
+      "ordem": 1,
+      "pai": "geo50287271",
+      "tipo": "assunto"
+    },
+    "geo041": {
+      "ativo": true,
+      "nome": "Hidrelétricas",
+      "oficial": false,
+      "ordem": 2,
+      "pai": "geo50287271",
+      "tipo": "assunto"
+    },
+    "geo042": {
+      "ativo": true,
+      "nome": "Navegação e irrigação",
+      "oficial": false,
+      "ordem": 3,
+      "pai": "geo50287271",
+      "tipo": "assunto"
+    },
+    "geo043": {
+      "ativo": true,
+      "nome": "Mudança climática e efeito estufa",
+      "oficial": false,
+      "ordem": 1,
+      "pai": "geo41465038",
+      "tipo": "assunto"
+    },
+    "geo044": {
+      "ativo": true,
+      "nome": "Ilhas de calor",
+      "oficial": false,
+      "ordem": 2,
+      "pai": "geo41465038",
+      "tipo": "assunto"
+    },
+    "geo045": {
+      "ativo": true,
+      "nome": "Chuva ácida",
+      "oficial": false,
+      "ordem": 3,
+      "pai": "geo41465038",
+      "tipo": "assunto"
+    },
+    "geo046": {
+      "ativo": true,
+      "nome": "Camada de ozônio",
+      "oficial": false,
+      "ordem": 4,
+      "pai": "geo41465038",
+      "tipo": "assunto"
+    },
+    "geo047": {
+      "ativo": true,
+      "nome": "Conferências e acordos ambientais",
+      "oficial": false,
+      "ordem": 1,
+      "pai": "geo32493352",
+      "tipo": "assunto"
+    },
+    "geo048": {
+      "ativo": true,
+      "nome": "Unidades de conservação",
+      "oficial": false,
+      "ordem": 1,
+      "pai": "geo27995783",
+      "tipo": "assunto"
+    },
+    "geo049": {
+      "ativo": true,
+      "nome": "Corredores ecológicos",
+      "oficial": false,
+      "ordem": 2,
+      "pai": "geo27995783",
+      "tipo": "assunto"
+    },
+    "geo050": {
+      "ativo": true,
+      "nome": "Zoneamento",
+      "oficial": false,
+      "ordem": 3,
+      "pai": "geo27995783",
+      "tipo": "assunto"
+    },
+    "geo051": {
+      "ativo": true,
+      "nome": "Camadas da Terra",
+      "oficial": false,
+      "ordem": 1,
+      "pai": "geo61383889",
+      "tipo": "assunto"
+    },
+    "geo052": {
+      "ativo": true,
+      "nome": "Tectônica de placas",
+      "oficial": false,
+      "ordem": 2,
+      "pai": "geo61383889",
+      "tipo": "assunto"
+    },
+    "geo053": {
+      "ativo": true,
+      "nome": "Formação dos solos",
+      "oficial": false,
+      "ordem": 1,
+      "pai": "geo82954283",
+      "tipo": "assunto"
+    },
+    "geo054": {
+      "ativo": true,
+      "nome": "Formas do relevo",
+      "oficial": false,
+      "ordem": 2,
+      "pai": "geo82954283",
+      "tipo": "assunto"
+    },
+    "geo055": {
+      "ativo": true,
+      "nome": "Relevo brasileiro",
+      "oficial": false,
+      "ordem": 3,
+      "pai": "geo82954283",
+      "tipo": "assunto"
+    },
+    "geo056": {
+      "ativo": true,
+      "nome": "Vulcanismo e terremotos",
+      "oficial": false,
+      "ordem": 1,
+      "pai": "geo91247410",
+      "tipo": "assunto"
+    },
+    "geo057": {
+      "ativo": true,
+      "nome": "Intemperismo e erosão",
+      "oficial": false,
+      "ordem": 2,
+      "pai": "geo91247410",
+      "tipo": "assunto"
+    },
+    "geo058": {
+      "ativo": true,
+      "nome": "Camadas da atmosfera",
+      "oficial": false,
+      "ordem": 1,
+      "pai": "geo27729963",
+      "tipo": "assunto"
+    },
+    "geo059": {
+      "ativo": true,
+      "nome": "Elementos e fatores do clima",
+      "oficial": false,
+      "ordem": 2,
+      "pai": "geo27729963",
+      "tipo": "assunto"
+    },
+    "geo060": {
+      "ativo": true,
+      "nome": "Tipos de clima",
+      "oficial": false,
+      "ordem": 3,
+      "pai": "geo27729963",
+      "tipo": "assunto"
+    },
+    "geo061": {
+      "ativo": true,
+      "nome": "Climas do Brasil",
+      "oficial": false,
+      "ordem": 1,
+      "pai": "geo01410255",
+      "tipo": "assunto"
+    },
+    "geo062": {
+      "ativo": true,
+      "nome": "Massas de ar",
+      "oficial": false,
+      "ordem": 2,
+      "pai": "geo01410255",
+      "tipo": "assunto"
+    },
+    "geo06232222": {
+      "ativo": true,
+      "nome": "Regiões brasileiras",
+      "oficial": true,
+      "ordem": 1,
+      "pai": "geo23451114",
+      "tipo": "conteudo"
+    },
+    "geo063": {
+      "ativo": true,
+      "nome": "Biomas brasileiros",
+      "oficial": false,
+      "ordem": 1,
+      "pai": "geo45812403",
+      "tipo": "assunto"
+    },
+    "geo064": {
+      "ativo": true,
+      "nome": "Vegetação no mundo",
+      "oficial": false,
+      "ordem": 2,
+      "pai": "geo45812403",
+      "tipo": "assunto"
+    },
+    "geo065": {
+      "ativo": true,
+      "nome": "Domínios morfoclimáticos",
+      "oficial": false,
+      "ordem": 3,
+      "pai": "geo45812403",
+      "tipo": "assunto"
+    },
+    "geo066": {
+      "ativo": true,
+      "nome": "Projeções",
+      "oficial": false,
+      "ordem": 1,
+      "pai": "geo34084746",
+      "tipo": "assunto"
+    },
+    "geo067": {
+      "ativo": true,
+      "nome": "Escala",
+      "oficial": false,
+      "ordem": 2,
+      "pai": "geo34084746",
+      "tipo": "assunto"
+    },
+    "geo068": {
+      "ativo": true,
+      "nome": "Coordenadas geográficas e fusos horários",
+      "oficial": false,
+      "ordem": 3,
+      "pai": "geo34084746",
+      "tipo": "assunto"
+    },
+    "geo069": {
+      "ativo": true,
+      "nome": "Leitura de mapas",
+      "oficial": false,
+      "ordem": 4,
+      "pai": "geo34084746",
+      "tipo": "assunto"
+    },
+    "geo070": {
+      "ativo": true,
+      "nome": "GPS e imagens de satélite",
+      "oficial": false,
+      "ordem": 5,
+      "pai": "geo34084746",
+      "tipo": "assunto"
+    },
+    "geo14581295": {
+      "ativo": true,
+      "nome": "Agronegócio, agricultura familiar, assalariados do campo e lutas sociais no campo",
+      "oficial": true,
+      "ordem": 6,
+      "pai": "geo58827383",
+      "tipo": "conteudo"
+    },
+    "geo23451114": {
+      "ativo": true,
+      "nome": "Formas de organização social, movimentos sociais, pensamento político e ação do Estado",
+      "oficial": true,
+      "ordem": 1,
+      "pai": "geo",
+      "tipo": "capitulo"
+    },
+    "geo23843583": {
+      "ativo": true,
+      "nome": "Industrialização brasileira, urbanização e transformações sociais e trabalhistas",
+      "oficial": true,
+      "ordem": 2,
+      "pai": "geo58827383",
+      "tipo": "conteudo"
+    },
+    "geo27729963": {
+      "ativo": true,
+      "nome": "Situação geral da atmosfera e classificação climática",
+      "oficial": true,
+      "ordem": 14,
+      "pai": "geo69848764",
+      "tipo": "conteudo"
+    },
+    "geo27995783": {
+      "ativo": true,
+      "nome": "Uso e conservação dos recursos naturais, unidades de conservação, corredores ecológicos, zoneamento ecológico e econômico",
+      "oficial": true,
+      "ordem": 9,
+      "pai": "geo69848764",
+      "tipo": "conteudo"
+    },
+    "geo32493352": {
+      "ativo": true,
+      "nome": "Nova ordem ambiental internacional",
+      "oficial": true,
+      "ordem": 7,
+      "pai": "geo69848764",
+      "tipo": "conteudo"
+    },
+    "geo34084746": {
+      "ativo": true,
+      "nome": "Projeções cartográficas; leitura de mapas temáticos, físicos e políticos; tecnologias modernas aplicadas à cartografia",
+      "oficial": true,
+      "ordem": 1,
+      "pai": "geo51173296",
+      "tipo": "conteudo"
+    },
+    "geo41465038": {
+      "ativo": true,
+      "nome": "Questões ambientais contemporâneas: mudança climática, ilhas de calor, efeito estufa, chuva ácida, destruição da camada de ozônio",
+      "oficial": true,
+      "ordem": 6,
+      "pai": "geo69848764",
+      "tipo": "conteudo"
+    },
+    "geo42736139": {
+      "ativo": true,
+      "nome": "Formação do espaço urbano-industrial",
+      "oficial": true,
+      "ordem": 1,
+      "pai": "geo58827383",
+      "tipo": "conteudo"
+    },
+    "geo45812403": {
+      "ativo": true,
+      "nome": "Grandes domínios da vegetação no Brasil e no mundo",
+      "oficial": true,
+      "ordem": 16,
+      "pai": "geo69848764",
+      "tipo": "conteudo"
+    },
+    "geo50287271": {
+      "ativo": true,
+      "nome": "Bacias hidrográficas e seus aproveitamentos",
+      "oficial": true,
+      "ordem": 5,
+      "pai": "geo69848764",
+      "tipo": "conteudo"
+    },
+    "geo51173296": {
+      "ativo": true,
+      "nome": "Representação espacial",
+      "oficial": true,
+      "ordem": 4,
+      "pai": "geo",
+      "tipo": "capitulo"
+    },
+    "geo54456268": {
+      "ativo": true,
+      "nome": "Políticas de reordenamento territorial",
+      "oficial": true,
+      "ordem": 2,
+      "pai": "geo23451114",
+      "tipo": "conteudo"
+    },
+    "geo54474601": {
+      "ativo": true,
+      "nome": "Políticas de colonização, migração, imigração e emigração no Brasil nos séculos XIX e XX",
+      "oficial": true,
+      "ordem": 3,
+      "pai": "geo23451114",
+      "tipo": "conteudo"
+    },
+    "geo58827383": {
+      "ativo": true,
+      "nome": "Características e transformações das estruturas produtivas",
+      "oficial": true,
+      "ordem": 2,
+      "pai": "geo",
+      "tipo": "capitulo"
+    },
+    "geo61383889": {
+      "ativo": true,
+      "nome": "Estrutura interna da terra",
+      "oficial": true,
+      "ordem": 11,
+      "pai": "geo69848764",
+      "tipo": "conteudo"
+    },
+    "geo64092874": {
+      "ativo": true,
+      "nome": "Recursos minerais e energéticos: exploração e impactos",
+      "oficial": true,
+      "ordem": 3,
+      "pai": "geo69848764",
+      "tipo": "conteudo"
+    },
+    "geo68591739": {
+      "ativo": true,
+      "nome": "Modernização da agricultura e estruturas agrárias tradicionais",
+      "oficial": true,
+      "ordem": 5,
+      "pai": "geo58827383",
+      "tipo": "conteudo"
+    },
+    "geo68808768": {
+      "ativo": true,
+      "nome": "Relação campo-cidade",
+      "oficial": true,
+      "ordem": 7,
+      "pai": "geo58827383",
+      "tipo": "conteudo"
+    },
+    "geo69848764": {
+      "ativo": true,
+      "nome": "Os domínios naturais e a relação do ser humano com o ambiente",
+      "oficial": true,
+      "ordem": 3,
+      "pai": "geo",
+      "tipo": "capitulo"
+    },
+    "geo70514796": {
+      "ativo": true,
+      "nome": "Origem e evolução do conceito de sustentabilidade",
+      "oficial": true,
+      "ordem": 10,
+      "pai": "geo69848764",
+      "tipo": "conteudo"
+    },
+    "geo78410888": {
+      "ativo": true,
+      "nome": "Impacto ambiental das atividades econômicas no Brasil",
+      "oficial": true,
+      "ordem": 2,
+      "pai": "geo69848764",
+      "tipo": "conteudo"
+    },
+    "geo80617299": {
+      "ativo": true,
+      "nome": "Relação homem-natureza e a apropriação dos recursos naturais pelas sociedades ao longo do tempo",
+      "oficial": true,
+      "ordem": 1,
+      "pai": "geo69848764",
+      "tipo": "conteudo"
+    },
+    "geo82954283": {
+      "ativo": true,
+      "nome": "Estruturas do solo e do relevo",
+      "oficial": true,
+      "ordem": 12,
+      "pai": "geo69848764",
+      "tipo": "conteudo"
+    },
+    "geo83688549": {
+      "ativo": true,
+      "nome": "Globalização e novas tecnologias de telecomunicação e suas consequências econômicas, políticas e sociais",
+      "oficial": true,
+      "ordem": 3,
+      "pai": "geo58827383",
+      "tipo": "conteudo"
+    },
+    "geo89245229": {
+      "ativo": true,
+      "nome": "Conflitos político-culturais pós-Guerra Fria, reorganização política internacional e os organismos multilaterais nos séculos XX e XXI",
+      "oficial": true,
+      "ordem": 4,
+      "pai": "geo23451114",
+      "tipo": "conteudo"
+    },
+    "geo91247410": {
+      "ativo": true,
+      "nome": "Agentes internos e externos modeladores do relevo",
+      "oficial": true,
+      "ordem": 13,
+      "pai": "geo69848764",
+      "tipo": "conteudo"
+    },
+    "geo96518913": {
+      "ativo": true,
+      "nome": "Recursos hídricos",
+      "oficial": true,
+      "ordem": 4,
+      "pai": "geo69848764",
+      "tipo": "conteudo"
+    },
+    "geo96949281": {
+      "ativo": true,
+      "nome": "Produção e transformação dos espaços agrários",
+      "oficial": true,
+      "ordem": 4,
+      "pai": "geo58827383",
+      "tipo": "conteudo"
+    },
+    "geo97508820": {
+      "ativo": true,
+      "nome": "Políticas territoriais ambientais",
+      "oficial": true,
+      "ordem": 8,
+      "pai": "geo69848764",
+      "tipo": "conteudo"
+    },
+    "geo99760247": {
+      "ativo": true,
+      "nome": "Vida urbana: redes e hierarquia nas cidades, pobreza e segregação espacial",
+      "oficial": true,
+      "ordem": 5,
+      "pai": "geo23451114",
+      "tipo": "conteudo"
+    }
+  },
+  "matriz": "Inep 2026",
+  "nome": "Geografia",
+  "ordem": 10
+}

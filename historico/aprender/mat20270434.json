@@ -1,0 +1,106 @@
+{
+  "assunto": "mat017",
+  "atualizadaEm": "2026-12-21T18:45:06.122Z",
+  "cards": [
+    {
+      "apoio": {
+        "figura": {
+          "origem": "modelo",
+          "tipo": "triangulo-centros"
+        }
+      },
+      "destaque": "Â = (arco BC que não contém A) ÷ 2",
+      "id": "c1",
+      "papel": "ideia",
+      "texto": "Todo triângulo ABC tem uma circunferência que passa pelos vértices; seu centro O é o encontro das mediatrizes. O ângulo Â tem o vértice nessa circunferência e enxerga o arco BC que não contém A. Esse ângulo inscrito mede metade do arco, em graus. O motivo: o ângulo central BOC enxerga o mesmo arco e tem a medida dele; como OA, OB e OC são raios, os triângulos OAB e OAC são isósceles, e seus ângulos da base mostram que Â é metade de BOC. Logo, o arco BC mede 2Â. Quando os dois arcos BC são diferentes, o centro O fica do lado da corda BC em que está o maior deles. Por exemplo, se Â = 65°, o arco BC mede 130°; o arco maior é o que contém A, e O fica do mesmo lado de BC que A.",
+      "tipo": "texto",
+      "titulo": "A ideia que você precisa"
+    },
+    {
+      "alternativas": {
+        "A": "50°",
+        "B": "100°",
+        "C": "200°",
+        "D": "400°"
+      },
+      "correta": "B",
+      "feedbackCorreto": "Correto: o ângulo inscrito mede metade do arco que enxerga: 200° ÷ 2 = 100°.",
+      "feedbackErro": "O ângulo inscrito mede metade do arco que ele enxerga: divida 200° por 2.",
+      "id": "c2",
+      "papel": "pratica",
+      "pergunta": "Em uma circunferência, um ângulo inscrito enxerga um arco de 200°. Quanto mede esse ângulo?",
+      "tipo": "questao",
+      "titulo": "Teste a ideia"
+    },
+    {
+      "id": "c3",
+      "itens": [
+        {
+          "titulo": "Trace a circunferência"
+        },
+        {
+          "titulo": "Ângulo = arco ÷ 2"
+        },
+        {
+          "titulo": "Compare o arco com 180°"
+        },
+        {
+          "titulo": "Ache o lado do centro"
+        }
+      ],
+      "modelo": "etapas",
+      "papel": "explicacao",
+      "texto": "O centro da circunferência que passa pelos três vértices fica do mesmo lado de BC que A, sobre BC ou do lado oposto, conforme a medida do ângulo Â.",
+      "tipo": "esquema",
+      "titulo": "Caminho do raciocínio"
+    },
+    {
+      "id": "c4",
+      "papel": "explicacao",
+      "texto": "Para cada tipo de triângulo, tome o maior ângulo, chame-o de Â, calcule o arco BC = 2Â e compare com 180°. O centro fica fora da figura quando está do lado de BC oposto a A. Lembre que o triângulo equilátero é um caso particular de acutângulo.",
+      "tipo": "texto",
+      "titulo": "Estratégia"
+    },
+    {
+      "id": "c5",
+      "itens": [
+        {
+          "exemplo": "mediana 18 cm → 12 cm + 6 cm",
+          "texto": "Encontro das medianas. É o centro de equilíbrio e divide cada mediana na razão 2:1.",
+          "titulo": "Baricentro"
+        },
+        {
+          "exemplo": "cada altura forma 90° com o lado oposto; as três se cruzam no ortocentro",
+          "texto": "Encontro das alturas ou de seus prolongamentos.",
+          "titulo": "Ortocentro"
+        },
+        {
+          "exemplo": "ângulo 70° → 35° + 35°",
+          "texto": "Encontro das bissetrizes. Fica à mesma distância dos lados e centra a circunferência inscrita.",
+          "titulo": "Incentro"
+        },
+        {
+          "exemplo": "raio 5 cm → 5 cm até cada vértice",
+          "texto": "Encontro das mediatrizes. Fica à mesma distância dos vértices e centra a circunferência circunscrita.",
+          "titulo": "Circuncentro"
+        }
+      ],
+      "modelo": "comparacao",
+      "papel": "explicacao",
+      "tipo": "esquema",
+      "titulo": "Quadro de consulta"
+    },
+    {
+      "id": "c6",
+      "papel": "armadilha",
+      "texto": "Erro comum: escolher o triângulo retângulo. Parece plausível porque, nele, o centro sai do interior e vai para a borda da figura. Está errado porque, com Â = 90°, o arco BC mede 180°: BC é um diâmetro, e o centro fica sobre o lado BC, no seu ponto médio — na figura, e não fora dela. O raciocínio correto é verificar em que caso o arco BC passa de 180°.",
+      "tipo": "texto",
+      "titulo": "Cuidado com esta armadilha"
+    }
+  ],
+  "editadaPor": "agente",
+  "materia": "mat",
+  "status": "publicada",
+  "titulo": "Use o ângulo inscrito para localizar o centro",
+  "versao": 1
+}

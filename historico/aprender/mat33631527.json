@@ -1,0 +1,106 @@
+{
+  "assunto": "mat028",
+  "atualizadaEm": "2026-12-21T18:45:06.121Z",
+  "cards": [
+    {
+      "apoio": {
+        "figura": {
+          "origem": "modelo",
+          "tipo": "triangulo-area"
+        }
+      },
+      "destaque": "A = (b · h) ÷ 2; h = (2 · A) ÷ b",
+      "id": "c1",
+      "papel": "ideia",
+      "texto": "A área de qualquer triângulo é A = (b · h) ÷ 2. A base b é o lado escolhido como apoio, e a altura h é a distância medida a 90° entre a reta dessa base e o vértice oposto. A fórmula funciona porque duas cópias iguais do triângulo, uma delas girada, formam um paralelogramo de área b · h, e cada triângulo é metade dele. Vale para triângulos de qualquer formato, desde que h corresponda à base escolhida. Para achar a altura, dobre a área e divida pela base: h = (2 · A) ÷ b. Com b e h em cm, a área fica em cm². Por exemplo, com b = 13 cm e h = 4 cm, temos A = (13 · 4) ÷ 2 = 52 ÷ 2 = 26 cm².",
+      "tipo": "texto",
+      "titulo": "A ideia que você precisa"
+    },
+    {
+      "alternativas": {
+        "A": "25 cm²",
+        "B": "33 cm²",
+        "C": "66 cm²",
+        "D": "132 cm²"
+      },
+      "correta": "B",
+      "feedbackCorreto": "Correto: multiplicando base por altura e dividindo por 2, temos (22 · 3) ÷ 2 = 66 ÷ 2 = 33 cm².",
+      "feedbackErro": "Lembre-se de multiplicar base por altura e dividir por 2. Somar (25) não mede área, e 66 cm² é a área do paralelogramo inteiro (b · h) antes de tomar a metade.",
+      "id": "c2",
+      "papel": "pratica",
+      "pergunta": "Um triângulo tem base de 22 cm e altura perpendicular de 3 cm. Qual é a sua área?",
+      "tipo": "questao",
+      "titulo": "Teste a ideia"
+    },
+    {
+      "id": "c3",
+      "itens": [
+        {
+          "titulo": "Identifique a base b"
+        },
+        {
+          "titulo": "Pegue a altura a 90°"
+        },
+        {
+          "titulo": "Multiplique b · h"
+        },
+        {
+          "titulo": "Divida por 2 (ou dobre A)"
+        }
+      ],
+      "modelo": "etapas",
+      "papel": "explicacao",
+      "texto": "Dois triângulos congruentes unidos por um lado formam um paralelogramo; por isso, a área do triângulo é exatamente a metade do produto da base pela altura perpendicular.",
+      "tipo": "esquema",
+      "titulo": "Caminho do raciocínio"
+    },
+    {
+      "id": "c4",
+      "papel": "explicacao",
+      "texto": "Para achar a área, confira se b e h estão na mesma unidade, multiplique b · h e divida por 2. Para achar a altura ou a base a partir da área, comece desfazendo a divisão por 2 (multiplique a área por 2) e só depois divida pela dimensão conhecida.",
+      "tipo": "texto",
+      "titulo": "Estratégia"
+    },
+    {
+      "id": "c5",
+      "itens": [
+        {
+          "exemplo": "base = 8 cm",
+          "texto": "Pode ser qualquer lado escolhido como apoio. A altura usada precisa corresponder a essa base.",
+          "titulo": "Base"
+        },
+        {
+          "exemplo": "altura = 6 cm e forma 90°",
+          "texto": "É a distância perpendicular entre a base e o vértice oposto; forma 90° com a base.",
+          "titulo": "Altura"
+        },
+        {
+          "exemplo": "b = 8 e h = 6 → área = 24",
+          "texto": "Multiplique base por altura e divida por 2, pois o triângulo é metade de um paralelogramo.",
+          "titulo": "Cálculo"
+        },
+        {
+          "exemplo": "8 cm × 6 cm ÷ 2 → 24 cm²",
+          "texto": "Área sempre usa unidade ao quadrado: cm², m², km² e semelhantes.",
+          "titulo": "Unidade"
+        }
+      ],
+      "modelo": "comparacao",
+      "papel": "explicacao",
+      "tipo": "esquema",
+      "titulo": "Quadro de consulta"
+    },
+    {
+      "id": "c6",
+      "papel": "armadilha",
+      "texto": "Erro comum: no cálculo direto, parar em b · h sem dividir por 2; no cálculo inverso, fazer A ÷ b em vez de (2 · A) ÷ b. Parece plausível porque retângulos e paralelogramos usam apenas b · h. Está errado porque o triângulo equivale à metade do paralelogramo de mesma base e altura: com b = 13 cm e h = 4 cm, 13 · 4 = 52 cm² é o dobro da área real (26 cm²), e dividir 26 por 13 daria 2 cm (metade da altura real de 4 cm). O raciocínio correto é incluir sempre o fator 2 (dividindo no direto e dobrando A no inverso).",
+      "tipo": "texto",
+      "titulo": "Cuidado com esta armadilha"
+    }
+  ],
+  "editadaPor": "agente",
+  "materia": "mat",
+  "status": "publicada",
+  "titulo": "Relacione base, altura perpendicular e a metade do paralelogramo",
+  "versao": 1
+}

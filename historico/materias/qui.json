@@ -1,0 +1,1073 @@
+{
+  "area": "Ciências da Natureza e suas Tecnologias",
+  "ativo": true,
+  "itens": {
+    "qui001": {
+      "ativo": true,
+      "nome": "Organização da tabela",
+      "oficial": false,
+      "ordem": 1,
+      "pai": "qui52289421",
+      "tipo": "assunto"
+    },
+    "qui002": {
+      "ativo": true,
+      "nome": "Propriedades periódicas",
+      "oficial": false,
+      "ordem": 2,
+      "pai": "qui52289421",
+      "tipo": "assunto"
+    },
+    "qui003": {
+      "ativo": true,
+      "nome": "Tipos de reação",
+      "oficial": false,
+      "ordem": 1,
+      "pai": "qui23071987",
+      "tipo": "assunto"
+    },
+    "qui004": {
+      "ativo": true,
+      "nome": "Proporção em massa e mol",
+      "oficial": false,
+      "ordem": 1,
+      "pai": "qui56412578",
+      "tipo": "assunto"
+    },
+    "qui005": {
+      "ativo": true,
+      "nome": "Pureza e rendimento",
+      "oficial": false,
+      "ordem": 2,
+      "pai": "qui56412578",
+      "tipo": "assunto"
+    },
+    "qui006": {
+      "ativo": true,
+      "nome": "Reagente limitante",
+      "oficial": false,
+      "ordem": 3,
+      "pai": "qui56412578",
+      "tipo": "assunto"
+    },
+    "qui00676201": {
+      "ativo": true,
+      "nome": "Transformações químicas e velocidade",
+      "oficial": true,
+      "ordem": 1,
+      "pai": "qui39150813",
+      "tipo": "conteudo"
+    },
+    "qui007": {
+      "ativo": true,
+      "nome": "Misturas homogêneas e heterogêneas",
+      "oficial": false,
+      "ordem": 1,
+      "pai": "qui94183335",
+      "tipo": "assunto"
+    },
+    "qui008": {
+      "ativo": true,
+      "nome": "Métodos de separação",
+      "oficial": false,
+      "ordem": 2,
+      "pai": "qui94183335",
+      "tipo": "assunto"
+    },
+    "qui009": {
+      "ativo": true,
+      "nome": "Concentração comum e molaridade",
+      "oficial": false,
+      "ordem": 1,
+      "pai": "qui01584093",
+      "tipo": "assunto"
+    },
+    "qui010": {
+      "ativo": true,
+      "nome": "Diluição",
+      "oficial": false,
+      "ordem": 2,
+      "pai": "qui01584093",
+      "tipo": "assunto"
+    },
+    "qui011": {
+      "ativo": true,
+      "nome": "Misturas de soluções",
+      "oficial": false,
+      "ordem": 3,
+      "pai": "qui01584093",
+      "tipo": "assunto"
+    },
+    "qui012": {
+      "ativo": true,
+      "nome": "Ácidos",
+      "oficial": false,
+      "ordem": 1,
+      "pai": "qui41966165",
+      "tipo": "assunto"
+    },
+    "qui013": {
+      "ativo": true,
+      "nome": "Bases",
+      "oficial": false,
+      "ordem": 2,
+      "pai": "qui41966165",
+      "tipo": "assunto"
+    },
+    "qui014": {
+      "ativo": true,
+      "nome": "Sais",
+      "oficial": false,
+      "ordem": 3,
+      "pai": "qui41966165",
+      "tipo": "assunto"
+    },
+    "qui015": {
+      "ativo": true,
+      "nome": "Óxidos",
+      "oficial": false,
+      "ordem": 4,
+      "pai": "qui41966165",
+      "tipo": "assunto"
+    },
+    "qui01584093": {
+      "ativo": true,
+      "nome": "Concentração das soluções",
+      "oficial": true,
+      "ordem": 5,
+      "pai": "qui88059329",
+      "tipo": "conteudo"
+    },
+    "qui016": {
+      "ativo": true,
+      "nome": "Cadeias carbônicas",
+      "oficial": false,
+      "ordem": 1,
+      "pai": "qui05251388",
+      "tipo": "assunto"
+    },
+    "qui017": {
+      "ativo": true,
+      "nome": "Isomeria",
+      "oficial": false,
+      "ordem": 2,
+      "pai": "qui05251388",
+      "tipo": "assunto"
+    },
+    "qui018": {
+      "ativo": true,
+      "nome": "Funções oxigenadas",
+      "oficial": false,
+      "ordem": 1,
+      "pai": "qui03012227",
+      "tipo": "assunto"
+    },
+    "qui019": {
+      "ativo": true,
+      "nome": "Funções nitrogenadas",
+      "oficial": false,
+      "ordem": 2,
+      "pai": "qui03012227",
+      "tipo": "assunto"
+    },
+    "qui020": {
+      "ativo": true,
+      "nome": "Haletos orgânicos",
+      "oficial": false,
+      "ordem": 3,
+      "pai": "qui03012227",
+      "tipo": "assunto"
+    },
+    "qui03012227": {
+      "ativo": true,
+      "nome": "Principais funções orgânicas",
+      "oficial": true,
+      "ordem": 2,
+      "pai": "qui44314212",
+      "tipo": "conteudo"
+    },
+    "qui03140897": {
+      "ativo": true,
+      "nome": "Representação das transformações químicas",
+      "oficial": true,
+      "ordem": 2,
+      "pai": "qui",
+      "tipo": "capitulo"
+    },
+    "qui03473819": {
+      "ativo": true,
+      "nome": "Biocombustíveis",
+      "oficial": true,
+      "ordem": 4,
+      "pai": "qui10389023",
+      "tipo": "conteudo"
+    },
+    "qui04666239": {
+      "ativo": true,
+      "nome": "Química na agricultura e na saúde",
+      "oficial": true,
+      "ordem": 2,
+      "pai": "qui61411194",
+      "tipo": "conteudo"
+    },
+    "qui05251388": {
+      "ativo": true,
+      "nome": "Características gerais dos compostos orgânicos",
+      "oficial": true,
+      "ordem": 1,
+      "pai": "qui44314212",
+      "tipo": "conteudo"
+    },
+    "qui05781737": {
+      "ativo": true,
+      "nome": "Polaridade de moléculas",
+      "oficial": true,
+      "ordem": 15,
+      "pai": "qui08185564",
+      "tipo": "conteudo"
+    },
+    "qui05864792": {
+      "ativo": true,
+      "nome": "Estrutura e propriedades de compostos orgânicos nitrogenados",
+      "oficial": true,
+      "ordem": 6,
+      "pai": "qui44314212",
+      "tipo": "conteudo"
+    },
+    "qui08017659": {
+      "ativo": true,
+      "nome": "Natureza elétrica da matéria: Modelo Atômico de Thomson, Rutherford, Rutherford-Bohr",
+      "oficial": true,
+      "ordem": 10,
+      "pai": "qui60708853",
+      "tipo": "conteudo"
+    },
+    "qui08185564": {
+      "ativo": true,
+      "nome": "Materiais, suas propriedades e usos",
+      "oficial": true,
+      "ordem": 3,
+      "pai": "qui",
+      "tipo": "capitulo"
+    },
+    "qui08817818": {
+      "ativo": true,
+      "nome": "Sistemas em Solução Aquosa: soluções verdadeiras, soluções coloidais e suspensões",
+      "oficial": true,
+      "ordem": 3,
+      "pai": "qui88059329",
+      "tipo": "conteudo"
+    },
+    "qui09193493": {
+      "ativo": true,
+      "nome": "Ligação, estrutura e propriedades",
+      "oficial": true,
+      "ordem": 2,
+      "pai": "qui88059329",
+      "tipo": "conteudo"
+    },
+    "qui10289868": {
+      "ativo": true,
+      "nome": "Grandezas Químicas: massa, volume, mol, massa molar, constante de Avogadro",
+      "oficial": true,
+      "ordem": 6,
+      "pai": "qui03140897",
+      "tipo": "conteudo"
+    },
+    "qui10389023": {
+      "ativo": true,
+      "nome": "Energias químicas no cotidiano",
+      "oficial": true,
+      "ordem": 10,
+      "pai": "qui",
+      "tipo": "capitulo"
+    },
+    "qui10466873": {
+      "ativo": true,
+      "nome": "Biomassa",
+      "oficial": true,
+      "ordem": 3,
+      "pai": "qui10389023",
+      "tipo": "conteudo"
+    },
+    "qui10673621": {
+      "ativo": true,
+      "nome": "Equações termoquímicas",
+      "oficial": true,
+      "ordem": 4,
+      "pai": "qui66262296",
+      "tipo": "conteudo"
+    },
+    "qui10928044": {
+      "ativo": true,
+      "nome": "Aspectos qualitativos das propriedades coligativas das soluções",
+      "oficial": true,
+      "ordem": 6,
+      "pai": "qui88059329",
+      "tipo": "conteudo"
+    },
+    "qui11957280": {
+      "ativo": true,
+      "nome": "Borracha natural e sintética",
+      "oficial": true,
+      "ordem": 10,
+      "pai": "qui44314212",
+      "tipo": "conteudo"
+    },
+    "qui12543211": {
+      "ativo": true,
+      "nome": "Propriedades de materiais",
+      "oficial": true,
+      "ordem": 1,
+      "pai": "qui08185564",
+      "tipo": "conteudo"
+    },
+    "qui14137668": {
+      "ativo": true,
+      "nome": "Constante de equilíbrio",
+      "oficial": true,
+      "ordem": 2,
+      "pai": "qui90387511",
+      "tipo": "conteudo"
+    },
+    "qui14459450": {
+      "ativo": true,
+      "nome": "Poluição atmosférica",
+      "oficial": true,
+      "ordem": 9,
+      "pai": "qui61411194",
+      "tipo": "conteudo"
+    },
+    "qui16885355": {
+      "ativo": true,
+      "nome": "Equação geral dos gases ideais, Princípio de Avogadro, conceito de molécula",
+      "oficial": true,
+      "ordem": 4,
+      "pai": "qui60708853",
+      "tipo": "conteudo"
+    },
+    "qui19829882": {
+      "ativo": true,
+      "nome": "Substâncias iônicas: características e propriedades",
+      "oficial": true,
+      "ordem": 9,
+      "pai": "qui08185564",
+      "tipo": "conteudo"
+    },
+    "qui20640571": {
+      "ativo": true,
+      "nome": "Petróleo, gás natural e carvão",
+      "oficial": true,
+      "ordem": 1,
+      "pai": "qui10389023",
+      "tipo": "conteudo"
+    },
+    "qui21451377": {
+      "ativo": true,
+      "nome": "Caracterização do sistema em equilíbrio",
+      "oficial": true,
+      "ordem": 1,
+      "pai": "qui90387511",
+      "tipo": "conteudo"
+    },
+    "qui21505295": {
+      "ativo": true,
+      "nome": "Teoria cinética dos gases",
+      "oficial": true,
+      "ordem": 6,
+      "pai": "qui60708853",
+      "tipo": "conteudo"
+    },
+    "qui23071987": {
+      "ativo": true,
+      "nome": "Reações químicas",
+      "oficial": true,
+      "ordem": 14,
+      "pai": "qui60708853",
+      "tipo": "conteudo"
+    },
+    "qui23585846": {
+      "ativo": true,
+      "nome": "Desintegração radioativa e radioisótopos",
+      "oficial": true,
+      "ordem": 15,
+      "pai": "qui66262296",
+      "tipo": "conteudo"
+    },
+    "qui24827375": {
+      "ativo": true,
+      "nome": "Substâncias moleculares: H2, O2, N2, Cl2, NH3, H2O, HCl, CH4",
+      "oficial": true,
+      "ordem": 13,
+      "pai": "qui08185564",
+      "tipo": "conteudo"
+    },
+    "qui25685804": {
+      "ativo": true,
+      "nome": "Pilha",
+      "oficial": true,
+      "ordem": 9,
+      "pai": "qui66262296",
+      "tipo": "conteudo"
+    },
+    "qui29558435": {
+      "ativo": true,
+      "nome": "Fatores que alteram o sistema em equilíbrio",
+      "oficial": true,
+      "ordem": 5,
+      "pai": "qui90387511",
+      "tipo": "conteudo"
+    },
+    "qui30253608": {
+      "ativo": true,
+      "nome": "Aspectos científico-tecnológicos, socioeconômicos e ambientais associados à obtenção ou produção de substâncias químicas",
+      "oficial": true,
+      "ordem": 5,
+      "pai": "qui61411194",
+      "tipo": "conteudo"
+    },
+    "qui30602307": {
+      "ativo": true,
+      "nome": "Poluição e tratamento de água",
+      "oficial": true,
+      "ordem": 8,
+      "pai": "qui61411194",
+      "tipo": "conteudo"
+    },
+    "qui30729044": {
+      "ativo": true,
+      "nome": "Ocorrência e importância na vida animal e vegetal",
+      "oficial": true,
+      "ordem": 1,
+      "pai": "qui88059329",
+      "tipo": "conteudo"
+    },
+    "qui32416297": {
+      "ativo": true,
+      "nome": "Ligações metálicas",
+      "oficial": true,
+      "ordem": 8,
+      "pai": "qui08185564",
+      "tipo": "conteudo"
+    },
+    "qui34028794": {
+      "ativo": true,
+      "nome": "Transformações químicas e energia elétrica",
+      "oficial": true,
+      "ordem": 6,
+      "pai": "qui66262296",
+      "tipo": "conteudo"
+    },
+    "qui34277747": {
+      "ativo": true,
+      "nome": "Energia nuclear",
+      "oficial": true,
+      "ordem": 6,
+      "pai": "qui10389023",
+      "tipo": "conteudo"
+    },
+    "qui34467210": {
+      "ativo": true,
+      "nome": "Noções básicas sobre polímeros",
+      "oficial": true,
+      "ordem": 8,
+      "pai": "qui44314212",
+      "tipo": "conteudo"
+    },
+    "qui35826103": {
+      "ativo": true,
+      "nome": "Sistemas Gasosos: Lei dos gases",
+      "oficial": true,
+      "ordem": 3,
+      "pai": "qui60708853",
+      "tipo": "conteudo"
+    },
+    "qui36581986": {
+      "ativo": true,
+      "nome": "Óleos e gorduras, sabões e detergentes sintéticos",
+      "oficial": true,
+      "ordem": 12,
+      "pai": "qui44314212",
+      "tipo": "conteudo"
+    },
+    "qui36765432": {
+      "ativo": true,
+      "nome": "Massa molar, volume molar dos gases",
+      "oficial": true,
+      "ordem": 5,
+      "pai": "qui60708853",
+      "tipo": "conteudo"
+    },
+    "qui38111026": {
+      "ativo": true,
+      "nome": "Estrutura e propriedades de Hidrocarbonetos",
+      "oficial": true,
+      "ordem": 3,
+      "pai": "qui44314212",
+      "tipo": "conteudo"
+    },
+    "qui39150813": {
+      "ativo": true,
+      "nome": "Dinâmica das transformações químicas",
+      "oficial": true,
+      "ordem": 6,
+      "pai": "qui",
+      "tipo": "capitulo"
+    },
+    "qui41966165": {
+      "ativo": true,
+      "nome": "Ácidos, bases, sais e óxidos: definição, classificação, propriedades, formulação e nomenclatura",
+      "oficial": true,
+      "ordem": 7,
+      "pai": "qui88059329",
+      "tipo": "conteudo"
+    },
+    "qui44314212": {
+      "ativo": true,
+      "nome": "Compostos de Carbono",
+      "oficial": true,
+      "ordem": 8,
+      "pai": "qui",
+      "tipo": "capitulo"
+    },
+    "qui45997584": {
+      "ativo": true,
+      "nome": "Reação de oxirredução",
+      "oficial": true,
+      "ordem": 7,
+      "pai": "qui66262296",
+      "tipo": "conteudo"
+    },
+    "qui46035340": {
+      "ativo": true,
+      "nome": "Polietileno, poliestireno, PVC, Teflon, náilon",
+      "oficial": true,
+      "ordem": 11,
+      "pai": "qui44314212",
+      "tipo": "conteudo"
+    },
+    "qui46179013": {
+      "ativo": true,
+      "nome": "Indústria química: obtenção e utilização do cloro, hidróxido de sódio, ácido sulfúrico, amônia e ácido nítrico",
+      "oficial": true,
+      "ordem": 6,
+      "pai": "qui61411194",
+      "tipo": "conteudo"
+    },
+    "qui48260750": {
+      "ativo": true,
+      "nome": "Ligação iônica",
+      "oficial": true,
+      "ordem": 11,
+      "pai": "qui08185564",
+      "tipo": "conteudo"
+    },
+    "qui48402172": {
+      "ativo": true,
+      "nome": "Estados físicos de materiais",
+      "oficial": true,
+      "ordem": 2,
+      "pai": "qui08185564",
+      "tipo": "conteudo"
+    },
+    "qui49127250": {
+      "ativo": true,
+      "nome": "Determinação de fórmulas químicas",
+      "oficial": true,
+      "ordem": 5,
+      "pai": "qui03140897",
+      "tipo": "conteudo"
+    },
+    "qui49765502": {
+      "ativo": true,
+      "nome": "Conceitos de ácidos e base",
+      "oficial": true,
+      "ordem": 8,
+      "pai": "qui88059329",
+      "tipo": "conteudo"
+    },
+    "qui50606392": {
+      "ativo": true,
+      "nome": "Evidências de transformações químicas",
+      "oficial": true,
+      "ordem": 1,
+      "pai": "qui60708853",
+      "tipo": "conteudo"
+    },
+    "qui51453297": {
+      "ativo": true,
+      "nome": "Química e ambiente",
+      "oficial": true,
+      "ordem": 4,
+      "pai": "qui61411194",
+      "tipo": "conteudo"
+    },
+    "qui52202545": {
+      "ativo": true,
+      "nome": "Vantagens e desvantagens do uso de energia nuclear",
+      "oficial": true,
+      "ordem": 8,
+      "pai": "qui10389023",
+      "tipo": "conteudo"
+    },
+    "qui52289421": {
+      "ativo": true,
+      "nome": "Elementos químicos e Tabela Periódica",
+      "oficial": true,
+      "ordem": 13,
+      "pai": "qui60708853",
+      "tipo": "conteudo"
+    },
+    "qui55107230": {
+      "ativo": true,
+      "nome": "Potenciais padrão de redução",
+      "oficial": true,
+      "ordem": 8,
+      "pai": "qui66262296",
+      "tipo": "conteudo"
+    },
+    "qui55189133": {
+      "ativo": true,
+      "nome": "Energia de ativação",
+      "oficial": true,
+      "ordem": 3,
+      "pai": "qui39150813",
+      "tipo": "conteudo"
+    },
+    "qui55444052": {
+      "ativo": true,
+      "nome": "Velocidade de reação",
+      "oficial": true,
+      "ordem": 2,
+      "pai": "qui39150813",
+      "tipo": "conteudo"
+    },
+    "qui55653536": {
+      "ativo": true,
+      "nome": "Átomos e sua estrutura",
+      "oficial": true,
+      "ordem": 11,
+      "pai": "qui60708853",
+      "tipo": "conteudo"
+    },
+    "qui56412578": {
+      "ativo": true,
+      "nome": "Cálculos estequiométricos",
+      "oficial": true,
+      "ordem": 7,
+      "pai": "qui03140897",
+      "tipo": "conteudo"
+    },
+    "qui57776993": {
+      "ativo": true,
+      "nome": "Contaminação e proteção do ambiente",
+      "oficial": true,
+      "ordem": 10,
+      "pai": "qui61411194",
+      "tipo": "conteudo"
+    },
+    "qui58086330": {
+      "ativo": true,
+      "nome": "Solubilidade",
+      "oficial": true,
+      "ordem": 4,
+      "pai": "qui88059329",
+      "tipo": "conteudo"
+    },
+    "qui58624154": {
+      "ativo": true,
+      "nome": "Transformações químicas e energia calorífica",
+      "oficial": true,
+      "ordem": 1,
+      "pai": "qui66262296",
+      "tipo": "conteudo"
+    },
+    "qui60449408": {
+      "ativo": true,
+      "nome": "Ferro, cobre e alumínio",
+      "oficial": true,
+      "ordem": 7,
+      "pai": "qui08185564",
+      "tipo": "conteudo"
+    },
+    "qui60708853": {
+      "ativo": true,
+      "nome": "Transformações químicas",
+      "oficial": true,
+      "ordem": 1,
+      "pai": "qui",
+      "tipo": "capitulo"
+    },
+    "qui61038930": {
+      "ativo": true,
+      "nome": "Eletrólise",
+      "oficial": true,
+      "ordem": 10,
+      "pai": "qui66262296",
+      "tipo": "conteudo"
+    },
+    "qui61411194": {
+      "ativo": true,
+      "nome": "Relações da Química com as tecnologias, a sociedade e o meio ambiente",
+      "oficial": true,
+      "ordem": 9,
+      "pai": "qui",
+      "tipo": "capitulo"
+    },
+    "qui62475527": {
+      "ativo": true,
+      "nome": "Principais propriedades dos ácidos e bases: indicadores, condutibilidade elétrica, reação com metais, reação de neutralização",
+      "oficial": true,
+      "ordem": 9,
+      "pai": "qui88059329",
+      "tipo": "conteudo"
+    },
+    "qui62778392": {
+      "ativo": true,
+      "nome": "Aplicação da velocidade e do equilíbrio químico no cotidiano",
+      "oficial": true,
+      "ordem": 6,
+      "pai": "qui90387511",
+      "tipo": "conteudo"
+    },
+    "qui64569235": {
+      "ativo": true,
+      "nome": "Química no cotidiano",
+      "oficial": true,
+      "ordem": 1,
+      "pai": "qui61411194",
+      "tipo": "conteudo"
+    },
+    "qui65298344": {
+      "ativo": true,
+      "nome": "Balanceamento de equações químicas",
+      "oficial": true,
+      "ordem": 2,
+      "pai": "qui03140897",
+      "tipo": "conteudo"
+    },
+    "qui65320660": {
+      "ativo": true,
+      "nome": "Substâncias iônicas do grupo: cloreto, carbonato, nitrato e sulfato",
+      "oficial": true,
+      "ordem": 10,
+      "pai": "qui08185564",
+      "tipo": "conteudo"
+    },
+    "qui65425414": {
+      "ativo": true,
+      "nome": "Calor de reação",
+      "oficial": true,
+      "ordem": 2,
+      "pai": "qui66262296",
+      "tipo": "conteudo"
+    },
+    "qui66073152": {
+      "ativo": true,
+      "nome": "Leis ponderais das reações químicas",
+      "oficial": true,
+      "ordem": 4,
+      "pai": "qui03140897",
+      "tipo": "conteudo"
+    },
+    "qui66096817": {
+      "ativo": true,
+      "nome": "Lei de Hess",
+      "oficial": true,
+      "ordem": 5,
+      "pai": "qui66262296",
+      "tipo": "conteudo"
+    },
+    "qui66262296": {
+      "ativo": true,
+      "nome": "Transformações químicas e energia",
+      "oficial": true,
+      "ordem": 5,
+      "pai": "qui",
+      "tipo": "capitulo"
+    },
+    "qui67963187": {
+      "ativo": true,
+      "nome": "Madeira e hulha",
+      "oficial": true,
+      "ordem": 2,
+      "pai": "qui10389023",
+      "tipo": "conteudo"
+    },
+    "qui69194092": {
+      "ativo": true,
+      "nome": "Metais e Ligas metálicas",
+      "oficial": true,
+      "ordem": 6,
+      "pai": "qui08185564",
+      "tipo": "conteudo"
+    },
+    "qui70734089": {
+      "ativo": true,
+      "nome": "Fatores que alteram a velocidade de reação: concentração, pressão, temperatura e catalisador",
+      "oficial": true,
+      "ordem": 4,
+      "pai": "qui39150813",
+      "tipo": "conteudo"
+    },
+    "qui71799153": {
+      "ativo": true,
+      "nome": "Aspectos quantitativos das transformações químicas",
+      "oficial": true,
+      "ordem": 3,
+      "pai": "qui03140897",
+      "tipo": "conteudo"
+    },
+    "qui72951988": {
+      "ativo": true,
+      "nome": "Leis de Faraday",
+      "oficial": true,
+      "ordem": 11,
+      "pai": "qui66262296",
+      "tipo": "conteudo"
+    },
+    "qui72961282": {
+      "ativo": true,
+      "nome": "Entalpia",
+      "oficial": true,
+      "ordem": 3,
+      "pai": "qui66262296",
+      "tipo": "conteudo"
+    },
+    "qui74825354": {
+      "ativo": true,
+      "nome": "Lixo atômico",
+      "oficial": true,
+      "ordem": 7,
+      "pai": "qui10389023",
+      "tipo": "conteudo"
+    },
+    "qui75744785": {
+      "ativo": true,
+      "nome": "Transformações nucleares",
+      "oficial": true,
+      "ordem": 12,
+      "pai": "qui66262296",
+      "tipo": "conteudo"
+    },
+    "qui76342139": {
+      "ativo": true,
+      "nome": "Interpretando transformações químicas",
+      "oficial": true,
+      "ordem": 2,
+      "pai": "qui60708853",
+      "tipo": "conteudo"
+    },
+    "qui76788139": {
+      "ativo": true,
+      "nome": "Modelo atômico de Dalton",
+      "oficial": true,
+      "ordem": 9,
+      "pai": "qui60708853",
+      "tipo": "conteudo"
+    },
+    "qui77975574": {
+      "ativo": true,
+      "nome": "Forças intermoleculares",
+      "oficial": true,
+      "ordem": 16,
+      "pai": "qui08185564",
+      "tipo": "conteudo"
+    },
+    "qui78317698": {
+      "ativo": true,
+      "nome": "Estrutura e propriedades de compostos orgânicos oxigenados",
+      "oficial": true,
+      "ordem": 4,
+      "pai": "qui44314212",
+      "tipo": "conteudo"
+    },
+    "qui79625824": {
+      "ativo": true,
+      "nome": "Proteínas e enzimas",
+      "oficial": true,
+      "ordem": 13,
+      "pai": "qui44314212",
+      "tipo": "conteudo"
+    },
+    "qui81433841": {
+      "ativo": true,
+      "nome": "Substâncias moleculares: características e propriedades",
+      "oficial": true,
+      "ordem": 12,
+      "pai": "qui08185564",
+      "tipo": "conteudo"
+    },
+    "qui82116897": {
+      "ativo": true,
+      "nome": "Produto iônico da água, equilíbrio ácido-base e pH",
+      "oficial": true,
+      "ordem": 3,
+      "pai": "qui90387511",
+      "tipo": "conteudo"
+    },
+    "qui82284832": {
+      "ativo": true,
+      "nome": "Fermentação",
+      "oficial": true,
+      "ordem": 5,
+      "pai": "qui44314212",
+      "tipo": "conteudo"
+    },
+    "qui82316966": {
+      "ativo": true,
+      "nome": "Amido, glicogênio e celulose",
+      "oficial": true,
+      "ordem": 9,
+      "pai": "qui44314212",
+      "tipo": "conteudo"
+    },
+    "qui84328453": {
+      "ativo": true,
+      "nome": "Impactos ambientais de combustíveis fósseis",
+      "oficial": true,
+      "ordem": 5,
+      "pai": "qui10389023",
+      "tipo": "conteudo"
+    },
+    "qui84601194": {
+      "ativo": true,
+      "nome": "Relação entre estruturas, propriedade e aplicação das substâncias",
+      "oficial": true,
+      "ordem": 17,
+      "pai": "qui08185564",
+      "tipo": "conteudo"
+    },
+    "qui85318011": {
+      "ativo": true,
+      "nome": "Reações de fissão e fusão nuclear",
+      "oficial": true,
+      "ordem": 14,
+      "pai": "qui66262296",
+      "tipo": "conteudo"
+    },
+    "qui86060969": {
+      "ativo": true,
+      "nome": "Mudanças de estado",
+      "oficial": true,
+      "ordem": 3,
+      "pai": "qui08185564",
+      "tipo": "conteudo"
+    },
+    "qui88059329": {
+      "ativo": true,
+      "nome": "Água",
+      "oficial": true,
+      "ordem": 4,
+      "pai": "qui",
+      "tipo": "capitulo"
+    },
+    "qui88935592": {
+      "ativo": true,
+      "nome": "Solubilidade dos sais e hidrólise",
+      "oficial": true,
+      "ordem": 4,
+      "pai": "qui90387511",
+      "tipo": "conteudo"
+    },
+    "qui90387511": {
+      "ativo": true,
+      "nome": "Transformação Química e Equilíbrio",
+      "oficial": true,
+      "ordem": 7,
+      "pai": "qui",
+      "tipo": "capitulo"
+    },
+    "qui90887727": {
+      "ativo": true,
+      "nome": "Ligação Covalente",
+      "oficial": true,
+      "ordem": 14,
+      "pai": "qui08185564",
+      "tipo": "conteudo"
+    },
+    "qui91663494": {
+      "ativo": true,
+      "nome": "Substâncias químicas: classificação e características gerais",
+      "oficial": true,
+      "ordem": 5,
+      "pai": "qui08185564",
+      "tipo": "conteudo"
+    },
+    "qui91814486": {
+      "ativo": true,
+      "nome": "Conceitos fundamentais da radioatividade",
+      "oficial": true,
+      "ordem": 13,
+      "pai": "qui66262296",
+      "tipo": "conteudo"
+    },
+    "qui91887937": {
+      "ativo": true,
+      "nome": "Macromoléculas naturais e sintéticas",
+      "oficial": true,
+      "ordem": 7,
+      "pai": "qui44314212",
+      "tipo": "conteudo"
+    },
+    "qui94183335": {
+      "ativo": true,
+      "nome": "Misturas: tipos e métodos de separação",
+      "oficial": true,
+      "ordem": 4,
+      "pai": "qui08185564",
+      "tipo": "conteudo"
+    },
+    "qui94394288": {
+      "ativo": true,
+      "nome": "Misturas gasosas",
+      "oficial": true,
+      "ordem": 7,
+      "pai": "qui60708853",
+      "tipo": "conteudo"
+    },
+    "qui96743874": {
+      "ativo": true,
+      "nome": "Modelo corpuscular da matéria",
+      "oficial": true,
+      "ordem": 8,
+      "pai": "qui60708853",
+      "tipo": "conteudo"
+    },
+    "qui97417207": {
+      "ativo": true,
+      "nome": "Número atômico, número de massa, isótopos, massa atômica",
+      "oficial": true,
+      "ordem": 12,
+      "pai": "qui60708853",
+      "tipo": "conteudo"
+    },
+    "qui97767073": {
+      "ativo": true,
+      "nome": "Fórmulas químicas",
+      "oficial": true,
+      "ordem": 1,
+      "pai": "qui03140897",
+      "tipo": "conteudo"
+    },
+    "qui98350872": {
+      "ativo": true,
+      "nome": "Mineração e metalurgia",
+      "oficial": true,
+      "ordem": 7,
+      "pai": "qui61411194",
+      "tipo": "conteudo"
+    },
+    "qui99275568": {
+      "ativo": true,
+      "nome": "Química nos alimentos",
+      "oficial": true,
+      "ordem": 3,
+      "pai": "qui61411194",
+      "tipo": "conteudo"
+    }
+  },
+  "matriz": "Inep 2026",
+  "nome": "Química",
+  "ordem": 15
+}

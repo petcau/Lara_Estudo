@@ -1,0 +1,746 @@
+{
+  "materia": "mat",
+  "questoes": {
+    "mat04218168": {
+      "alternativas": {
+        "A": "AAA",
+        "B": "LLL",
+        "C": "AL",
+        "D": "Somente área igual"
+      },
+      "aprender": "mat34646906",
+      "atualizadaEm": "2026-12-21T18:45:06.121Z",
+      "chavesAntigas": {
+        "desempenho": "Geometria — 8º ano|||Capítulo 8 — Triângulos|||Triângulos: classificação, propriedades, congruência e área|||Se dois triângulos têm os três lados correspondentes iguais, qual caso garante a congruência?",
+        "prova": "Se dois triângulos têm os três lados correspondentes iguais, qual caso garante a congruência?"
+      },
+      "correta": "B",
+      "editadaPor": "agente",
+      "enunciado": "Se dois triângulos têm os três lados correspondentes iguais, qual caso garante a congruência?",
+      "explicacao": "O caso LLL (lado-lado-lado) garante congruência quando os três pares de lados correspondentes são iguais.",
+      "figura": {
+        "origem": "modelo",
+        "tipo": "triangulo-congruencia"
+      },
+      "nivel": "Médio",
+      "resolucao": [
+        {
+          "explicacao": "O enunciado informa que os três lados de um triângulo são iguais aos lados correspondentes do outro. Nenhum ângulo foi informado. A figura mostra um exemplo: lados de 3 cm, 4 cm e 5 cm nos dois triângulos.",
+          "expressao": "3 cm, 4 cm e 5 cm nos dois",
+          "foco": "3 cm, 4 cm e 5 cm",
+          "titulo": "Observe quais elementos foram comparados"
+        },
+        {
+          "explicacao": "Desenhe o lado de 5 cm. Com o compasso, trace uma circunferência de raio 3 cm com centro em uma ponta dele e outra de raio 4 cm com centro na outra ponta. O terceiro vértice precisa estar nas duas circunferências. Elas se cruzam em dois pontos, um de cada lado do segmento, e os dois triângulos obtidos são iguais, apenas virados. Logo, essas medidas não permitem triângulos de formas ou tamanhos diferentes. O mesmo raciocínio vale para os três lados de qualquer outro triângulo.",
+          "expressao": "três lados fixos → um só triângulo possível",
+          "foco": "três lados fixos",
+          "titulo": "Entenda por que os três lados bastam"
+        },
+        {
+          "explicacao": "Os casos de congruência são indicados por siglas. Cada letra representa um elemento comparado: L é um lado e A é um ângulo.",
+          "expressao": "L = lado; A = ângulo",
+          "foco": "L = lado",
+          "titulo": "Leia o significado das letras"
+        },
+        {
+          "explicacao": "Como foram comparados três lados, usamos três letras L, uma para cada lado. A sigla AAA falaria de três ângulos, que não foram informados e, sozinhos, não fixam o tamanho do triângulo.",
+          "expressao": "Alternativa B — LLL",
+          "foco": "LLL",
+          "titulo": "Escreva a sigla dos três lados"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Conceitos"
+      ],
+      "versao": 1
+    },
+    "mat04228032": {
+      "alternativas": {
+        "A": "6",
+        "B": "7",
+        "C": "8",
+        "D": "14"
+      },
+      "aprender": "mat98537148",
+      "atualizadaEm": "2026-12-21T18:45:06.126Z",
+      "chavesAntigas": {
+        "desempenho": "geometry-material-32",
+        "prova": "geometry-material-32"
+      },
+      "correta": "C",
+      "editadaPor": "agente",
+      "enunciado": "Dois triângulos retângulos são congruentes pelo caso A.L.L. Um cateto correspondente mede x + 3 e 11 cm. Quanto vale x?",
+      "explicacao": "Catetos correspondentes são congruentes: x + 3 = 11, portanto x = 8.",
+      "figura": {
+        "dados": {
+          "catetos": [
+            "x + 3",
+            "11 cm"
+          ]
+        },
+        "origem": "questao",
+        "tipo": "triangulos-retangulos-congruentes"
+      },
+      "nivel": "Médio",
+      "resolucao": [
+        {
+          "explicacao": "Catetos são os dois lados que formam o ângulo reto, e a hipotenusa é o lado em frente a ele. O caso A.L.L. compara o ângulo reto, um cateto e a hipotenusa e garante que os triângulos são congruentes. Assim, um se encaixa exatamente sobre o outro, e os catetos correspondentes, marcados com um traço na figura, têm a mesma medida.",
+          "expressao": "catetos correspondentes iguais",
+          "foco": "iguais",
+          "titulo": "Veja por que os catetos são iguais"
+        },
+        {
+          "explicacao": "Um dos catetos marcados mede x + 3, e o correspondente mede 11 cm. Se os dois têm o mesmo comprimento, x + 3 precisa valer 11, com as medidas em centímetros.",
+          "expressao": "x + 3 = 11",
+          "foco": "x + 3 = 11",
+          "titulo": "Escreva a igualdade das medidas"
+        },
+        {
+          "explicacao": "Para deixar x sozinho, subtraímos 3 dos dois lados da equação. Do lado esquerdo, + 3 e − 3 se anulam; do lado direito, fica 11 − 3 = 8.",
+          "expressao": "x = 11 − 3 = 8",
+          "foco": "= 8",
+          "titulo": "Desfaça a soma de 3"
+        },
+        {
+          "explicacao": "Com x igual a 8, o primeiro cateto mede 8 + 3 = 11 cm, a mesma medida do cateto correspondente. Se tivéssemos somado 3 em vez de subtrair, encontraríamos 14, e o cateto mediria 17 cm, diferente dos 11 cm do outro.",
+          "expressao": "Alternativa C — 8",
+          "foco": "8",
+          "titulo": "Confira a medida do cateto"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Cálculos"
+      ],
+      "versao": 1
+    },
+    "mat04230550": {
+      "alternativas": {
+        "A": "LLL",
+        "B": "ALA",
+        "C": "LAAo",
+        "D": "AAA"
+      },
+      "aprender": "mat34646906",
+      "atualizadaEm": "2026-12-21T18:45:06.125Z",
+      "chavesAntigas": {
+        "desempenho": "geometry-material-10",
+        "prova": "geometry-material-10"
+      },
+      "correta": "B",
+      "editadaPor": "agente",
+      "enunciado": "Dois ângulos e o lado situado entre eles são congruentes. Esse é o caso:",
+      "explicacao": "No caso ALA, o lado informado está entre os dois ângulos correspondentes.",
+      "figura": {
+        "origem": "modelo",
+        "tipo": "triangulo-congruencia"
+      },
+      "nivel": "Médio",
+      "resolucao": [
+        {
+          "explicacao": "O lado situado entre dois ângulos é o que liga os vértices deles. Tome como exemplo o lado de 3 cm da figura: em cada ponta dele há um ângulo, e o lado fica entre os dois.",
+          "expressao": "ângulo — lado de 3 cm — ângulo",
+          "foco": "lado de 3 cm",
+          "titulo": "Localize o lado entre os ângulos"
+        },
+        {
+          "explicacao": "Desenhe o lado conhecido. Em cada ponta, o ângulo indica a direção em que o próximo lado deve seguir. Essas duas linhas se encontram em um único ponto, que é o terceiro vértice. Por isso, não há como formar um triângulo com outras medidas.",
+          "expressao": "um lado + ângulos nas duas pontas → terceiro vértice definido",
+          "foco": "terceiro vértice definido",
+          "titulo": "Entenda por que esses dados bastam"
+        },
+        {
+          "explicacao": "A letra A representa um ângulo e a letra L representa um lado. A letra que fica no meio da sigla representa o elemento situado entre os outros dois.",
+          "expressao": "A = ângulo; L = lado; meio = entre os outros",
+          "foco": "meio = entre os outros",
+          "titulo": "Leia as letras e a ordem da sigla"
+        },
+        {
+          "explicacao": "A ordem dos elementos é ângulo, lado e ângulo; então, o L fica entre as duas letras A. LAAo também usa um lado e dois ângulos, mas nele um dos ângulos fica em frente ao lado, e não em uma de suas pontas.",
+          "expressao": "Alternativa B — ALA",
+          "foco": "ALA",
+          "titulo": "Escreva a sigla com o lado no meio"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Conceitos"
+      ],
+      "versao": 1
+    },
+    "mat04232641": {
+      "alternativas": {
+        "A": "LAL",
+        "B": "ALA",
+        "C": "LLL",
+        "D": "AAA"
+      },
+      "aprender": "mat34646906",
+      "atualizadaEm": "2026-12-21T18:45:06.125Z",
+      "chavesAntigas": {
+        "desempenho": "geometry-material-9",
+        "prova": "geometry-material-9"
+      },
+      "correta": "A",
+      "editadaPor": "agente",
+      "enunciado": "Dois lados e o ângulo compreendido entre eles são congruentes em dois triângulos. Qual caso foi usado?",
+      "explicacao": "LAL exige dois lados e exatamente o ângulo localizado entre eles.",
+      "figura": {
+        "origem": "modelo",
+        "tipo": "triangulo-congruencia"
+      },
+      "nivel": "Médio",
+      "resolucao": [
+        {
+          "explicacao": "O ângulo compreendido entre dois lados tem como vértice o ponto em que eles se encontram. Use como exemplo os lados de 4 cm e 5 cm da figura: eles se encontram no vértice de baixo, e é ali que está o ângulo entre eles.",
+          "expressao": "4 cm — ângulo entre eles — 5 cm",
+          "foco": "4 cm — ângulo entre eles — 5 cm",
+          "titulo": "Encontre o vértice comum aos dois lados"
+        },
+        {
+          "explicacao": "A medida do ângulo fixa a abertura entre os dois lados, e os comprimentos fixam onde cada lado termina. Para fechar o triângulo, resta ligar essas duas pontas, e só há um segmento que faz isso. Assim, dois triângulos com esses mesmos dados são congruentes.",
+          "expressao": "abertura e dois comprimentos fixos → triângulo definido",
+          "foco": "triângulo definido",
+          "titulo": "Veja como o triângulo fica determinado"
+        },
+        {
+          "explicacao": "Nas siglas, L significa lado e A significa ângulo. As letras seguem a ordem dos elementos no contorno do triângulo; por isso, a do meio mostra o que está entre os outros dois.",
+          "expressao": "L = lado; A = ângulo; meio = entre os outros",
+          "foco": "meio = entre os outros",
+          "titulo": "Use a posição para ler a sigla"
+        },
+        {
+          "explicacao": "O contorno passa por um lado, pelo ângulo e pelo outro lado. Trocando cada elemento por sua letra, o A fica entre os dois L. Em ALA aconteceria o contrário: um lado ficaria entre dois ângulos.",
+          "expressao": "Alternativa A — LAL",
+          "foco": "LAL",
+          "titulo": "Monte a sigla com o ângulo no meio"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Conceitos"
+      ],
+      "versao": 1
+    },
+    "mat04232814": {
+      "alternativas": {
+        "A": "Três lados",
+        "B": "Dois lados e o ângulo entre eles",
+        "C": "Um lado, um ângulo adjacente e o ângulo oposto ao lado",
+        "D": "Somente três ângulos"
+      },
+      "aprender": "mat34646906",
+      "atualizadaEm": "2026-12-21T18:45:06.125Z",
+      "chavesAntigas": {
+        "desempenho": "geometry-material-11",
+        "prova": "geometry-material-11"
+      },
+      "correta": "C",
+      "editadaPor": "agente",
+      "enunciado": "No caso LAAo, quais elementos são conhecidos?",
+      "explicacao": "LAAo reúne um lado, um ângulo adjacente e um ângulo oposto a esse lado.",
+      "figura": {
+        "origem": "modelo",
+        "tipo": "triangulo-congruencia"
+      },
+      "nivel": "Médio",
+      "resolucao": [
+        {
+          "explicacao": "Nas siglas de congruência, L significa lado e A significa ângulo. Em LAAo há uma letra L e duas letras A; portanto, conhecemos um lado e dois ângulos. A letra o não é outro elemento: ela informa a posição do último ângulo.",
+          "expressao": "LAAo: 1 lado e 2 ângulos",
+          "foco": "1 lado e 2 ângulos",
+          "titulo": "Conte os elementos da sigla"
+        },
+        {
+          "explicacao": "O primeiro A vem logo depois do L, o que indica um ângulo que encosta no lado conhecido. Seu vértice está em uma das pontas desse lado. Se o lado for o de 3 cm da figura, pode ser, por exemplo, o ângulo entre os lados de 3 cm e 4 cm.",
+          "expressao": "L e A vizinhos → ângulo em uma ponta do lado",
+          "foco": "ângulo em uma ponta do lado",
+          "titulo": "Localize o ângulo ao lado do L"
+        },
+        {
+          "explicacao": "A letra o vem de \"oposto\", que aqui quer dizer \"em frente\". O vértice desse ângulo não está no lado conhecido. Para o lado de 3 cm da figura, é o ângulo do vértice de baixo, onde se encontram os lados de 4 cm e 5 cm.",
+          "expressao": "último A, com a letra o → ângulo em frente ao lado",
+          "foco": "em frente ao lado",
+          "titulo": "Localize o ângulo marcado com a letra o"
+        },
+        {
+          "explicacao": "A sigla indica um lado, um ângulo que encosta nele e outro que fica à sua frente. O ângulo que encosta no lado é chamado de adjacente, e o que fica à frente é o oposto.",
+          "expressao": "Alternativa C — Um lado, um ângulo adjacente e o ângulo oposto ao lado",
+          "foco": "ângulo adjacente",
+          "titulo": "Reúna os três elementos"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Conceitos"
+      ],
+      "versao": 1
+    },
+    "mat04236731": {
+      "alternativas": {
+        "A": "6 cm",
+        "B": "8 cm",
+        "C": "9 cm",
+        "D": "18 cm"
+      },
+      "aprender": "mat98537148",
+      "atualizadaEm": "2026-12-21T18:45:06.126Z",
+      "chavesAntigas": {
+        "desempenho": "geometry-material-29",
+        "prova": "geometry-material-29"
+      },
+      "correta": "C",
+      "editadaPor": "agente",
+      "enunciado": "Os triângulos ABC e DEF são congruentes, com A↔D, B↔E e C↔F. Se BC mede 9 cm, quanto mede EF?",
+      "explicacao": "BC e EF são lados correspondentes; em triângulos congruentes, eles têm a mesma medida.",
+      "figura": {
+        "dados": {
+          "lados": [
+            "BC = 9 cm",
+            "EF = x"
+          ],
+          "primeiro": [
+            "A",
+            "B",
+            "C"
+          ],
+          "segundo": [
+            "D",
+            "E",
+            "F"
+          ]
+        },
+        "origem": "questao",
+        "tipo": "triangulos-congruentes"
+      },
+      "nivel": "Médio",
+      "resolucao": [
+        {
+          "explicacao": "O lado BC liga os vértices B e C. O enunciado informa que B corresponde a E e que C corresponde a F. Então, o lado que corresponde a BC é o que liga E e F, justamente o lado pedido.",
+          "expressao": "BC ↔ EF",
+          "foco": "BC ↔ EF",
+          "titulo": "Encontre o par do lado BC"
+        },
+        {
+          "explicacao": "Triângulos congruentes se encaixam exatamente um sobre o outro, sem esticar nem encolher. Nesse encaixe, E fica sobre B e F fica sobre C. Por isso, EF cobre BC de ponta a ponta, e os dois lados têm o mesmo comprimento.",
+          "expressao": "EF = BC",
+          "foco": "EF = BC",
+          "titulo": "Use a congruência para comparar os lados"
+        },
+        {
+          "explicacao": "Como BC mede 9 cm, EF também mede 9 cm. Não é preciso somar, dobrar nem dividir: 18 cm, por exemplo, seria o dobro de BC, e os lados não se encaixariam.",
+          "expressao": "Alternativa C — 9 cm",
+          "foco": "9 cm",
+          "titulo": "Troque BC pela sua medida"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Cálculos"
+      ],
+      "versao": 1
+    },
+    "mat04245970": {
+      "alternativas": {
+        "A": "ALA",
+        "B": "AAA",
+        "C": "LLL",
+        "D": "LAAo"
+      },
+      "aprender": "mat34646906",
+      "atualizadaEm": "2026-12-21T18:45:06.125Z",
+      "chavesAntigas": {
+        "desempenho": "geometry-material-8",
+        "prova": "geometry-material-8"
+      },
+      "correta": "C",
+      "editadaPor": "agente",
+      "enunciado": "Qual caso garante congruência quando os três pares de lados correspondentes são congruentes?",
+      "explicacao": "Três pares de lados correspondentes determinam o caso LLL.",
+      "figura": {
+        "origem": "modelo",
+        "tipo": "triangulo-congruencia"
+      },
+      "nivel": "Fácil",
+      "resolucao": [
+        {
+          "explicacao": "Lados congruentes são lados de mesmo comprimento. O enunciado compara os três pares de lados e não cita nenhum ângulo. É o que aparece na figura: cada lado de um triângulo tem um lado de mesma medida no outro.",
+          "expressao": "nos dois: 3 cm, 4 cm e 5 cm",
+          "foco": "3 cm, 4 cm e 5 cm",
+          "titulo": "Identifique os pares congruentes"
+        },
+        {
+          "explicacao": "Comece pelo lado de 4 cm. O terceiro vértice precisa ficar a 3 cm de uma ponta e a 5 cm da outra. Traçando com o compasso um arco de 3 cm com centro na primeira ponta e outro de 5 cm com centro na segunda, só encontramos dois cruzamentos, um de cada lado do segmento. Eles formam triângulos iguais, como uma figura e sua imagem no espelho. O mesmo vale para outras medidas de lados de um triângulo; portanto, conhecer os três lados basta para garantir a congruência.",
+          "expressao": "três medidas de lado → triângulo determinado",
+          "foco": "triângulo determinado",
+          "titulo": "Verifique se os lados determinam o triângulo"
+        },
+        {
+          "explicacao": "Na sigla de um caso de congruência, aparece uma letra para cada elemento comparado: L para lado e A para ângulo.",
+          "expressao": "lado → L; ângulo → A",
+          "foco": "lado → L",
+          "titulo": "Relacione letras e elementos"
+        },
+        {
+          "explicacao": "São três pares de lados e nenhum par de ângulos. A sigla precisa, então, ter três letras L e nenhuma letra A. As outras siglas apresentadas incluem ângulos, que não fazem parte dos dados.",
+          "expressao": "Alternativa C — LLL",
+          "foco": "LLL",
+          "titulo": "Monte a sigla do caso"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Conceitos"
+      ],
+      "versao": 1
+    },
+    "mat04267274": {
+      "alternativas": {
+        "A": "DE",
+        "B": "DF",
+        "C": "EF",
+        "D": "AB"
+      },
+      "aprender": "mat94645466",
+      "atualizadaEm": "2026-12-21T18:45:06.126Z",
+      "chavesAntigas": {
+        "desempenho": "geometry-material-14",
+        "prova": "geometry-material-14"
+      },
+      "correta": "C",
+      "editadaPor": "agente",
+      "enunciado": "Na escrita ΔABC ≅ ΔDEF, qual lado corresponde a BC?",
+      "explicacao": "A ordem indica A↔D, B↔E e C↔F; assim, BC corresponde a EF.",
+      "figura": {
+        "origem": "modelo",
+        "tipo": "triangulo-congruencia"
+      },
+      "nivel": "Médio",
+      "resolucao": [
+        {
+          "explicacao": "O símbolo ≅ significa \"é congruente a\". Nessa escrita, a ordem das letras mostra quais vértices se correspondem: primeira com primeira, segunda com segunda e terceira com terceira. É essa ordem que devemos seguir, e não a posição dos triângulos em um desenho.",
+          "expressao": "A ↔ D; B ↔ E; C ↔ F",
+          "foco": "A ↔ D; B ↔ E; C ↔ F",
+          "titulo": "Forme os pares de vértices"
+        },
+        {
+          "explicacao": "O lado BC liga os vértices B e C, que são a segunda e a terceira letras de ΔABC. O lado correspondente deve ligar os vértices que ocupam essas mesmas posições no outro triângulo.",
+          "expressao": "BC → segunda e terceira letras",
+          "foco": "segunda e terceira letras",
+          "titulo": "Localize as pontas do lado BC"
+        },
+        {
+          "explicacao": "Em ΔDEF, a segunda letra é E e a terceira é F. Então, B corresponde a E, C corresponde a F, e o lado BC corresponde a EF. Os lados DE e DF também estão em ΔDEF, mas correspondem a outros: DE corresponde a AB, e DF corresponde a AC.",
+          "expressao": "Alternativa C — EF",
+          "foco": "EF",
+          "titulo": "Escreva o lado correspondente"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Conceitos"
+      ],
+      "versao": 1
+    },
+    "mat04270829": {
+      "alternativas": {
+        "A": "Porque ângulos não podem ser comparados",
+        "B": "Porque os triângulos podem ter a mesma forma e tamanhos diferentes",
+        "C": "Porque todo triângulo tem apenas dois ângulos",
+        "D": "Porque AAA só vale para quadrados"
+      },
+      "aprender": "mat35552596",
+      "atualizadaEm": "2026-12-21T18:45:06.125Z",
+      "chavesAntigas": {
+        "desempenho": "geometry-material-13",
+        "prova": "geometry-material-13"
+      },
+      "correta": "B",
+      "editadaPor": "agente",
+      "enunciado": "Por que o caso AAA não garante a congruência de dois triângulos?",
+      "explicacao": "Três ângulos iguais garantem a mesma forma, mas permitem escalas diferentes; portanto, indicam semelhança, não congruência.",
+      "figura": {
+        "origem": "modelo",
+        "tipo": "triangulo-congruencia"
+      },
+      "nivel": "Médio",
+      "resolucao": [
+        {
+          "explicacao": "Cada letra A representa um par de ângulos iguais. Assim, AAA compara os três ângulos dos triângulos, mas não diz nada sobre o comprimento dos lados.",
+          "expressao": "AAA: três ângulos, nenhum lado",
+          "foco": "nenhum lado",
+          "titulo": "Veja o que AAA informa"
+        },
+        {
+          "explicacao": "Imagine ampliar um dos triângulos da figura até que todos os lados tenham o dobro do comprimento. Como todos aumentam na mesma proporção, o desenho não fica deformado e os ângulos não mudam, como acontece ao ampliar uma foto.",
+          "expressao": "3, 4 e 5 cm → 6, 8 e 10 cm",
+          "foco": "3, 4 e 5 cm",
+          "titulo": "Amplie um triângulo da figura"
+        },
+        {
+          "explicacao": "Os três ângulos do original são iguais aos da ampliação, exatamente como AAA pede. Mesmo assim, um triângulo não se encaixa sobre o outro, porque os lados têm comprimentos diferentes. Eles não são congruentes.",
+          "expressao": "ângulos iguais, mas 3 cm ≠ 6 cm",
+          "foco": "3 cm ≠ 6 cm",
+          "titulo": "Compare o original com a ampliação"
+        },
+        {
+          "explicacao": "Três ângulos iguais garantem a mesma forma, mas o exemplo mostra que o tamanho pode ser diferente. Triângulos assim são chamados de semelhantes. Para serem também congruentes, seus lados correspondentes precisam ter as mesmas medidas.",
+          "expressao": "Alternativa B — Porque os triângulos podem ter a mesma forma e tamanhos diferentes",
+          "foco": "mesma forma e tamanhos diferentes",
+          "titulo": "Explique o que falta em AAA"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Conceitos"
+      ],
+      "versao": 1
+    },
+    "mat04273568": {
+      "alternativas": {
+        "A": "Somente a mesma área",
+        "B": "Mesma forma e mesmas medidas",
+        "C": "Apenas os mesmos ângulos",
+        "D": "Sempre a mesma posição"
+      },
+      "aprender": "mat94645466",
+      "atualizadaEm": "2026-12-21T18:45:06.120Z",
+      "chavesAntigas": {
+        "desempenho": "Geometria — 8º ano|||Capítulo 8 — Triângulos|||Triângulos: classificação, propriedades, congruência e área|||Triângulos congruentes possuem:",
+        "prova": "Triângulos congruentes possuem:"
+      },
+      "correta": "B",
+      "editadaPor": "agente",
+      "enunciado": "Triângulos congruentes possuem:",
+      "explicacao": "Congruência significa mesma forma e mesmo tamanho. Lados e ângulos correspondentes têm medidas iguais.",
+      "figura": {
+        "origem": "modelo",
+        "tipo": "triangulo-congruencia"
+      },
+      "nivel": "Fácil",
+      "resolucao": [
+        {
+          "explicacao": "Dois triângulos são congruentes quando um se encaixa exatamente sobre o outro. Para fazer o encaixe, podemos deslizar, girar ou virar um deles, mas não podemos esticar, encolher nem deformar.",
+          "expressao": "congruentes = encaixe exato",
+          "foco": "encaixe exato",
+          "titulo": "Entenda o que é ser congruente"
+        },
+        {
+          "explicacao": "No encaixe exato, cada lado fica sobre um lado de mesmo comprimento, como os de 3 cm, 4 cm e 5 cm da figura. Cada ângulo também fica sobre um ângulo de mesma abertura. Esses pares que coincidem são chamados de correspondentes.",
+          "expressao": "3 cm, 4 cm e 5 cm nos dois; ângulos iguais",
+          "foco": "3 cm, 4 cm e 5 cm",
+          "titulo": "Veja o que coincide no encaixe"
+        },
+        {
+          "explicacao": "Os dois triângulos da figura estão em lugares diferentes e, mesmo assim, são congruentes: basta deslizar um deles para que o encaixe aconteça. Portanto, estar na mesma posição não é uma exigência da congruência.",
+          "expressao": "a posição pode mudar",
+          "foco": "posição",
+          "titulo": "Veja o que pode ser diferente"
+        },
+        {
+          "explicacao": "Ângulos correspondentes iguais e lados correspondentes iguais garantem a mesma forma e também o mesmo tamanho. A área também é igual, mas falar somente dela, ou apenas dos ângulos, deixaria de fora parte do que a congruência garante.",
+          "expressao": "Alternativa B — Mesma forma e mesmas medidas",
+          "foco": "Mesma forma e mesmas medidas",
+          "titulo": "Junte o que os triângulos têm em comum"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Conceitos"
+      ],
+      "versao": 1
+    },
+    "mat04282281": {
+      "alternativas": {
+        "A": "Dois ângulos agudos e um lado",
+        "B": "Ângulo reto, um cateto e a hipotenusa",
+        "C": "Somente as hipotenusas",
+        "D": "Os três ângulos"
+      },
+      "aprender": "mat73463342",
+      "atualizadaEm": "2026-12-21T18:45:06.125Z",
+      "chavesAntigas": {
+        "desempenho": "geometry-material-12",
+        "prova": "geometry-material-12"
+      },
+      "correta": "B",
+      "editadaPor": "agente",
+      "enunciado": "No caso especial A.L.L. para triângulos retângulos, comparam-se:",
+      "explicacao": "A.L.L. usa o ângulo reto e a congruência de um cateto e da hipotenusa.",
+      "figura": {
+        "origem": "modelo",
+        "tipo": "triangulo-congruencia"
+      },
+      "nivel": "Médio",
+      "resolucao": [
+        {
+          "explicacao": "A letra A representa um ângulo, e cada L representa um lado. Como o caso é próprio dos triângulos retângulos, o ângulo comparado é o de 90°, que todos eles têm.",
+          "expressao": "A.L.L.: ângulo de 90° e dois lados",
+          "foco": "ângulo de 90°",
+          "titulo": "Traduza as letras do caso"
+        },
+        {
+          "explicacao": "Se os dois lados formassem o ângulo de 90°, ele estaria entre eles, e a sigla seria L.A.L. Em A.L.L., o ângulo não está no meio: um dos lados ajuda a formá-lo, e o outro fica em frente a ele.",
+          "expressao": "um lado forma os 90°; o outro fica em frente",
+          "foco": "o outro fica em frente",
+          "titulo": "Descubra a posição dos dois lados"
+        },
+        {
+          "explicacao": "Imagine um triângulo retângulo com 5 cm no lado em frente aos 90° e 4 cm em um dos lados que formam esse ângulo. Chame de c o lado que falta. O teorema de Pitágoras diz que, em todo triângulo retângulo, o quadrado do lado em frente aos 90° é igual à soma dos quadrados dos outros dois. Então, 25 = 16 + c². Subtraindo 16 dos dois lados, obtemos c² = 9. Como c é um comprimento, c = 3 cm.",
+          "expressao": "5² = 4² + c² → c = 3 cm",
+          "foco": "c = 3 cm",
+          "titulo": "Calcule o lado que falta em um exemplo"
+        },
+        {
+          "explicacao": "No exemplo, o lado que falta só pode medir 3 cm. Com outras medidas acontece o mesmo: conhecidos o lado em frente aos 90° e um dos lados que formam esse ângulo, a conta dá um único valor para o terceiro. Assim, dois triângulos retângulos com esses dados iguais têm os três lados iguais e, por isso, são congruentes.",
+          "expressao": "mesmos dados → três lados iguais → congruentes",
+          "foco": "três lados iguais",
+          "titulo": "Verifique se esses dados bastam"
+        },
+        {
+          "explicacao": "O lado em frente ao ângulo reto é a hipotenusa, e cada lado que forma esse ângulo é um cateto. Portanto, o caso compara o ângulo reto, um dos catetos e a hipotenusa. Comparar somente as hipotenusas não bastaria, pois os catetos ainda poderiam ser diferentes.",
+          "expressao": "Alternativa B — Ângulo reto, um cateto e a hipotenusa",
+          "foco": "um cateto e a hipotenusa",
+          "titulo": "Dê nome aos elementos comparados"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Conceitos"
+      ],
+      "versao": 1
+    },
+    "mat04282653": {
+      "alternativas": {
+        "A": "5",
+        "B": "6",
+        "C": "7",
+        "D": "12"
+      },
+      "aprender": "mat98537148",
+      "atualizadaEm": "2026-12-21T18:45:06.126Z",
+      "chavesAntigas": {
+        "desempenho": "geometry-material-30",
+        "prova": "geometry-material-30"
+      },
+      "correta": "B",
+      "editadaPor": "agente",
+      "enunciado": "Em ΔABC ≅ ΔDEF, AB = 2x + 1 e DE = 13. Quanto vale x?",
+      "explicacao": "AB corresponde a DE. Logo, 2x + 1 = 13, então 2x = 12 e x = 6.",
+      "figura": {
+        "dados": {
+          "lados": [
+            "AB = 2x + 1",
+            "DE = 13"
+          ],
+          "primeiro": [
+            "A",
+            "B",
+            "C"
+          ],
+          "segundo": [
+            "D",
+            "E",
+            "F"
+          ]
+        },
+        "origem": "questao",
+        "tipo": "triangulos-congruentes"
+      },
+      "nivel": "Médio",
+      "resolucao": [
+        {
+          "explicacao": "O símbolo ≅ significa \"é congruente a\". Na escrita ΔABC ≅ ΔDEF, os vértices se correspondem na ordem em que aparecem: A com D, B com E e C com F. Portanto, o lado AB corresponde ao lado DE.",
+          "expressao": "AB ↔ DE",
+          "foco": "AB ↔ DE",
+          "titulo": "Use a ordem das letras para formar o par"
+        },
+        {
+          "explicacao": "Triângulos congruentes se encaixam exatamente, e por isso lados correspondentes têm a mesma medida: AB = DE. Como AB mede 2x + 1 e DE mede 13, essas duas quantidades são iguais.",
+          "expressao": "2x + 1 = 13",
+          "foco": "2x + 1 = 13",
+          "titulo": "Monte a equação com as duas medidas"
+        },
+        {
+          "explicacao": "Queremos deixar 2x sozinho. Para desfazer o + 1, subtraímos 1 dos dois lados da equação; assim, a igualdade continua verdadeira. Do lado esquerdo sobra 2x, e do lado direito fica 13 − 1 = 12.",
+          "expressao": "2x = 13 − 1 = 12",
+          "foco": "2x",
+          "titulo": "Desfaça a soma de 1"
+        },
+        {
+          "explicacao": "O número 12 ainda é o valor de 2x, ou seja, do dobro de x. Para descobrir x, dividimos os dois lados por 2.",
+          "expressao": "x = 12 ÷ 2 = 6",
+          "foco": "= 6",
+          "titulo": "Desfaça a multiplicação por 2"
+        },
+        {
+          "explicacao": "Trocando x por 6, a medida de AB fica 2 · 6 + 1 = 12 + 1 = 13. É a mesma medida de DE, como a congruência exige. Portanto, x vale 6.",
+          "expressao": "Alternativa B — 6",
+          "foco": "6",
+          "titulo": "Confira o valor no lado AB"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Cálculos"
+      ],
+      "versao": 1
+    },
+    "mat04293995": {
+      "alternativas": {
+        "A": "LLL",
+        "B": "LAL",
+        "C": "ALA",
+        "D": "AAA"
+      },
+      "aprender": "mat34646906",
+      "atualizadaEm": "2026-12-21T18:45:06.121Z",
+      "chavesAntigas": {
+        "desempenho": "Geometria — 8º ano|||Capítulo 8 — Triângulos|||Triângulos: classificação, propriedades, congruência e área|||Em dois triângulos, são iguais dois lados e o ângulo compreendido entre eles. Qual caso de congruência foi usado?",
+        "prova": "Em dois triângulos, são iguais dois lados e o ângulo compreendido entre eles. Qual caso de congruência foi usado?"
+      },
+      "correta": "B",
+      "editadaPor": "agente",
+      "enunciado": "Em dois triângulos, são iguais dois lados e o ângulo compreendido entre eles. Qual caso de congruência foi usado?",
+      "explicacao": "LAL significa lado-ângulo-lado. O ângulo citado precisa estar entre os dois lados correspondentes.",
+      "figura": {
+        "origem": "modelo",
+        "tipo": "triangulo-congruencia"
+      },
+      "nivel": "Difícil",
+      "resolucao": [
+        {
+          "explicacao": "Ângulo compreendido entre dois lados é aquele que fica no ponto em que esses lados se encontram. Na figura, por exemplo, os lados de 3 cm e 4 cm se encontram em um vértice, e o ângulo desse vértice é o compreendido entre eles.",
+          "expressao": "3 cm — ângulo entre eles — 4 cm",
+          "foco": "3 cm — ângulo entre eles — 4 cm",
+          "titulo": "Localize o ângulo entre os lados"
+        },
+        {
+          "explicacao": "Desenhe o ângulo e marque, a partir do vértice, o comprimento de cada um dos dois lados. As pontas dos lados ficam em lugares definidos, e só há um segmento que liga uma ponta à outra. Assim, o terceiro lado e o triângulo inteiro ficam determinados.",
+          "expressao": "dois lados + ângulo entre eles → terceiro lado definido",
+          "foco": "terceiro lado definido",
+          "titulo": "Entenda por que esses dados bastam"
+        },
+        {
+          "explicacao": "Nas siglas dos casos de congruência, L representa um lado e A representa um ângulo. A ordem também importa: a letra do meio indica o elemento que fica entre os outros dois.",
+          "expressao": "letra do meio = elemento entre os outros dois",
+          "foco": "letra do meio",
+          "titulo": "Entenda a ordem das letras na sigla"
+        },
+        {
+          "explicacao": "Percorrendo os elementos comparados, temos lado, ângulo e lado. Por isso, a letra A fica entre duas letras L. A sigla ALA indicaria outra situação: dois ângulos e o lado entre eles.",
+          "expressao": "Alternativa B — LAL",
+          "foco": "LAL",
+          "titulo": "Escreva a sigla na ordem certa"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Conceitos"
+      ],
+      "versao": 1
+    }
+  },
+  "textos": {}
+}

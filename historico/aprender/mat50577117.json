@@ -1,0 +1,101 @@
+{
+  "assunto": "mat016",
+  "atualizadaEm": "2026-12-21T18:45:06.126Z",
+  "cards": [
+    {
+      "apoio": {
+        "figura": {
+          "origem": "modelo",
+          "tipo": "triangulo-classificacao"
+        }
+      },
+      "destaque": "a < b < c exatamente quando Â < B̂ < Ĉ",
+      "id": "c1",
+      "papel": "ideia",
+      "texto": "Chame de a, b e c os lados opostos aos ângulos Â, B̂ e Ĉ; cada lado fica de frente para o único vértice que não lhe pertence. Vale a < b < c exatamente quando Â < B̂ < Ĉ, e lados iguais ficam de frente para ângulos iguais. A relação dá a ordem de tamanho, não as medidas. Para ver por que, suponha AC > AB e marque em AC o ponto D com AD = AB. O triângulo ABD é isósceles, com ângulos ABD e ADB iguais. O ângulo em D é externo ao triângulo BDC, logo maior que Ĉ, e B̂ contém o ângulo ABD; assim, B̂ > Ĉ. Por exemplo, com lados de 3 cm, 5 cm e 6 cm, o maior ângulo fica de frente para o lado de 6 cm.",
+      "tipo": "texto",
+      "titulo": "A ideia que você precisa"
+    },
+    {
+      "alternativas": {
+        "A": "O oposto a 30°",
+        "B": "O oposto a 50°",
+        "C": "O oposto a 100°",
+        "D": "Não é possível comparar"
+      },
+      "correta": "A",
+      "feedbackCorreto": "Correto: 30° < 50° < 100°, e a mesma ordem vale para os lados opostos; o menor lado fica de frente para o ângulo de 30°.",
+      "feedbackErro": "A ordem dos ângulos é a mesma dos lados opostos: o menor lado fica de frente para o menor ângulo. A comparação é sempre possível quando as medidas são diferentes.",
+      "id": "c2",
+      "papel": "pratica",
+      "pergunta": "Os ângulos de um triângulo medem 30°, 50° e 100°. Qual lado é o MENOR?",
+      "tipo": "questao",
+      "titulo": "Teste a ideia"
+    },
+    {
+      "id": "c3",
+      "itens": [
+        {
+          "titulo": "Ordene as medidas"
+        },
+        {
+          "titulo": "Ache o elemento oposto"
+        },
+        {
+          "titulo": "Transfira a ordem"
+        },
+        {
+          "titulo": "Confira"
+        }
+      ],
+      "modelo": "etapas",
+      "papel": "explicacao",
+      "texto": "Em um triângulo, a ordem dos lados é a mesma ordem dos ângulos que ficam de frente para eles.",
+      "tipo": "esquema",
+      "titulo": "Caminho do raciocínio"
+    },
+    {
+      "id": "c4",
+      "papel": "explicacao",
+      "texto": "Ordene as medidas dadas, localize o elemento oposto a cada uma (atravessando o triângulo até o vértice ou lado que não toca o elemento) e transfira a mesma ordem.",
+      "tipo": "texto",
+      "titulo": "Estratégia"
+    },
+    {
+      "id": "c5",
+      "itens": [
+        {
+          "exemplo": "6, 6 e 9 → isósceles",
+          "texto": "Equilátero: três iguais; isósceles: dois iguais; escaleno: três diferentes.",
+          "titulo": "Pelos lados"
+        },
+        {
+          "exemplo": "45°, 45° e 90° → retângulo",
+          "texto": "Acutângulo: todos menores que 90°; retângulo: um de 90°; obtusângulo: um maior que 90°.",
+          "titulo": "Pelos ângulos"
+        },
+        {
+          "exemplo": "dois lados iguais + um ângulo de 90° → isósceles e retângulo",
+          "texto": "Uma característica de cada grupo pode aparecer ao mesmo tempo.",
+          "titulo": "Classificação completa"
+        }
+      ],
+      "modelo": "comparacao",
+      "papel": "explicacao",
+      "tipo": "esquema",
+      "titulo": "Quadro de consulta"
+    },
+    {
+      "id": "c6",
+      "papel": "armadilha",
+      "texto": "Erro comum: marcar 'Não é possível comparar' ou 'Todos são iguais'. Parece plausível porque o enunciado dá só lados (ou só ângulos) e nenhuma medida do outro tipo pode ser calculada. Está errado porque a relação entre lado e ângulo oposto garante a ordem sem calcular medidas, e medidas diferentes impedem a igualdade. O raciocínio correto é ordenar as medidas dadas e transferir a mesma ordem para os elementos opostos.",
+      "tipo": "texto",
+      "titulo": "Cuidado com esta armadilha"
+    }
+  ],
+  "editadaPor": "agente",
+  "materia": "mat",
+  "status": "publicada",
+  "titulo": "Compare lados e ângulos opostos",
+  "versao": 1
+}

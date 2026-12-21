@@ -1,14 +1,26 @@
 // Verifica automaticamente as regras mecânicas dos contratos dos agentes.
 // Uso:
-//   node tests/validar-questoes.js           → todas as questões do banco
-//   node tests/validar-questoes.js 3         → item 3 da ordem de revisão
-//   node tests/validar-questoes.js <código>  → uma questão (código do banco ou chave antiga)
+//   node tests/validar-questoes.js                       → todas as questões do banco
+//   node tests/validar-questoes.js mat-3                 → item 3 de Matemática (agents/ordem-revisao.md)
+//   node tests/validar-questoes.js mat                   → uma matéria
+//   node tests/validar-questoes.js <código>              → uma questão (código do banco ou chave antiga)
+//   node tests/validar-questoes.js --proposta <arquivo>  → o banco com a proposta aplicada; confere o formato
+//                                                          da proposta e valida as questões que ela toca
 // Termina com código 1 se houver ERRO. AVISO aponta o que ainda não segue os contratos,
 // mas não bloqueia (por exemplo, Aprender ainda sem microquestão).
-const { load, select } = require("./lib/carregar.js");
+const { load, select, propostaDosArgumentos } = require("./lib/carregar.js");
+// Primeiro argumento que não é opção nem valor de opção.
+const alvoDosArgumentos = (args) => args.find((arg, index) => !arg.startsWith("--") && !["--proposta", "--larguras"].includes(args[index - 1]));
 
-const data = load();
-const { titulo, questoes } = select(data, process.argv[2]);
+const args = process.argv.slice(2);
+const arquivoProposta = propostaDosArgumentos(args);
+const data = load({ proposta: arquivoProposta });
+const { titulo, questoes } = select(data, alvoDosArgumentos(args));
+
+// Formato da proposta (códigos, mapa, campos de controle), antes das regras de cada questão.
+const formatErrors = arquivoProposta
+  ? require("./lib/proposta.js").conferir(require("./lib/banco.js").documentos(), data.proposta, { forcar: args.includes("--forcar") })
+  : [];
 const norm = (text) => String(text ?? "").normalize("NFC").replace(/\s+/g, " ").trim();
 const bare = (text) => norm(text).replace(/[\s.,:;]/g, "").toLowerCase();
 const same = (text) => norm(text).toLowerCase();
@@ -20,7 +32,7 @@ const keyCount = new Map();
 data.perguntas.forEach((question) => keyCount.set(data.storageKey(question), (keyCount.get(data.storageKey(question)) || 0) + 1));
 
 const report = [];
-let errors = 0;
+let errors = formatErrors.length;
 let warnings = 0;
 const stats = { micro: 0, armadilha: 0, resolucao: 0 };
 
@@ -105,6 +117,7 @@ for (const question of questoes) {
 }
 
 console.log(titulo);
+formatErrors.forEach((message) => console.log(`ERRO  proposta: ${message}`));
 console.log(`Questões verificadas: ${questoes.length} | com microquestão: ${stats.micro} | com armadilha: ${stats.armadilha} | com resolução: ${stats.resolucao}`);
 for (const { key, erro, aviso } of report) {
   console.log(`\n• ${String(key).slice(0, 90)}`);

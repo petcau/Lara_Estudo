@@ -1,0 +1,106 @@
+{
+  "assunto": "mat025",
+  "atualizadaEm": "2026-12-21T18:45:06.123Z",
+  "cards": [
+    {
+      "apoio": {
+        "figura": {
+          "origem": "modelo",
+          "tipo": "volume-capacidade"
+        }
+      },
+      "destaque": "V = a × a × a; 1 cm³ = 1 mL",
+      "id": "c1",
+      "papel": "ideia",
+      "texto": "Um cubo de aresta interna a, em cm, é preenchido por a × a × a cubinhos de 1 cm³, e em cada cubinho cabe 1 mL. Assim, o volume é V = a × a × a, em cm³, e a capacidade em mL tem o mesmo número. A contagem funciona porque cada camada tem a fileiras de a cubinhos, e há a camadas empilhadas. Já 1 mL é exatamente o que cabe em um cubinho de 1 cm de aresta, e essa troca vale em recipientes de qualquer formato. Nos prefixos, mili é a milésima parte, então 1.000 mL formam 1 L. O centímetro é a centésima parte do metro e o decímetro, a décima parte. Por exemplo, um cubo de aresta interna 2 cm tem 2 × 2 × 2 = 8 cubinhos, ou 8 cm³, e nele cabem 8 mL.",
+      "tipo": "texto",
+      "titulo": "A ideia que você precisa"
+    },
+    {
+      "alternativas": {
+        "A": "4 mL",
+        "B": "12 mL",
+        "C": "16 mL",
+        "D": "64 mL"
+      },
+      "correta": "D",
+      "feedbackCorreto": "Correto: cada camada tem 4 × 4 = 16 cubinhos de 1 cm³. Com 4 camadas, são 16 × 4 = 64 cubinhos, ou 64 cm³. Como cabe 1 mL em cada cm³, a capacidade é 64 mL.",
+      "feedbackErro": "Conte em etapas: quantos cubinhos de 1 cm³ há em uma fileira, em uma camada e em todas as camadas? Multiplique as três dimensões, sem somá-las. Depois use 1 cm³ = 1 mL.",
+      "id": "c2",
+      "papel": "pratica",
+      "pergunta": "Uma forminha de gelo em formato de cubo tem aresta interna de 4 cm. Quantos mililitros cabem nela?",
+      "tipo": "questao",
+      "titulo": "Teste a ideia"
+    },
+    {
+      "id": "c3",
+      "itens": [
+        {
+          "titulo": "Meça a aresta em cm"
+        },
+        {
+          "titulo": "Conte os cubinhos"
+        },
+        {
+          "titulo": "Troque cm³ por mL"
+        },
+        {
+          "titulo": "Compare com o litro"
+        }
+      ],
+      "modelo": "etapas",
+      "papel": "explicacao",
+      "texto": "Capacidade é quanto cabe dentro de um recipiente. Para compará-la com um volume, conte quantos cubinhos de medida conhecida preenchem o espaço interno.",
+      "tipo": "esquema",
+      "titulo": "Caminho do raciocínio"
+    },
+    {
+      "id": "c4",
+      "papel": "explicacao",
+      "texto": "Escreva a capacidade em mililitros e troque cada mL por um cubinho de 1 cm³. Imagine esses cubinhos formando um cubo e descubra quantos ficam em cada aresta. Por fim, compare o volume desse cubo com as alternativas. Se as unidades forem diferentes, use os prefixos para escrever os comprimentos na mesma unidade.",
+      "tipo": "texto",
+      "titulo": "Estratégia"
+    },
+    {
+      "id": "c5",
+      "itens": [
+        {
+          "exemplo": "5 × 4 × 3 → 60 cm³",
+          "texto": "Volume = comprimento × largura × altura.",
+          "titulo": "Bloco retangular"
+        },
+        {
+          "exemplo": "aresta 3 cm → 27 cm³",
+          "texto": "As três dimensões são iguais: volume = aresta³.",
+          "titulo": "Cubo"
+        },
+        {
+          "exemplo": "5 dm³ → 5 L",
+          "texto": "1 L corresponde exatamente a 1 dm³.",
+          "titulo": "Litro e decímetro"
+        },
+        {
+          "exemplo": "20 000 cm³ → 20 L",
+          "texto": "1 L = 1000 cm³ e 1 m³ = 1000 L.",
+          "titulo": "Conversões"
+        }
+      ],
+      "modelo": "comparacao",
+      "papel": "explicacao",
+      "tipo": "esquema",
+      "titulo": "Quadro de consulta"
+    },
+    {
+      "id": "c6",
+      "papel": "armadilha",
+      "texto": "O erro: achar que um cubo de aresta 5 cm é preenchido por 5 cubinhos de 1 cm³, ou seja, que seu volume é 5 cm³. Parece plausível porque a aresta tem mesmo 5 cm, e o número da medida parece passar direto para o volume. Está errado porque 5 cubinhos formam só uma fileira, e o cubo também tem largura e altura. O raciocínio correto é multiplicar as três dimensões: 5 × 5 × 5 = 125, portanto o volume é 125 cm³.",
+      "tipo": "texto",
+      "titulo": "Cuidado com esta armadilha"
+    }
+  ],
+  "editadaPor": "agente",
+  "materia": "mat",
+  "status": "publicada",
+  "titulo": "Conte cubinhos para ligar volume e capacidade",
+  "versao": 1
+}

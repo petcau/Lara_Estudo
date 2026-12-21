@@ -1,0 +1,161 @@
+{
+  "area": "Redação",
+  "ativo": true,
+  "itens": {
+    "red001": {
+      "ativo": true,
+      "nome": "Ortografia e acentuação",
+      "oficial": false,
+      "ordem": 1,
+      "pai": "red95012300",
+      "tipo": "assunto"
+    },
+    "red002": {
+      "ativo": true,
+      "nome": "Concordância e regência",
+      "oficial": false,
+      "ordem": 2,
+      "pai": "red95012300",
+      "tipo": "assunto"
+    },
+    "red003": {
+      "ativo": true,
+      "nome": "Pontuação",
+      "oficial": false,
+      "ordem": 3,
+      "pai": "red95012300",
+      "tipo": "assunto"
+    },
+    "red004": {
+      "ativo": true,
+      "nome": "Construção das frases",
+      "oficial": false,
+      "ordem": 4,
+      "pai": "red95012300",
+      "tipo": "assunto"
+    },
+    "red005": {
+      "ativo": true,
+      "nome": "Leitura do tema",
+      "oficial": false,
+      "ordem": 1,
+      "pai": "red00843697",
+      "tipo": "assunto"
+    },
+    "red006": {
+      "ativo": true,
+      "nome": "Estrutura dissertativo-argumentativa",
+      "oficial": false,
+      "ordem": 2,
+      "pai": "red00843697",
+      "tipo": "assunto"
+    },
+    "red007": {
+      "ativo": true,
+      "nome": "Repertório sociocultural",
+      "oficial": false,
+      "ordem": 3,
+      "pai": "red00843697",
+      "tipo": "assunto"
+    },
+    "red008": {
+      "ativo": true,
+      "nome": "Tese",
+      "oficial": false,
+      "ordem": 1,
+      "pai": "red89543046",
+      "tipo": "assunto"
+    },
+    "red00843697": {
+      "ativo": true,
+      "nome": "Compreender a proposta de redação e aplicar conceitos das várias áreas de conhecimento para desenvolver o tema, dentro dos limites estruturais do texto dissertativo-argumentativo em prosa",
+      "oficial": true,
+      "ordem": 2,
+      "pai": "red31135007",
+      "tipo": "conteudo"
+    },
+    "red009": {
+      "ativo": true,
+      "nome": "Seleção de argumentos",
+      "oficial": false,
+      "ordem": 2,
+      "pai": "red89543046",
+      "tipo": "assunto"
+    },
+    "red010": {
+      "ativo": true,
+      "nome": "Projeto de texto",
+      "oficial": false,
+      "ordem": 3,
+      "pai": "red89543046",
+      "tipo": "assunto"
+    },
+    "red011": {
+      "ativo": true,
+      "nome": "Conectivos",
+      "oficial": false,
+      "ordem": 1,
+      "pai": "red26344736",
+      "tipo": "assunto"
+    },
+    "red012": {
+      "ativo": true,
+      "nome": "Ligação entre parágrafos",
+      "oficial": false,
+      "ordem": 2,
+      "pai": "red26344736",
+      "tipo": "assunto"
+    },
+    "red013": {
+      "ativo": true,
+      "nome": "Agente, ação, meio, finalidade e detalhamento",
+      "oficial": false,
+      "ordem": 1,
+      "pai": "red12445816",
+      "tipo": "assunto"
+    },
+    "red12445816": {
+      "ativo": true,
+      "nome": "Elaborar proposta de intervenção para o problema abordado, respeitando os direitos humanos",
+      "oficial": true,
+      "ordem": 5,
+      "pai": "red31135007",
+      "tipo": "conteudo"
+    },
+    "red26344736": {
+      "ativo": true,
+      "nome": "Demonstrar conhecimento dos mecanismos linguísticos necessários para a construção da argumentação",
+      "oficial": true,
+      "ordem": 4,
+      "pai": "red31135007",
+      "tipo": "conteudo"
+    },
+    "red31135007": {
+      "ativo": true,
+      "nome": "Prova de Redação: competências avaliadas",
+      "oficial": true,
+      "ordem": 1,
+      "pai": "red",
+      "tipo": "capitulo"
+    },
+    "red89543046": {
+      "ativo": true,
+      "nome": "Selecionar, relacionar, organizar e interpretar informações, fatos, opiniões e argumentos em defesa de um ponto de vista",
+      "oficial": true,
+      "ordem": 3,
+      "pai": "red31135007",
+      "tipo": "conteudo"
+    },
+    "red95012300": {
+      "ativo": true,
+      "nome": "Demonstrar domínio da modalidade escrita formal da língua portuguesa",
+      "oficial": true,
+      "ordem": 1,
+      "pai": "red31135007",
+      "tipo": "conteudo"
+    }
+  },
+  "matriz": "Inep 2026",
+  "nome": "Redação",
+  "ordem": 8
+}

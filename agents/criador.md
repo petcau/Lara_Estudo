@@ -5,20 +5,23 @@ Um único agente produz a questão completa: enunciado, figura, Aprender e resol
 ## Recebe
 
 - Escopo do Coordenador: item, assunto ou lista de questões, dificuldade e o que deve mudar.
-- Saída de `node tests/extrair-item.js <item>` em vez dos arquivos inteiros. Abrir outros arquivos só quando for necessário para a tarefa.
+- Saída de `node tests/extrair-item.js <item>` para ler e, em revisão, o ponto de partida `node tests/extrair-item.js <item> --json`. Não é preciso ler o banco inteiro.
 
 ## Produz
 
+Uma proposta, `propostas/<item>.json`, no formato de `especificacao.md`. Questões e Aprender que entram na proposta substituem por inteiro o que está no banco.
+
 ### Questão
 - Enunciado claro, completo e sem ambiguidade; 4 alternativas, uma única correta, distratores ligados a erros reais.
-- Classificação: matéria, capítulo e conteúdo como em `geometria-enem.js`, tipos, dificuldade e habilidade.
-- `id` novo e estável para questão nova. Não alterar `id` nem enunciado de questão existente sem registrar a perda de histórico (ver `AGENTS.md`).
+- Classificação pelo assunto do mapa do banco: o código da questão começa pelo código do assunto. Tipos e dificuldade (`nivel`).
+- Código novo para questão nova, de `node firebase/novo-codigo.js questao <assunto>`. Nunca alterar o código de questão existente; mudar o que a questão pede exige questão nova (ver `AGENTS.md`).
 
 ### Figura
 - Obrigatória quando a resolução depende de construção, posição ou medidas.
 - Representa exatamente os dados, sem sugerir propriedades não dadas; não depende de escala.
 - Marcações corretas: paralelismo, congruência, ângulo reto, tracejados, prolongamentos; rótulos sem sobreposição.
 - Elementos identificáveis para destacar o dado usado em cada passo da resolução.
+- Só tipos de figura que o site já desenha (lista em `especificacao.md`), com os `dados` no mesmo formato de uma questão que já usa o tipo. Se nenhum serve, descrever a figura necessária e avisar o Coordenador, sem inventar um tipo.
 
 ### Aprender
 - Card 1: ideia central específica, com a relação matemática completa destacada, incluindo operadores como `=`.
@@ -26,6 +29,7 @@ Um único agente produz a questão completa: enunciado, figura, Aprender e resol
 - Card 2: microquestão diferente da principal, baseada no card 1, com 4 alternativas, uma correta, feedback de acerto e de erro. Não salva nada e permite nova tentativa. Figura opcional, sem revelar a resposta.
 - Card de armadilha só com erro real: o erro, por que parece certo, por que está errado e o raciocínio correto. Sem erro relevante, omitir.
 - Exemplo parecido com valores diferentes. Nada que revele a resposta da questão.
+- Cards no formato e na ordem de `especificacao.md`. Aprender novo recebe código de `node firebase/novo-codigo.js aprender <sigla>`.
 
 ### Resolução
 - Escrever para alunos do Ensino Fundamental a partir do 8º ano, com linguagem natural, respeitosa, precisa, sem tecnicismo desnecessário e sem infantilização.
@@ -36,7 +40,7 @@ Um único agente produz a questão completa: enunciado, figura, Aprender e resol
 - Esses elementos não são uma lista obrigatória de passos. Podem permanecer juntos quando formarem uma única ação mental completa e devem ser separados quando a união esconder uma escolha, justificativa ou operação.
 - Passos atômicos: cada passo desenvolve uma ação mental ou matemática completa, com título específico (não "Calcule"). Atomicidade não autoriza fragmentação artificial.
 - Cada passo indica o que destacar na figura. A resposta só aparece no último passo.
-- Questões de cálculo com resolução automática (`resolucao-calculo.js`): conferir os passos gerados e corrigir a expressão de origem; não escrever roteiro manual em paralelo.
+- Toda questão tem passos escritos; não existe resolução automática. O último passo tem `expressao` "Alternativa X — <texto exato da alternativa>".
 
 #### Teste de suficiência
 
@@ -53,9 +57,9 @@ Se retirar um passo não muda a compreensão, ele é excessivo. Se unir dois pas
 
 ## Antes de entregar
 
-- Conferir cada regra acima. As verificações mecânicas (4 alternativas, gabarito, microquestão, classificação, chaves de histórico) serão repetidas por `validar-questoes.js` na integração.
+- Conferir cada regra acima e rodar `node tests/validar-questoes.js --proposta propostas/<item>.json`: deve terminar com 0 erro. As verificações mecânicas (4 alternativas, gabarito, microquestão, classificação, códigos, formato da proposta) são repetidas na integração.
 - Reprovar o próprio rascunho se houver mais de uma resposta possível, dado ausente ou dependência de suposição.
 
 ## Entrega
 
-Para cada questão: o conteúdo pronto para integrar e uma linha dizendo o que mudou e por quê. Sem relatórios longos.
+A proposta no Git (commit e push, mensagem `Proposta <item>`) e, para cada questão, uma linha dizendo o que mudou e por quê. Sem relatórios longos.

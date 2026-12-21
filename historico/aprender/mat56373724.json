@@ -1,0 +1,101 @@
+{
+  "assunto": "mat019",
+  "atualizadaEm": "2026-12-21T18:45:06.128Z",
+  "cards": [
+    {
+      "apoio": {
+        "figura": {
+          "origem": "modelo",
+          "tipo": "poligono-angulos"
+        }
+      },
+      "destaque": "a_c = 360° ÷ n; aᵢ = 180° − a_c   (com a_c = aₑ)",
+      "id": "c1",
+      "papel": "ideia",
+      "texto": "Num polígono regular de n lados, os segmentos que ligam o centro aos vértices formam n ângulos centrais iguais, que juntos dão uma volta de 360°. Assim, cada ângulo central mede a_c = 360° ÷ n. Ele também é igual ao ângulo externo aₑ, porque os dois repartem a mesma volta em n partes. Já o ângulo interno aᵢ fica ao lado do externo, sobre a reta de um lado prolongado, então aᵢ = 180° − a_c. As medidas estão em graus, n é o número de lados, e as relações valem só para polígonos regulares. Por exemplo, num eneágono regular (n = 9), a_c = 360° ÷ 9 = 40° e o ângulo interno mede 180° − 40° = 140°. Também dá para voltar: se a_c = 40°, então n = 360° ÷ 40° = 9.",
+      "tipo": "texto",
+      "titulo": "A ideia que você precisa"
+    },
+    {
+      "alternativas": {
+        "A": "36°",
+        "B": "40°",
+        "C": "45°",
+        "D": "135°"
+      },
+      "correta": "C",
+      "feedbackCorreto": "Correto: os 8 ângulos centrais são iguais e completam 360°, logo a_c = 360° ÷ 8 = 45°.",
+      "feedbackErro": "O ângulo central divide a volta completa de 360° pelo número de lados: 360° ÷ 8. Observe que 135° é o ângulo interno (180° − 45°), não o central.",
+      "id": "c2",
+      "papel": "pratica",
+      "pergunta": "Qual é a medida do ângulo central de um octógono regular (8 lados)?",
+      "tipo": "questao",
+      "titulo": "Teste a ideia"
+    },
+    {
+      "id": "c3",
+      "itens": [
+        {
+          "titulo": "Some 360° ao redor do centro"
+        },
+        {
+          "titulo": "Divida por n para achar a_c"
+        },
+        {
+          "titulo": "Use aₑ = a_c se pedir interno"
+        },
+        {
+          "titulo": "Subtraia de 180° para o interno"
+        }
+      ],
+      "modelo": "etapas",
+      "papel": "explicacao",
+      "texto": "Os raios que ligam o centro de um polígono regular aos seus vértices dividem a volta completa em ângulos centrais iguais, que também se ligam diretamente aos ângulos externos e internos.",
+      "tipo": "esquema",
+      "titulo": "Caminho do raciocínio"
+    },
+    {
+      "id": "c4",
+      "papel": "explicacao",
+      "texto": "Se a pergunta der n e pedir o ângulo central, faça 360° ÷ n. Se der o ângulo central e pedir n, faça 360° ÷ a_c. Se der o ângulo central e pedir o ângulo interno, lembre que a_c = aₑ e calcule diretamente 180° − a_c.",
+      "tipo": "texto",
+      "titulo": "Estratégia"
+    },
+    {
+      "id": "c5",
+      "itens": [
+        {
+          "exemplo": "hexágono → 720°",
+          "texto": "S = (n − 2) × 180°, pois o polígono se divide em n − 2 triângulos.",
+          "titulo": "Soma dos internos"
+        },
+        {
+          "exemplo": "hexágono regular → 120°",
+          "texto": "Divida a soma interna por n.",
+          "titulo": "Cada interno regular"
+        },
+        {
+          "exemplo": "octógono regular → 45°",
+          "texto": "A soma é sempre 360°. No regular, cada externo mede 360° ÷ n.",
+          "titulo": "Ângulos externos"
+        }
+      ],
+      "modelo": "comparacao",
+      "papel": "explicacao",
+      "tipo": "esquema",
+      "titulo": "Quadro de consulta"
+    },
+    {
+      "id": "c6",
+      "papel": "armadilha",
+      "texto": "Erro comum: confundir ângulo central com ângulo interno do polígono regular. Parece plausível porque ambos caracterizam a abertura do polígono regular e aparecem juntos nos mesmos problemas. Está errado porque, no hexágono regular (6 lados), por exemplo, o ângulo central mede 360° ÷ 6 = 60°, enquanto o ângulo interno mede 180° − 60° = 120°; além disso, quanto maior n, menor fica o central e maior fica o interno. O raciocínio correto é usar a_c = 360° ÷ n para o central e 180° − a_c para o interno.",
+      "tipo": "texto",
+      "titulo": "Cuidado com esta armadilha"
+    }
+  ],
+  "editadaPor": "agente",
+  "materia": "mat",
+  "status": "publicada",
+  "titulo": "Reparta os 360° do centro entre os lados iguais",
+  "versao": 1
+}

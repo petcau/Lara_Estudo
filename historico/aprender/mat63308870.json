@@ -1,0 +1,106 @@
+{
+  "assunto": "mat017",
+  "atualizadaEm": "2026-12-21T18:45:06.121Z",
+  "cards": [
+    {
+      "apoio": {
+        "figura": {
+          "origem": "modelo",
+          "tipo": "triangulo-segmentos"
+        }
+      },
+      "destaque": "BM = MC = BC ÷ 2",
+      "id": "c1",
+      "papel": "ideia",
+      "texto": "Em um triângulo ABC, a mediana relativa ao lado BC é o segmento AM que liga o vértice A ao ponto médio M desse lado. Ponto médio é o ponto que divide o segmento em duas partes de mesma medida, BM e MC. Chamando cada parte de x, temos x + x = BC, ou seja, 2x = BC, e por isso cada parte é metade do lado. Todas as medidas ficam na mesma unidade, como cm ou m. A relação vale sempre que a linha citada é uma mediana ou que o enunciado diz que o ponto é médio. Por exemplo, se BC = 26 cm, então BM = MC = 26 ÷ 2 = 13 cm; confira: 13 + 13 = 26.",
+      "tipo": "texto",
+      "titulo": "A ideia que você precisa"
+    },
+    {
+      "alternativas": {
+        "A": "4,25 cm",
+        "B": "8,5 cm",
+        "C": "17 cm",
+        "D": "25,5 cm"
+      },
+      "correta": "C",
+      "feedbackCorreto": "Correto: MC = BM = 8,5 cm, então BC = BM + MC = 8,5 + 8,5 = 17 cm.",
+      "feedbackErro": "Use BM = MC = BC ÷ 2 no sentido inverso: se cada parte é metade do lado, o lado é a soma das duas partes iguais.",
+      "id": "c2",
+      "papel": "pratica",
+      "pergunta": "No triângulo ABC, M é o ponto médio de BC e BM = 8,5 cm. Quanto mede o lado BC?",
+      "tipo": "questao",
+      "titulo": "Teste a ideia"
+    },
+    {
+      "id": "c3",
+      "itens": [
+        {
+          "titulo": "Ache o ponto médio M"
+        },
+        {
+          "titulo": "Iguale BM e MC"
+        },
+        {
+          "titulo": "Escreva BM + MC = BC"
+        },
+        {
+          "titulo": "Divida por 2"
+        }
+      ],
+      "modelo": "etapas",
+      "papel": "explicacao",
+      "texto": "A mediana termina no ponto médio do lado oposto; por isso, as duas partes desse lado são iguais.",
+      "tipo": "esquema",
+      "titulo": "Caminho do raciocínio"
+    },
+    {
+      "id": "c4",
+      "papel": "explicacao",
+      "texto": "Localize o lado onde a mediana chega, anote sua medida total e lembre que ele fica dividido em duas partes iguais. Escreva x + x = lado, resolva e confira somando as duas partes.",
+      "tipo": "texto",
+      "titulo": "Estratégia"
+    },
+    {
+      "id": "c5",
+      "itens": [
+        {
+          "exemplo": "lado 12 cm → 6 cm + 6 cm",
+          "texto": "Parte de um vértice e chega ao ponto médio do lado oposto.",
+          "titulo": "Mediana"
+        },
+        {
+          "exemplo": "altura 8 cm e encontro de 90°",
+          "texto": "Parte de um vértice e encontra o lado oposto, ou seu prolongamento, formando 90°.",
+          "titulo": "Altura"
+        },
+        {
+          "exemplo": "80° vira 40° + 40°",
+          "texto": "Parte de um vértice e divide aquele ângulo em duas medidas iguais.",
+          "titulo": "Bissetriz"
+        },
+        {
+          "exemplo": "segmento 10 cm → 5 cm + 5 cm e 90°",
+          "texto": "Não precisa partir de vértice: corta um lado no ponto médio e forma 90°.",
+          "titulo": "Mediatriz"
+        }
+      ],
+      "modelo": "comparacao",
+      "papel": "explicacao",
+      "tipo": "esquema",
+      "titulo": "Quadro de consulta"
+    },
+    {
+      "id": "c6",
+      "papel": "armadilha",
+      "texto": "Erro comum: marcar a alternativa que repete a medida do lado inteiro, ou um par de medidas diferentes que somam o lado. Parece plausível porque esses valores 'fecham' com o total do enunciado. Está errado porque a mediana chega ao ponto médio, então as duas partes são iguais e cada uma é só metade do lado. O raciocínio correto é escrever x + x = lado e dividir o lado por 2.",
+      "tipo": "texto",
+      "titulo": "Cuidado com esta armadilha"
+    }
+  ],
+  "editadaPor": "agente",
+  "materia": "mat",
+  "status": "publicada",
+  "titulo": "Divida ao meio o lado em que a mediana chega",
+  "versao": 1
+}

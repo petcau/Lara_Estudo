@@ -1,0 +1,106 @@
+{
+  "assunto": "mat042",
+  "atualizadaEm": "2026-12-21T18:45:06.121Z",
+  "cards": [
+    {
+      "apoio": {
+        "figura": {
+          "origem": "modelo",
+          "tipo": "triangulo-congruencia"
+        }
+      },
+      "destaque": "letra do meio = elemento entre as vizinhas; Aₒ = ângulo oposto ao lado L",
+      "id": "c1",
+      "papel": "ideia",
+      "texto": "Cada sigla de congruência é lida na ordem em que os elementos aparecem ao percorrer o contorno do triângulo. L é um lado e A é um ângulo, cada um igual ao seu correspondente no outro triângulo. No contorno, lados e vértices se alternam; por isso, letras vizinhas são elementos que se tocam, e a letra do meio fica entre as duas vizinhas. O índice o, colado a um A, marca o ângulo do vértice que não pertence ao lado da sigla. A posição importa porque decide se só há um jeito de fechar o triângulo. Por exemplo, BC = 4 cm, AB = 5 cm e Â = 40°, nessa ordem no contorno, formam a sigla LLA. Esses dados não garantem congruência: há dois triângulos possíveis, com AC de cerca de 6,2 cm ou de cerca de 1,4 cm.",
+      "tipo": "texto",
+      "titulo": "A ideia que você precisa"
+    },
+    {
+      "alternativas": {
+        "A": "M̂",
+        "B": "N̂",
+        "C": "P̂",
+        "D": "Nenhum ângulo é oposto a um lado"
+      },
+      "correta": "C",
+      "feedbackCorreto": "Correto: o lado MN tem extremidades M e N; o único vértice fora dele é P, então P̂ é o ângulo oposto a MN.",
+      "feedbackErro": "M̂ e N̂ ficam nas extremidades de MN e tocam esse lado. O ângulo oposto está no vértice que não pertence ao lado.",
+      "id": "c2",
+      "papel": "pratica",
+      "pergunta": "No triângulo MNP, qual ângulo é oposto ao lado MN?",
+      "tipo": "questao",
+      "titulo": "Teste a ideia"
+    },
+    {
+      "id": "c3",
+      "itens": [
+        {
+          "titulo": "Nomeie os elementos"
+        },
+        {
+          "titulo": "Ordene no contorno"
+        },
+        {
+          "titulo": "Troque por L ou A"
+        },
+        {
+          "titulo": "Marque o oposto"
+        }
+      ],
+      "modelo": "etapas",
+      "papel": "explicacao",
+      "texto": "Cada caso de congruência é um código: as letras dizem quais elementos foram comparados e a ordem diz onde eles estão.",
+      "tipo": "esquema",
+      "titulo": "Caminho do raciocínio"
+    },
+    {
+      "id": "c4",
+      "papel": "explicacao",
+      "texto": "Dê nomes de vértices aos elementos citados (por exemplo, lado BC e ângulo B̂), coloque-os na ordem em que aparecem ao percorrer o contorno e troque cada um pela letra L ou A; use o índice o quando o ângulo não tocar o lado. Depois descarte as alternativas cuja quantidade de L e de A não bate com os dados e, entre as que sobram, escolha a que tem a mesma ordem.",
+      "tipo": "texto",
+      "titulo": "Estratégia"
+    },
+    {
+      "id": "c5",
+      "itens": [
+        {
+          "exemplo": "3, 4 e 5 cm nos dois triângulos → LLL",
+          "texto": "Os três lados de um triângulo são respectivamente iguais aos três lados do outro.",
+          "titulo": "LLL"
+        },
+        {
+          "exemplo": "5 cm, 60° e 7 cm nos dois → LAL",
+          "texto": "Dois lados e o ângulo compreendido entre eles são respectivamente iguais.",
+          "titulo": "LAL"
+        },
+        {
+          "exemplo": "45°, 8 cm e 70° nos dois → ALA",
+          "texto": "Um lado e os dois ângulos junto a ele são respectivamente iguais.",
+          "titulo": "ALA"
+        },
+        {
+          "exemplo": "6, 8 e 10 cm → mesma forma e tamanho",
+          "texto": "Mesma forma e mesmo tamanho; lados e ângulos correspondentes possuem medidas iguais.",
+          "titulo": "O que congruência garante"
+        }
+      ],
+      "modelo": "comparacao",
+      "papel": "explicacao",
+      "tipo": "esquema",
+      "titulo": "Quadro de consulta"
+    },
+    {
+      "id": "c6",
+      "papel": "armadilha",
+      "texto": "Erro comum: classificar apenas pela quantidade de lados e de ângulos. Parece plausível porque duas siglas diferentes podem ter as mesmas letras em quantidade. Está errado porque a posição muda o caso: com dois lados e um ângulo, o ângulo pode estar entre os lados ou fora deles, e só uma dessas posições é critério geral, como mostra o exemplo de LLA com dois triângulos possíveis. O raciocínio correto é localizar cada elemento no contorno e escrever as letras exatamente nessa ordem.",
+      "tipo": "texto",
+      "titulo": "Cuidado com esta armadilha"
+    }
+  ],
+  "editadaPor": "agente",
+  "materia": "mat",
+  "status": "publicada",
+  "titulo": "Decodifique a sigla na ordem do contorno",
+  "versao": 1
+}

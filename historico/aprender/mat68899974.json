@@ -1,0 +1,106 @@
+{
+  "assunto": "mat017",
+  "atualizadaEm": "2026-12-21T18:45:06.122Z",
+  "cards": [
+    {
+      "apoio": {
+        "figura": {
+          "origem": "modelo",
+          "tipo": "triangulo-segmentos"
+        }
+      },
+      "destaque": "P está na mediatriz de BC exatamente quando PB = PC",
+      "id": "c1",
+      "papel": "ideia",
+      "texto": "A mediatriz de um segmento BC é a reta que passa pelo ponto médio M de BC e forma 90° com ele. Um ponto P está na mediatriz de BC exatamente quando PB = PC, isto é, quando fica à mesma distância de B e de C. Se P está na mediatriz, os triângulos PMB e PMC têm PM em comum, MB = MC e ângulos de 90° em M; pelo caso LAL, são congruentes, e então PB = PC. Se PB = PC, os mesmos triângulos são congruentes pelo caso LLL, e os ângulos em M, iguais e com soma 180°, medem 90° cada. Num triângulo, a relação mostra se um vértice está na mediatriz do lado oposto. Por exemplo, se PB = PC = 5 cm e BC = 6 cm, P está na mediatriz de BC.",
+      "tipo": "texto",
+      "titulo": "A ideia que você precisa"
+    },
+    {
+      "alternativas": {
+        "A": "3,5 cm",
+        "B": "14 cm",
+        "C": "Não é possível determinar",
+        "D": "7 cm"
+      },
+      "correta": "D",
+      "feedbackCorreto": "Correto: todo ponto da mediatriz é equidistante das extremidades, então PC = PB = 7 cm.",
+      "feedbackErro": "Use a relação P ∈ mediatriz de BC ⇔ PB = PC: a distância de P a C é igual à distância de P a B.",
+      "id": "c2",
+      "papel": "pratica",
+      "pergunta": "Um ponto P está na mediatriz do segmento BC e PB = 7 cm. Quanto mede PC?",
+      "tipo": "questao",
+      "titulo": "Teste a ideia"
+    },
+    {
+      "id": "c3",
+      "itens": [
+        {
+          "titulo": "Ache PB = PC"
+        },
+        {
+          "titulo": "Ponto na mediatriz"
+        },
+        {
+          "titulo": "Mediatriz passa por M"
+        },
+        {
+          "titulo": "Repita nos vértices"
+        }
+      ],
+      "modelo": "etapas",
+      "papel": "explicacao",
+      "texto": "Todo ponto equidistante de B e de C está na mediatriz de BC — e isso vale para o vértice oposto de um equilátero.",
+      "tipo": "esquema",
+      "titulo": "Caminho do raciocínio"
+    },
+    {
+      "id": "c4",
+      "papel": "explicacao",
+      "texto": "Escolha um vértice, por exemplo A, e o lado oposto BC. Verifique se A é equidistante de B e C e conclua por onde passa a mediatriz de BC. Depois compare essa reta com as definições de mediana, altura e bissetriz e repita o raciocínio nos outros vértices.",
+      "tipo": "texto",
+      "titulo": "Estratégia"
+    },
+    {
+      "id": "c5",
+      "itens": [
+        {
+          "exemplo": "lado 12 cm → 6 cm + 6 cm",
+          "texto": "Parte de um vértice e chega ao ponto médio do lado oposto.",
+          "titulo": "Mediana"
+        },
+        {
+          "exemplo": "altura 8 cm e encontro de 90°",
+          "texto": "Parte de um vértice e encontra o lado oposto, ou seu prolongamento, formando 90°.",
+          "titulo": "Altura"
+        },
+        {
+          "exemplo": "80° vira 40° + 40°",
+          "texto": "Parte de um vértice e divide aquele ângulo em duas medidas iguais.",
+          "titulo": "Bissetriz"
+        },
+        {
+          "exemplo": "segmento 10 cm → 5 cm + 5 cm e 90°",
+          "texto": "Não precisa partir de vértice: corta um lado no ponto médio e forma 90°.",
+          "titulo": "Mediatriz"
+        }
+      ],
+      "modelo": "comparacao",
+      "papel": "explicacao",
+      "tipo": "esquema",
+      "titulo": "Quadro de consulta"
+    },
+    {
+      "id": "c6",
+      "papel": "armadilha",
+      "texto": "Erro comum: responder que esses segmentos nunca coincidem. Parece plausível porque têm nomes e definições diferentes, e num triângulo escaleno são de fato linhas distintas. Está errado porque nomes diferentes descrevem propriedades diferentes, e uma mesma reta pode ter várias propriedades ao mesmo tempo. O raciocínio correto é testar cada definição na reta que passa pelo vértice e pelo ponto médio do lado oposto.",
+      "tipo": "texto",
+      "titulo": "Cuidado com esta armadilha"
+    }
+  ],
+  "editadaPor": "agente",
+  "materia": "mat",
+  "status": "publicada",
+  "titulo": "Use a mediatriz para ver a simetria do equilátero",
+  "versao": 1
+}

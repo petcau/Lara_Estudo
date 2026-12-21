@@ -1,0 +1,101 @@
+{
+  "assunto": "mat028",
+  "atualizadaEm": "2026-12-21T18:45:06.125Z",
+  "cards": [
+    {
+      "apoio": {
+        "figura": {
+          "origem": "modelo",
+          "tipo": "quadrilatero-area"
+        }
+      },
+      "destaque": "A = b × h",
+      "id": "c1",
+      "papel": "ideia",
+      "texto": "A área de um retângulo é A = b × h, em que b é a base e h é a altura, dois lados vizinhos que formam ângulo reto. A área diz quantos quadrados de 1 unidade de lado cobrem a superfície. Se b e h medem números inteiros de metros, cada fileira tem b quadrados de 1 m² e há h fileiras, num total de b × h quadrados. A fórmula também vale para medidas decimais e para o quadrado. Deixe as duas medidas na mesma unidade, pois m × m = m² e cm × cm = cm². Por exemplo, um pátio retangular de 9 m por 4 m tem 4 fileiras com 9 quadrados de 1 m², ou seja, 9 m × 4 m = 36 m².",
+      "tipo": "texto",
+      "titulo": "A ideia que você precisa"
+    },
+    {
+      "alternativas": {
+        "A": "10 m²",
+        "B": "20 m²",
+        "C": "21 m²",
+        "D": "42 m²"
+      },
+      "correta": "C",
+      "feedbackCorreto": "Correto: são 3 fileiras com 7 quadrados de 1 m² cada, portanto 7 m × 3 m = 21 m².",
+      "feedbackErro": "Conte os quadrados de 1 m²: são 3 fileiras com 7 em cada uma. Multiplique os dois lados uma única vez; não some lados e não dobre o produto.",
+      "id": "c2",
+      "papel": "pratica",
+      "pergunta": "O piso retangular de um quarto mede 7 m por 3 m. Qual é a área desse piso?",
+      "tipo": "questao",
+      "titulo": "Teste a ideia"
+    },
+    {
+      "id": "c3",
+      "itens": [
+        {
+          "titulo": "Ache os dois lados"
+        },
+        {
+          "titulo": "Iguale as unidades"
+        },
+        {
+          "titulo": "Multiplique os lados"
+        },
+        {
+          "titulo": "Escreva a unidade²"
+        }
+      ],
+      "modelo": "etapas",
+      "papel": "explicacao",
+      "texto": "A área de um retângulo é o número de quadrados unitários que cobrem toda a sua superfície.",
+      "tipo": "esquema",
+      "titulo": "Caminho do raciocínio"
+    },
+    {
+      "id": "c4",
+      "papel": "explicacao",
+      "texto": "Verifique se a pergunta é sobre superfície (área) ou sobre contorno (perímetro). Para a área, coloque dois lados vizinhos na mesma unidade, multiplique-os uma única vez e escreva a unidade ao quadrado.",
+      "tipo": "texto",
+      "titulo": "Estratégia"
+    },
+    {
+      "id": "c5",
+      "itens": [
+        {
+          "exemplo": "8 × 5 → 40 cm²",
+          "texto": "Área = base × altura.",
+          "titulo": "Retângulo"
+        },
+        {
+          "exemplo": "10 × 4 → 40 cm²",
+          "texto": "Também usa base × altura perpendicular; o lado inclinado não é a altura.",
+          "titulo": "Paralelogramo"
+        },
+        {
+          "exemplo": "b = 10 e h = 4 → ambos têm 40 cm²",
+          "texto": "Retângulo e paralelogramo com base e altura iguais possuem a mesma área.",
+          "titulo": "Mesma base e altura"
+        }
+      ],
+      "modelo": "comparacao",
+      "papel": "explicacao",
+      "tipo": "esquema",
+      "titulo": "Quadro de consulta"
+    },
+    {
+      "id": "c6",
+      "papel": "armadilha",
+      "texto": "Erro comum: trocar a área pelo perímetro. No pátio do exemplo, seria somar os quatro lados, 9 m + 4 m + 9 m + 4 m = 26 m, e responder 26 m². Parece plausível porque as duas contas usam as mesmas medidas do retângulo. Está errado porque somar os lados mede o contorno, que é um comprimento, e trocar m por m² no fim não transforma esse comprimento em superfície. O raciocínio correto é contar os quadrados que cobrem a superfície, multiplicando os lados: 9 m × 4 m = 36 m².",
+      "tipo": "texto",
+      "titulo": "Cuidado com esta armadilha"
+    }
+  ],
+  "editadaPor": "agente",
+  "materia": "mat",
+  "status": "publicada",
+  "titulo": "Meça a superfície de um retângulo",
+  "versao": 1
+}

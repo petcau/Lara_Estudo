@@ -1,0 +1,106 @@
+{
+  "assunto": "mat017",
+  "atualizadaEm": "2026-12-21T18:45:06.127Z",
+  "cards": [
+    {
+      "apoio": {
+        "figura": {
+          "origem": "modelo",
+          "tipo": "triangulo-centros"
+        }
+      },
+      "destaque": "R = 2r, então r = R ÷ 2",
+      "id": "c1",
+      "papel": "ideia",
+      "texto": "Num triângulo equilátero, um mesmo ponto O é o centro da circunferência circunscrita, que passa pelos três vértices, e da inscrita, que toca os três lados por dentro. O raio R da circunscrita vai de O até um vértice, e o raio r da inscrita vai de O até o ponto médio de um lado. Vale R = 2r. Funciona porque a mediana que sai de um vértice, que no equilátero também é altura, passa por O, que é o baricentro. O baricentro divide a mediana em duas partes, e a do lado do vértice tem o dobro da outra. A parte maior é R e a menor é r. A relação vale só no equilátero, com R e r na mesma unidade. Por exemplo, se R = 10 cm, então r = 10 ÷ 2 = 5 cm.",
+      "tipo": "texto",
+      "titulo": "A ideia que você precisa"
+    },
+    {
+      "alternativas": {
+        "A": "3,5 cm",
+        "B": "7 cm",
+        "C": "14 cm",
+        "D": "21 cm"
+      },
+      "correta": "C",
+      "feedbackCorreto": "Correto: R = 2r = 2 × 7 = 14 cm.",
+      "feedbackErro": "O raio da circunscrita é o maior: R = 2r. 3,5 cm divide em vez de multiplicar, e 21 cm é a altura inteira, R + r.",
+      "id": "c2",
+      "papel": "pratica",
+      "pergunta": "Em um triângulo equilátero, o raio da circunferência inscrita mede 7 cm. Quanto mede o raio da circunscrita?",
+      "tipo": "questao",
+      "titulo": "Teste a ideia"
+    },
+    {
+      "id": "c3",
+      "itens": [
+        {
+          "titulo": "Identifique R e r"
+        },
+        {
+          "titulo": "Escreva R = 2r"
+        },
+        {
+          "titulo": "Substitua"
+        },
+        {
+          "titulo": "Confira"
+        }
+      ],
+      "modelo": "etapas",
+      "papel": "explicacao",
+      "texto": "No equilátero, as circunferências inscrita e circunscrita têm o mesmo centro, e o raio maior é o dobro do menor.",
+      "tipo": "esquema",
+      "titulo": "Caminho do raciocínio"
+    },
+    {
+      "id": "c4",
+      "papel": "explicacao",
+      "texto": "Identifique qual raio foi dado (do centro ao vértice é R; do centro ao lado é r), escreva R = 2r e isole o raio pedido.",
+      "tipo": "texto",
+      "titulo": "Estratégia"
+    },
+    {
+      "id": "c5",
+      "itens": [
+        {
+          "exemplo": "mediana 18 cm → 12 cm + 6 cm",
+          "texto": "Encontro das medianas. É o centro de equilíbrio e divide cada mediana na razão 2:1.",
+          "titulo": "Baricentro"
+        },
+        {
+          "exemplo": "cada altura forma 90° com o lado oposto; as três se cruzam no ortocentro",
+          "texto": "Encontro das alturas ou de seus prolongamentos.",
+          "titulo": "Ortocentro"
+        },
+        {
+          "exemplo": "ângulo 70° → 35° + 35°",
+          "texto": "Encontro das bissetrizes. Fica à mesma distância dos lados e centra a circunferência inscrita.",
+          "titulo": "Incentro"
+        },
+        {
+          "exemplo": "raio 5 cm → 5 cm até cada vértice",
+          "texto": "Encontro das mediatrizes. Fica à mesma distância dos vértices e centra a circunferência circunscrita.",
+          "titulo": "Circuncentro"
+        }
+      ],
+      "modelo": "comparacao",
+      "papel": "explicacao",
+      "tipo": "esquema",
+      "titulo": "Quadro de consulta"
+    },
+    {
+      "id": "c6",
+      "papel": "armadilha",
+      "texto": "Erro comum: multiplicar o raio dado por 2 quando o pedido é o raio menor. Parece plausível porque a relação R = 2r tem um 'vezes 2' bem visível. Está errado porque, sendo R o raio maior, o raio da inscrita tem de ser menor que ele. O raciocínio correto é substituir o valor de R em R = 2r e dividir por 2.",
+      "tipo": "texto",
+      "titulo": "Cuidado com esta armadilha"
+    }
+  ],
+  "editadaPor": "agente",
+  "materia": "mat",
+  "status": "publicada",
+  "titulo": "Relacione os raios do equilátero",
+  "versao": 1
+}

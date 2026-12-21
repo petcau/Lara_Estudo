@@ -1,0 +1,106 @@
+{
+  "assunto": "mat017",
+  "atualizadaEm": "2026-12-21T18:45:06.127Z",
+  "cards": [
+    {
+      "apoio": {
+        "figura": {
+          "origem": "modelo",
+          "tipo": "triangulo-centros"
+        }
+      },
+      "destaque": "d(I, AB) = d(I, BC) = d(I, CA) = r",
+      "id": "c1",
+      "papel": "ideia",
+      "texto": "O incentro I é o ponto onde se cruzam as três bissetrizes internas do triângulo ABC. Ele fica à mesma distância dos três lados, e essa distância comum é o raio r da circunferência desenhada dentro do triângulo, tocando os lados. A distância de I ao lado AB, escrita d(I, AB), é medida pelo segmento perpendicular ao lado, na unidade de comprimento do problema. Isso funciona porque cada ponto de uma bissetriz fica à mesma distância dos dois lados daquele ângulo, e I está nas três bissetrizes. Quando duas dessas distâncias vêm como expressões, igualá-las gera uma equação em x. Por exemplo, se as distâncias são 3x + 1 e 25 cm, então 3x + 1 = 25, 3x = 24 e x = 8; confira: 3 · 8 + 1 = 25.",
+      "tipo": "texto",
+      "titulo": "A ideia que você precisa"
+    },
+    {
+      "alternativas": {
+        "A": "4",
+        "B": "9",
+        "C": "12",
+        "D": "36"
+      },
+      "correta": "A",
+      "feedbackCorreto": "Correto: as distâncias aos lados são iguais, então 3x = 12 e x = 12 ÷ 3 = 4.",
+      "feedbackErro": "Iguale as duas distâncias aos lados (3x = 12) e divida pelo coeficiente de x. Não subtraia 3 nem multiplique por 3.",
+      "id": "c2",
+      "papel": "pratica",
+      "pergunta": "I é o incentro de ABC. A distância de I ao lado AB é 3x e a distância de I ao lado BC é 12 cm. Quanto vale x?",
+      "tipo": "questao",
+      "titulo": "Teste a ideia"
+    },
+    {
+      "id": "c3",
+      "itens": [
+        {
+          "titulo": "Reconheça o incentro I"
+        },
+        {
+          "titulo": "Distâncias perpendiculares"
+        },
+        {
+          "titulo": "Iguale as distâncias"
+        },
+        {
+          "titulo": "Resolva e confira"
+        }
+      ],
+      "modelo": "etapas",
+      "papel": "explicacao",
+      "texto": "O incentro está em todas as bissetrizes internas e, por isso, fica à mesma distância dos três lados.",
+      "tipo": "esquema",
+      "titulo": "Caminho do raciocínio"
+    },
+    {
+      "id": "c4",
+      "papel": "explicacao",
+      "texto": "Confirme que as distâncias citadas são do incentro aos lados, escreva a igualdade, isole x com a operação inversa correta e confira substituindo.",
+      "tipo": "texto",
+      "titulo": "Estratégia"
+    },
+    {
+      "id": "c5",
+      "itens": [
+        {
+          "exemplo": "mediana 18 cm → 12 cm + 6 cm",
+          "texto": "Encontro das medianas. É o centro de equilíbrio e divide cada mediana na razão 2:1.",
+          "titulo": "Baricentro"
+        },
+        {
+          "exemplo": "cada altura forma 90° com o lado oposto; as três se cruzam no ortocentro",
+          "texto": "Encontro das alturas ou de seus prolongamentos.",
+          "titulo": "Ortocentro"
+        },
+        {
+          "exemplo": "ângulo 70° → 35° + 35°",
+          "texto": "Encontro das bissetrizes. Fica à mesma distância dos lados e centra a circunferência inscrita.",
+          "titulo": "Incentro"
+        },
+        {
+          "exemplo": "raio 5 cm → 5 cm até cada vértice",
+          "texto": "Encontro das mediatrizes. Fica à mesma distância dos vértices e centra a circunferência circunscrita.",
+          "titulo": "Circuncentro"
+        }
+      ],
+      "modelo": "comparacao",
+      "papel": "explicacao",
+      "tipo": "esquema",
+      "titulo": "Quadro de consulta"
+    },
+    {
+      "id": "c6",
+      "papel": "armadilha",
+      "texto": "Erro comum: ao isolar x em x + 4 = 10, somar 4 ao outro membro em vez de subtrair. Parece plausível porque o '+4' parece apenas 'mudar de lado' com o mesmo sinal. Está errado porque, para desfazer uma soma, subtrai-se o mesmo número dos dois membros. O raciocínio correto é aplicar a operação inversa e conferir substituindo x na expressão original.",
+      "tipo": "texto",
+      "titulo": "Cuidado com esta armadilha"
+    }
+  ],
+  "editadaPor": "agente",
+  "materia": "mat",
+  "status": "publicada",
+  "titulo": "Iguale as distâncias do incentro aos lados",
+  "versao": 1
+}

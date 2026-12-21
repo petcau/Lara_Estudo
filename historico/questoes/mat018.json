@@ -1,0 +1,1924 @@
+{
+  "materia": "mat",
+  "questoes": {
+    "mat01812333": {
+      "alternativas": {
+        "A": "6 cm",
+        "B": "9 cm",
+        "C": "12 cm",
+        "D": "18 cm"
+      },
+      "aprender": "mat47373933",
+      "atualizadaEm": "2026-12-21T18:45:06.128Z",
+      "chavesAntigas": {
+        "desempenho": "geometry-material-65",
+        "prova": "geometry-material-65"
+      },
+      "correta": "B",
+      "editadaPor": "agente",
+      "enunciado": "A diagonal de um retângulo mede 18 cm. Quanto mede cada metade determinada pelo encontro das diagonais?",
+      "explicacao": "As diagonais do retângulo cortam-se ao meio: 18 ÷ 2 = 9 cm.",
+      "figura": {
+        "dados": {
+          "diagonal": "18 cm",
+          "metades": [
+            "x",
+            "x"
+          ]
+        },
+        "origem": "questao",
+        "tipo": "retangulo-diagonais"
+      },
+      "nivel": "Fácil",
+      "resolucao": [
+        {
+          "explicacao": "Os lados de cima e de baixo do retângulo são iguais e paralelos. Cada um forma, com o ponto de encontro das diagonais, um triângulo. Como esses lados são paralelos, os ângulos nas pontas deles também são iguais. Os dois triângulos têm, então, as mesmas medidas; por isso, o ponto de encontro fica no meio de cada diagonal. Na figura, cada metade está indicada por x.",
+          "expressao": "partes da diagonal: x e x",
+          "foco": "x e x",
+          "titulo": "Reconheça as duas metades iguais"
+        },
+        {
+          "explicacao": "As duas metades juntas formam a diagonal de 18 cm: x + x = 18 cm, ou seja, 2x = 18 cm. Para encontrar uma delas, divida 18 cm por 2.",
+          "expressao": "x = 18 cm ÷ 2 = 9 cm",
+          "foco": "18 cm",
+          "titulo": "Reparta a diagonal ao meio"
+        },
+        {
+          "explicacao": "Juntando as duas metades, 9 cm + 9 cm = 18 cm, que é a diagonal inteira. Portanto, cada metade mede 9 cm.",
+          "expressao": "Alternativa B — 9 cm",
+          "foco": "9 cm",
+          "rotuloFigura": false,
+          "titulo": "Confira a soma e conclua"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Cálculos"
+      ],
+      "versao": 1
+    },
+    "mat01817627": {
+      "alternativas": {
+        "A": "Retângulo",
+        "B": "Losango",
+        "C": "Trapézio",
+        "D": "Deltoide"
+      },
+      "aprender": "mat42600118",
+      "atualizadaEm": "2026-12-21T18:45:06.122Z",
+      "chavesAntigas": {
+        "desempenho": "Geometria — 8º ano|||Capítulo 10 — Quadriláteros|||Quadriláteros: propriedades, classificação e áreas|||Qual quadrilátero possui quatro ângulos retos, sem exigir quatro lados iguais?",
+        "prova": "Qual quadrilátero possui quatro ângulos retos, sem exigir quatro lados iguais?"
+      },
+      "correta": "A",
+      "editadaPor": "agente",
+      "enunciado": "Qual quadrilátero possui quatro ângulos retos, sem exigir quatro lados iguais?",
+      "explicacao": "O retângulo possui quatro ângulos de 90° e lados opostos congruentes.",
+      "figura": {
+        "origem": "modelo",
+        "tipo": "quadrilatero-angulos"
+      },
+      "nivel": "Fácil",
+      "resolucao": [
+        {
+          "explicacao": "Ter quatro ângulos retos, isto é, de 90°, é obrigatório. Já os quatro lados iguais não são obrigatórios, mas também não são proibidos: os lados podem ser todos iguais ou não. Procuramos, então, o nome que depende só dos ângulos, como os que estão marcados na figura.",
+          "expressao": "obrigatório: 4 ângulos de 90°",
+          "foco": "90°",
+          "titulo": "Interprete a expressão “sem exigir”"
+        },
+        {
+          "explicacao": "O quadrilátero com quatro ângulos retos chama-se retângulo. O quadrado também é um retângulo, só que com os lados todos iguais. Losango e deltoide, a figura em forma de pipa, são nomes ligados a lados iguais, e trapézio é um nome ligado a lados paralelos. Nenhum dos três obriga os quatro ângulos a serem retos.",
+          "expressao": "Alternativa A — Retângulo",
+          "foco": "Retângulo",
+          "titulo": "Dê o nome ligado aos ângulos"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Conceitos"
+      ],
+      "versao": 1
+    },
+    "mat01820227": {
+      "alternativas": {
+        "A": "Losango",
+        "B": "Retângulo",
+        "C": "Quadrado",
+        "D": "Trapézio"
+      },
+      "aprender": "mat42600118",
+      "atualizadaEm": "2026-12-21T18:45:06.122Z",
+      "chavesAntigas": {
+        "desempenho": "Geometria — 8º ano|||Capítulo 10 — Quadriláteros|||Quadriláteros: propriedades, classificação e áreas|||Qual quadrilátero possui quatro lados iguais e quatro ângulos retos?",
+        "prova": "Qual quadrilátero possui quatro lados iguais e quatro ângulos retos?"
+      },
+      "correta": "C",
+      "editadaPor": "agente",
+      "enunciado": "Qual quadrilátero possui quatro lados iguais e quatro ângulos retos?",
+      "explicacao": "O quadrado reúne as propriedades de retângulo e losango: quatro ângulos retos e quatro lados iguais.",
+      "figura": {
+        "origem": "modelo",
+        "tipo": "quadrilatero-angulos"
+      },
+      "nivel": "Fácil",
+      "resolucao": [
+        {
+          "explicacao": "O nome procurado precisa garantir duas coisas ao mesmo tempo: lados todos iguais e ângulos todos de 90°. O retângulo, como o da figura, garante os ângulos, mas pode ter lados de medidas diferentes. O losango garante os lados, mas pode ter ângulos diferentes de 90°. Cada um desses nomes garante só uma das condições.",
+          "expressao": "4 lados iguais e 4 ângulos de 90°",
+          "foco": "90°",
+          "titulo": "Junte as duas condições pedidas"
+        },
+        {
+          "explicacao": "O quadrilátero com os quatro lados iguais e os quatro ângulos retos chama-se quadrado. O trapézio não serve, porque tem somente um par de lados paralelos, e o quadrado tem dois.",
+          "expressao": "Alternativa C — Quadrado",
+          "foco": "Quadrado",
+          "titulo": "Dê o nome que garante as duas"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Conceitos"
+      ],
+      "versao": 1
+    },
+    "mat01828980": {
+      "alternativas": {
+        "A": "30°",
+        "B": "45°",
+        "C": "60°",
+        "D": "90°"
+      },
+      "aprender": "mat79371809",
+      "atualizadaEm": "2026-12-21T18:45:06.128Z",
+      "chavesAntigas": {
+        "desempenho": "geometry-material-67",
+        "prova": "geometry-material-67"
+      },
+      "correta": "D",
+      "editadaPor": "agente",
+      "enunciado": "Em que medida as diagonais de um losango se cruzam?",
+      "explicacao": "As diagonais de um losango são perpendiculares e formam quatro ângulos de 90°.",
+      "figura": {
+        "dados": {
+          "diagonalMaior": "D",
+          "diagonalMenor": "d"
+        },
+        "origem": "questao",
+        "tipo": "losango-calculo"
+      },
+      "nivel": "Fácil",
+      "resolucao": [
+        {
+          "explicacao": "As diagonais separam o losango em quatro triângulos. Cada um tem um lado do losango, e os quatro lados do losango são iguais. Os outros dois lados são uma metade de cada diagonal, porque o losango é um paralelogramo e, nele, as diagonais se cortam ao meio. Assim, os quatro triângulos têm os três lados com as mesmas medidas e, portanto, os mesmos ângulos.",
+          "expressao": "quatro triângulos iguais",
+          "foco": "quatro triângulos iguais",
+          "titulo": "Compare os triângulos do losango"
+        },
+        {
+          "explicacao": "Cada triângulo tem um ângulo no ponto em que as diagonais se cruzam. Esses quatro ângulos são iguais e, lado a lado, completam uma volta inteira, que mede 360°.",
+          "expressao": "soma dos 4 ângulos = 360°",
+          "foco": "360°",
+          "titulo": "Junte os ângulos em volta do cruzamento"
+        },
+        {
+          "explicacao": "Como a volta de 360° está repartida em quatro ângulos iguais, divida 360° por 4.",
+          "expressao": "360° ÷ 4 = 90°",
+          "foco": "360° ÷ 4",
+          "titulo": "Calcule um dos quatro ângulos"
+        },
+        {
+          "explicacao": "Os quatro ângulos completam a volta: 4 · 90° = 360°. A conta não dependeu das medidas D e d das diagonais; então, em qualquer losango, elas se cruzam formando 90°, isto é, são perpendiculares.",
+          "expressao": "Alternativa D — 90°",
+          "foco": "90°",
+          "titulo": "Confira a volta e conclua"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Cálculos"
+      ],
+      "versao": 1
+    },
+    "mat01829733": {
+      "alternativas": {
+        "A": "Nenhum lado paralelo",
+        "B": "Um par de lados paralelos",
+        "C": "Quatro lados iguais",
+        "D": "Quatro ângulos retos obrigatoriamente"
+      },
+      "aprender": "mat30710237",
+      "atualizadaEm": "2026-12-21T18:45:06.122Z",
+      "chavesAntigas": {
+        "desempenho": "Geometria — 8º ano|||Capítulo 10 — Quadriláteros|||Quadriláteros: propriedades, classificação e áreas|||Um trapézio possui:",
+        "prova": "Um trapézio possui:"
+      },
+      "correta": "B",
+      "editadaPor": "agente",
+      "enunciado": "Um trapézio possui:",
+      "explicacao": "A característica central do trapézio é possuir um par de lados paralelos, chamados bases.",
+      "figura": {
+        "origem": "modelo",
+        "tipo": "trapezio"
+      },
+      "nivel": "Fácil",
+      "resolucao": [
+        {
+          "explicacao": "Lados paralelos ficam em retas que nunca se encontram, porque a distância entre elas é sempre a mesma. No trapézio da figura, é o que acontece com os lados de 10 cm e 6 cm. A distância entre eles é a altura, de 4 cm.",
+          "expressao": "paralelos: lados de 10 cm e 6 cm",
+          "foco": "10 cm e 6 cm",
+          "titulo": "Localize os lados paralelos na figura"
+        },
+        {
+          "explicacao": "Se os outros dois lados também fossem paralelos entre si, a figura seria um paralelogramo, e os lados opostos teriam a mesma medida. Mas 10 cm e 6 cm são diferentes. Logo, os outros dois lados não são paralelos.",
+          "expressao": "10 cm ≠ 6 cm → não há outro par",
+          "foco": "10 cm ≠ 6 cm",
+          "titulo": "Verifique os outros dois lados"
+        },
+        {
+          "explicacao": "O que observamos na figura é o que define o trapézio neste material: ele tem um par de lados paralelos, e somente um. O nome não exige quatro lados iguais nem quatro ângulos retos; o trapézio da figura, por exemplo, não tem nenhuma dessas duas características.",
+          "expressao": "Alternativa B — Um par de lados paralelos",
+          "foco": "Um par",
+          "titulo": "Defina o trapézio"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Conceitos"
+      ],
+      "versao": 1
+    },
+    "mat01829880": {
+      "alternativas": {
+        "A": "20",
+        "B": "25",
+        "C": "30",
+        "D": "35"
+      },
+      "aprender": "mat49876334",
+      "atualizadaEm": "2026-12-21T18:45:06.128Z",
+      "chavesAntigas": {
+        "desempenho": "geometry-material-61",
+        "prova": "geometry-material-61"
+      },
+      "correta": "C",
+      "editadaPor": "agente",
+      "enunciado": "Dois ângulos consecutivos de um paralelogramo medem 3x + 10° e 2x + 20°. Quanto vale x?",
+      "explicacao": "Eles são suplementares: 3x + 10 + 2x + 20 = 180. Logo, 5x = 150 e x = 30.",
+      "figura": {
+        "dados": {
+          "angulos": [
+            "3x + 10°",
+            "2x + 20°",
+            "",
+            ""
+          ],
+          "forma": 100
+        },
+        "origem": "questao",
+        "tipo": "quadrilatero-angulos-calculo"
+      },
+      "nivel": "Fácil",
+      "resolucao": [
+        {
+          "explicacao": "Ângulos consecutivos são vizinhos: ficam nas duas pontas de um mesmo lado. Imagine esse lado prolongado para cima. Como os lados de cima e de baixo são paralelos, o ângulo que surge acima do lado de cima é igual ao ângulo de baixo, 3x + 10°. Ele e o ângulo 2x + 20° completam meia-volta; por isso, os dois ângulos dados somam 180°. Como tudo está em graus, escreva só os números.",
+          "expressao": "(3x + 10) + (2x + 20) = 180",
+          "foco": "(3x + 10) + (2x + 20)",
+          "titulo": "Relacione os dois ângulos consecutivos"
+        },
+        {
+          "explicacao": "Some os termos com x: 3x + 2x = 5x. Depois, some os números sem x: 10 + 20 = 30.",
+          "expressao": "5x + 30 = 180",
+          "foco": "5x",
+          "titulo": "Junte os termos parecidos"
+        },
+        {
+          "explicacao": "À esquerda, 30 está somado a 5x. Subtraia 30 dos dois lados: a igualdade continua verdadeira, e à esquerda sobra apenas 5x.",
+          "expressao": "5x = 180 − 30 = 150",
+          "foco": "180 − 30",
+          "titulo": "Deixe 5x sozinho na igualdade"
+        },
+        {
+          "explicacao": "Cinco vezes x é igual a 150. Para encontrar x, divida os dois lados da igualdade por 5.",
+          "expressao": "x = 150 ÷ 5 = 30",
+          "foco": "150 ÷ 5",
+          "titulo": "Encontre o valor de x"
+        },
+        {
+          "explicacao": "Com x = 30, um ângulo mede 3 · 30 + 10 = 100 graus e o outro mede 2 · 30 + 20 = 80 graus. A soma é 100° + 80° = 180°, como esperado. Logo, x vale 30.",
+          "expressao": "Alternativa C — 30",
+          "foco": "30",
+          "titulo": "Confira os ângulos e conclua"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Cálculos"
+      ],
+      "versao": 1
+    },
+    "mat01832605": {
+      "alternativas": {
+        "A": "Exatamente um par de lados paralelos",
+        "B": "Dois pares de lados paralelos",
+        "C": "Quatro lados iguais",
+        "D": "Nenhum lado paralelo"
+      },
+      "aprender": "mat22277950",
+      "atualizadaEm": "2026-12-21T18:45:06.127Z",
+      "chavesAntigas": {
+        "desempenho": "geometry-material-49",
+        "prova": "geometry-material-49"
+      },
+      "correta": "A",
+      "editadaPor": "agente",
+      "enunciado": "De acordo com a convenção do material, trapézio é o quadrilátero que possui:",
+      "explicacao": "O material adota a definição exclusiva: somente um par de lados paralelos.",
+      "figura": {
+        "origem": "modelo",
+        "tipo": "trapezio"
+      },
+      "nivel": "Médio",
+      "resolucao": [
+        {
+          "explicacao": "Dois lados vizinhos se encontram em um vértice; por isso, não podem ser paralelos. Só lados opostos podem, e um quadrilátero tem dois pares de lados opostos. Assim, ele pode ter nenhum, um ou dois pares de lados paralelos.",
+          "expressao": "pares de paralelos: 0, 1 ou 2",
+          "foco": "pares de paralelos",
+          "titulo": "Veja quantos pares podem existir"
+        },
+        {
+          "explicacao": "Quando os dois pares são paralelos, o quadrilátero se chama paralelogramo, e seus lados opostos têm a mesma medida. No trapézio da figura, os lados de 10 cm e 6 cm são paralelos, mas têm medidas diferentes. Por isso, os outros dois lados não podem ser paralelos.",
+          "expressao": "10 cm ≠ 6 cm: não é paralelogramo",
+          "foco": "10 cm ≠ 6 cm",
+          "titulo": "Compare com o paralelogramo"
+        },
+        {
+          "explicacao": "Convenção é uma escolha combinada. Este material usa o nome trapézio só para o quadrilátero com um único par de lados paralelos, como o da figura, e deixa os paralelogramos de fora. Alguns livros combinam de outro modo e pedem pelo menos um par; por isso, a palavra “exatamente” é importante aqui.",
+          "expressao": "Alternativa A — Exatamente um par de lados paralelos",
+          "foco": "Exatamente um par",
+          "titulo": "Aplique a convenção"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Conceitos"
+      ],
+      "versao": 1
+    },
+    "mat01832738": {
+      "alternativas": {
+        "A": "Paralelos e congruentes",
+        "B": "Perpendiculares",
+        "C": "Sempre diferentes",
+        "D": "Diagonais"
+      },
+      "aprender": "mat98474774",
+      "atualizadaEm": "2026-12-21T18:45:06.127Z",
+      "chavesAntigas": {
+        "desempenho": "geometry-material-42",
+        "prova": "geometry-material-42"
+      },
+      "correta": "A",
+      "editadaPor": "agente",
+      "enunciado": "Em todo paralelogramo, os lados opostos são:",
+      "explicacao": "A definição garante paralelismo; uma propriedade garante que os lados opostos também são congruentes.",
+      "figura": {
+        "origem": "modelo",
+        "tipo": "quadrilateros-tipos"
+      },
+      "nivel": "Fácil",
+      "resolucao": [
+        {
+          "explicacao": "Todo paralelogramo possui dois pares de lados opostos paralelos.",
+          "expressao": "AB ∥ CD e AD ∥ BC",
+          "foco": "paralelos",
+          "titulo": "Retome a definição"
+        },
+        {
+          "explicacao": "Em qualquer paralelogramo, cada lado oposto também tem a mesma medida que seu correspondente. Por isso, esses pares são congruentes.",
+          "expressao": "AB = CD e AD = BC",
+          "foco": "congruentes",
+          "titulo": "Acrescente a propriedade das medidas"
+        },
+        {
+          "explicacao": "Os lados opostos são paralelos quanto à direção e congruentes quanto à medida.",
+          "expressao": "Alternativa A — Paralelos e congruentes",
+          "foco": "Paralelos e congruentes",
+          "titulo": "Conclua"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Conceitos"
+      ],
+      "versao": 1
+    },
+    "mat01832960": {
+      "alternativas": {
+        "A": "Perpendiculares",
+        "B": "Congruentes",
+        "C": "Bissetrizes dos ângulos",
+        "D": "Paralelas"
+      },
+      "aprender": "mat42087983",
+      "atualizadaEm": "2026-12-21T18:45:06.122Z",
+      "chavesAntigas": {
+        "desempenho": "Geometria — 8º ano|||Capítulo 10 — Quadriláteros|||Quadriláteros: propriedades, classificação e áreas|||As diagonais de um retângulo são sempre:",
+        "prova": "As diagonais de um retângulo são sempre:"
+      },
+      "correta": "B",
+      "editadaPor": "agente",
+      "enunciado": "As diagonais de um retângulo são sempre:",
+      "explicacao": "No retângulo, as diagonais têm a mesma medida e se cortam ao meio.",
+      "figura": {
+        "origem": "modelo",
+        "tipo": "quadrilatero-angulos"
+      },
+      "nivel": "Fácil",
+      "resolucao": [
+        {
+          "explicacao": "Chame de A e B os vértices de baixo do retângulo, da esquerda para a direita, de C o que fica acima de B e de D o que fica acima de A. Imagine as diagonais AC e BD, que não estão desenhadas. A diagonal AC é um lado do triângulo ABC, e a diagonal BD é um lado do triângulo BAD. Comparar esses triângulos permite comparar as diagonais.",
+          "expressao": "AC em △ABC ; BD em △BAD",
+          "foco": "AC em △ABC ; BD em △BAD",
+          "titulo": "Ponha cada diagonal em um triângulo"
+        },
+        {
+          "explicacao": "O lado AB pertence aos dois triângulos. Os lados BC e AD têm a mesma medida, porque são lados opostos do retângulo. O ângulo entre os lados comparados é B̂ em um triângulo e Â no outro, e os dois medem 90°. Dois lados e o ângulo entre eles são iguais: é o caso LAL, que garante que todas as outras medidas também coincidem.",
+          "expressao": "BC = AD e B̂ = Â = 90° → LAL",
+          "foco": "90°",
+          "titulo": "Compare os dois triângulos"
+        },
+        {
+          "explicacao": "As diagonais são os lados que faltavam comparar; então, AC = BD. Segmentos de mesma medida são chamados de congruentes. Já para as diagonais serem perpendiculares ou dividirem os ângulos ao meio, os quatro lados teriam de ser iguais, e o retângulo não exige isso. Paralelas elas nunca são, porque se cruzam.",
+          "expressao": "Alternativa B — Congruentes",
+          "foco": "Congruentes",
+          "titulo": "Compare as diagonais"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Conceitos"
+      ],
+      "versao": 1
+    },
+    "mat01833201": {
+      "alternativas": {
+        "A": "O losango não precisa ter ângulos retos",
+        "B": "O losango não possui lados iguais",
+        "C": "O quadrado não tem lados paralelos",
+        "D": "O quadrado não é paralelogramo"
+      },
+      "aprender": "mat42600118",
+      "atualizadaEm": "2026-12-21T18:45:06.122Z",
+      "chavesAntigas": {
+        "desempenho": "Geometria — 8º ano|||Capítulo 10 — Quadriláteros|||Quadriláteros: propriedades, classificação e áreas|||Qual propriedade distingue o losango do quadrado?",
+        "prova": "Qual propriedade distingue o losango do quadrado?"
+      },
+      "correta": "A",
+      "editadaPor": "agente",
+      "enunciado": "Qual propriedade distingue o losango do quadrado?",
+      "explicacao": "Ambos têm quatro lados iguais, mas somente o quadrado é obrigado a ter quatro ângulos retos.",
+      "figura": {
+        "origem": "modelo",
+        "tipo": "losango"
+      },
+      "nivel": "Médio",
+      "resolucao": [
+        {
+          "explicacao": "O losango e o quadrado são paralelogramos e, por isso, têm dois pares de lados paralelos. Os dois também têm os quatro lados iguais, como os de 5 cm da figura. Nada disso serve para distinguir um do outro.",
+          "expressao": "em comum: lados iguais e paralelos",
+          "foco": "lados iguais e paralelos",
+          "titulo": "Veja o que os dois têm em comum"
+        },
+        {
+          "explicacao": "O quadrado é obrigado a ter quatro ângulos de 90°. Para testar o losango, imagine dois triângulos equiláteros de lado 5 cm encostados por um lado inteiro. O contorno tem quatro lados de 5 cm, portanto é um losango. Dois de seus ângulos são ângulos dos triângulos equiláteros e medem 60°.",
+          "expressao": "quadrado: 90° ; este losango: 60°",
+          "foco": "este losango: 60°",
+          "titulo": "Compare os ângulos em um exemplo"
+        },
+        {
+          "explicacao": "O exemplo mostra que uma figura pode ser losango sem ter ângulos retos. Não precisar, porém, é diferente de não poder: quando um losango tem os quatro ângulos retos, ele é também um quadrado.",
+          "expressao": "Alternativa A — O losango não precisa ter ângulos retos",
+          "foco": "não precisa ter ângulos retos",
+          "titulo": "Escreva a diferença encontrada"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Conceitos"
+      ],
+      "versao": 1
+    },
+    "mat01835515": {
+      "alternativas": {
+        "A": "80°",
+        "B": "90°",
+        "C": "100°",
+        "D": "110°"
+      },
+      "aprender": "mat40788554",
+      "atualizadaEm": "2026-12-21T18:45:06.122Z",
+      "chavesAntigas": {
+        "desempenho": "Geometria — 8º ano|||Capítulo 10 — Quadriláteros|||Quadriláteros: propriedades, classificação e áreas|||Três ângulos de um quadrilátero medem 80°, 90° e 100°. O quarto mede:",
+        "prova": "Três ângulos de um quadrilátero medem 80°, 90° e 100°. O quarto mede:"
+      },
+      "correta": "B",
+      "editadaPor": "agente",
+      "enunciado": "Três ângulos de um quadrilátero medem 80°, 90° e 100°. O quarto mede:",
+      "explicacao": "A soma conhecida é 270°. Como o total é 360°, falta 360° − 270° = 90°.",
+      "figura": {
+        "dados": {
+          "angulos": [
+            "80°",
+            "90°",
+            "100°",
+            "x"
+          ],
+          "forma": [
+            80,
+            90,
+            100,
+            90
+          ]
+        },
+        "origem": "questao",
+        "tipo": "quadrilatero-quatro-angulos"
+      },
+      "nivel": "Médio",
+      "resolucao": [
+        {
+          "explicacao": "Imagine uma diagonal ligando dois vértices opostos da figura. Ela separa o quadrilátero em dois triângulos, e os ângulos desses triângulos, juntos, formam os quatro ângulos do quadrilátero. Como os ângulos de cada triângulo somam 180°, o total é o dobro disso.",
+          "expressao": "soma = 2 · 180° = 360°",
+          "foco": "360°",
+          "titulo": "Descubra a soma dos quatro ângulos"
+        },
+        {
+          "explicacao": "A figura mostra 80°, 90° e 100°. Primeiro, 80° + 90° = 170°; depois, 170° + 100° = 270°. Essa é a parte dos 360° que já conhecemos.",
+          "expressao": "80° + 90° + 100° = 270°",
+          "foco": "80° + 90° + 100°",
+          "titulo": "Some os três ângulos conhecidos"
+        },
+        {
+          "explicacao": "O quarto ângulo, indicado por x, é o que falta para ir de 270° até 360°. Por isso, subtraia do total a soma dos três ângulos conhecidos.",
+          "expressao": "x = 360° − 270° = 90°",
+          "foco": "360° − 270°",
+          "titulo": "Calcule o ângulo que falta"
+        },
+        {
+          "explicacao": "Com os quatro ângulos, 80° + 90° + 100° + 90° = 360°, como deve ser. Então, o quarto ângulo mede 90°, a mesma medida de um dos ângulos dados.",
+          "expressao": "Alternativa B — 90°",
+          "foco": "Alternativa B",
+          "titulo": "Confira a soma e conclua"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Cálculos"
+      ],
+      "versao": 1
+    },
+    "mat01836076": {
+      "alternativas": {
+        "A": "50°",
+        "B": "60°",
+        "C": "70°",
+        "D": "80°"
+      },
+      "aprender": "mat40788554",
+      "atualizadaEm": "2026-12-21T18:45:06.128Z",
+      "chavesAntigas": {
+        "desempenho": "geometry-material-71",
+        "prova": "geometry-material-71"
+      },
+      "correta": "B",
+      "editadaPor": "agente",
+      "enunciado": "Os ângulos de um quadrilátero medem x, x + 20°, 100° e 120°. Quanto vale x?",
+      "explicacao": "x + x + 20 + 100 + 120 = 360. Assim, 2x = 120 e x = 60°.",
+      "figura": {
+        "dados": {
+          "angulos": [
+            "x",
+            "x + 20°",
+            "100°",
+            "120°"
+          ],
+          "forma": [
+            60,
+            80,
+            100,
+            120
+          ]
+        },
+        "origem": "questao",
+        "tipo": "quadrilatero-quatro-angulos"
+      },
+      "nivel": "Médio",
+      "resolucao": [
+        {
+          "explicacao": "Imagine uma diagonal ligando dois vértices opostos da figura. Ela separa o quadrilátero em dois triângulos, cujos ângulos, juntos, formam os quatro ângulos do quadrilátero. Cada triângulo tem ângulos que somam 180°; então, os dois reúnem 360°.",
+          "expressao": "soma = 2 · 180° = 360°",
+          "foco": "360°",
+          "titulo": "Descubra a soma dos quatro ângulos"
+        },
+        {
+          "explicacao": "Os quatro ângulos medem x, x + 20°, 100° e 120°. Como sabemos que a soma deles é 360°, podemos escrever uma igualdade com x.",
+          "expressao": "x + (x + 20°) + 100° + 120° = 360°",
+          "foco": "20°) + 100° + 120°",
+          "titulo": "Escreva a soma com as medidas dadas"
+        },
+        {
+          "explicacao": "Some os termos com x: x + x = 2x. Depois, some as medidas conhecidas: 20° + 100° + 120° = 240°.",
+          "expressao": "2x + 240° = 360°",
+          "foco": "240°",
+          "titulo": "Junte os termos parecidos"
+        },
+        {
+          "explicacao": "À esquerda, 240° está somado a 2x. Subtraia 240° dos dois lados para sobrar apenas 2x.",
+          "expressao": "2x = 360° − 240° = 120°",
+          "foco": "360° − 240°",
+          "titulo": "Deixe 2x sozinho na igualdade"
+        },
+        {
+          "explicacao": "O dobro de x é 120°. Para encontrar x, divida os dois lados da igualdade por 2.",
+          "expressao": "x = 120° ÷ 2 = 60°",
+          "foco": "60°",
+          "titulo": "Encontre o valor de x"
+        },
+        {
+          "explicacao": "Com x = 60°, o segundo ângulo mede 60° + 20° = 80°. A soma fica 60° + 80° + 100° + 120° = 360°, como deve ser. A alternativa 80° é a medida de x + 20°; já x vale 60°.",
+          "expressao": "Alternativa B — 60°",
+          "foco": "60°",
+          "rotuloFigura": false,
+          "titulo": "Confira e conclua"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Cálculos"
+      ],
+      "versao": 1
+    },
+    "mat01836580": {
+      "alternativas": {
+        "A": "4",
+        "B": "5",
+        "C": "6",
+        "D": "7"
+      },
+      "aprender": "mat52418209",
+      "atualizadaEm": "2026-12-21T18:45:06.128Z",
+      "chavesAntigas": {
+        "desempenho": "geometry-material-64",
+        "prova": "geometry-material-64"
+      },
+      "correta": "C",
+      "editadaPor": "agente",
+      "enunciado": "Uma diagonal de um paralelogramo é dividida em segmentos 2x − 1 e x + 5. Quanto vale x?",
+      "explicacao": "As diagonais se cortam ao meio: 2x − 1 = x + 5, portanto x = 6.",
+      "figura": {
+        "dados": {
+          "segmentos": [
+            "2x − 1",
+            "x + 5"
+          ]
+        },
+        "origem": "questao",
+        "tipo": "paralelogramo-diagonais-calculo"
+      },
+      "nivel": "Fácil",
+      "resolucao": [
+        {
+          "explicacao": "As duas diagonais se encontram em M. Compare o triângulo formado por M e pelo lado de cima com o formado por M e pelo lado de baixo: esses lados são iguais e, como são paralelos, os ângulos nas pontas deles também são iguais. Os triângulos têm, então, as mesmas medidas; por isso, M fica no meio de cada diagonal, e 2x − 1 e x + 5 são iguais.",
+          "expressao": "2x − 1 = x + 5",
+          "foco": "2x − 1 = x + 5",
+          "titulo": "Iguale as duas partes da diagonal"
+        },
+        {
+          "explicacao": "Subtraia x dos dois lados da igualdade. À esquerda, 2x − x = x; à direita, sobra apenas 5.",
+          "expressao": "x − 1 = 5",
+          "foco": "x − 1 = 5",
+          "titulo": "Reúna os termos com x"
+        },
+        {
+          "explicacao": "À esquerda, 1 está sendo subtraído de x. Some 1 aos dois lados para desfazer essa subtração.",
+          "expressao": "x = 5 + 1 = 6",
+          "foco": "5 + 1",
+          "titulo": "Encontre o valor de x"
+        },
+        {
+          "explicacao": "Com x = 6, uma parte mede 2 · 6 − 1 = 11 e a outra mede 6 + 5 = 11. As medidas são iguais, como deve acontecer quando M é o meio da diagonal. Portanto, x vale 6.",
+          "expressao": "Alternativa C — 6",
+          "foco": "6",
+          "titulo": "Confira as duas partes e conclua"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Cálculos"
+      ],
+      "versao": 1
+    },
+    "mat01842730": {
+      "alternativas": {
+        "A": "90°",
+        "B": "120°",
+        "C": "180°",
+        "D": "360°"
+      },
+      "aprender": "mat22277950",
+      "atualizadaEm": "2026-12-21T18:45:06.127Z",
+      "chavesAntigas": {
+        "desempenho": "geometry-material-53",
+        "prova": "geometry-material-53"
+      },
+      "correta": "C",
+      "editadaPor": "agente",
+      "enunciado": "Os dois ângulos internos localizados no mesmo lado não paralelo de um trapézio somam:",
+      "explicacao": "Como as bases são paralelas, esses ângulos são colaterais internos e suplementares.",
+      "figura": {
+        "origem": "modelo",
+        "tipo": "trapezio"
+      },
+      "nivel": "Médio",
+      "resolucao": [
+        {
+          "explicacao": "Os ângulos pedidos ficam nas duas pontas do mesmo lado não paralelo, também chamado de lateral. Essa lateral corta as duas bases paralelas.",
+          "expressao": "dois ângulos da mesma lateral",
+          "foco": "mesma lateral",
+          "titulo": "Localize os dois ângulos"
+        },
+        {
+          "explicacao": "Esses dois ângulos completam uma meia-volta. Por isso, suas medidas somam 180°.",
+          "expressao": "Â + D̂ = 180°",
+          "foco": "180°",
+          "titulo": "Use a propriedade das bases paralelas"
+        },
+        {
+          "explicacao": "Se um deles mede 70°, o outro mede 110°, pois 70° + 110° = 180°. O total de 360° pertence aos quatro ângulos do trapézio.",
+          "expressao": "Alternativa C — 180°",
+          "foco": "180°",
+          "titulo": "Confira com um exemplo"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Conceitos"
+      ],
+      "versao": 1
+    },
+    "mat01843446": {
+      "alternativas": {
+        "A": "Escaleno",
+        "B": "Retângulo",
+        "C": "Isósceles",
+        "D": "Losango"
+      },
+      "aprender": "mat22277950",
+      "atualizadaEm": "2026-12-21T18:45:06.127Z",
+      "chavesAntigas": {
+        "desempenho": "geometry-material-51",
+        "prova": "geometry-material-51"
+      },
+      "correta": "C",
+      "editadaPor": "agente",
+      "enunciado": "Um trapézio com os lados não paralelos congruentes é classificado como:",
+      "explicacao": "No trapézio isósceles, os dois lados não bases são congruentes.",
+      "figura": {
+        "origem": "modelo",
+        "tipo": "trapezio"
+      },
+      "nivel": "Médio",
+      "resolucao": [
+        {
+          "explicacao": "Os lados não paralelos são os dois lados inclinados da figura, chamados de laterais. O enunciado diz que eles são congruentes, isto é, têm a mesma medida. A classificação vai depender dessa igualdade, e não das medidas das bases.",
+          "expressao": "lateral esquerda = lateral direita",
+          "foco": "lateral esquerda = lateral direita",
+          "titulo": "Identifique os lados comparados"
+        },
+        {
+          "explicacao": "O trapézio com as duas laterais iguais chama-se isósceles, como o triângulo que tem dois lados iguais. Se as laterais tivessem medidas diferentes, ele seria escaleno. O trapézio retângulo é reconhecido por ângulos de 90°, e não por laterais iguais. E o losango não é trapézio neste material, pois tem dois pares de lados paralelos.",
+          "expressao": "Alternativa C — Isósceles",
+          "foco": "Isósceles",
+          "titulo": "Dê o nome desse trapézio"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Conceitos"
+      ],
+      "versao": 1
+    },
+    "mat01847550": {
+      "alternativas": {
+        "A": "70°",
+        "B": "80°",
+        "C": "90°",
+        "D": "100°"
+      },
+      "aprender": "mat25724802",
+      "atualizadaEm": "2026-12-21T18:45:06.128Z",
+      "chavesAntigas": {
+        "desempenho": "geometry-material-69",
+        "prova": "geometry-material-69"
+      },
+      "correta": "B",
+      "editadaPor": "agente",
+      "enunciado": "Dois ângulos do mesmo lado de um trapézio medem x e x + 20°. Quanto vale x?",
+      "explicacao": "x + x + 20 = 180, então 2x = 160 e x = 80°.",
+      "figura": {
+        "dados": {
+          "angulos": [
+            "x",
+            "x + 20°"
+          ],
+          "forma": 80
+        },
+        "origem": "questao",
+        "tipo": "trapezio-angulos"
+      },
+      "nivel": "Médio",
+      "resolucao": [
+        {
+          "explicacao": "Na figura, os dois ângulos ficam nas pontas de um lado que liga as bases. Imagine esse lado prolongado para cima. Como as bases são paralelas, o ângulo que surge acima da base menor é igual ao de baixo, x. Ele e o ângulo x + 20° completam meia-volta; por isso, os dois ângulos dados somam 180°.",
+          "expressao": "x + (x + 20°) = 180°",
+          "foco": "x + (x + 20°)",
+          "titulo": "Relacione os ângulos do mesmo lado"
+        },
+        {
+          "explicacao": "À esquerda, x aparece duas vezes: x + x é o mesmo que 2x. Os 20° continuam somados.",
+          "expressao": "2x + 20° = 180°",
+          "foco": "2x + 20°",
+          "titulo": "Junte os termos com x"
+        },
+        {
+          "explicacao": "Subtraia 20° dos dois lados. A igualdade continua verdadeira, e à esquerda sobra apenas 2x.",
+          "expressao": "2x = 180° − 20° = 160°",
+          "foco": "180° − 20°",
+          "titulo": "Deixe 2x sozinho na igualdade"
+        },
+        {
+          "explicacao": "Se o dobro de x é 160°, então x é a metade de 160°. Divida os dois lados da igualdade por 2.",
+          "expressao": "x = 160° ÷ 2 = 80°",
+          "foco": "160°",
+          "titulo": "Encontre o valor de x"
+        },
+        {
+          "explicacao": "Um ângulo mede 80° e o outro mede 80° + 20° = 100°. Juntos, 80° + 100° = 180°. A alternativa 100° é a medida do outro ângulo; a pergunta é sobre x, que vale 80°.",
+          "expressao": "Alternativa B — 80°",
+          "foco": "80°",
+          "titulo": "Confira os ângulos e conclua"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Cálculos"
+      ],
+      "versao": 1
+    },
+    "mat01847706": {
+      "alternativas": {
+        "A": "Apenas trapézio",
+        "B": "Retângulo e losango",
+        "C": "Somente losango",
+        "D": "Somente retângulo"
+      },
+      "aprender": "mat42600118",
+      "atualizadaEm": "2026-12-21T18:45:06.127Z",
+      "chavesAntigas": {
+        "desempenho": "geometry-material-48",
+        "prova": "geometry-material-48"
+      },
+      "correta": "B",
+      "editadaPor": "agente",
+      "enunciado": "O quadrado é simultaneamente:",
+      "explicacao": "O quadrado possui quatro ângulos retos como o retângulo e quatro lados congruentes como o losango.",
+      "figura": {
+        "origem": "modelo",
+        "tipo": "quadrilateros-tipos"
+      },
+      "nivel": "Fácil",
+      "resolucao": [
+        {
+          "explicacao": "Todo quadrado tem quatro ângulos retos. Essa é a única condição para um quadrilátero ser chamado de retângulo: a definição não proíbe que os lados sejam iguais. Portanto, o quadrado cumpre essa condição.",
+          "expressao": "4 ângulos retos → é retângulo",
+          "foco": "ângulos retos",
+          "titulo": "Observe os ângulos do quadrado"
+        },
+        {
+          "explicacao": "Todo quadrado também tem quatro lados iguais, como os de 5 cm da figura. Essa é a condição para um quadrilátero ser chamado de losango, e a definição não proíbe que os ângulos sejam retos. O quadrado cumpre essa condição também.",
+          "expressao": "4 lados iguais → é losango",
+          "foco": "lados iguais",
+          "titulo": "Observe os lados do quadrado"
+        },
+        {
+          "explicacao": "“Simultaneamente” quer dizer ao mesmo tempo. O quadrado é retângulo e losango; por isso, as respostas com “somente” ficam incompletas. Ele não é trapézio na definição deste material, que pede exatamente um par de lados paralelos, porque o quadrado tem dois pares.",
+          "expressao": "Alternativa B — Retângulo e losango",
+          "foco": "Retângulo e losango",
+          "titulo": "Junte as duas classificações"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Conceitos"
+      ],
+      "versao": 1
+    },
+    "mat01848474": {
+      "alternativas": {
+        "A": "30°",
+        "B": "45°",
+        "C": "60°",
+        "D": "90°"
+      },
+      "aprender": "mat50062284",
+      "atualizadaEm": "2026-12-21T18:45:06.128Z",
+      "chavesAntigas": {
+        "desempenho": "geometry-material-66",
+        "prova": "geometry-material-66"
+      },
+      "correta": "B",
+      "editadaPor": "agente",
+      "enunciado": "Uma diagonal do quadrado divide um ângulo interno. Quanto mede cada parte?",
+      "explicacao": "O ângulo interno mede 90° e a diagonal é bissetriz: 90° ÷ 2 = 45°.",
+      "figura": {
+        "dados": {
+          "partes": [
+            "x",
+            "x"
+          ],
+          "total": "90°"
+        },
+        "origem": "questao",
+        "tipo": "quadrado-diagonal"
+      },
+      "nivel": "Fácil",
+      "resolucao": [
+        {
+          "explicacao": "A diagonal separa o quadrado em dois triângulos. Cada triângulo tem como lados a diagonal e dois lados do quadrado. Como os quatro lados do quadrado são iguais, os dois triângulos têm os três lados com as mesmas medidas e, portanto, os mesmos ângulos. Por isso, a diagonal divide o ângulo do quadrado em duas partes iguais, indicadas por x.",
+          "expressao": "partes do ângulo: x e x",
+          "foco": "x e x",
+          "titulo": "Reconheça as duas partes iguais"
+        },
+        {
+          "explicacao": "Todo ângulo interno do quadrado é reto, ou seja, mede 90°. As duas partes formam esse ângulo: x + x = 90°, ou seja, 2x = 90°. Para encontrar uma delas, divida 90° por 2.",
+          "expressao": "x = 90° ÷ 2 = 45°",
+          "foco": "90°",
+          "titulo": "Reparta o ângulo reto ao meio"
+        },
+        {
+          "explicacao": "As duas partes recompõem o ângulo reto: 45° + 45° = 90°. Portanto, cada parte mede 45°.",
+          "expressao": "Alternativa B — 45°",
+          "foco": "45°",
+          "rotuloFigura": false,
+          "titulo": "Confira a soma e conclua"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Cálculos"
+      ],
+      "versao": 1
+    },
+    "mat01850927": {
+      "alternativas": {
+        "A": "Quatro lados iguais",
+        "B": "Quatro ângulos retos",
+        "C": "Apenas um par de lados paralelos",
+        "D": "Diagonais iguais"
+      },
+      "aprender": "mat42600118",
+      "atualizadaEm": "2026-12-21T18:45:06.122Z",
+      "chavesAntigas": {
+        "desempenho": "Geometria — 8º ano|||Capítulo 10 — Quadriláteros|||Quadriláteros: propriedades, classificação e áreas|||Um losango sempre possui:",
+        "prova": "Um losango sempre possui:"
+      },
+      "correta": "A",
+      "editadaPor": "agente",
+      "enunciado": "Um losango sempre possui:",
+      "explicacao": "O losango é um paralelogramo com quatro lados congruentes. Seus ângulos não precisam ser retos.",
+      "figura": {
+        "origem": "modelo",
+        "tipo": "losango"
+      },
+      "nivel": "Fácil",
+      "resolucao": [
+        {
+          "explicacao": "A palavra “sempre” pede algo que aconteça em todos os losangos, e não só em alguns. Para testar, imagine o losango da figura feito com quatro canudos de 5 cm, presos pelas pontas. Ao aproximar dois cantos opostos, ele muda de formato, e cada posição mostra um losango diferente.",
+          "expressao": "canudos: 5 cm, 5 cm, 5 cm e 5 cm",
+          "foco": "5 cm",
+          "titulo": "Imagine um losango que se movimenta"
+        },
+        {
+          "explicacao": "Os ângulos mudam: dois aumentam e os outros dois diminuem. As diagonais, que ligam os cantos opostos, também mudam: uma cresce e a outra encolhe. Só em uma posição especial, a do quadrado, os ângulos ficam retos e as diagonais ficam iguais. Portanto, nada disso vale sempre.",
+          "expressao": "mudam: ângulos e diagonais",
+          "foco": "ângulos e diagonais",
+          "titulo": "Observe o que muda no movimento"
+        },
+        {
+          "explicacao": "Os canudos continuam com a mesma medida em todas as posições. É isso que define o losango: ele é o paralelogramo com os quatro lados iguais. E, como todo paralelogramo, tem dois pares de lados paralelos, não apenas um.",
+          "expressao": "Alternativa A — Quatro lados iguais",
+          "foco": "Quatro lados iguais",
+          "titulo": "Conclua com o que não muda"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Conceitos"
+      ],
+      "versao": 1
+    },
+    "mat01852127": {
+      "alternativas": {
+        "A": "98°",
+        "B": "108°",
+        "C": "118°",
+        "D": "288°"
+      },
+      "aprender": "mat25724802",
+      "atualizadaEm": "2026-12-21T18:45:06.128Z",
+      "chavesAntigas": {
+        "desempenho": "geometry-material-68",
+        "prova": "geometry-material-68"
+      },
+      "correta": "B",
+      "editadaPor": "agente",
+      "enunciado": "Em um trapézio, um ângulo junto a um lado não base mede 72°. Quanto mede o outro ângulo desse mesmo lado?",
+      "explicacao": "Os ângulos do mesmo lado são suplementares: 180° − 72° = 108°.",
+      "figura": {
+        "dados": {
+          "angulos": [
+            "72°",
+            "x"
+          ],
+          "forma": 72
+        },
+        "origem": "questao",
+        "tipo": "trapezio-angulos"
+      },
+      "nivel": "Fácil",
+      "resolucao": [
+        {
+          "explicacao": "Os dois ângulos ficam nas pontas de um mesmo lado não base, isto é, de um lado que liga uma base à outra. Imagine esse lado prolongado para cima. Como as bases são paralelas, o ângulo que surge acima da base menor também mede 72°. Ele e o ângulo x completam meia-volta, que mede 180°.",
+          "expressao": "72° + x = 180°",
+          "foco": "72°",
+          "titulo": "Relacione os ângulos do mesmo lado"
+        },
+        {
+          "explicacao": "O ângulo x é o que falta a 72° para chegar a 180°. Por isso, subtraia 72° dos dois lados da igualdade.",
+          "expressao": "x = 180° − 72° = 108°",
+          "foco": "180° − 72°",
+          "titulo": "Calcule o ângulo que falta"
+        },
+        {
+          "explicacao": "Os dois ângulos juntos medem 72° + 108° = 180°, como deve ser entre bases paralelas. A alternativa 288° viria de subtrair 72° de 360°, que é a soma dos quatro ângulos, e não só desses dois. Portanto, o outro ângulo mede 108°.",
+          "expressao": "Alternativa B — 108°",
+          "foco": "108°",
+          "titulo": "Confira a soma e conclua"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Cálculos"
+      ],
+      "versao": 1
+    },
+    "mat01856969": {
+      "alternativas": {
+        "A": "São sempre perpendiculares",
+        "B": "São sempre congruentes",
+        "C": "Cortam-se ao meio",
+        "D": "Não se cruzam"
+      },
+      "aprender": "mat30583627",
+      "atualizadaEm": "2026-12-21T18:45:06.127Z",
+      "chavesAntigas": {
+        "desempenho": "geometry-material-45",
+        "prova": "geometry-material-45"
+      },
+      "correta": "C",
+      "editadaPor": "agente",
+      "enunciado": "As diagonais de todo paralelogramo:",
+      "explicacao": "O ponto de encontro é o ponto médio das duas diagonais.",
+      "figura": {
+        "origem": "modelo",
+        "tipo": "quadrilatero-area"
+      },
+      "nivel": "Fácil",
+      "resolucao": [
+        {
+          "explicacao": "Em todo paralelogramo, as duas diagonais se cruzam em um ponto que fica no meio de cada uma.",
+          "expressao": "OA = OC e OB = OD",
+          "foco": "meio",
+          "titulo": "Retome a propriedade das diagonais"
+        },
+        {
+          "explicacao": "OA e OC são as duas partes de uma diagonal; OB e OD são as partes da outra. Como cada par tem medidas iguais, uma diagonal divide a outra ao meio.",
+          "expressao": "duas metades iguais em cada diagonal",
+          "foco": "metades iguais",
+          "titulo": "Interprete as igualdades"
+        },
+        {
+          "explicacao": "Ter diagonais iguais ou perpendiculares depende do tipo de paralelogramo. A propriedade válida para todos é que elas se cortam ao meio.",
+          "expressao": "Alternativa C — Cortam-se ao meio",
+          "foco": "ao meio",
+          "titulo": "Escolha a propriedade geral"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Conceitos"
+      ],
+      "versao": 1
+    },
+    "mat01857545": {
+      "alternativas": {
+        "A": "5",
+        "B": "6",
+        "C": "7",
+        "D": "9"
+      },
+      "aprender": "mat80447789",
+      "atualizadaEm": "2026-12-21T18:45:06.128Z",
+      "chavesAntigas": {
+        "desempenho": "geometry-material-63",
+        "prova": "geometry-material-63"
+      },
+      "correta": "B",
+      "editadaPor": "agente",
+      "enunciado": "Lados opostos de um paralelogramo medem 3x + 2 cm e 20 cm. Quanto vale x?",
+      "explicacao": "Lados opostos são congruentes: 3x + 2 = 20, então x = 6.",
+      "figura": {
+        "dados": {
+          "lados": [
+            "3x + 2 cm",
+            "20 cm"
+          ]
+        },
+        "origem": "questao",
+        "tipo": "paralelogramo-lados-calculo"
+      },
+      "nivel": "Fácil",
+      "resolucao": [
+        {
+          "explicacao": "Imagine uma diagonal no paralelogramo. Ela forma dois triângulos que têm essa diagonal em comum. Como os lados opostos são paralelos, os ângulos nas pontas da diagonal também são iguais de um triângulo para o outro. Os triângulos têm, então, as mesmas medidas, e os lados opostos são iguais: AB = DC. Como os dois lados estão em centímetros, escreva só os números.",
+          "expressao": "3x + 2 = 20",
+          "foco": "3x + 2 = 20",
+          "titulo": "Iguale os dois lados opostos"
+        },
+        {
+          "explicacao": "À esquerda, 2 está somado a 3x. Subtraia 2 dos dois lados para manter a igualdade verdadeira e deixar apenas 3x à esquerda.",
+          "expressao": "3x = 20 − 2 = 18",
+          "foco": "20 − 2",
+          "titulo": "Deixe 3x sozinho na igualdade"
+        },
+        {
+          "explicacao": "O triplo de x é 18. Para encontrar x, divida os dois lados da igualdade por 3.",
+          "expressao": "x = 18 ÷ 3 = 6",
+          "foco": "18",
+          "titulo": "Encontre o valor de x"
+        },
+        {
+          "explicacao": "Trocando x por 6, o lado AB mede 3 · 6 + 2 = 18 + 2 = 20 cm, a mesma medida do lado oposto. Logo, x vale 6.",
+          "expressao": "Alternativa B — 6",
+          "foco": "6",
+          "titulo": "Confira os lados e conclua"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Cálculos"
+      ],
+      "versao": 1
+    },
+    "mat01859061": {
+      "alternativas": {
+        "A": "Suplementares obrigatoriamente",
+        "B": "Congruentes",
+        "C": "Sempre retos",
+        "D": "Externos"
+      },
+      "aprender": "mat59146307",
+      "atualizadaEm": "2026-12-21T18:45:06.127Z",
+      "chavesAntigas": {
+        "desempenho": "geometry-material-43",
+        "prova": "geometry-material-43"
+      },
+      "correta": "B",
+      "editadaPor": "agente",
+      "enunciado": "Em um paralelogramo, os ângulos opostos são:",
+      "explicacao": "Os ângulos opostos de todo paralelogramo têm a mesma medida.",
+      "figura": {
+        "dados": {},
+        "origem": "questao",
+        "tipo": "paralelogramo-simples"
+      },
+      "nivel": "Fácil",
+      "resolucao": [
+        {
+          "explicacao": "Ângulos opostos ficam em vértices que não são vizinhos. Em um paralelogramo, eles aparecem em dois pares.",
+          "expressao": "Â ↔ Ĉ e B̂ ↔ D̂",
+          "foco": "ângulos opostos",
+          "titulo": "Localize os ângulos opostos"
+        },
+        {
+          "explicacao": "Cada par de ângulos opostos possui a mesma medida. Por exemplo, se Â mede 70°, Ĉ também mede 70°.",
+          "expressao": "Â = Ĉ e B̂ = D̂",
+          "foco": "mesma medida",
+          "titulo": "Use a propriedade do paralelogramo"
+        },
+        {
+          "explicacao": "Ângulos de mesma medida são congruentes. Eles não precisam ser retos nem somar 180°.",
+          "expressao": "Alternativa B — Congruentes",
+          "foco": "Congruentes",
+          "titulo": "Dê o nome à relação"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Conceitos"
+      ],
+      "versao": 1
+    },
+    "mat01862497": {
+      "alternativas": {
+        "A": "180°",
+        "B": "270°",
+        "C": "360°",
+        "D": "540°"
+      },
+      "aprender": "mat24847809",
+      "atualizadaEm": "2026-12-21T18:45:06.127Z",
+      "chavesAntigas": {
+        "desempenho": "geometry-material-41",
+        "prova": "geometry-material-41"
+      },
+      "correta": "C",
+      "editadaPor": "agente",
+      "enunciado": "Qual é a soma dos ângulos internos de qualquer quadrilátero convexo?",
+      "explicacao": "Uma diagonal divide o quadrilátero em dois triângulos: 2 × 180° = 360°.",
+      "figura": {
+        "origem": "modelo",
+        "tipo": "quadrilatero-angulos"
+      },
+      "nivel": "Fácil",
+      "resolucao": [
+        {
+          "explicacao": "Em um quadrilátero convexo, nenhum canto aponta para dentro, e qualquer diagonal fica no interior da figura. Escolha uma delas: ela vai de um vértice ao vértice oposto e forma dois triângulos.",
+          "expressao": "quadrilátero = 2 triângulos",
+          "foco": "2 triângulos",
+          "titulo": "Trace uma diagonal"
+        },
+        {
+          "explicacao": "A diagonal reparte os ângulos dos dois vértices que ela liga. Juntando as partes, cada ângulo volta a ficar completo. Os ângulos dos outros dois vértices não são cortados. Assim, os ângulos dos dois triângulos formam exatamente os quatro ângulos do quadrilátero. Cada triângulo contribui com 180°, que é a soma de seus ângulos internos.",
+          "expressao": "soma = 2 × 180°",
+          "foco": "2 × 180°",
+          "titulo": "Relacione os ângulos das figuras"
+        },
+        {
+          "explicacao": "A conta dá 2 × 180° = 360°. Esse total não depende do formato. Veja dois exemplos: no retângulo da figura, 90° + 90° + 90° + 90° = 360°; em um paralelogramo com ângulos de 70° e 110°, 70° + 110° + 70° + 110° = 360°.",
+          "expressao": "Alternativa C — 360°",
+          "foco": "360°",
+          "titulo": "Calcule e teste o resultado"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Conceitos"
+      ],
+      "versao": 1
+    },
+    "mat01865127": {
+      "alternativas": {
+        "A": "85°",
+        "B": "105°",
+        "C": "95°",
+        "D": "265°"
+      },
+      "aprender": "mat77981623",
+      "atualizadaEm": "2026-12-21T18:45:06.131Z",
+      "chavesAntigas": {
+        "desempenho": "geometry-calculation-47",
+        "prova": "geometry-calculation-47"
+      },
+      "correta": "C",
+      "editadaPor": "agente",
+      "enunciado": "A soma interna do quadrilátero é 360°. Calcule x.",
+      "explicacao": "x = 360° − (75° + 110° + 80°) = 95°.",
+      "figura": {
+        "dados": {
+          "angulos": [
+            "75°",
+            "110°",
+            "80°",
+            "x"
+          ],
+          "forma": [
+            75,
+            110,
+            80,
+            95
+          ]
+        },
+        "origem": "questao",
+        "tipo": "quadrilatero-quatro-angulos"
+      },
+      "nivel": "Fácil",
+      "resolucao": [
+        {
+          "explicacao": "O enunciado informa que a soma dos ângulos internos é 360°. Para entender esse valor, imagine uma diagonal separando a figura em dois triângulos: os ângulos de cada um somam 180°, e os dois juntos reúnem os quatro ângulos do quadrilátero.",
+          "expressao": "soma = 2 · 180° = 360°",
+          "foco": "360°",
+          "titulo": "Entenda a soma de 360°"
+        },
+        {
+          "explicacao": "A figura mostra 75°, 110° e 80°. Primeiro, 75° + 110° = 185°; depois, 185° + 80° = 265°.",
+          "expressao": "75° + 110° + 80° = 265°",
+          "foco": "75° + 110° + 80°",
+          "titulo": "Some os três ângulos conhecidos"
+        },
+        {
+          "explicacao": "Os três ângulos conhecidos ocupam 265° dos 360°. O restante é o ângulo x; por isso, subtraia 265° de 360°.",
+          "expressao": "x = 360° − 265° = 95°",
+          "foco": "360° − 265°",
+          "titulo": "Calcule o ângulo que falta"
+        },
+        {
+          "explicacao": "Somando os quatro ângulos, 75° + 110° + 80° + 95° = 360°. A alternativa 265° é só a soma dos três ângulos conhecidos; o ângulo x mede 95°.",
+          "expressao": "Alternativa C — 95°",
+          "foco": "95°",
+          "titulo": "Confira a soma e conclua"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Cálculos"
+      ],
+      "versao": 1
+    },
+    "mat01865295": {
+      "alternativas": {
+        "A": "São congruentes e cortam-se ao meio",
+        "B": "São perpendiculares",
+        "C": "Bissetam todos os ângulos",
+        "D": "Têm medidas diferentes"
+      },
+      "aprender": "mat30583627",
+      "atualizadaEm": "2026-12-21T18:45:06.127Z",
+      "chavesAntigas": {
+        "desempenho": "geometry-material-46",
+        "prova": "geometry-material-46"
+      },
+      "correta": "A",
+      "editadaPor": "agente",
+      "enunciado": "Qual propriedade é sempre verdadeira para as diagonais de um retângulo?",
+      "explicacao": "O retângulo é paralelogramo, portanto as diagonais se cortam ao meio, e elas também são congruentes.",
+      "figura": {
+        "origem": "modelo",
+        "tipo": "quadrilatero-area"
+      },
+      "nivel": "Fácil",
+      "resolucao": [
+        {
+          "explicacao": "Todo retângulo é um paralelogramo. Por isso, suas diagonais se cortam ao meio.",
+          "expressao": "OA = OC e OB = OD",
+          "foco": "ao meio",
+          "titulo": "Use a propriedade herdada do paralelogramo"
+        },
+        {
+          "explicacao": "No retângulo, as duas diagonais também têm a mesma medida. Segmentos de mesma medida são congruentes.",
+          "expressao": "AC = BD",
+          "foco": "mesma medida",
+          "titulo": "Acrescente a propriedade do retângulo"
+        },
+        {
+          "explicacao": "Assim, as diagonais do retângulo são congruentes e se cortam ao meio. Elas não precisam ser perpendiculares.",
+          "expressao": "Alternativa A — São congruentes e cortam-se ao meio",
+          "foco": "congruentes e cortam-se ao meio",
+          "titulo": "Reúna as propriedades"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Conceitos"
+      ],
+      "versao": 1
+    },
+    "mat01866966": {
+      "alternativas": {
+        "A": "Congruentes em todos os casos",
+        "B": "Complementares",
+        "C": "Suplementares",
+        "D": "Sempre agudos"
+      },
+      "aprender": "mat59146307",
+      "atualizadaEm": "2026-12-21T18:45:06.127Z",
+      "chavesAntigas": {
+        "desempenho": "geometry-material-44",
+        "prova": "geometry-material-44"
+      },
+      "correta": "C",
+      "editadaPor": "agente",
+      "enunciado": "Dois ângulos consecutivos de um paralelogramo são:",
+      "explicacao": "Ângulos consecutivos somam 180°.",
+      "figura": {
+        "origem": "modelo",
+        "tipo": "quadrilatero-angulos"
+      },
+      "nivel": "Fácil",
+      "resolucao": [
+        {
+          "explicacao": "Ângulos consecutivos são vizinhos e compartilham um lado do paralelogramo.",
+          "expressao": "ângulos vizinhos",
+          "foco": "consecutivos",
+          "titulo": "Localize os ângulos consecutivos"
+        },
+        {
+          "explicacao": "Em todo paralelogramo, dois ângulos consecutivos completam uma meia-volta e somam 180°. Se um mede 70°, o vizinho mede 110°.",
+          "expressao": "70° + 110° = 180°",
+          "foco": "180°",
+          "titulo": "Use a propriedade da soma"
+        },
+        {
+          "explicacao": "Dois ângulos cuja soma é 180° são chamados de suplementares.",
+          "expressao": "Alternativa C — Suplementares",
+          "foco": "Suplementares",
+          "titulo": "Dê o nome à relação"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Conceitos"
+      ],
+      "versao": 1
+    },
+    "mat01869142": {
+      "alternativas": {
+        "A": "Catetos",
+        "B": "Bases",
+        "C": "Diagonais",
+        "D": "Bissetrizes"
+      },
+      "aprender": "mat22277950",
+      "atualizadaEm": "2026-12-21T18:45:06.127Z",
+      "chavesAntigas": {
+        "desempenho": "geometry-material-50",
+        "prova": "geometry-material-50"
+      },
+      "correta": "B",
+      "editadaPor": "agente",
+      "enunciado": "Como são chamados os lados paralelos de um trapézio?",
+      "explicacao": "Os dois lados paralelos são as bases; os demais são lados não bases.",
+      "figura": {
+        "origem": "modelo",
+        "tipo": "trapezio"
+      },
+      "nivel": "Médio",
+      "resolucao": [
+        {
+          "explicacao": "Na figura, os lados paralelos são o de baixo, de 10 cm, e o de cima, de 6 cm. A linha tracejada forma 90° com eles e mede a distância entre os dois, que é a altura do trapézio.",
+          "expressao": "lados paralelos: 10 cm e 6 cm",
+          "foco": "10 cm e 6 cm",
+          "titulo": "Localize os lados paralelos"
+        },
+        {
+          "explicacao": "Os lados paralelos do trapézio chamam-se bases. A letra B indica a base maior, de 10 cm, e a letra b, a base menor, de 6 cm. O lado de cima também é uma base: no trapézio, o nome vem do paralelismo, e não de estar embaixo. Cateto é nome de lado em outra figura, o triângulo retângulo, e diagonais e bissetrizes não são lados.",
+          "expressao": "Alternativa B — Bases",
+          "foco": "Bases",
+          "titulo": "Dê o nome a esses lados"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Conceitos"
+      ],
+      "versao": 1
+    },
+    "mat01871405": {
+      "alternativas": {
+        "A": "Perpendiculares e diferentes",
+        "B": "Paralelos e congruentes",
+        "C": "Sempre diagonais",
+        "D": "Sem relação"
+      },
+      "aprender": "mat98474774",
+      "atualizadaEm": "2026-12-21T18:45:06.122Z",
+      "chavesAntigas": {
+        "desempenho": "Geometria — 8º ano|||Capítulo 10 — Quadriláteros|||Quadriláteros: propriedades, classificação e áreas|||Em todo paralelogramo, os lados opostos são:",
+        "prova": "Em todo paralelogramo, os lados opostos são:"
+      },
+      "correta": "B",
+      "editadaPor": "agente",
+      "enunciado": "Em todo paralelogramo, os lados opostos são:",
+      "explicacao": "Lados opostos de um paralelogramo são paralelos e possuem a mesma medida.",
+      "figura": {
+        "origem": "modelo",
+        "tipo": "quadrilateros-tipos"
+      },
+      "nivel": "Médio",
+      "resolucao": [
+        {
+          "explicacao": "Paralelogramo é o quadrilátero que possui dois pares de lados opostos paralelos.",
+          "expressao": "AB ∥ CD e AD ∥ BC",
+          "foco": "lados opostos paralelos",
+          "titulo": "Retome a definição de paralelogramo"
+        },
+        {
+          "explicacao": "Além de paralelos, os lados opostos de todo paralelogramo têm a mesma medida. Segmentos de mesma medida são chamados de congruentes.",
+          "expressao": "AB = CD e AD = BC",
+          "foco": "mesma medida",
+          "titulo": "Lembre a propriedade das medidas"
+        },
+        {
+          "explicacao": "Portanto, os lados opostos são paralelos quanto à direção e congruentes quanto à medida.",
+          "expressao": "Alternativa B — Paralelos e congruentes",
+          "foco": "Paralelos e congruentes",
+          "titulo": "Reúna as duas propriedades"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Conceitos"
+      ],
+      "versao": 1
+    },
+    "mat01875682": {
+      "alternativas": {
+        "A": "180°",
+        "B": "270°",
+        "C": "360°",
+        "D": "540°"
+      },
+      "aprender": "mat24847809",
+      "atualizadaEm": "2026-12-21T18:45:06.122Z",
+      "chavesAntigas": {
+        "desempenho": "Geometria — 8º ano|||Capítulo 10 — Quadriláteros|||Quadriláteros: propriedades, classificação e áreas|||A soma dos ângulos internos de um quadrilátero é:",
+        "prova": "A soma dos ângulos internos de um quadrilátero é:"
+      },
+      "correta": "C",
+      "editadaPor": "agente",
+      "enunciado": "A soma dos ângulos internos de um quadrilátero é:",
+      "explicacao": "Todo quadrilátero pode ser dividido em dois triângulos: 2 × 180° = 360°.",
+      "figura": {
+        "origem": "modelo",
+        "tipo": "quadrilatero-angulos"
+      },
+      "nivel": "Fácil",
+      "resolucao": [
+        {
+          "explicacao": "Já sabemos que os três ângulos internos de um triângulo somam 180°. Para aproveitar isso, ligue dois vértices opostos do quadrilátero com uma diagonal que fique dentro dele. Sempre existe pelo menos uma assim. Ela separa a figura em dois triângulos.",
+          "expressao": "1 diagonal → 2 triângulos",
+          "foco": "2 triângulos",
+          "titulo": "Divida o quadrilátero em dois triângulos"
+        },
+        {
+          "explicacao": "Nos dois vértices ligados pela diagonal, o ângulo do quadrilátero foi repartido: uma parte ficou em cada triângulo. Nos outros dois vértices, o ângulo ficou inteiro em um dos triângulos. Nenhum pedaço sobrou nem foi contado duas vezes. Por isso, os quatro ângulos do quadrilátero somam o mesmo que os ângulos dos dois triângulos juntos.",
+          "expressao": "soma = 180° + 180°",
+          "foco": "180° + 180°",
+          "titulo": "Veja para onde vão os ângulos"
+        },
+        {
+          "explicacao": "Somando os dois triângulos, 180° + 180° = 360°. O retângulo da figura confirma o resultado em um caso conhecido: 4 × 90° = 360°. Já 180° é a soma dos ângulos de apenas um dos triângulos.",
+          "expressao": "Alternativa C — 360°",
+          "foco": "360°",
+          "titulo": "Some e confira na figura"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Conceitos"
+      ],
+      "versao": 1
+    },
+    "mat01877832": {
+      "alternativas": {
+        "A": "Retângulo",
+        "B": "Isósceles",
+        "C": "Equilátero",
+        "D": "Losango"
+      },
+      "aprender": "mat22277950",
+      "atualizadaEm": "2026-12-21T18:45:06.127Z",
+      "chavesAntigas": {
+        "desempenho": "geometry-material-52",
+        "prova": "geometry-material-52"
+      },
+      "correta": "A",
+      "editadaPor": "agente",
+      "enunciado": "Um trapézio que possui um lado não base perpendicular às duas bases é:",
+      "explicacao": "Esse lado forma dois ângulos retos, caracterizando o trapézio retângulo.",
+      "figura": {
+        "origem": "modelo",
+        "tipo": "trapezio"
+      },
+      "nivel": "Médio",
+      "resolucao": [
+        {
+          "explicacao": "O lado não base também é chamado de lateral. Se ele é perpendicular às duas bases, forma um ângulo de 90° com cada uma delas.",
+          "expressao": "lateral ⟂ bases → dois ângulos de 90°",
+          "foco": "90°",
+          "titulo": "Transforme a perpendicularidade em ângulos"
+        },
+        {
+          "explicacao": "O trapézio que possui dois ângulos retos junto a uma lateral chama-se trapézio retângulo. Ele não é um retângulo, pois mantém apenas um par de lados paralelos.",
+          "expressao": "Alternativa A — Retângulo",
+          "foco": "Retângulo",
+          "titulo": "Dê o nome ao trapézio"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Conceitos"
+      ],
+      "versao": 1
+    },
+    "mat01888750": {
+      "alternativas": {
+        "A": "Paralelas",
+        "B": "Perpendiculares e bissetrizes dos ângulos",
+        "C": "Sempre congruentes",
+        "D": "Lados da figura"
+      },
+      "aprender": "mat42087983",
+      "atualizadaEm": "2026-12-21T18:45:06.127Z",
+      "chavesAntigas": {
+        "desempenho": "geometry-material-47",
+        "prova": "geometry-material-47"
+      },
+      "correta": "B",
+      "editadaPor": "agente",
+      "enunciado": "No losango, as diagonais são:",
+      "explicacao": "As diagonais do losango cruzam-se em 90° e dividem seus ângulos internos.",
+      "figura": {
+        "origem": "modelo",
+        "tipo": "losango"
+      },
+      "nivel": "Fácil",
+      "resolucao": [
+        {
+          "explicacao": "No losango, as diagonais se encontram formando ângulos de 90°. Portanto, elas são perpendiculares.",
+          "expressao": "AC ⟂ BD",
+          "foco": "90°",
+          "titulo": "Observe o cruzamento das diagonais"
+        },
+        {
+          "explicacao": "Cada diagonal divide ao meio os dois ângulos do losango que ela liga. Assim, as diagonais funcionam como bissetrizes desses ângulos.",
+          "expressao": "cada ângulo dividido em duas partes iguais",
+          "foco": "duas partes iguais",
+          "titulo": "Observe os ângulos dos vértices"
+        },
+        {
+          "explicacao": "As diagonais do losango são perpendiculares e bissetrizes dos ângulos. Elas não precisam ter a mesma medida.",
+          "expressao": "Alternativa B — Perpendiculares e bissetrizes dos ângulos",
+          "foco": "Perpendiculares e bissetrizes",
+          "titulo": "Reúna as propriedades"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Conceitos"
+      ],
+      "versao": 1
+    },
+    "mat01889848": {
+      "alternativas": {
+        "A": "75°",
+        "B": "95°",
+        "C": "275°",
+        "D": "85°"
+      },
+      "aprender": "mat77981623",
+      "atualizadaEm": "2026-12-21T18:45:06.131Z",
+      "chavesAntigas": {
+        "desempenho": "geometry-calculation-48",
+        "prova": "geometry-calculation-48"
+      },
+      "correta": "D",
+      "editadaPor": "agente",
+      "enunciado": "A soma interna do quadrilátero é 360°. Calcule x.",
+      "explicacao": "x = 360° − (82° + 98° + 95°) = 85°.",
+      "figura": {
+        "dados": {
+          "angulos": [
+            "82°",
+            "98°",
+            "95°",
+            "x"
+          ],
+          "forma": [
+            82,
+            98,
+            95,
+            85
+          ]
+        },
+        "origem": "questao",
+        "tipo": "quadrilatero-quatro-angulos"
+      },
+      "nivel": "Fácil",
+      "resolucao": [
+        {
+          "explicacao": "A soma de 360°, dada no enunciado, vem dos triângulos. Uma diagonal imaginada entre dois vértices opostos divide o quadrilátero em dois triângulos. Cada um tem ângulos que somam 180°, e todos eles juntos formam os quatro ângulos da figura.",
+          "expressao": "soma = 2 · 180° = 360°",
+          "foco": "360°",
+          "titulo": "Entenda a soma de 360°"
+        },
+        {
+          "explicacao": "Os ângulos conhecidos medem 82°, 98° e 95°. Some os dois primeiros, 82° + 98° = 180°, e junte o terceiro: 180° + 95° = 275°.",
+          "expressao": "82° + 98° + 95° = 275°",
+          "foco": "82° + 98° + 95°",
+          "titulo": "Some os três ângulos conhecidos"
+        },
+        {
+          "explicacao": "Dos 360°, já conhecemos 275°. O ângulo x é a diferença entre o total e essa soma.",
+          "expressao": "x = 360° − 275° = 85°",
+          "foco": "360° − 275°",
+          "titulo": "Calcule o ângulo que falta"
+        },
+        {
+          "explicacao": "Juntando o valor encontrado aos três ângulos dados, 82° + 98° + 95° + 85° = 360°. O total está completo; portanto, x mede 85°.",
+          "expressao": "Alternativa D — 85°",
+          "foco": "85°",
+          "titulo": "Confira a soma e conclua"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Cálculos"
+      ],
+      "versao": 1
+    },
+    "mat01896677": {
+      "alternativas": {
+        "A": "70°",
+        "B": "90°",
+        "C": "100°",
+        "D": "110°"
+      },
+      "aprender": "mat25724802",
+      "atualizadaEm": "2026-12-21T18:45:06.128Z",
+      "chavesAntigas": {
+        "desempenho": "geometry-material-70",
+        "prova": "geometry-material-70"
+      },
+      "correta": "D",
+      "editadaPor": "agente",
+      "enunciado": "Em um trapézio isósceles, um ângulo da base maior mede 70°. Quanto mede o ângulo adjacente da base menor?",
+      "explicacao": "Ângulos no mesmo lado não base são suplementares: 180° − 70° = 110°.",
+      "figura": {
+        "dados": {
+          "angulos": [
+            "70°",
+            "x"
+          ],
+          "forma": 70,
+          "isosceles": true
+        },
+        "origem": "questao",
+        "tipo": "trapezio-angulos"
+      },
+      "nivel": "Médio",
+      "resolucao": [
+        {
+          "explicacao": "O ângulo adjacente é o vizinho: ele fica na outra ponta do mesmo lado que liga as bases. Na figura, é o ângulo x. Imagine esse lado prolongado para cima. Como as bases são paralelas, o ângulo que surge acima da base menor também mede 70°. Ele e x completam meia-volta, que mede 180°.",
+          "expressao": "70° + x = 180°",
+          "foco": "70°",
+          "titulo": "Relacione os ângulos do mesmo lado"
+        },
+        {
+          "explicacao": "O ângulo x é o que falta a 70° para completar 180°. Subtraia 70° dos dois lados da igualdade.",
+          "expressao": "x = 180° − 70° = 110°",
+          "foco": "180° − 70°",
+          "titulo": "Calcule o ângulo da base menor"
+        },
+        {
+          "explicacao": "Os dois ângulos somam 70° + 110° = 180°. No trapézio isósceles, os ângulos iguais são os de uma mesma base: o outro ângulo da base maior é que também mede 70°. O ângulo adjacente, na base menor, mede 110°.",
+          "expressao": "Alternativa D — 110°",
+          "foco": "110°",
+          "titulo": "Confira a soma e conclua"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Cálculos"
+      ],
+      "versao": 1
+    },
+    "mat01899099": {
+      "alternativas": {
+        "A": "15",
+        "B": "20",
+        "C": "25",
+        "D": "30"
+      },
+      "aprender": "mat49876334",
+      "atualizadaEm": "2026-12-21T18:45:06.128Z",
+      "chavesAntigas": {
+        "desempenho": "geometry-material-62",
+        "prova": "geometry-material-62"
+      },
+      "correta": "B",
+      "editadaPor": "agente",
+      "enunciado": "Ângulos opostos de um paralelogramo medem 5x − 10° e 3x + 30°. Quanto vale x?",
+      "explicacao": "Ângulos opostos são congruentes: 5x − 10 = 3x + 30. Assim, 2x = 40 e x = 20.",
+      "figura": {
+        "dados": {
+          "angulos": [
+            "5x − 10°",
+            "",
+            "3x + 30°",
+            ""
+          ],
+          "forma": 70
+        },
+        "origem": "questao",
+        "tipo": "quadrilatero-angulos-calculo"
+      },
+      "nivel": "Fácil",
+      "resolucao": [
+        {
+          "explicacao": "No paralelogramo, dois ângulos vizinhos somam 180°, porque ficam entre lados paralelos, nas pontas de um mesmo lado. Os dois ângulos dados estão em vértices opostos e têm um vizinho em comum. Cada um é o que falta a esse vizinho para completar 180°; por isso, os dois são iguais. Como as medidas estão em graus, escreva só os números.",
+          "expressao": "5x − 10 = 3x + 30",
+          "foco": "5x − 10 = 3x + 30",
+          "titulo": "Iguale os dois ângulos opostos"
+        },
+        {
+          "explicacao": "Há termos com x dos dois lados. Subtraia 3x de cada lado: à esquerda, 5x − 3x = 2x; à direita, sobra apenas 30.",
+          "expressao": "2x − 10 = 30",
+          "foco": "2x − 10",
+          "titulo": "Reúna os termos com x"
+        },
+        {
+          "explicacao": "Some 10 aos dois lados da igualdade. À esquerda, a subtração de 10 é desfeita e sobra 2x; à direita, 30 + 10 = 40.",
+          "expressao": "2x = 30 + 10 = 40",
+          "foco": "30 + 10",
+          "titulo": "Desfaça a subtração de 10"
+        },
+        {
+          "explicacao": "O dobro de x é 40. Então, x é a metade: divida os dois lados da igualdade por 2.",
+          "expressao": "x = 40 ÷ 2 = 20",
+          "foco": "40",
+          "titulo": "Encontre o valor de x"
+        },
+        {
+          "explicacao": "Com x = 20, os ângulos medem 5 · 20 − 10 = 90 graus e 3 · 20 + 30 = 90 graus, que são iguais. O desenho aparece inclinado porque é só um esboço; a conta é que define as medidas. Portanto, x vale 20.",
+          "expressao": "Alternativa B — 20",
+          "foco": "20",
+          "titulo": "Confira os ângulos e conclua"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Cálculos"
+      ],
+      "versao": 1
+    },
+    "mat01899962": {
+      "alternativas": {
+        "A": "São sempre iguais",
+        "B": "São perpendiculares e se cortam ao meio",
+        "C": "Nunca se cruzam",
+        "D": "São lados da figura"
+      },
+      "aprender": "mat42087983",
+      "atualizadaEm": "2026-12-21T18:45:06.122Z",
+      "chavesAntigas": {
+        "desempenho": "Geometria — 8º ano|||Capítulo 10 — Quadriláteros|||Quadriláteros: propriedades, classificação e áreas|||As diagonais de um losango:",
+        "prova": "As diagonais de um losango:"
+      },
+      "correta": "B",
+      "editadaPor": "agente",
+      "enunciado": "As diagonais de um losango:",
+      "explicacao": "As diagonais do losango são perpendiculares e as duas se dividem ao meio. Elas não precisam ser congruentes.",
+      "figura": {
+        "origem": "modelo",
+        "tipo": "losango"
+      },
+      "nivel": "Médio",
+      "resolucao": [
+        {
+          "explicacao": "O losango é um paralelogramo com os quatro lados iguais. Como em todo paralelogramo, suas diagonais cortam uma à outra ao meio.",
+          "expressao": "AO = OC e BO = OD",
+          "foco": "ao meio",
+          "titulo": "Retome as propriedades do losango"
+        },
+        {
+          "explicacao": "No losango, as diagonais se cruzam formando quatro ângulos de 90°. Por isso, elas são perpendiculares.",
+          "expressao": "AC ⟂ BD",
+          "foco": "90°",
+          "titulo": "Observe o ângulo entre as diagonais"
+        },
+        {
+          "explicacao": "As diagonais são perpendiculares e cada uma divide a outra em duas partes iguais. Elas não precisam ter a mesma medida.",
+          "expressao": "Alternativa B — São perpendiculares e se cortam ao meio",
+          "foco": "perpendiculares e se cortam ao meio",
+          "titulo": "Reúna as duas propriedades"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Conceitos"
+      ],
+      "versao": 1
+    }
+  },
+  "textos": {}
+}

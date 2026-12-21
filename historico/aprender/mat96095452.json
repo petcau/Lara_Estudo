@@ -1,0 +1,101 @@
+{
+  "assunto": "mat028",
+  "atualizadaEm": "2026-12-21T18:45:06.122Z",
+  "cards": [
+    {
+      "apoio": {
+        "figura": {
+          "origem": "modelo",
+          "tipo": "quadrilatero-area"
+        }
+      },
+      "destaque": "A = b · h,   h = A ÷ b; b = A ÷ h",
+      "id": "c1",
+      "papel": "ideia",
+      "texto": "O retângulo e o paralelogramo têm a área calculada pela mesma relação, A = b · h. Nela, b é a base e h é a altura, a distância medida a 90° entre a base e o lado oposto. No paralelogramo, a altura não é o lado inclinado. No retângulo, h fileiras de b quadradinhos de lado 1 cobrem a figura. No paralelogramo, um triângulo recortado de uma ponta se encaixa na outra ponta e forma um retângulo de mesma base e mesma altura, sem perder área. Quando a área e uma das medidas são conhecidas, a outra sai por divisão: h = A ÷ b ou b = A ÷ h. Com b e h em m, a área fica em m². Por exemplo, com b = 11 cm e h = 2 cm, as duas figuras têm A = 11 · 2 = 22 cm².",
+      "tipo": "texto",
+      "titulo": "A ideia que você precisa"
+    },
+    {
+      "alternativas": {
+        "A": "13 m²",
+        "B": "15 m²",
+        "C": "26 m²",
+        "D": "30 m²"
+      },
+      "correta": "D",
+      "feedbackCorreto": "Correto: a área do paralelogramo é o produto da base pela altura perpendicular: 10 · 3 = 30 m².",
+      "feedbackErro": "Use A = b · h sem dividir por 2 (que vale para triângulos) e sem somar os lados (que se aproxima de perímetro). Multiplique diretamente 10 por 3.",
+      "id": "c2",
+      "papel": "pratica",
+      "pergunta": "Um paralelogramo tem base de 10 m e altura perpendicular de 3 m. Qual é a sua área?",
+      "tipo": "questao",
+      "titulo": "Teste a ideia"
+    },
+    {
+      "id": "c3",
+      "itens": [
+        {
+          "titulo": "Localize a base b"
+        },
+        {
+          "titulo": "Pegue a altura a 90°"
+        },
+        {
+          "titulo": "Aplique A = b · h"
+        },
+        {
+          "titulo": "No inverso, divida A por b ou h"
+        }
+      ],
+      "modelo": "etapas",
+      "papel": "explicacao",
+      "texto": "Um paralelogramo pode ser recortado por sua altura perpendicular e remontado como um retângulo de mesma base e mesma altura, mantendo exatamente a mesma área.",
+      "tipo": "esquema",
+      "titulo": "Caminho do raciocínio"
+    },
+    {
+      "id": "c4",
+      "papel": "explicacao",
+      "texto": "Confirme que a altura forma 90° com a base. Se precisar da área, multiplique b · h (sem dividir por 2). Se for comparar um retângulo com um paralelogramo de mesma base e altura, note que a fórmula e os valores são idênticos. No problema inverso, divida a área dada pela medida conhecida.",
+      "tipo": "texto",
+      "titulo": "Estratégia"
+    },
+    {
+      "id": "c5",
+      "itens": [
+        {
+          "exemplo": "8 × 5 → 40 cm²",
+          "texto": "Área = base × altura.",
+          "titulo": "Retângulo"
+        },
+        {
+          "exemplo": "10 × 4 → 40 cm²",
+          "texto": "Também usa base × altura perpendicular; o lado inclinado não é a altura.",
+          "titulo": "Paralelogramo"
+        },
+        {
+          "exemplo": "b = 10 e h = 4 → ambos têm 40 cm²",
+          "texto": "Retângulo e paralelogramo com base e altura iguais possuem a mesma área.",
+          "titulo": "Mesma base e altura"
+        }
+      ],
+      "modelo": "comparacao",
+      "papel": "explicacao",
+      "tipo": "esquema",
+      "titulo": "Quadro de consulta"
+    },
+    {
+      "id": "c6",
+      "papel": "armadilha",
+      "texto": "Erro comum: confundir área com perímetro (fazendo 2 · (b + h) ou b + h), dobrar ou dividir por 2 o produto b · h, ou achar que a inclinação do paralelogramo muda a área em relação ao retângulo de mesma base e altura. Parece plausível porque o contorno inclinado dá impressão visual diferente e a divisão por 2 aparece na fórmula do triângulo. Está errado porque inclinar mantendo base e altura apenas desloca faixas paralelas sem alterar a superfície, e não há divisão por 2 em retângulos ou paralelogramos. O raciocínio correto é usar A = b · h diretamente.",
+      "tipo": "texto",
+      "titulo": "Cuidado com esta armadilha"
+    }
+  ],
+  "editadaPor": "agente",
+  "materia": "mat",
+  "status": "publicada",
+  "titulo": "Multiplique base pela altura perpendicular em retângulos e paralelogramos",
+  "versao": 1
+}

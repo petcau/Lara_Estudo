@@ -1,0 +1,96 @@
+{
+  "assunto": "mat028",
+  "atualizadaEm": "2026-12-21T18:45:06.125Z",
+  "cards": [
+    {
+      "apoio": {
+        "figura": {
+          "origem": "modelo",
+          "tipo": "comparar-areas"
+        }
+      },
+      "destaque": "A_c = π · r²; A_q = ℓ²   (compare os dois resultados)",
+      "id": "c1",
+      "papel": "ideia",
+      "texto": "Para comparar um círculo de raio r com um quadrado de lado ℓ, calcule as duas áreas e só depois compare os números. A área do círculo é A_c = π · r², e a do quadrado é A_q = ℓ². O raio r vai do centro até a borda, e π vale cerca de 3,14, mas use o valor dado no enunciado. O quadrado é coberto por ℓ · ℓ quadradinhos de lado 1. Cortado em fatias finas, o círculo vira quase um retângulo de altura r e base π · r, metade do seu contorno; por isso, A_c = π · r · r. Em cm, as duas áreas ficam em cm². Por exemplo, com π = 3, r = 5 cm e ℓ = 8 cm, temos A_c = 3 · 5² = 75 cm². Já A_q = 8² = 64 cm². O círculo tem área maior, mesmo com raio menor que o lado.",
+      "tipo": "texto",
+      "titulo": "A ideia que você precisa"
+    },
+    {
+      "alternativas": {
+        "A": "O círculo, com 108 cm²",
+        "B": "O quadrado, com 100 cm²",
+        "C": "O quadrado, com 40 cm²",
+        "D": "O círculo, com 36 cm²"
+      },
+      "correta": "A",
+      "feedbackCorreto": "Correto: o círculo tem área A_c = 3 · 6² = 3 · 36 = 108 cm², que é maior que a área do quadrado A_q = 10² = 100 cm².",
+      "feedbackErro": "Calcule as duas áreas separadamente: no círculo eleve o raio ao quadrado primeiro (6² = 36) e depois multiplique por π = 3 (108 cm²); no quadrado faça 10² = 100 cm² (40 cm² é o perímetro, não a área).",
+      "id": "c2",
+      "papel": "pratica",
+      "pergunta": "Com π = 3, compare a área de um círculo de raio 6 cm com a de um quadrado de lado 10 cm. Qual figura tem maior área?",
+      "tipo": "questao",
+      "titulo": "Teste a ideia"
+    },
+    {
+      "id": "c3",
+      "itens": [
+        {
+          "titulo": "Calcule A_c = π · r²"
+        },
+        {
+          "titulo": "Calcule A_q = ℓ²"
+        },
+        {
+          "titulo": "Mantenha a mesma unidade"
+        },
+        {
+          "titulo": "Compare os valores finais"
+        }
+      ],
+      "modelo": "etapas",
+      "papel": "explicacao",
+      "texto": "Círculo e quadrado obedecem a fórmulas diferentes; não basta comparar o raio com o lado, é preciso calcular as duas áreas na mesma unidade para saber qual é maior.",
+      "tipo": "esquema",
+      "titulo": "Caminho do raciocínio"
+    },
+    {
+      "id": "c4",
+      "papel": "explicacao",
+      "texto": "Organize a resolução em dois blocos: calcule primeiro a área do círculo (resolvendo r² antes de multiplicar por π) e depois calcule a área do quadrado (ℓ²). Por fim, compare diretamente os dois números obtidos.",
+      "tipo": "texto",
+      "titulo": "Estratégia"
+    },
+    {
+      "id": "c5",
+      "itens": [
+        {
+          "exemplo": "quadrado lado 6 → 36 cm²; círculo r = 3 → 28,26 cm²",
+          "texto": "Aplique a fórmula correta a cada figura e mantenha a mesma unidade.",
+          "titulo": "Calcule separadamente"
+        },
+        {
+          "exemplo": "36 cm² > 28,26 cm² → quadrado maior",
+          "texto": "O maior lado ou raio não garante, sozinho, a maior área.",
+          "titulo": "Compare os resultados"
+        }
+      ],
+      "modelo": "comparacao",
+      "papel": "explicacao",
+      "tipo": "esquema",
+      "titulo": "Quadro de consulta"
+    },
+    {
+      "id": "c6",
+      "papel": "armadilha",
+      "texto": "Erro comum: comparar r com ℓ diretamente, usar 2 · π · r (comprimento da circunferência) em lugar de π · r², ou multiplicar π · r antes de elevar ao quadrado. Parece plausível porque 2 · π · r também usa π e r e porque ℓ > r sugere figura maior. Está errado porque comprimento não mede superfície e a potência r² faz a área do círculo crescer rapidamente: com r = 5 cm e ℓ = 8 cm (π = 3), fazer 2 · 3 · 5 = 30 cm daria comprimento, e (3 · 5)² = 225 exageraria a área, quando o correto é 3 · 5² = 75 cm² contra 8² = 64 cm². O raciocínio correto é resolver r² antes de multiplicar por π e comparar com ℓ².",
+      "tipo": "texto",
+      "titulo": "Cuidado com esta armadilha"
+    }
+  ],
+  "editadaPor": "agente",
+  "materia": "mat",
+  "status": "publicada",
+  "titulo": "Calcule cada área com sua própria fórmula antes de comparar",
+  "versao": 1
+}

@@ -1,0 +1,101 @@
+{
+  "assunto": "mat024",
+  "atualizadaEm": "2026-12-21T18:45:06.123Z",
+  "cards": [
+    {
+      "apoio": {
+        "figura": {
+          "origem": "modelo",
+          "tipo": "quadrilatero-area"
+        }
+      },
+      "destaque": "unidade da área = u × u = u²",
+      "id": "c1",
+      "papel": "ideia",
+      "texto": "Uma superfície plana se estende em duas dimensões, como o comprimento e a largura de um piso. Sua área diz quantos quadrados de lado 1 u cabem nela, em que u é a unidade de comprimento usada nas duas medidas. No retângulo, a área é o produto do comprimento pela largura. Como cada medida traz sua unidade, multiplicamos os números e também as unidades, o que dá u × u = u². O expoente 2 conta quantas vezes u aparece como fator; ele não multiplica a medida por 2. Isso vale para qualquer superfície, mesmo sem formato retangular, e u é escolhida de acordo com o tamanho do objeto. Por exemplo, uma fazenda retangular de 3 km por 2 km tem área 3 km × 2 km = 6 km².",
+      "tipo": "texto",
+      "titulo": "A ideia que você precisa"
+    },
+    {
+      "alternativas": {
+        "A": "mm",
+        "B": "2 mm",
+        "C": "mm²",
+        "D": "mm³"
+      },
+      "correta": "C",
+      "feedbackCorreto": "Correto: cada medida traz a unidade mm. Com duas medidas multiplicadas, mm × mm = mm².",
+      "feedbackErro": "Conte quantas vezes mm aparece como fator no produto. Esse número é o expoente da unidade; não se somam as unidades nem se acrescenta uma medida que o selo não tem.",
+      "id": "c2",
+      "papel": "pratica",
+      "pergunta": "Um selo retangular tem 30 mm de comprimento e 20 mm de largura. Em que unidade fica o produto dessas duas medidas?",
+      "tipo": "questao",
+      "titulo": "Teste a ideia"
+    },
+    {
+      "id": "c3",
+      "itens": [
+        {
+          "titulo": "Reconheça a superfície"
+        },
+        {
+          "titulo": "Conte as dimensões"
+        },
+        {
+          "titulo": "Escolha a unidade linear"
+        },
+        {
+          "titulo": "Multiplique as unidades"
+        }
+      ],
+      "modelo": "etapas",
+      "papel": "explicacao",
+      "texto": "A unidade da área vem das medidas de comprimento multiplicadas no cálculo: conte quantas são.",
+      "tipo": "esquema",
+      "titulo": "Caminho do raciocínio"
+    },
+    {
+      "id": "c4",
+      "papel": "explicacao",
+      "texto": "Primeiro, reconheça qual parte do objeto será medida. Depois, conte as dimensões dessa parte e pense na unidade usual para o comprimento de cada uma. Por fim, multiplique essas unidades e compare o resultado com as alternativas.",
+      "tipo": "texto",
+      "titulo": "Estratégia"
+    },
+    {
+      "id": "c5",
+      "itens": [
+        {
+          "exemplo": "8 × 5 → 40 cm²",
+          "texto": "Área = base × altura.",
+          "titulo": "Retângulo"
+        },
+        {
+          "exemplo": "10 × 4 → 40 cm²",
+          "texto": "Também usa base × altura perpendicular; o lado inclinado não é a altura.",
+          "titulo": "Paralelogramo"
+        },
+        {
+          "exemplo": "b = 10 e h = 4 → ambos têm 40 cm²",
+          "texto": "Retângulo e paralelogramo com base e altura iguais possuem a mesma área.",
+          "titulo": "Mesma base e altura"
+        }
+      ],
+      "modelo": "comparacao",
+      "papel": "explicacao",
+      "tipo": "esquema",
+      "titulo": "Quadro de consulta"
+    },
+    {
+      "id": "c6",
+      "papel": "armadilha",
+      "texto": "Erro comum: escolher a unidade olhando apenas para a unidade de comprimento. No exemplo da fazenda, escrever que a área é 6 km. Parece plausível porque as duas medidas foram dadas em km. Está errado porque km mede só uma distância; também seria errado usar km³, que exigiria multiplicar três comprimentos, e a superfície tem apenas dois. O raciocínio correto é multiplicar também as unidades: km × km = km².",
+      "tipo": "texto",
+      "titulo": "Cuidado com esta armadilha"
+    }
+  ],
+  "editadaPor": "agente",
+  "materia": "mat",
+  "status": "publicada",
+  "titulo": "Descubra a unidade de uma superfície",
+  "versao": 1
+}

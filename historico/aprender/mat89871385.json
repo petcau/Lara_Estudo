@@ -1,0 +1,106 @@
+{
+  "assunto": "mat028",
+  "atualizadaEm": "2026-12-21T18:45:06.120Z",
+  "cards": [
+    {
+      "apoio": {
+        "figura": {
+          "origem": "modelo",
+          "tipo": "triangulo-area"
+        }
+      },
+      "destaque": "A = (b × h) ÷ 2, em que b é a base escolhida e h é a altura perpendicular a ela",
+      "id": "c1",
+      "papel": "ideia",
+      "texto": "Duas cópias iguais de um triângulo, encaixadas com uma delas girada, formam um paralelogramo. Esse paralelogramo tem a mesma base b do triângulo e a mesma altura h, que é a distância perpendicular entre a base e o vértice oposto. A área do paralelogramo é b × h, e cada triângulo ocupa exatamente metade dela. Assim, a área A do triângulo é A = (b × h) ÷ 2. Isso vale para qualquer triângulo, desde que a altura seja perpendicular à base escolhida. A base e a altura ficam na mesma unidade de comprimento, e a área em unidade ao quadrado. Por exemplo, com base 12 cm e altura 5 cm, o paralelogramo tem 12 × 5 = 60 cm², e cada triângulo tem 60 ÷ 2 = 30 cm².",
+      "tipo": "texto",
+      "titulo": "A ideia que você precisa"
+    },
+    {
+      "alternativas": {
+        "A": "A área inteira.",
+        "B": "Metade da área.",
+        "C": "O dobro da área.",
+        "D": "Um quarto da área."
+      },
+      "correta": "B",
+      "feedbackCorreto": "Isso. As duas cópias congruentes dividem igualmente a área do paralelogramo.",
+      "feedbackErro": "As duas peças são congruentes e, juntas, compõem o paralelogramo; compare a área total entre as duas peças iguais.",
+      "id": "c2",
+      "papel": "pratica",
+      "pergunta": "Duas cópias congruentes de um triângulo formam um paralelogramo. Que parte da área desse paralelogramo corresponde a cada triângulo?",
+      "tipo": "questao",
+      "titulo": "Teste a ideia"
+    },
+    {
+      "id": "c3",
+      "itens": [
+        {
+          "titulo": "base escolhida"
+        },
+        {
+          "titulo": "altura perpendicular"
+        },
+        {
+          "titulo": "duas cópias"
+        },
+        {
+          "titulo": "paralelogramo formado"
+        }
+      ],
+      "modelo": "etapas",
+      "papel": "explicacao",
+      "texto": "Use duas cópias congruentes do triângulo e a altura perpendicular para compreender sua área.",
+      "tipo": "esquema",
+      "titulo": "Caminho do raciocínio"
+    },
+    {
+      "id": "c4",
+      "papel": "explicacao",
+      "texto": "Escolha a base, identifique a distância perpendicular correspondente e pense no paralelogramo formado por duas cópias iguais do triângulo.",
+      "tipo": "texto",
+      "titulo": "Estratégia"
+    },
+    {
+      "id": "c5",
+      "itens": [
+        {
+          "exemplo": "base = 8 cm",
+          "texto": "Pode ser qualquer lado escolhido como apoio. A altura usada precisa corresponder a essa base.",
+          "titulo": "Base"
+        },
+        {
+          "exemplo": "altura = 6 cm e forma 90°",
+          "texto": "É a distância perpendicular entre a base e o vértice oposto; forma 90° com a base.",
+          "titulo": "Altura"
+        },
+        {
+          "exemplo": "b = 8 e h = 6 → área = 24",
+          "texto": "Multiplique base por altura e divida por 2, pois o triângulo é metade de um paralelogramo.",
+          "titulo": "Cálculo"
+        },
+        {
+          "exemplo": "8 cm × 6 cm ÷ 2 → 24 cm²",
+          "texto": "Área sempre usa unidade ao quadrado: cm², m², km² e semelhantes.",
+          "titulo": "Unidade"
+        }
+      ],
+      "modelo": "comparacao",
+      "papel": "explicacao",
+      "tipo": "esquema",
+      "titulo": "Quadro de consulta"
+    },
+    {
+      "id": "c6",
+      "papel": "armadilha",
+      "texto": "Erro comum: tomar um lado inclinado como altura sem verificar que forma 90° com a base. Parece plausível porque o lado inclinado também liga vértices e pode parecer uma dimensão do triângulo. Está errado porque a altura mede a distância perpendicular à base, não necessariamente o comprimento de um lado. O raciocínio correto é usar a altura perpendicular à base escolhida antes de relacionar as áreas.",
+      "tipo": "texto",
+      "titulo": "Cuidado com esta armadilha"
+    }
+  ],
+  "editadaPor": "agente",
+  "materia": "mat",
+  "status": "publicada",
+  "titulo": "Relacione um triângulo com um paralelogramo",
+  "versao": 1
+}

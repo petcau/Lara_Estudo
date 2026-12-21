@@ -1,0 +1,106 @@
+{
+  "assunto": "mat017",
+  "atualizadaEm": "2026-12-21T18:45:06.121Z",
+  "cards": [
+    {
+      "apoio": {
+        "figura": {
+          "origem": "modelo",
+          "tipo": "triangulo-segmentos"
+        }
+      },
+      "destaque": "M é ponto médio de BC exatamente quando BM = MC = BC ÷ 2",
+      "id": "c1",
+      "papel": "ideia",
+      "texto": "Nos segmentos notáveis que cortam algo em partes iguais, o nome e a expressão que o acompanha indicam o objeto cortado. A igualdade mais usada é a do ponto médio: M é o ponto médio do lado BC exatamente quando BM = MC = BC ÷ 2. Isso vale porque as duas partes iguais formam juntas o lado, na mesma unidade. A mediana AM sai do vértice A e termina nesse ponto M. Na bissetriz, bis lembra dois, e 'bissetriz de um ângulo' diz que o objeto cortado é o ângulo. A mediatriz de um lado é traçada a partir do próprio lado, sem partir de vértice: é a reta pelo meio do lado que forma com ele dois ângulos vizinhos iguais. Por exemplo, a mediana relativa a um lado de 20 cm o reparte em duas partes de 20 ÷ 2 = 10 cm.",
+      "tipo": "texto",
+      "titulo": "A ideia que você precisa"
+    },
+    {
+      "alternativas": {
+        "A": "3,5 cm",
+        "B": "7 cm",
+        "C": "14 cm",
+        "D": "28 cm"
+      },
+      "correta": "B",
+      "feedbackCorreto": "Correto: M é o ponto médio de BC, então BM = MC = 14 ÷ 2 = 7 cm.",
+      "feedbackErro": "A mediana termina no ponto médio M do lado oposto. Use BM = MC = BC ÷ 2.",
+      "id": "c2",
+      "papel": "pratica",
+      "pergunta": "AM é a mediana relativa ao lado BC do triângulo ABC, e BC mede 14 cm. Quanto mede BM?",
+      "tipo": "questao",
+      "titulo": "Teste a ideia"
+    },
+    {
+      "id": "c3",
+      "itens": [
+        {
+          "titulo": "Separe o nome"
+        },
+        {
+          "titulo": "Ache o objeto"
+        },
+        {
+          "titulo": "Escreva a igualdade"
+        },
+        {
+          "titulo": "Compare com os outros"
+        }
+      ],
+      "modelo": "etapas",
+      "papel": "explicacao",
+      "texto": "O nome de cada segmento notável descreve o que ele faz, e a expressão que acompanha o nome indica em que objeto ele age.",
+      "tipo": "esquema",
+      "titulo": "Caminho do raciocínio"
+    },
+    {
+      "id": "c4",
+      "papel": "explicacao",
+      "texto": "Separe o nome em raízes, identifique o objeto citado logo depois do nome (um ângulo ou um lado) e escreva a igualdade que o nome anuncia. Depois descarte as alternativas que descrevem a propriedade de outro segmento notável ou que contradizem a igualdade que você escreveu.",
+      "tipo": "texto",
+      "titulo": "Estratégia"
+    },
+    {
+      "id": "c5",
+      "itens": [
+        {
+          "exemplo": "lado 12 cm → 6 cm + 6 cm",
+          "texto": "Parte de um vértice e chega ao ponto médio do lado oposto.",
+          "titulo": "Mediana"
+        },
+        {
+          "exemplo": "altura 8 cm e encontro de 90°",
+          "texto": "Parte de um vértice e encontra o lado oposto, ou seu prolongamento, formando 90°.",
+          "titulo": "Altura"
+        },
+        {
+          "exemplo": "80° vira 40° + 40°",
+          "texto": "Parte de um vértice e divide aquele ângulo em duas medidas iguais.",
+          "titulo": "Bissetriz"
+        },
+        {
+          "exemplo": "segmento 10 cm → 5 cm + 5 cm e 90°",
+          "texto": "Não precisa partir de vértice: corta um lado no ponto médio e forma 90°.",
+          "titulo": "Mediatriz"
+        }
+      ],
+      "modelo": "comparacao",
+      "papel": "explicacao",
+      "tipo": "esquema",
+      "titulo": "Quadro de consulta"
+    },
+    {
+      "id": "c6",
+      "papel": "armadilha",
+      "texto": "Erro comum: achar que todo segmento notável parte de um vértice, ou que todo corte em dois é feito no lado. Parece plausível porque mediana, altura e bissetriz saem de vértices, e a mediana divide um lado. Está errado porque a mediatriz é traçada a partir do lado, sem compromisso com vértices, e a bissetriz age sobre o objeto indicado no próprio nome, que é um ângulo. O raciocínio correto é perguntar, para cada nome, qual objeto ele corta e a partir de onde é traçado.",
+      "tipo": "texto",
+      "titulo": "Cuidado com esta armadilha"
+    }
+  ],
+  "editadaPor": "agente",
+  "materia": "mat",
+  "status": "publicada",
+  "titulo": "Leia a propriedade escondida no nome do segmento",
+  "versao": 1
+}

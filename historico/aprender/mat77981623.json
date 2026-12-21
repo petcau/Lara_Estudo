@@ -1,0 +1,101 @@
+{
+  "assunto": "mat018",
+  "atualizadaEm": "2026-12-21T18:45:06.131Z",
+  "cards": [
+    {
+      "apoio": {
+        "figura": {
+          "origem": "modelo",
+          "tipo": "triangulo-angulos"
+        }
+      },
+      "destaque": "α + β + γ + δ = 360°, então o ângulo que falta é δ = 360° − (α + β + γ)",
+      "id": "c1",
+      "papel": "ideia",
+      "texto": "Os quatro ângulos internos de qualquer quadrilátero somam 360°. Chamando suas medidas, em graus, de α, β, γ e δ, vale α + β + γ + δ = 360°. Isso acontece porque uma diagonal traçada por dentro da figura divide o quadrilátero em dois triângulos, e os ângulos de cada triângulo somam 180°: juntos, 2 · 180° = 360°. A relação vale para todo quadrilátero, seja quadrado, trapézio ou uma figura irregular. Ela serve para achar o ângulo que falta ou o valor de x quando os ângulos são expressões. Por exemplo, se três ângulos medem 65°, 120° e 110°, eles somam 295°, e o quarto mede 360° − 295° = 65°. Se os ângulos forem x, 2x, 100° e 110°, então 3x + 210° = 360°, 3x = 150° e x = 50°.",
+      "tipo": "texto",
+      "titulo": "A ideia que você precisa"
+    },
+    {
+      "alternativas": {
+        "A": "42°",
+        "B": "58°",
+        "C": "138°",
+        "D": "318°"
+      },
+      "correta": "A",
+      "feedbackCorreto": "Correto: os três ângulos somam 74° + 114° + 130° = 318°, e o quarto completa os 360°: 360° − 318° = 42°.",
+      "feedbackErro": "Some primeiro os três ângulos conhecidos (74° + 114° + 130° = 318°) e depois subtraia esse resultado de 360°, não de 180°.",
+      "id": "c2",
+      "papel": "pratica",
+      "pergunta": "Em um quadrilátero, três ângulos internos medem 74°, 114° e 130°. Quanto mede o quarto ângulo?",
+      "tipo": "questao",
+      "titulo": "Teste a ideia"
+    },
+    {
+      "id": "c3",
+      "itens": [
+        {
+          "titulo": "Some os dados conhecidos"
+        },
+        {
+          "titulo": "Monte a soma igual a 360°"
+        },
+        {
+          "titulo": "Junte os termos iguais"
+        },
+        {
+          "titulo": "Isole e confira a incógnita"
+        }
+      ],
+      "modelo": "etapas",
+      "papel": "explicacao",
+      "texto": "Uma diagonal divide qualquer quadrilátero simples em dois triângulos, unindo os dois totais de 180° em uma única igualdade de 360°.",
+      "tipo": "esquema",
+      "titulo": "Caminho do raciocínio"
+    },
+    {
+      "id": "c4",
+      "papel": "explicacao",
+      "texto": "Liste os quatro ângulos do quadrilátero (incluindo os escritos com x) e monte a soma igual a 360°. Primeiro adicione os números conhecidos passo a passo e agrupe os termos com x; só depois subtraia o total conhecido de 360° e divida pelo coeficiente de x, se houver. Ao final, substitua o resultado nos quatro ângulos para confirmar que a soma fecha em 360°.",
+      "tipo": "texto",
+      "titulo": "Estratégia"
+    },
+    {
+      "id": "c5",
+      "itens": [
+        {
+          "exemplo": "50° · 60° · 70° → acutângulo",
+          "texto": "Os três ângulos são agudos, isto é, todos são menores que 90°.",
+          "titulo": "Acutângulo"
+        },
+        {
+          "exemplo": "30° · 60° · 90° → retângulo",
+          "texto": "Possui um ângulo reto, de exatamente 90°. O lado oposto é a hipotenusa.",
+          "titulo": "Retângulo"
+        },
+        {
+          "exemplo": "25° · 35° · 120° → obtusângulo",
+          "texto": "Possui um ângulo obtuso, maior que 90°. Os outros dois precisam ser agudos.",
+          "titulo": "Obtusângulo"
+        }
+      ],
+      "modelo": "comparacao",
+      "papel": "explicacao",
+      "tipo": "esquema",
+      "titulo": "Quadro de consulta"
+    },
+    {
+      "id": "c6",
+      "papel": "armadilha",
+      "texto": "Erro comum: calcular apenas a soma dos três ângulos conhecidos (por exemplo, 309° ou 318°) e marcar esse valor como resposta, ou subtrair de 180° como se fosse um triângulo. Parece plausível porque a soma é um cálculo intermediário exato e aparece frequentemente entre as alternativas como distrator. Está errado porque um quadrilátero tem quatro ângulos que totalizam 360°, e o quarto ângulo é o que falta para completar essa volta, nunca a soma dos outros três. O raciocínio correto é sempre fazer 360° menos a soma encontrada.",
+      "tipo": "texto",
+      "titulo": "Cuidado com esta armadilha"
+    }
+  ],
+  "editadaPor": "agente",
+  "materia": "mat",
+  "status": "publicada",
+  "titulo": "Some os quatro ângulos internos do quadrilátero para achar o total de 360°",
+  "versao": 1
+}

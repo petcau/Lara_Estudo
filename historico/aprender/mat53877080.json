@@ -1,0 +1,106 @@
+{
+  "assunto": "mat008",
+  "atualizadaEm": "2026-12-21T18:45:06.132Z",
+  "cards": [
+    {
+      "apoio": {
+        "figura": {
+          "origem": "modelo",
+          "tipo": "volume-capacidade"
+        }
+      },
+      "destaque": "Q = (p ÷ 100) × C ;   F = C − Q",
+      "id": "c1",
+      "papel": "ideia",
+      "texto": "O que falta para completar um reservatório é a capacidade total menos o que já há nele. Primeiro, a parte cheia é Q = (p ÷ 100) × C, em que p é o número da porcentagem cheia e C é a capacidade total, que corresponde a 100%. Depois, a parte que falta é F = C − Q. Isso funciona porque as partes cheia e vazia, juntas, completam o reservatório: Q + F = C. O número p ÷ 100 não tem unidade, e C, Q e F ficam na mesma unidade, como litros. Por exemplo, em um reservatório de 90 L, 30% cheio, há 0,30 × 90 L = 27 L. Faltam 90 L − 27 L = 63 L, ou seja, 70% da capacidade.",
+      "tipo": "texto",
+      "titulo": "A ideia que você precisa"
+    },
+    {
+      "alternativas": {
+        "A": "20 L",
+        "B": "50 L",
+        "C": "170 L",
+        "D": "200 L"
+      },
+      "correta": "B",
+      "feedbackCorreto": "Correto: já há 0,80 × 250 L = 200 L. Faltam 250 L − 200 L = 50 L. Como 50 ÷ 250 = 0,20, faltam 20%, que com os 80% cheios formam 100%.",
+      "feedbackErro": "Primeiro calcule quantos litros já há no tanque; depois, subtraia essa quantidade da capacidade. Não trate porcentagem como litros e confira se você não parou na parte cheia.",
+      "id": "c2",
+      "papel": "pratica",
+      "pergunta": "Um tanque comporta 250 L e está 80% cheio. Quantos litros faltam para completá-lo?",
+      "tipo": "questao",
+      "titulo": "Teste a ideia"
+    },
+    {
+      "id": "c3",
+      "itens": [
+        {
+          "titulo": "Porcentagem em decimal"
+        },
+        {
+          "titulo": "Ache a parte cheia"
+        },
+        {
+          "titulo": "Subtraia do total"
+        },
+        {
+          "titulo": "Confira o que falta"
+        }
+      ],
+      "modelo": "etapas",
+      "papel": "explicacao",
+      "texto": "A parte cheia e a parte que falta formam a capacidade total. Depois de encontrar a parte cheia, uma subtração dá a outra.",
+      "tipo": "esquema",
+      "titulo": "Caminho do raciocínio"
+    },
+    {
+      "id": "c4",
+      "papel": "explicacao",
+      "texto": "Veja se a pergunta pede a parte cheia ou a que falta. Se for a que falta, calcule os litros que já há no reservatório e subtraia-os da capacidade. Para conferir, divida o que falta pela capacidade: essa porcentagem e a porcentagem cheia devem somar 100%.",
+      "tipo": "texto",
+      "titulo": "Estratégia"
+    },
+    {
+      "id": "c5",
+      "itens": [
+        {
+          "exemplo": "5 × 4 × 3 → 60 cm³",
+          "texto": "Volume = comprimento × largura × altura.",
+          "titulo": "Bloco retangular"
+        },
+        {
+          "exemplo": "aresta 3 cm → 27 cm³",
+          "texto": "As três dimensões são iguais: volume = aresta³.",
+          "titulo": "Cubo"
+        },
+        {
+          "exemplo": "5 dm³ → 5 L",
+          "texto": "1 L corresponde exatamente a 1 dm³.",
+          "titulo": "Litro e decímetro"
+        },
+        {
+          "exemplo": "20 000 cm³ → 20 L",
+          "texto": "1 L = 1000 cm³ e 1 m³ = 1000 L.",
+          "titulo": "Conversões"
+        }
+      ],
+      "modelo": "comparacao",
+      "papel": "explicacao",
+      "tipo": "esquema",
+      "titulo": "Quadro de consulta"
+    },
+    {
+      "id": "c6",
+      "papel": "armadilha",
+      "texto": "O erro: parar na parte cheia. No reservatório de 90 L, 30% cheio, seria responder que faltam 27 L. Parece plausível porque 27 L vem de uma conta correta, 0,30 × 90 L. Está errado porque 27 L é a quantidade que já há no reservatório, e não o espaço vazio. O raciocínio correto é subtrair a parte cheia da capacidade total: 90 L − 27 L = 63 L.",
+      "tipo": "texto",
+      "titulo": "Cuidado com esta armadilha"
+    }
+  ],
+  "editadaPor": "agente",
+  "materia": "mat",
+  "status": "publicada",
+  "titulo": "Descubra quanto falta para completar",
+  "versao": 1
+}

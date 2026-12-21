@@ -1,0 +1,101 @@
+{
+  "assunto": "mat016",
+  "atualizadaEm": "2026-12-21T18:45:06.121Z",
+  "cards": [
+    {
+      "apoio": {
+        "figura": {
+          "origem": "modelo",
+          "tipo": "triangulo-isosceles"
+        }
+      },
+      "destaque": "V + 2x = 180°, então x = (180° − V) ÷ 2",
+      "id": "c1",
+      "papel": "ideia",
+      "texto": "Num triângulo isósceles, chame de V o ângulo do vértice, que fica entre os dois lados iguais, e de x cada ângulo da base, apoiado no lado diferente. Os ângulos da base são iguais porque ficam de frente para os lados iguais. Como os três ângulos internos somam 180°, vale V + 2x = 180°. Retirando V de 180°, sobra a medida dos dois ângulos da base juntos, que se reparte em duas partes iguais: x = (180° − V) ÷ 2. A relação calcula cada ângulo da base quando o ângulo do vértice é conhecido, tudo em graus. Por exemplo, se V = 58°, então 180° − 58° = 122° e x = 122° ÷ 2 = 61°.",
+      "tipo": "texto",
+      "titulo": "A ideia que você precisa"
+    },
+    {
+      "alternativas": {
+        "A": "36°",
+        "B": "48°",
+        "C": "72°",
+        "D": "144°"
+      },
+      "correta": "C",
+      "feedbackCorreto": "Correto: 180° − 36° = 144° e 144° ÷ 2 = 72°. Conferindo: 36° + 72° + 72° = 180°.",
+      "feedbackErro": "Retire o vértice de 180° e divida o resultado por 2, pois são dois ângulos da base. 144° ainda não foi dividido; 48° divide por 3; 36° é o próprio vértice.",
+      "id": "c2",
+      "papel": "pratica",
+      "pergunta": "Um triângulo isósceles tem ângulo do vértice de 36°. Quanto mede cada ângulo da base?",
+      "tipo": "questao",
+      "titulo": "Teste a ideia"
+    },
+    {
+      "id": "c3",
+      "itens": [
+        {
+          "titulo": "Retire o vértice"
+        },
+        {
+          "titulo": "Ache 2x"
+        },
+        {
+          "titulo": "Divida por 2"
+        },
+        {
+          "titulo": "Confira 180°"
+        }
+      ],
+      "modelo": "etapas",
+      "papel": "explicacao",
+      "texto": "No triângulo isósceles, os dois ângulos da base são iguais; conhecido o ângulo do vértice, cada um deles fica determinado.",
+      "tipo": "esquema",
+      "titulo": "Caminho do raciocínio"
+    },
+    {
+      "id": "c4",
+      "papel": "explicacao",
+      "texto": "Identifique o ângulo que fica entre os dois lados com tracinhos: esse é o vértice. Retire-o de 180° e divida o resultado entre os dois ângulos da base.",
+      "tipo": "texto",
+      "titulo": "Estratégia"
+    },
+    {
+      "id": "c5",
+      "itens": [
+        {
+          "exemplo": "lado 7 cm = lado 7 cm",
+          "texto": "Os dois lados iguais encontram-se no ângulo do vértice.",
+          "titulo": "Lados congruentes"
+        },
+        {
+          "exemplo": "65° e 65° na base",
+          "texto": "Ficam opostos aos lados iguais e, por isso, também possuem a mesma medida.",
+          "titulo": "Ângulos da base"
+        },
+        {
+          "exemplo": "x = (180° − 40°) ÷ 2 = 70°",
+          "texto": "Retire o ângulo do vértice de 180° e divida o restante por dois.",
+          "titulo": "Como calcular"
+        }
+      ],
+      "modelo": "comparacao",
+      "papel": "explicacao",
+      "tipo": "esquema",
+      "titulo": "Quadro de consulta"
+    },
+    {
+      "id": "c6",
+      "papel": "armadilha",
+      "texto": "Erro comum: calcular 90° − V. Parece plausível porque metade de 180° é 90° e o vértice parece apenas 'sair' dessa metade. Está errado porque, ao dividir 180° − V por 2, o vértice também é dividido por 2: x = 90° − V ÷ 2, e não 90° − V. O raciocínio correto é subtrair V de 180° primeiro e só então dividir o resultado por 2.",
+      "tipo": "texto",
+      "titulo": "Cuidado com esta armadilha"
+    }
+  ],
+  "editadaPor": "agente",
+  "materia": "mat",
+  "status": "publicada",
+  "titulo": "Divida o que sobra entre os ângulos da base",
+  "versao": 1
+}

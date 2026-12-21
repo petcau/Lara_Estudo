@@ -1,0 +1,77 @@
+{
+  "assunto": "mat034",
+  "atualizadaEm": "2026-12-21T18:45:06.123Z",
+  "cards": [
+    {
+      "apoio": {
+        "figura": {
+          "origem": "modelo",
+          "tipo": "construcao-item1"
+        }
+      },
+      "destaque": "AB = AC = BC = r, então Â = B̂ = Ĉ = 180° ÷ 3 = 60°",
+      "id": "c1",
+      "papel": "ideia",
+      "texto": "Com o compasso aberto na medida r, trace um arco de centro A e marque nele um ponto B; assim, AB = r. Sem mudar a abertura, trace outro arco com centro em B e chame de C o ponto onde os dois arcos se cruzam. Como C está nos dois arcos, AC = r e BC = r. O triângulo ABC fica com três lados iguais e, por isso, com três ângulos iguais. Como os ângulos internos de um triângulo somam 180°, cada um mede 180° ÷ 3 = 60°. As letras nomeiam pontos, r é um comprimento e os ângulos ficam em graus. Por exemplo, com r = 4 cm, os três lados medem 4 cm e os ângulos continuam medindo 60°.",
+      "tipo": "texto",
+      "titulo": "A ideia que você precisa"
+    },
+    {
+      "alternativas": {
+        "A": "AB = AC = BC",
+        "B": "A + B + C = 180°",
+        "C": "AB + BC = AC",
+        "D": "r = 0"
+      },
+      "correta": "A",
+      "feedbackCorreto": "Correto: a mesma abertura faz AB, AC e BC medirem o mesmo raio r; ao mudá-la, AB = AC = BC deixa de ser garantida.",
+      "feedbackErro": "A mesma abertura do compasso garante três segmentos de medida r. Se ela muda, já não se pode afirmar AB = AC = BC.",
+      "id": "c2",
+      "papel": "pratica",
+      "pergunta": "Se a abertura mudar no segundo arco, qual igualdade deixa de ser garantida?",
+      "tipo": "questao",
+      "titulo": "Teste a ideia"
+    },
+    {
+      "id": "c3",
+      "itens": [
+        {
+          "titulo": "Leia a construção"
+        },
+        {
+          "titulo": "Identifique a propriedade"
+        },
+        {
+          "titulo": "Aplique a relação"
+        },
+        {
+          "titulo": "Verifique"
+        }
+      ],
+      "modelo": "etapas",
+      "papel": "explicacao",
+      "texto": "Manter a abertura do compasso cria três segmentos congruentes e garante a medida sem usar transferidor.",
+      "tipo": "esquema",
+      "titulo": "Caminho do raciocínio"
+    },
+    {
+      "id": "c4",
+      "papel": "explicacao",
+      "texto": "Marque Q com um arco de centro O. Sem mudar a abertura, trace outro arco de centro Q e chame a interseção de P. Una O a P; as três distâncias iguais justificam a medida do ângulo.",
+      "tipo": "texto",
+      "titulo": "Estratégia para a construção"
+    },
+    {
+      "id": "c5",
+      "papel": "armadilha",
+      "texto": "Erro comum: alterar a abertura do compasso no segundo arco. A mudança pode até produzir um desenho parecido, mas elimina a igualdade OP = OQ = PQ e, com ela, a garantia de 60°. O correto é conservar exatamente o mesmo raio.",
+      "tipo": "texto",
+      "titulo": "Cuidado com esta armadilha"
+    }
+  ],
+  "editadaPor": "agente",
+  "materia": "mat",
+  "status": "publicada",
+  "titulo": "Construa 60° com arcos de mesmo raio",
+  "versao": 1
+}

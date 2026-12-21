@@ -1,0 +1,106 @@
+{
+  "assunto": "mat016",
+  "atualizadaEm": "2026-12-21T18:45:06.126Z",
+  "cards": [
+    {
+      "apoio": {
+        "figura": {
+          "origem": "modelo",
+          "tipo": "triangulo-congruencia"
+        }
+      },
+      "destaque": "Ĉ = 180° − (Â + B̂)",
+      "id": "c1",
+      "papel": "ideia",
+      "texto": "Em qualquer triângulo, os ângulos internos somam 180°: Â + B̂ + Ĉ = 180°. Isolando o ângulo que falta, Ĉ = 180° − (Â + B̂), em graus. Funciona porque os três ângulos internos, colocados lado a lado, formam um ângulo raso, de 180°; o que os dois conhecidos não ocupam é exatamente o terceiro. A congruência entra assim: se ΔABC ≅ ΔDEF, os ângulos correspondentes são iguais, Â = D̂, B̂ = Ê e Ĉ = F̂. Então o terceiro ângulo de um triângulo é igual ao terceiro do outro, e basta fazer a conta em um deles. Por exemplo, com ângulos de 35° e 100°, temos 35° + 100° = 135° e 180° − 135° = 45°; conferindo, 35° + 100° + 45° = 180°.",
+      "tipo": "texto",
+      "titulo": "A ideia que você precisa"
+    },
+    {
+      "alternativas": {
+        "A": "50°",
+        "B": "60°",
+        "C": "70°",
+        "D": "110°"
+      },
+      "correta": "C",
+      "feedbackCorreto": "Correto: Ĉ = 180° − (50° + 60°) = 180° − 110° = 70°, e F̂ corresponde a Ĉ, logo F̂ = 70°.",
+      "feedbackErro": "F̂ corresponde a Ĉ (terceira letra de cada triângulo). Calcule Ĉ subtraindo de 180° a soma dos dois ângulos conhecidos; 110° é só essa soma.",
+      "id": "c2",
+      "papel": "pratica",
+      "pergunta": "Em ΔABC ≅ ΔDEF, Â = 50° e B̂ = 60°. Quanto mede F̂?",
+      "tipo": "questao",
+      "titulo": "Teste a ideia"
+    },
+    {
+      "id": "c3",
+      "itens": [
+        {
+          "titulo": "Reconheça a congruência"
+        },
+        {
+          "titulo": "Some os dois conhecidos"
+        },
+        {
+          "titulo": "Subtraia de 180°"
+        },
+        {
+          "titulo": "Confira a soma"
+        }
+      ],
+      "modelo": "etapas",
+      "papel": "explicacao",
+      "texto": "Em triângulos congruentes, os ângulos correspondentes são iguais; e, em cada triângulo, dois ângulos conhecidos determinam o terceiro.",
+      "tipo": "esquema",
+      "titulo": "Caminho do raciocínio"
+    },
+    {
+      "id": "c4",
+      "papel": "explicacao",
+      "texto": "Use o caso de congruência apenas para saber que os ângulos correspondentes são iguais; a conta é feita dentro de um único triângulo. Some primeiro os dois ângulos conhecidos e só depois subtraia de 180°. Confira somando os três ângulos.",
+      "tipo": "texto",
+      "titulo": "Estratégia"
+    },
+    {
+      "id": "c5",
+      "itens": [
+        {
+          "exemplo": "3, 4 e 5 cm nos dois triângulos → LLL",
+          "texto": "Os três lados de um triângulo são respectivamente iguais aos três lados do outro.",
+          "titulo": "LLL"
+        },
+        {
+          "exemplo": "5 cm, 60° e 7 cm nos dois → LAL",
+          "texto": "Dois lados e o ângulo compreendido entre eles são respectivamente iguais.",
+          "titulo": "LAL"
+        },
+        {
+          "exemplo": "45°, 8 cm e 70° nos dois → ALA",
+          "texto": "Um lado e os dois ângulos junto a ele são respectivamente iguais.",
+          "titulo": "ALA"
+        },
+        {
+          "exemplo": "6, 8 e 10 cm → mesma forma e tamanho",
+          "texto": "Mesma forma e mesmo tamanho; lados e ângulos correspondentes possuem medidas iguais.",
+          "titulo": "O que congruência garante"
+        }
+      ],
+      "modelo": "comparacao",
+      "papel": "explicacao",
+      "tipo": "esquema",
+      "titulo": "Quadro de consulta"
+    },
+    {
+      "id": "c6",
+      "papel": "armadilha",
+      "texto": "Erro comum: errar a subtração por não 'pedir emprestado'. No exemplo, 180° − 135°: na casa das unidades, fazer 5 − 0 em vez de 10 − 5 leva a 55° em vez de 45°. Parece plausível porque o resultado fica próximo e 'tem cara' de ângulo. Está errado porque, conferindo, 35° + 100° + 55° = 190°, que não é 180°. O raciocínio correto é fazer a subtração com cuidado e sempre verificar se os três ângulos somam 180°.",
+      "tipo": "texto",
+      "titulo": "Cuidado com esta armadilha"
+    }
+  ],
+  "editadaPor": "agente",
+  "materia": "mat",
+  "status": "publicada",
+  "titulo": "Complete o terceiro ângulo com a soma interna",
+  "versao": 1
+}

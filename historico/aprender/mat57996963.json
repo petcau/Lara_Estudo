@@ -1,0 +1,77 @@
+{
+  "assunto": "mat034",
+  "atualizadaEm": "2026-12-21T18:45:06.123Z",
+  "cards": [
+    {
+      "apoio": {
+        "figura": {
+          "origem": "modelo",
+          "tipo": "construcao-item1"
+        }
+      },
+      "destaque": "r ⟂ s: ângulo entre r e s = 90°",
+      "id": "c1",
+      "papel": "ideia",
+      "texto": "Duas retas r e s são perpendiculares quando se cruzam formando um ângulo reto, isto é, de 90°; escreve-se r ⟂ s. No ponto de encontro, as retas formam quatro ângulos que, juntos, completam uma volta de 360°. Dois ângulos vizinhos somam 180°, porque ficam lado a lado sobre uma das retas. Assim, se um deles mede 90°, o vizinho mede 180° − 90° = 90°, e os quatro ficam iguais. A relação serve para decidir se uma construção garante o ângulo reto, com a medida sempre em graus. Por exemplo, se u ⟂ v, cada um dos quatro ângulos no cruzamento mede 90°, e dois vizinhos somam 180°.",
+      "tipo": "texto",
+      "titulo": "A ideia que você precisa"
+    },
+    {
+      "alternativas": {
+        "A": "90°",
+        "B": "180°",
+        "C": "270°",
+        "D": "360°"
+      },
+      "correta": "C",
+      "feedbackCorreto": "Correto: cada ângulo mede 90°; portanto, três consecutivos somam 3 × 90° = 270°.",
+      "feedbackErro": "Cada ângulo formado mede 90°. Some três deles: 90° + 90° + 90° = 270°.",
+      "id": "c2",
+      "papel": "pratica",
+      "pergunta": "Qual é a soma de três ângulos consecutivos formados por duas retas perpendiculares?",
+      "tipo": "questao",
+      "titulo": "Teste a ideia"
+    },
+    {
+      "id": "c3",
+      "itens": [
+        {
+          "titulo": "Leia a construção"
+        },
+        {
+          "titulo": "Identifique a propriedade"
+        },
+        {
+          "titulo": "Aplique a relação"
+        },
+        {
+          "titulo": "Verifique"
+        }
+      ],
+      "modelo": "etapas",
+      "papel": "explicacao",
+      "texto": "Uma construção geométrica deve garantir a medida pelo traçado, sem depender da aparência do desenho.",
+      "tipo": "esquema",
+      "titulo": "Caminho do raciocínio"
+    },
+    {
+      "id": "c4",
+      "papel": "explicacao",
+      "texto": "Localize o vértice do ângulo e a semirreta inicial. A construção deve produzir uma segunda direção que encontre a primeira exatamente a 90°; confirme a propriedade pelo marcador de ângulo reto, não pela inclinação visual.",
+      "tipo": "texto",
+      "titulo": "Estratégia para a construção"
+    },
+    {
+      "id": "c5",
+      "papel": "armadilha",
+      "texto": "Erro comum: escolher retas paralelas porque elas parecem manter uma direção organizada. Isso parece plausível, mas retas paralelas não se encontram e, portanto, não formam o ângulo pedido. O raciocínio correto é procurar duas retas que se cruzem com medida de 90°.",
+      "tipo": "texto",
+      "titulo": "Cuidado com esta armadilha"
+    }
+  ],
+  "editadaPor": "agente",
+  "materia": "mat",
+  "status": "publicada",
+  "titulo": "Construa um ângulo reto com precisão",
+  "versao": 1
+}

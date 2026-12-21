@@ -1,0 +1,269 @@
+{
+  "materia": "mat",
+  "questoes": {
+    "mat02920612": {
+      "alternativas": {
+        "A": "66 m²",
+        "B": "72 m²",
+        "C": "84 m²",
+        "D": "96 m²"
+      },
+      "aprender": "mat68750279",
+      "atualizadaEm": "2026-12-21T18:45:06.125Z",
+      "chavesAntigas": {
+        "desempenho": "Geometria — 8º ano|||Revisão complementar — Áreas, capacidade e volume|||Áreas, capacidade e volume|||Um terreno é formado por um retângulo de 10 m × 6 m e um triângulo de base 6 m e altura 4 m, sem sobreposição. Qual é a área total?",
+        "prova": "Um terreno é formado por um retângulo de 10 m × 6 m e um triângulo de base 6 m e altura 4 m, sem sobreposição. Qual é a área total?"
+      },
+      "correta": "B",
+      "editadaPor": "agente",
+      "enunciado": "Um terreno é formado por um retângulo de 10 m × 6 m e um triângulo de base 6 m e altura 4 m, sem sobreposição. Qual é a área total?",
+      "explicacao": "Retângulo: 10 × 6 = 60 m². Triângulo: 6 × 4 ÷ 2 = 12 m². Total: 72 m².",
+      "figura": {
+        "dados": {
+          "retangulo": [
+            "10 m",
+            "6 m"
+          ],
+          "triangulo": [
+            "6 m",
+            "4 m"
+          ]
+        },
+        "origem": "questao",
+        "tipo": "retangulo-triangulo"
+      },
+      "nivel": "Difícil",
+      "resolucao": [
+        {
+          "explicacao": "O terreno é formado por um retângulo e um triângulo que só se encostam pela borda: o lado vertical do triângulo fica sobre parte do lado direito do retângulo. Uma linha não tem área, então nenhum pedaço do terreno pertence às duas peças ao mesmo tempo. Por isso, a área total é a soma das áreas das peças.",
+          "expressao": "total = retângulo + triângulo",
+          "foco": "retângulo + triângulo",
+          "titulo": "Separe o terreno em duas peças"
+        },
+        {
+          "explicacao": "O retângulo tem 10 m de base e 6 m de altura, medida marcada à esquerda dele. Cabem 10 quadrados de 1 m² em cada fileira, e há 6 fileiras; por isso, multiplicamos a base pela altura. Como m × m = m², a área fica em metros quadrados.",
+          "expressao": "10 m × 6 m = 60 m²",
+          "foco": "10 m",
+          "titulo": "Calcule a área do retângulo"
+        },
+        {
+          "explicacao": "A base do triângulo mede 6 m. É outro segmento, que só tem o mesmo comprimento da altura do retângulo. A altura do triângulo é o lado de 4 m, que forma ângulo reto com a base, como mostra a marca na figura. Duas cópias desse triângulo, encaixadas pela parte inclinada, formam um retângulo de 6 m por 4 m. Então, o triângulo tem metade da área desse retângulo. Quem esquece de dividir por 2 encontra 24 m² e chega ao total errado de 84 m².",
+          "expressao": "(6 m × 4 m) ÷ 2 = 12 m²",
+          "foco": "4 m",
+          "titulo": "Calcule a área do triângulo"
+        },
+        {
+          "explicacao": "As duas áreas estão em m², então podem ser somadas. A parte retangular tem 60 m², e a parte triangular, 12 m².",
+          "expressao": "60 m² + 12 m² = 72 m²",
+          "foco": "60 m² + 12 m²",
+          "titulo": "Some as áreas das peças"
+        },
+        {
+          "explicacao": "O retângulo de 10 m + 6 m = 16 m por 6 m que envolve o terreno tem 16 m × 6 m = 96 m². Fora do terreno sobra só a parte do quadrado de 6 m por 6 m acima do triângulo: 36 m² − 12 m² = 24 m². Logo, 96 m² − 24 m² = 72 m².",
+          "expressao": "Alternativa B — 72 m²",
+          "foco": "72 m²",
+          "titulo": "Confira pelo retângulo"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Cálculos",
+        "Problemas"
+      ],
+      "versao": 1
+    },
+    "mat02924605": {
+      "alternativas": {
+        "A": "104 cm²",
+        "B": "96 cm²",
+        "C": "112 cm²",
+        "D": "120 cm²"
+      },
+      "aprender": "mat39103755",
+      "atualizadaEm": "2026-12-21T18:45:06.132Z",
+      "chavesAntigas": {
+        "desempenho": "geometry-calculation-97",
+        "prova": "geometry-calculation-97"
+      },
+      "correta": "A",
+      "editadaPor": "agente",
+      "enunciado": "Uma placa retangular possui um recorte. Calcule a área restante.",
+      "explicacao": "Área externa: 14 × 8 = 112 cm². Recorte: 4 × 2 = 8 cm². Restante: 112 − 8 = 104 cm².",
+      "figura": {
+        "dados": {
+          "altura": "8 cm",
+          "base": "14 cm",
+          "recorte": "4 × 2 cm"
+        },
+        "origem": "questao",
+        "tipo": "area-composta-calculo"
+      },
+      "nivel": "Difícil",
+      "resolucao": [
+        {
+          "explicacao": "Antes do corte, a placa inteira era formada pela parte que sobra e pelo recorte tracejado, sem sobreposição. Por isso, a área que sobra é a área da placa inteira menos a área do recorte.",
+          "expressao": "sobra = placa − recorte",
+          "foco": "placa − recorte",
+          "titulo": "Relacione a sobra com a placa inteira"
+        },
+        {
+          "explicacao": "A base de 14 cm vale para a placa toda, incluindo o trecho embaixo do recorte, e a altura é 8 cm. Cabem 14 quadrados de 1 cm² em cada fileira, e há 8 fileiras: 10 × 8 = 80 e 4 × 8 = 32, que somam 112. Como cm × cm = cm², a área fica em centímetros quadrados.",
+          "expressao": "14 cm × 8 cm = 112 cm²",
+          "foco": "14 cm × 8 cm",
+          "titulo": "Calcule a área da placa inteira"
+        },
+        {
+          "explicacao": "O rótulo 4 × 2 cm indica os dois lados vizinhos do recorte retangular; a unidade cm vale para os dois números. A área do recorte é o produto desses lados.",
+          "expressao": "4 cm × 2 cm = 8 cm²",
+          "foco": "2 cm",
+          "titulo": "Calcule a área do recorte"
+        },
+        {
+          "explicacao": "As duas áreas estão em cm², então podemos subtrair. Os 112 cm² ainda incluem o recorte, que não faz mais parte da placa; por isso, a área inteira não é a resposta.",
+          "expressao": "112 cm² − 8 cm² = 104 cm²",
+          "foco": "112 cm² − 8 cm²",
+          "titulo": "Retire o recorte da placa"
+        },
+        {
+          "explicacao": "Devolvendo o recorte à sobra, 104 cm² + 8 cm² = 112 cm², exatamente a placa inteira de 14 cm por 8 cm. A área restante da placa é 104 cm².",
+          "expressao": "Alternativa A — 104 cm²",
+          "foco": "104 cm²",
+          "titulo": "Recoloque o recorte e conclua"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Cálculos",
+        "Problemas"
+      ],
+      "versao": 1
+    },
+    "mat02966529": {
+      "alternativas": {
+        "A": "24 m²",
+        "B": "27 m²",
+        "C": "30 m²",
+        "D": "33 m²"
+      },
+      "aprender": "mat97051291",
+      "atualizadaEm": "2026-12-21T18:45:06.132Z",
+      "chavesAntigas": {
+        "desempenho": "geometry-calculation-98",
+        "prova": "geometry-calculation-98"
+      },
+      "correta": "B",
+      "editadaPor": "agente",
+      "enunciado": "Calcule a área da parede que será pintada, descontando a abertura.",
+      "explicacao": "Parede: 8 × 4 = 32 m². Abertura: 2,5 × 2 = 5 m². Área pintada: 32 − 5 = 27 m².",
+      "figura": {
+        "dados": {
+          "altura": "4 m",
+          "base": "8 m",
+          "recorte": "2,5 × 2 m"
+        },
+        "origem": "questao",
+        "tipo": "area-composta-calculo"
+      },
+      "nivel": "Difícil",
+      "resolucao": [
+        {
+          "explicacao": "A parede inteira é formada pela parte que será pintada e pela abertura tracejada, sem sobreposição. A abertura não recebe tinta. Por isso, a área pintada é a área da parede inteira menos a área da abertura.",
+          "expressao": "pintada = parede − abertura",
+          "foco": "parede − abertura",
+          "titulo": "Relacione a pintura com a parede inteira"
+        },
+        {
+          "explicacao": "A parede é um retângulo de 8 m por 4 m; a base de 8 m inclui o trecho da abertura. Cabem 8 quadrados de 1 m² em cada fileira, e há 4 fileiras. Como m × m = m², a área fica em metros quadrados. Essa área ainda inclui a abertura.",
+          "expressao": "8 m × 4 m = 32 m²",
+          "foco": "8 m × 4 m",
+          "titulo": "Calcule a área da parede inteira"
+        },
+        {
+          "explicacao": "O rótulo 2,5 × 2 m indica os dois lados vizinhos da abertura retangular; a unidade m vale para os dois números. A área é o produto deles. Para multiplicar, faça 2 × 2 = 4 e 0,5 × 2 = 1; juntos, dão 5.",
+          "expressao": "2,5 m × 2 m = 5 m²",
+          "foco": "2,5",
+          "titulo": "Calcule a área da abertura"
+        },
+        {
+          "explicacao": "As duas áreas estão em m² e podem ser subtraídas. Desconte a área da abertura, e não um de seus lados: 32 − 2 = 30 misturaria uma área com um comprimento.",
+          "expressao": "32 m² − 5 m² = 27 m²",
+          "foco": "32 m² − 5 m²",
+          "titulo": "Desconte a abertura"
+        },
+        {
+          "explicacao": "A parte pintada mais a abertura formam a parede inteira: 27 m² + 5 m² = 32 m², que é 8 m × 4 m. A área da parede que será pintada é 27 m².",
+          "expressao": "Alternativa B — 27 m²",
+          "foco": "27 m²",
+          "titulo": "Recoloque a abertura e conclua"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Cálculos",
+        "Problemas"
+      ],
+      "versao": 1
+    },
+    "mat02998066": {
+      "alternativas": {
+        "A": "14 m²",
+        "B": "16 m²",
+        "C": "18 m²",
+        "D": "20 m²"
+      },
+      "aprender": "mat97051291",
+      "atualizadaEm": "2026-12-21T18:45:06.125Z",
+      "chavesAntigas": {
+        "desempenho": "Geometria — 8º ano|||Revisão complementar — Áreas, capacidade e volume|||Áreas, capacidade e volume|||Uma parede retangular de 6 m por 3 m possui uma porta de 2 m². Qual área será pintada?",
+        "prova": "Uma parede retangular de 6 m por 3 m possui uma porta de 2 m². Qual área será pintada?"
+      },
+      "correta": "B",
+      "editadaPor": "agente",
+      "enunciado": "Uma parede retangular de 6 m por 3 m possui uma porta de 2 m². Qual área será pintada?",
+      "explicacao": "A parede tem 6 × 3 = 18 m². Retirando a porta: 18 − 2 = 16 m².",
+      "figura": {
+        "dados": {
+          "altura": "3 m",
+          "base": "6 m",
+          "recorte": "porta = 2 m²"
+        },
+        "origem": "questao",
+        "tipo": "area-composta-calculo"
+      },
+      "nivel": "Médio",
+      "resolucao": [
+        {
+          "explicacao": "A parede inteira é formada pela parte que será pintada e pela porta, sem sobreposição. A porta não recebe tinta. Por isso, a área pintada é a área da parede inteira menos a área da porta.",
+          "expressao": "pintada = parede − porta",
+          "foco": "parede − porta",
+          "titulo": "Relacione a pintura com a parede inteira"
+        },
+        {
+          "explicacao": "A parede é um retângulo de 6 m por 3 m; a base de 6 m inclui o trecho da porta. Cabem 6 quadrados de 1 m² em cada fileira, e há 3 fileiras. Como m × m = m², a área fica em metros quadrados. Essa área ainda inclui a porta.",
+          "expressao": "6 m × 3 m = 18 m²",
+          "foco": "6 m × 3 m",
+          "titulo": "Calcule a área da parede inteira"
+        },
+        {
+          "explicacao": "A medida da porta já está em m²; portanto, ela já é uma área, e não é preciso conhecer os lados da porta. As duas áreas estão na mesma unidade e podem ser subtraídas.",
+          "expressao": "18 m² − 2 m² = 16 m²",
+          "foco": "2 m²",
+          "titulo": "Desconte a porta"
+        },
+        {
+          "explicacao": "A parte pintada mais a porta formam a parede inteira: 16 m² + 2 m² = 18 m², que é 6 m × 3 m. Os 18 m² seriam a resposta só se não houvesse porta. A área pintada é 16 m².",
+          "expressao": "Alternativa B — 16 m²",
+          "foco": "16 m²",
+          "titulo": "Recoloque a porta e conclua"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Cálculos",
+        "Problemas"
+      ],
+      "versao": 1
+    }
+  },
+  "textos": {}
+}

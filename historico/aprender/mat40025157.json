@@ -1,0 +1,106 @@
+{
+  "assunto": "mat017",
+  "atualizadaEm": "2026-12-21T18:45:06.121Z",
+  "cards": [
+    {
+      "apoio": {
+        "figura": {
+          "origem": "modelo",
+          "tipo": "triangulo-segmentos"
+        }
+      },
+      "destaque": "x + x = α, logo x = α ÷ 2",
+      "id": "c1",
+      "papel": "ideia",
+      "texto": "A bissetriz AD de um ângulo é a semirreta que sai do vértice e divide esse ângulo em dois ângulos de mesma medida. Chame de α a medida do ângulo inteiro e de x a medida de cada parte, ambas em graus; a letra m antes de um ângulo também indica medida. Como as duas partes são iguais e, juntas, formam o ângulo original, vale x + x = α, ou seja, 2x = α; por isso cada parte é a metade do ângulo inteiro. A relação serve para qualquer ângulo dividido por uma bissetriz, inclusive a bissetriz interna de um triângulo. Ela não diz nada sobre o lado oposto: quem divide um lado ao meio é a mediana. Por exemplo, se α = 126°, então x = 126° ÷ 2 = 63°; confira: 63° + 63° = 126°.",
+      "tipo": "texto",
+      "titulo": "A ideia que você precisa"
+    },
+    {
+      "alternativas": {
+        "A": "13,5°",
+        "B": "27°",
+        "C": "54°",
+        "D": "81°"
+      },
+      "correta": "C",
+      "feedbackCorreto": "Correto: m(∠DAC) = m(∠BAD) = 27°, então m(∠BAC) = 27° + 27° = 54°.",
+      "feedbackErro": "A bissetriz cria duas partes iguais que, juntas, formam o ângulo inteiro: use x + x = α com x = 27°.",
+      "id": "c2",
+      "papel": "pratica",
+      "pergunta": "AD é a bissetriz do ângulo BAC e m(∠BAD) = 27°. Quanto mede o ângulo BAC?",
+      "tipo": "questao",
+      "titulo": "Teste a ideia"
+    },
+    {
+      "id": "c3",
+      "itens": [
+        {
+          "titulo": "Ache o ângulo inteiro α"
+        },
+        {
+          "titulo": "Marque as partes x"
+        },
+        {
+          "titulo": "Escreva x + x = α"
+        },
+        {
+          "titulo": "Divida por 2"
+        }
+      ],
+      "modelo": "etapas",
+      "papel": "explicacao",
+      "texto": "A bissetriz sai do vértice e separa o ângulo em dois ângulos congruentes.",
+      "tipo": "esquema",
+      "titulo": "Caminho do raciocínio"
+    },
+    {
+      "id": "c4",
+      "papel": "explicacao",
+      "texto": "Identifique o ângulo inteiro que foi bissetado, escreva x + x = α e resolva para x. Confira somando as duas partes.",
+      "tipo": "texto",
+      "titulo": "Estratégia"
+    },
+    {
+      "id": "c5",
+      "itens": [
+        {
+          "exemplo": "lado 12 cm → 6 cm + 6 cm",
+          "texto": "Parte de um vértice e chega ao ponto médio do lado oposto.",
+          "titulo": "Mediana"
+        },
+        {
+          "exemplo": "altura 8 cm e encontro de 90°",
+          "texto": "Parte de um vértice e encontra o lado oposto, ou seu prolongamento, formando 90°.",
+          "titulo": "Altura"
+        },
+        {
+          "exemplo": "80° vira 40° + 40°",
+          "texto": "Parte de um vértice e divide aquele ângulo em duas medidas iguais.",
+          "titulo": "Bissetriz"
+        },
+        {
+          "exemplo": "segmento 10 cm → 5 cm + 5 cm e 90°",
+          "texto": "Não precisa partir de vértice: corta um lado no ponto médio e forma 90°.",
+          "titulo": "Mediatriz"
+        }
+      ],
+      "modelo": "comparacao",
+      "papel": "explicacao",
+      "tipo": "esquema",
+      "titulo": "Quadro de consulta"
+    },
+    {
+      "id": "c6",
+      "papel": "armadilha",
+      "texto": "Erro comum: escolher a alternativa igual ao ângulo inteiro. Parece plausível porque esse valor aparece no enunciado e na figura. Está errado porque x é só uma das duas partes criadas pela bissetriz. O raciocínio correto é escrever x + x = α e dividir α por 2.",
+      "tipo": "texto",
+      "titulo": "Cuidado com esta armadilha"
+    }
+  ],
+  "editadaPor": "agente",
+  "materia": "mat",
+  "status": "publicada",
+  "titulo": "Divida o ângulo em duas partes iguais com a bissetriz",
+  "versao": 1
+}

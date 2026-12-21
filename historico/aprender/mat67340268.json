@@ -1,0 +1,101 @@
+{
+  "assunto": "mat016",
+  "atualizadaEm": "2026-12-21T18:45:06.120Z",
+  "cards": [
+    {
+      "apoio": {
+        "figura": {
+          "origem": "modelo",
+          "tipo": "triangulo-lados"
+        }
+      },
+      "destaque": "k = maior número de lados com a mesma medida (k pode valer 1, 2 ou 3)",
+      "id": "c1",
+      "papel": "ideia",
+      "texto": "Para classificar um triângulo pelos lados, compare as medidas AB, BC e CA e conte k, a maior quantidade de lados que têm a mesma medida. O número k pode valer 1, 2 ou 3: todas as medidas diferentes, exatamente duas iguais ou as três iguais. Ele nunca vale 0, porque cada lado tem a mesma medida que ele próprio. Não existe outra possibilidade, e cada valor de k recebe um nome próprio. A unidade, como cm ou m, não interfere, desde que seja a mesma nos três lados. A contagem usa só comprimentos, nunca ângulos. Por exemplo, se AB = 5 cm, BC = 8 cm e CA = 5 cm, então AB = CA, BC é diferente e k = 2.",
+      "tipo": "texto",
+      "titulo": "A ideia que você precisa"
+    },
+    {
+      "alternativas": {
+        "A": "k = 0",
+        "B": "k = 1",
+        "C": "k = 2",
+        "D": "k = 3"
+      },
+      "correta": "C",
+      "feedbackCorreto": "Correto: 7 cm = 7 cm e 4 cm é diferente; a maior quantidade de lados com a mesma medida é 2.",
+      "feedbackErro": "Agrupe as medidas iguais: quantos lados medem 7 cm? Esse é o maior grupo de medidas iguais. Lembre que k nunca é 0, pois cada lado é igual a si mesmo.",
+      "id": "c2",
+      "papel": "pratica",
+      "pergunta": "Um triângulo tem lados de 7 cm, 4 cm e 7 cm. Qual é o valor de k?",
+      "tipo": "questao",
+      "titulo": "Teste a ideia"
+    },
+    {
+      "id": "c3",
+      "itens": [
+        {
+          "titulo": "Liste AB, BC e CA"
+        },
+        {
+          "titulo": "Compare as medidas"
+        },
+        {
+          "titulo": "Conte k"
+        },
+        {
+          "titulo": "Associe ao nome"
+        }
+      ],
+      "modelo": "etapas",
+      "papel": "explicacao",
+      "texto": "A classificação pelos lados depende só da comparação entre as três medidas, nunca da aparência do desenho ou dos ângulos.",
+      "tipo": "esquema",
+      "titulo": "Caminho do raciocínio"
+    },
+    {
+      "id": "c4",
+      "papel": "explicacao",
+      "texto": "Escreva as três medidas descritas no enunciado, compare-as duas a duas e determine k. Só depois procure, entre as alternativas, o nome que corresponde a esse k; descarte de imediato os nomes que classificam ângulos.",
+      "tipo": "texto",
+      "titulo": "Estratégia"
+    },
+    {
+      "id": "c5",
+      "itens": [
+        {
+          "exemplo": "5 cm · 5 cm · 5 cm → equilátero",
+          "texto": "Possui os três lados com a mesma medida. Seus três ângulos internos medem 60°.",
+          "titulo": "Equilátero"
+        },
+        {
+          "exemplo": "7 cm · 7 cm · 4 cm → isósceles",
+          "texto": "Possui exatamente dois lados com a mesma medida. Os ângulos opostos a esses lados também são iguais.",
+          "titulo": "Isósceles"
+        },
+        {
+          "exemplo": "4 cm · 5 cm · 6 cm → escaleno",
+          "texto": "Possui os três lados com medidas diferentes. Seus três ângulos também são diferentes.",
+          "titulo": "Escaleno"
+        }
+      ],
+      "modelo": "comparacao",
+      "papel": "explicacao",
+      "tipo": "esquema",
+      "titulo": "Quadro de consulta"
+    },
+    {
+      "id": "c6",
+      "papel": "armadilha",
+      "texto": "Erro comum: escolher retângulo, obtusângulo ou acutângulo. Parece plausível porque são nomes de tipos de triângulo e aparecem ao lado dos outros. Está errado porque esses nomes descrevem os ângulos, e a pergunta informa apenas medidas de lados. O raciocínio correto é contar k e usar somente os nomes da classificação pelos lados.",
+      "tipo": "texto",
+      "titulo": "Cuidado com esta armadilha"
+    }
+  ],
+  "editadaPor": "agente",
+  "materia": "mat",
+  "status": "publicada",
+  "titulo": "Classifique o triângulo contando lados congruentes",
+  "versao": 1
+}

@@ -1,0 +1,77 @@
+{
+  "assunto": "mat017",
+  "atualizadaEm": "2026-12-21T18:45:06.122Z",
+  "cards": [
+    {
+      "apoio": {
+        "figura": {
+          "origem": "modelo",
+          "tipo": "triangulo-centros"
+        }
+      },
+      "destaque": "QA = QB = QC = R; d(P, AB) = d(P, BC) = d(P, CA) = r",
+      "id": "c1",
+      "papel": "ideia",
+      "texto": "No triângulo ABC, um ponto Q está na mediatriz de AB exatamente quando QA = QB. Um ponto P dentro do ângulo B̂ está na bissetriz desse ângulo exatamente quando d(P, BA) = d(P, BC). Aqui, d é a distância até a reta do lado, medida na perpendicular. As duas igualdades se provam com triângulos de mesmas medidas. Então, o ponto à mesma distância dos três vértices está nas três mediatrizes e é o centro da circunferência que passa por A, B e C, de raio R. O ponto à mesma distância dos três lados está nas três bissetrizes e é o centro da circunferência que toca os lados, de raio r. Nos nomes desses centros, circun- quer dizer ao redor, e in-, dentro. Por exemplo, se QA = QB = QC = 6 cm, a circunferência de centro Q e raio 6 cm passa pelos três vértices.",
+      "tipo": "texto",
+      "titulo": "A ideia que você precisa"
+    },
+    {
+      "alternativas": {
+        "A": "2 cm",
+        "B": "4 cm",
+        "C": "8 cm",
+        "D": "Não é possível saber"
+      },
+      "correta": "B",
+      "feedbackCorreto": "Correto: pela relação P ∈ bissetriz de B̂ ⇔ d(P, BA) = d(P, BC), a distância a BC também é 4 cm.",
+      "feedbackErro": "Pontos da bissetriz de um ângulo ficam à mesma distância dos dois lados desse ângulo: d(P, BA) = d(P, BC).",
+      "id": "c2",
+      "papel": "pratica",
+      "pergunta": "O ponto P está na bissetriz do ângulo B̂ do triângulo ABC e dista 4 cm do lado BA. Qual é a distância de P ao lado BC?",
+      "tipo": "questao",
+      "titulo": "Teste a ideia"
+    },
+    {
+      "id": "c3",
+      "itens": [
+        {
+          "titulo": "Vértices ou lados?"
+        },
+        {
+          "titulo": "Escolha a família"
+        },
+        {
+          "titulo": "Cruze as linhas"
+        },
+        {
+          "titulo": "Trace a circunferência"
+        }
+      ],
+      "modelo": "etapas",
+      "papel": "explicacao",
+      "texto": "Igualar distâncias aos vértices ou aos lados leva a duas famílias diferentes de linhas e a dois centros diferentes.",
+      "tipo": "esquema",
+      "titulo": "Caminho do raciocínio"
+    },
+    {
+      "id": "c4",
+      "papel": "explicacao",
+      "texto": "Sublinhe o que vem depois de 'distância' ou o que a circunferência toca: lados ou vértices. Para vértices, use as mediatrizes e a circunferência que passa por eles; para lados, use as bissetrizes e a circunferência que os toca. Depois escolha o nome cujo prefixo corresponde: ao redor ou dentro.",
+      "tipo": "texto",
+      "titulo": "Estratégia"
+    },
+    {
+      "id": "c5",
+      "papel": "armadilha",
+      "texto": "Erro comum: escolher o baricentro por imaginar que o ponto central fica à mesma distância de tudo. Parece plausível porque ele é o ponto de equilíbrio e costuma parecer o centro da figura. Está errado porque ele vem das medianas, que não igualam distâncias: no triângulo retângulo de vértices (0, 0), (8, 0) e (0, 6), em centímetros, ele fica no ponto (8/3, 2), a 2 cm de um cateto e a 8/3 cm do outro. O raciocínio correto é usar as linhas que realmente igualam distâncias: mediatrizes para os vértices e bissetrizes para os lados.",
+      "tipo": "texto",
+      "titulo": "Cuidado com esta armadilha"
+    }
+  ],
+  "editadaPor": "agente",
+  "materia": "mat",
+  "status": "publicada",
+  "titulo": "Escolha o centro pela distância que ele iguala",
+  "versao": 1
+}

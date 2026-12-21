@@ -1,0 +1,77 @@
+{
+  "assunto": "mat049",
+  "atualizadaEm": "2026-12-21T18:45:06.125Z",
+  "cards": [
+    {
+      "apoio": {
+        "figura": {
+          "origem": "modelo",
+          "tipo": "circulo-area"
+        }
+      },
+      "destaque": "A = πr², com r = raio e π = constante indicada; cm ao quadrado resulta em cm²",
+      "id": "c1",
+      "papel": "ideia",
+      "texto": "A área A de um círculo mede quanto de superfície ele ocupa. Ela depende do raio r, a distância do centro até a borda, e vale A = πr², em que π é a constante indicada no enunciado, como 3,14. O raio aparece ao quadrado porque, ao cortar o círculo em fatias finas e encaixá-las, forma-se quase um retângulo com altura r e base igual à metade do contorno, 2πr ÷ 2 = πr; multiplicando, obtém-se πr². Vale para qualquer círculo de raio conhecido. Calcule primeiro r² e depois multiplique por π. Se r está em cm, a área fica em cm². Por exemplo, com π = 3,14 e r = 7,5 cm, temos r² = 56,25 cm² e A = 3,14 × 56,25 = 176,625 cm².",
+      "tipo": "texto",
+      "titulo": "A ideia que você precisa"
+    },
+    {
+      "alternativas": {
+        "A": "1 cm²",
+        "B": "3,14 cm²",
+        "C": "6,28 cm²",
+        "D": "9,42 cm²"
+      },
+      "correta": "B",
+      "feedbackCorreto": "Isso. O quadrado do raio é 1², e 3,14 × 1 = 3,14 cm².",
+      "feedbackErro": "Eleve o raio ao quadrado antes de multiplicar por 3,14; lembre-se de expressar a área em cm².",
+      "id": "c2",
+      "papel": "pratica",
+      "pergunta": "Use π = 3,14. Qual é a área de um círculo de raio 1 cm?",
+      "tipo": "questao",
+      "titulo": "Teste a ideia"
+    },
+    {
+      "id": "c3",
+      "itens": [
+        {
+          "titulo": "centro e raio"
+        },
+        {
+          "titulo": "raio ao quadrado"
+        },
+        {
+          "titulo": "multiplicar por π"
+        },
+        {
+          "titulo": "área em unidade²"
+        }
+      ],
+      "modelo": "etapas",
+      "papel": "explicacao",
+      "texto": "Use o raio, o valor de π fornecido e unidades quadradas para medir a superfície do círculo.",
+      "tipo": "esquema",
+      "titulo": "Caminho do raciocínio"
+    },
+    {
+      "id": "c4",
+      "papel": "explicacao",
+      "texto": "Identifique o raio e o valor de π; escreva A = πr², substitua, calcule primeiro a potência, depois a multiplicação e registre a unidade quadrada.",
+      "tipo": "texto",
+      "titulo": "Estratégia"
+    },
+    {
+      "id": "c5",
+      "papel": "armadilha",
+      "texto": "Erro comum: usar 2πr, que calcula o comprimento da circunferência, no lugar da área. Parece plausível porque a relação do contorno também contém π e o raio. Está errado porque o contorno mede comprimento e tem unidade linear; a questão pede superfície, cuja unidade é quadrada. O raciocínio correto é elevar o raio ao quadrado e usar a relação de área do círculo.",
+      "tipo": "texto",
+      "titulo": "Cuidado com esta armadilha"
+    }
+  ],
+  "editadaPor": "agente",
+  "materia": "mat",
+  "status": "publicada",
+  "titulo": "Calcule a área de um círculo pelo raio",
+  "versao": 1
+}

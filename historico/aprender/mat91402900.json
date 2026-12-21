@@ -1,0 +1,77 @@
+{
+  "assunto": "mat017",
+  "atualizadaEm": "2026-12-21T18:45:06.126Z",
+  "cards": [
+    {
+      "apoio": {
+        "figura": {
+          "origem": "modelo",
+          "tipo": "triangulo-baricentro"
+        }
+      },
+      "destaque": "ℓ₁, ℓ₂ e ℓ₃ da mesma família: encontro de ℓ₁ e ℓ₂ = P, e ℓ₃ também passa por P",
+      "id": "c1",
+      "papel": "ideia",
+      "texto": "No triângulo de vértices A, B e C, as três linhas de uma mesma família passam por um único ponto: medianas, alturas, bissetrizes internas ou mediatrizes. Se duas delas, ℓ₁ e ℓ₂, se cruzam no ponto P, a terceira, ℓ₃, também passa por P. Nas bissetrizes, cada ponto da bissetriz de B̂ dista igualmente dos lados BA e BC. Então o ponto P em que ela cruza a bissetriz de Ĉ dista igualmente dos três lados e também está na bissetriz de Â. Vale em qualquer triângulo; se um ângulo passa de 90°, prolongue as alturas. Cada encontro se chama centro, com um prefixo: bari- (peso), pois o triângulo se equilibra no encontro das medianas; orto- (reto), pelos ângulos retos das alturas; in- (dentro) e circun- (ao redor), pela circunferência que toca os lados ou passa pelos vértices. Por exemplo, se P está na bissetriz de B̂ e dista 5 cm de BA, também dista 5 cm de BC.",
+      "tipo": "texto",
+      "titulo": "A ideia que você precisa"
+    },
+    {
+      "alternativas": {
+        "A": "Também passa por P",
+        "B": "É paralela a AB",
+        "C": "Passa pelo ponto médio de AP",
+        "D": "Só passa por P no triângulo equilátero"
+      },
+      "correta": "A",
+      "feedbackCorreto": "Correto: as três medianas são concorrentes; o encontro de duas delas já pertence à terceira, em qualquer triângulo.",
+      "feedbackErro": "Use a relação ℓ₁ ∩ ℓ₂ = {P} ⇒ P ∈ ℓ₃: três linhas da mesma família passam sempre pelo mesmo ponto, qualquer que seja o triângulo.",
+      "id": "c2",
+      "papel": "pratica",
+      "pergunta": "No triângulo ABC, as medianas que saem de A e de B cruzam-se no ponto P. O que se pode afirmar sobre a mediana que sai de C?",
+      "tipo": "questao",
+      "titulo": "Teste a ideia"
+    },
+    {
+      "id": "c3",
+      "itens": [
+        {
+          "titulo": "Identifique a família"
+        },
+        {
+          "titulo": "Lembre a propriedade"
+        },
+        {
+          "titulo": "Veja o encontro"
+        },
+        {
+          "titulo": "Leia o prefixo"
+        }
+      ],
+      "modelo": "etapas",
+      "papel": "explicacao",
+      "texto": "Três linhas de uma mesma família sempre passam por um único ponto, e o nome desse ponto lembra a propriedade da família.",
+      "tipo": "esquema",
+      "titulo": "Caminho do raciocínio"
+    },
+    {
+      "id": "c4",
+      "papel": "explicacao",
+      "texto": "Identifique a família de linhas citada no enunciado e lembre a propriedade que ela tem: ligar vértice a ponto médio, formar ângulo reto com o lado, dividir o ângulo ou igualar distâncias aos extremos de um lado. Depois procure o prefixo que traduz essa propriedade e descarte os nomes ligados às outras famílias.",
+      "tipo": "texto",
+      "titulo": "Estratégia"
+    },
+    {
+      "id": "c5",
+      "papel": "armadilha",
+      "texto": "Erro comum: trocar entre si os dois centros de circunferências. Parece plausível porque ambos são centros de circunferências ligadas ao triângulo e têm nomes parecidos. Está errado porque um vem das bissetrizes, que igualam distâncias aos lados, e o outro das mediatrizes, que igualam distâncias aos vértices. O raciocínio correto é perguntar se a circunferência fica dentro, tocando os lados (in- = dentro), ou ao redor, passando pelos vértices (circum = ao redor).",
+      "tipo": "texto",
+      "titulo": "Cuidado com esta armadilha"
+    }
+  ],
+  "editadaPor": "agente",
+  "materia": "mat",
+  "status": "publicada",
+  "titulo": "Descubra o nome do ponto pela família que o forma",
+  "versao": 1
+}

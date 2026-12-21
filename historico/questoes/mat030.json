@@ -1,0 +1,906 @@
+{
+  "materia": "mat",
+  "questoes": {
+    "mat03010754": {
+      "alternativas": {
+        "A": "6 L",
+        "B": "600 L",
+        "C": "60 L",
+        "D": "80 L"
+      },
+      "aprender": "mat68379482",
+      "atualizadaEm": "2026-12-21T18:45:06.132Z",
+      "chavesAntigas": {
+        "desempenho": "geometry-calculation-91",
+        "prova": "geometry-calculation-91"
+      },
+      "correta": "C",
+      "editadaPor": "agente",
+      "enunciado": "Calcule a capacidade da caixa em litros.",
+      "explicacao": "Volume = 60 × 40 × 25 = 60000 cm³. Dividindo por 1.000, obtemos 60 L.",
+      "figura": {
+        "dados": {
+          "altura": "25 cm",
+          "comprimento": "60 cm",
+          "largura": "40 cm"
+        },
+        "origem": "questao",
+        "tipo": "bloco"
+      },
+      "nivel": "Médio",
+      "resolucao": [
+        {
+          "explicacao": "O volume mede quantos cubinhos de 1 cm de aresta (1 cm³ cada) enchem a caixa. No fundo, cada fileira ao longo do comprimento tem 60 cubinhos, e ao longo da largura cabem 40 fileiras: uma camada de 60 · 40 cubinhos, com 1 cm de altura. Como a altura é 25 cm, empilham-se 25 camadas iguais.",
+          "expressao": "V = 60 · 40 · 25",
+          "foco": "60 · 40 · 25",
+          "titulo": "Monte o volume da caixa"
+        },
+        {
+          "explicacao": "A ordem dos fatores não muda o produto. Comece por 40 · 25 = 1.000, pois 4 · 25 = 100: é o número de cubinhos de uma fatia de 1 cm de espessura com a largura e a altura da caixa. Ao longo dos 60 cm de comprimento, cabem 60 fatias. As medidas estão em cm, então o volume sai em cm³.",
+          "expressao": "V = 60 · 1.000 = 60.000 cm³",
+          "foco": "60 · 1.000",
+          "titulo": "Multiplique na ordem mais fácil"
+        },
+        {
+          "explicacao": "Um litro é o espaço de um cubo de 10 cm de aresta, que tem 10 · 10 · 10 = 1.000 cm³. Então, cada grupo de 1.000 cm³ forma 1 L. A capacidade C, em litros, é o número desses grupos que cabem nos 60.000 cm³ da caixa: divida por 1.000.",
+          "expressao": "C = 60.000 ÷ 1.000 = 60 L",
+          "foco": "60.000 ÷ 1.000",
+          "titulo": "Converta centímetros cúbicos em litros"
+        },
+        {
+          "explicacao": "Na volta, 60 · 1.000 = 60.000 cm³, o volume calculado. Dividir por 100, em vez de 1.000, daria 600 L, um erro comum. A caixa comporta 60 L.",
+          "expressao": "Alternativa C — 60 L",
+          "foco": "60 L",
+          "titulo": "Confira e conclua"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Cálculos",
+        "Problemas"
+      ],
+      "versao": 1
+    },
+    "mat03023364": {
+      "alternativas": {
+        "A": "10 L",
+        "B": "15 L",
+        "C": "20 L",
+        "D": "25 L"
+      },
+      "aprender": "mat16616903",
+      "atualizadaEm": "2026-12-21T18:45:06.125Z",
+      "chavesAntigas": {
+        "desempenho": "Geometria — 8º ano|||Revisão complementar — Áreas, capacidade e volume|||Áreas, capacidade e volume|||Uma caixa de 40 cm × 25 cm × 20 cm está com 75% de sua capacidade. Quantos litros há nela?",
+        "prova": "Uma caixa de 40 cm × 25 cm × 20 cm está com 75% de sua capacidade. Quantos litros há nela?"
+      },
+      "correta": "B",
+      "editadaPor": "agente",
+      "enunciado": "Uma caixa de 40 cm × 25 cm × 20 cm está com 75% de sua capacidade. Quantos litros há nela?",
+      "explicacao": "Volume total: 40 × 25 × 20 = 20.000 cm³ = 20 L. 75% de 20 L é 15 L.",
+      "figura": {
+        "dados": {
+          "altura": "20 cm",
+          "comprimento": "40 cm",
+          "largura": "25 cm",
+          "preenchimento": "75%"
+        },
+        "origem": "questao",
+        "tipo": "bloco"
+      },
+      "nivel": "Difícil",
+      "resolucao": [
+        {
+          "explicacao": "Encha a caixa com cubinhos de 1 cm³. No fundo, que mede 40 cm por 25 cm, cabem 40 cubinhos em cada fileira e 25 fileiras. Para multiplicar, faça 4 × 25 = 100 e depois 100 × 10 = 1.000.",
+          "expressao": "40 × 25 = 1.000 por camada",
+          "foco": "40 × 25",
+          "titulo": "Conte os cubinhos de uma camada"
+        },
+        {
+          "explicacao": "A altura de 20 cm comporta 20 camadas de 1 cm, cada uma com 1.000 cubinhos. O volume V da caixa é o total de cubinhos, em cm³.",
+          "expressao": "V = 20 × 1.000 = 20.000 cm³",
+          "foco": "20 × 1.000",
+          "titulo": "Empilhe as camadas"
+        },
+        {
+          "explicacao": "Em cada cm³ cabe 1 mL, e 1.000 mL formam 1 L; então, cada grupo de 1.000 cm³ forma 1 L. Dividir por 1.000 conta quantos grupos há. Esse resultado é a capacidade C da caixa cheia, e não a quantidade que há nela agora.",
+          "expressao": "C = 20.000 ÷ 1.000 = 20 L",
+          "foco": "20.000 ÷ 1.000",
+          "titulo": "Converta a capacidade para litros"
+        },
+        {
+          "explicacao": "A caixa está com 75% da capacidade, isto é, 75 partes em cada 100: 75 ÷ 100 = 0,75. Para achar 0,75 × 20 L, note que 0,75 é três quartos: um quarto de 20 L é 5 L, e três quartos são 15 L.",
+          "expressao": "75% de 20 L = 15 L",
+          "foco": "75%",
+          "titulo": "Calcule a parte ocupada"
+        },
+        {
+          "explicacao": "Dividindo o que há pela capacidade, 15 L ÷ 20 L = 0,75, que corresponde aos 75% do enunciado. Há 15 L na caixa.",
+          "expressao": "Alternativa B — 15 L",
+          "foco": "15 L",
+          "titulo": "Confira a porcentagem e conclua"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Cálculos",
+        "Problemas"
+      ],
+      "versao": 1
+    },
+    "mat03024129": {
+      "alternativas": {
+        "A": "2.250 L",
+        "B": "7.500 L",
+        "C": "15.000 L",
+        "D": "22.500 L"
+      },
+      "aprender": "mat68379482",
+      "atualizadaEm": "2026-12-21T18:45:06.125Z",
+      "chavesAntigas": {
+        "desempenho": "Geometria — 8º ano|||Revisão complementar — Áreas, capacidade e volume|||Áreas, capacidade e volume|||Uma piscina mede 5 m × 3 m × 1,5 m. Quantos litros cabem nela?",
+        "prova": "Uma piscina mede 5 m × 3 m × 1,5 m. Quantos litros cabem nela?"
+      },
+      "correta": "D",
+      "editadaPor": "agente",
+      "enunciado": "Uma piscina mede 5 m × 3 m × 1,5 m. Quantos litros cabem nela?",
+      "explicacao": "V = 5 × 3 × 1,5 = 22,5 m³. Multiplicando por 1.000: 22.500 L.",
+      "figura": {
+        "dados": {
+          "altura": "1,5 m",
+          "comprimento": "5 m",
+          "largura": "3 m"
+        },
+        "origem": "questao",
+        "tipo": "bloco"
+      },
+      "nivel": "Difícil",
+      "resolucao": [
+        {
+          "explicacao": "O volume mede quantos cubos de 1 m de aresta (1 m³ cada) cabem na piscina. No fundo, cada fileira ao longo do comprimento tem 5 desses cubos, e ao longo da largura cabem 3 fileiras: uma camada de 5 · 3 cubos, com 1 m de altura. A profundidade de 1,5 m comporta uma camada inteira e mais meia camada.",
+          "expressao": "V = 5 · 3 · 1,5",
+          "foco": "5 · 3 · 1,5",
+          "titulo": "Monte o volume da piscina"
+        },
+        {
+          "explicacao": "Primeiro, 5 · 3 = 15 cubos em cada camada. Depois, 15 · 1,5 é uma camada inteira mais meia camada: 15 + 7,5 = 22,5. Como as medidas estão em metros, o volume sai em m³.",
+          "expressao": "V = 15 · 1,5 = 22,5 m³",
+          "foco": "15 · 1,5",
+          "titulo": "Multiplique camada por camada"
+        },
+        {
+          "explicacao": "Um litro é o espaço de um cubo de 1 dm (10 cm) de aresta. Como 1 m = 10 dm, em 1 m³ cabem 10 · 10 · 10 = 1.000 desses cubos; logo, 1 m³ = 1.000 L. Para achar a capacidade C em litros, multiplique os 22,5 m³ por 1.000, o que leva a vírgula três casas para a direita.",
+          "expressao": "C = 22,5 · 1.000 = 22.500 L",
+          "foco": "22,5 · 1.000",
+          "titulo": "Converta metros cúbicos em litros"
+        },
+        {
+          "explicacao": "A camada de 1 m de altura tem 15 m³, ou 15.000 L, e a meia camada tem a metade, 7.500 L. Juntas: 15.000 + 7.500 = 22.500. Esquecer a meia camada levaria a 15.000 L. A piscina comporta 22.500 L.",
+          "expressao": "Alternativa D — 22.500 L",
+          "foco": "22.500 L",
+          "titulo": "Confira por camadas e conclua"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Cálculos",
+        "Problemas"
+      ],
+      "versao": 1
+    },
+    "mat03033578": {
+      "alternativas": {
+        "A": "30 cm³",
+        "B": "15 cm³",
+        "C": "120 cm³",
+        "D": "240 cm³"
+      },
+      "aprender": "mat16069595",
+      "atualizadaEm": "2026-12-21T18:45:06.132Z",
+      "chavesAntigas": {
+        "desempenho": "geometry-calculation-83",
+        "prova": "geometry-calculation-83"
+      },
+      "correta": "C",
+      "editadaPor": "agente",
+      "enunciado": "Calcule o volume do bloco retangular.",
+      "explicacao": "V = 6 × 5 × 4 = 120 cm³.",
+      "figura": {
+        "dados": {
+          "altura": "4 cm",
+          "comprimento": "6 cm",
+          "largura": "5 cm"
+        },
+        "origem": "questao",
+        "tipo": "bloco"
+      },
+      "nivel": "Fácil",
+      "resolucao": [
+        {
+          "explicacao": "O volume mede quantos cubinhos de 1 cm de aresta (1 cm³ cada) enchem o bloco. No fundo, cada fileira ao longo do comprimento tem 6 cubinhos, e ao longo da largura cabem 5 fileiras: uma camada de 6 · 5 cubinhos, com 1 cm de altura. Como a altura é 4 cm, empilham-se 4 camadas iguais.",
+          "expressao": "V = 6 · 5 · 4",
+          "foco": "6 · 5 · 4",
+          "titulo": "Monte o volume do bloco"
+        },
+        {
+          "explicacao": "Primeiro, 6 · 5 = 30: cada camada tem 30 cubinhos. Depois, multiplique pelas 4 camadas. Como cm · cm · cm = cm³, o volume sai em centímetros cúbicos.",
+          "expressao": "V = 30 · 4 = 120 cm³",
+          "foco": "30 · 4",
+          "titulo": "Multiplique camada por camada"
+        },
+        {
+          "explicacao": "Multiplicando em outra ordem, 5 · 4 = 20 e 20 · 6 = 120, o mesmo resultado. Parar em 30 daria só a área do fundo, e somar 6 + 5 + 4 = 15 junta comprimentos. O bloco tem volume de 120 cm³.",
+          "expressao": "Alternativa C — 120 cm³",
+          "foco": "120 cm³",
+          "titulo": "Confira e conclua"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Cálculos"
+      ],
+      "versao": 1
+    },
+    "mat03033844": {
+      "alternativas": {
+        "A": "24 cm³",
+        "B": "48 cm³",
+        "C": "13 cm³",
+        "D": "96 cm³"
+      },
+      "aprender": "mat16069595",
+      "atualizadaEm": "2026-12-21T18:45:06.132Z",
+      "chavesAntigas": {
+        "desempenho": "geometry-calculation-82",
+        "prova": "geometry-calculation-82"
+      },
+      "correta": "B",
+      "editadaPor": "agente",
+      "enunciado": "Calcule o volume do bloco retangular.",
+      "explicacao": "V = 8 × 3 × 2 = 48 cm³.",
+      "figura": {
+        "dados": {
+          "altura": "2 cm",
+          "comprimento": "8 cm",
+          "largura": "3 cm"
+        },
+        "origem": "questao",
+        "tipo": "bloco"
+      },
+      "nivel": "Fácil",
+      "resolucao": [
+        {
+          "explicacao": "O volume mede quantos cubinhos de 1 cm de aresta (1 cm³ cada) enchem o bloco. No fundo, cada fileira ao longo do comprimento tem 8 cubinhos, e ao longo da largura cabem 3 fileiras: uma camada de 8 · 3 cubinhos, com 1 cm de altura. Como a altura é 2 cm, empilham-se 2 camadas iguais.",
+          "expressao": "V = 8 · 3 · 2",
+          "foco": "8 · 3 · 2",
+          "titulo": "Monte o volume do bloco"
+        },
+        {
+          "explicacao": "Primeiro, 8 · 3 = 24: cada camada tem 24 cubinhos. Depois, multiplique pelas 2 camadas. Como cm · cm · cm = cm³, o volume sai em centímetros cúbicos.",
+          "expressao": "V = 24 · 2 = 48 cm³",
+          "foco": "24 · 2",
+          "titulo": "Multiplique camada por camada"
+        },
+        {
+          "explicacao": "Multiplicando em outra ordem, 3 · 2 = 6 e 6 · 8 = 48, o mesmo resultado. Parar em 24 daria só a área do fundo, e somar 8 + 3 + 2 = 13 junta comprimentos. O bloco tem volume de 48 cm³.",
+          "expressao": "Alternativa B — 48 cm³",
+          "foco": "48 cm³",
+          "titulo": "Confira e conclua"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Cálculos"
+      ],
+      "versao": 1
+    },
+    "mat03037139": {
+      "alternativas": {
+        "A": "60 cm³",
+        "B": "20 cm³",
+        "C": "12 cm³",
+        "D": "120 cm³"
+      },
+      "aprender": "mat16069595",
+      "atualizadaEm": "2026-12-21T18:45:06.132Z",
+      "chavesAntigas": {
+        "desempenho": "geometry-calculation-81",
+        "prova": "geometry-calculation-81"
+      },
+      "correta": "A",
+      "editadaPor": "agente",
+      "enunciado": "Calcule o volume do bloco retangular.",
+      "explicacao": "V = 5 × 4 × 3 = 60 cm³.",
+      "figura": {
+        "dados": {
+          "altura": "3 cm",
+          "comprimento": "5 cm",
+          "largura": "4 cm"
+        },
+        "origem": "questao",
+        "tipo": "bloco"
+      },
+      "nivel": "Fácil",
+      "resolucao": [
+        {
+          "explicacao": "O volume mede quantos cubinhos de 1 cm de aresta (1 cm³ cada) enchem o bloco. No fundo, cada fileira ao longo do comprimento tem 5 cubinhos, e ao longo da largura cabem 4 fileiras: uma camada de 5 · 4 cubinhos, com 1 cm de altura. Como a altura é 3 cm, empilham-se 3 camadas iguais.",
+          "expressao": "V = 5 · 4 · 3",
+          "foco": "5 · 4 · 3",
+          "titulo": "Monte o volume do bloco"
+        },
+        {
+          "explicacao": "Primeiro, 5 · 4 = 20: cada camada tem 20 cubinhos. Depois, multiplique pelas 3 camadas. Como cm · cm · cm = cm³, o volume sai em centímetros cúbicos.",
+          "expressao": "V = 20 · 3 = 60 cm³",
+          "foco": "20 · 3",
+          "titulo": "Multiplique camada por camada"
+        },
+        {
+          "explicacao": "Multiplicando em outra ordem, 4 · 3 = 12 e 12 · 5 = 60, o mesmo resultado. Parar em 20 ou em 12 daria só a área de uma face, e dobrar o produto, 120, não tem motivo. O bloco tem volume de 60 cm³.",
+          "expressao": "Alternativa A — 60 cm³",
+          "foco": "60 cm³",
+          "titulo": "Confira e conclua"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Cálculos"
+      ],
+      "versao": 1
+    },
+    "mat03042885": {
+      "alternativas": {
+        "A": "10 L",
+        "B": "1000 L",
+        "C": "120 L",
+        "D": "100 L"
+      },
+      "aprender": "mat68379482",
+      "atualizadaEm": "2026-12-21T18:45:06.132Z",
+      "chavesAntigas": {
+        "desempenho": "geometry-calculation-92",
+        "prova": "geometry-calculation-92"
+      },
+      "correta": "D",
+      "editadaPor": "agente",
+      "enunciado": "Calcule a capacidade da caixa em litros.",
+      "explicacao": "Volume = 80 × 50 × 25 = 100000 cm³. Dividindo por 1.000, obtemos 100 L.",
+      "figura": {
+        "dados": {
+          "altura": "25 cm",
+          "comprimento": "80 cm",
+          "largura": "50 cm"
+        },
+        "origem": "questao",
+        "tipo": "bloco"
+      },
+      "nivel": "Médio",
+      "resolucao": [
+        {
+          "explicacao": "O volume mede quantos cubinhos de 1 cm de aresta (1 cm³ cada) enchem a caixa. No fundo, cada fileira ao longo do comprimento tem 80 cubinhos, e ao longo da largura cabem 50 fileiras: uma camada de 80 · 50 cubinhos, com 1 cm de altura. Como a altura é 25 cm, empilham-se 25 camadas iguais.",
+          "expressao": "V = 80 · 50 · 25",
+          "foco": "80 · 50 · 25",
+          "titulo": "Monte o volume da caixa"
+        },
+        {
+          "explicacao": "Primeiro, 80 · 50 = 4.000 cubinhos em cada camada. Depois, multiplique pelas 25 camadas: 4 · 25 = 100, seguido dos três zeros de 4.000. As medidas estão em cm, então o volume sai em cm³.",
+          "expressao": "V = 4.000 · 25 = 100.000 cm³",
+          "foco": "4.000 · 25",
+          "titulo": "Multiplique camada por camada"
+        },
+        {
+          "explicacao": "Um litro é o espaço de um cubo de 10 cm de aresta, que tem 10 · 10 · 10 = 1.000 cm³. Então, cada grupo de 1.000 cm³ forma 1 L. A capacidade C, em litros, é o número desses grupos que cabem nos 100.000 cm³ da caixa: divida por 1.000.",
+          "expressao": "C = 100.000 ÷ 1.000 = 100 L",
+          "foco": "100.000 ÷ 1.000",
+          "titulo": "Converta centímetros cúbicos em litros"
+        },
+        {
+          "explicacao": "Na volta, 100 · 1.000 = 100.000 cm³, o volume calculado. Dividir por 100, em vez de 1.000, daria 1.000 L, um erro comum. A caixa comporta 100 L.",
+          "expressao": "Alternativa D — 100 L",
+          "foco": "100 L",
+          "titulo": "Confira e conclua"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Cálculos",
+        "Problemas"
+      ],
+      "versao": 1
+    },
+    "mat03057598": {
+      "alternativas": {
+        "A": "2 L",
+        "B": "20 L",
+        "C": "200 L",
+        "D": "40 L"
+      },
+      "aprender": "mat68379482",
+      "atualizadaEm": "2026-12-21T18:45:06.132Z",
+      "chavesAntigas": {
+        "desempenho": "geometry-calculation-90",
+        "prova": "geometry-calculation-90"
+      },
+      "correta": "B",
+      "editadaPor": "agente",
+      "enunciado": "Calcule a capacidade da caixa em litros.",
+      "explicacao": "Volume = 40 × 25 × 20 = 20000 cm³. Dividindo por 1.000, obtemos 20 L.",
+      "figura": {
+        "dados": {
+          "altura": "20 cm",
+          "comprimento": "40 cm",
+          "largura": "25 cm"
+        },
+        "origem": "questao",
+        "tipo": "bloco"
+      },
+      "nivel": "Médio",
+      "resolucao": [
+        {
+          "explicacao": "O volume mede quantos cubinhos de 1 cm de aresta (1 cm³ cada) enchem a caixa. No fundo, cada fileira ao longo do comprimento tem 40 cubinhos, e ao longo da largura cabem 25 fileiras: uma camada de 40 · 25 cubinhos, com 1 cm de altura. Como a altura é 20 cm, empilham-se 20 camadas iguais.",
+          "expressao": "V = 40 · 25 · 20",
+          "foco": "40 · 25 · 20",
+          "titulo": "Monte o volume da caixa"
+        },
+        {
+          "explicacao": "Primeiro, 40 · 25 = 1.000 cubinhos em cada camada, pois 4 · 25 = 100. Depois, multiplique pelas 20 camadas. As medidas estão em cm, então o volume sai em cm³.",
+          "expressao": "V = 1.000 · 20 = 20.000 cm³",
+          "foco": "1.000 · 20",
+          "titulo": "Multiplique camada por camada"
+        },
+        {
+          "explicacao": "Um litro é o espaço de um cubo de 10 cm de aresta, que tem 10 · 10 · 10 = 1.000 cm³. Então, cada grupo de 1.000 cm³ forma 1 L. A capacidade C, em litros, é o número desses grupos que cabem nos 20.000 cm³ da caixa: divida por 1.000.",
+          "expressao": "C = 20.000 ÷ 1.000 = 20 L",
+          "foco": "20.000 ÷ 1.000",
+          "titulo": "Converta centímetros cúbicos em litros"
+        },
+        {
+          "explicacao": "Na volta, 20 · 1.000 = 20.000 cm³, o volume calculado. Dividir por 100, em vez de 1.000, daria 200 L, um erro comum. A caixa comporta 20 L.",
+          "expressao": "Alternativa B — 20 L",
+          "foco": "20 L",
+          "titulo": "Confira e conclua"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Cálculos",
+        "Problemas"
+      ],
+      "versao": 1
+    },
+    "mat03058222": {
+      "alternativas": {
+        "A": "40 cm³",
+        "B": "16 cm³",
+        "C": "160 cm³",
+        "D": "80 cm³"
+      },
+      "aprender": "mat16069595",
+      "atualizadaEm": "2026-12-21T18:45:06.132Z",
+      "chavesAntigas": {
+        "desempenho": "geometry-calculation-84",
+        "prova": "geometry-calculation-84"
+      },
+      "correta": "D",
+      "editadaPor": "agente",
+      "enunciado": "Calcule o volume do bloco retangular.",
+      "explicacao": "V = 10 × 4 × 2 = 80 cm³.",
+      "figura": {
+        "dados": {
+          "altura": "2 cm",
+          "comprimento": "10 cm",
+          "largura": "4 cm"
+        },
+        "origem": "questao",
+        "tipo": "bloco"
+      },
+      "nivel": "Fácil",
+      "resolucao": [
+        {
+          "explicacao": "O volume mede quantos cubinhos de 1 cm de aresta (1 cm³ cada) enchem o bloco. No fundo, cada fileira ao longo do comprimento tem 10 cubinhos, e ao longo da largura cabem 4 fileiras: uma camada de 10 · 4 cubinhos, com 1 cm de altura. Como a altura é 2 cm, empilham-se 2 camadas iguais.",
+          "expressao": "V = 10 · 4 · 2",
+          "foco": "10 · 4 · 2",
+          "titulo": "Monte o volume do bloco"
+        },
+        {
+          "explicacao": "Primeiro, 10 · 4 = 40: cada camada tem 40 cubinhos. Depois, multiplique pelas 2 camadas. Como cm · cm · cm = cm³, o volume sai em centímetros cúbicos.",
+          "expressao": "V = 40 · 2 = 80 cm³",
+          "foco": "40 · 2",
+          "titulo": "Multiplique camada por camada"
+        },
+        {
+          "explicacao": "Multiplicando em outra ordem, 4 · 2 = 8 e 8 · 10 = 80, o mesmo resultado. Parar em 40 daria só a área do fundo, e somar 10 + 4 + 2 = 16 junta comprimentos. O bloco tem volume de 80 cm³.",
+          "expressao": "Alternativa D — 80 cm³",
+          "foco": "80 cm³",
+          "titulo": "Confira e conclua"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Cálculos"
+      ],
+      "versao": 1
+    },
+    "mat03061986": {
+      "alternativas": {
+        "A": "comprimento + largura + altura",
+        "B": "comprimento × largura × altura",
+        "C": "base × altura ÷ 2",
+        "D": "2 × comprimento × largura"
+      },
+      "aprender": "mat69415788",
+      "atualizadaEm": "2026-12-21T18:45:06.124Z",
+      "chavesAntigas": {
+        "desempenho": "Geometria — 8º ano|||Revisão complementar — Áreas, capacidade e volume|||Áreas, capacidade e volume|||A fórmula do volume de um bloco retangular é:",
+        "prova": "A fórmula do volume de um bloco retangular é:"
+      },
+      "correta": "B",
+      "editadaPor": "agente",
+      "enunciado": "A fórmula do volume de um bloco retangular é:",
+      "explicacao": "Multiplicam-se as três dimensões: V = comprimento × largura × altura.",
+      "figura": {
+        "dados": {
+          "altura": "altura",
+          "comprimento": "comprimento",
+          "largura": "largura",
+          "preenchimento": "volume = ?"
+        },
+        "origem": "questao",
+        "tipo": "bloco"
+      },
+      "nivel": "Fácil",
+      "resolucao": [
+        {
+          "explicacao": "O volume de um sólido mede o espaço que ele ocupa. Uma forma de medir esse espaço é contar quantos cubinhos de aresta 1 (por exemplo, de 1 cm) cabem dentro dele, sem sobrar vão. Para escrever a conta, chame de c o comprimento, de ℓ a largura e de h a altura do bloco da figura, todas na mesma unidade.",
+          "expressao": "V = nº de cubinhos de aresta 1",
+          "foco": "V",
+          "titulo": "Entenda o que o volume mede"
+        },
+        {
+          "explicacao": "O fundo do bloco é um retângulo. Ao longo do comprimento, cabe uma fileira de c cubinhos; ao longo da largura, cabem ℓ dessas fileiras. Assim, a primeira camada, de altura 1, tem c · ℓ cubinhos, o mesmo número que a área do retângulo do fundo.",
+          "expressao": "camada do fundo: c · ℓ",
+          "foco": "c · ℓ",
+          "titulo": "Conte os cubinhos da camada do fundo"
+        },
+        {
+          "explicacao": "As faces do bloco são retângulos e as arestas se encontram em ângulo reto; por isso, todas as camadas são iguais à do fundo. Cada camada tem altura 1, então cabem h camadas até o topo. Com as medidas em cm, o resultado sai em cm · cm · cm = cm³, unidade de volume. Somar as medidas daria cm, que é comprimento, e multiplicar só duas daria cm², que é área.",
+          "expressao": "V = (c · ℓ) · h = c · ℓ · h",
+          "foco": "c · ℓ · h",
+          "titulo": "Empilhe as camadas até a altura"
+        },
+        {
+          "explicacao": "Na figura, c é o comprimento, ℓ é a largura e h é a altura; o ponto e o sinal × indicam a mesma multiplicação. Trocando cada letra pelo nome que aparece na figura, V = c · ℓ · h vira a fórmula pedida.",
+          "expressao": "Alternativa B — comprimento × largura × altura",
+          "foco": "comprimento × largura × altura",
+          "titulo": "Troque as letras pelos nomes"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Conceitos"
+      ],
+      "versao": 1
+    },
+    "mat03075541": {
+      "alternativas": {
+        "A": "4 cm³",
+        "B": "6 cm³",
+        "C": "8 cm³",
+        "D": "12 cm³"
+      },
+      "aprender": "mat86369559",
+      "atualizadaEm": "2026-12-21T18:45:06.124Z",
+      "chavesAntigas": {
+        "desempenho": "Geometria — 8º ano|||Revisão complementar — Áreas, capacidade e volume|||Áreas, capacidade e volume|||Um cubo de aresta 2 cm possui volume de:",
+        "prova": "Um cubo de aresta 2 cm possui volume de:"
+      },
+      "correta": "C",
+      "editadaPor": "agente",
+      "enunciado": "Um cubo de aresta 2 cm possui volume de:",
+      "explicacao": "V = 2 × 2 × 2 = 8 cm³.",
+      "figura": {
+        "dados": {
+          "aresta": "2 cm"
+        },
+        "origem": "questao",
+        "tipo": "cubo"
+      },
+      "nivel": "Fácil",
+      "resolucao": [
+        {
+          "explicacao": "O volume mede quantos cubinhos de 1 cm de aresta (1 cm³ cada) enchem o cubo. No cubo, comprimento, largura e altura são arestas, e todas medem 2 cm. No fundo cabem 2 fileiras de 2 cubinhos, formando uma camada de 1 cm de altura. Como a altura é 2 cm, empilham-se 2 camadas iguais.",
+          "expressao": "V = 2 · 2 · 2",
+          "foco": "2 · 2 · 2",
+          "titulo": "Monte o volume do cubo"
+        },
+        {
+          "explicacao": "Primeiro, 2 · 2 = 4: são 4 cubinhos em cada camada. Depois, multiplique pelas 2 camadas. Como cm · cm · cm = cm³, o resultado está em centímetros cúbicos.",
+          "expressao": "V = 4 · 2 = 8 cm³",
+          "foco": "4 · 2",
+          "titulo": "Multiplique camada por camada"
+        },
+        {
+          "explicacao": "Contando de novo: 2 camadas de 4 cubinhos dão 4 + 4 = 8. Parar em 2 · 2 = 4 daria só a área de uma face, e 2 + 2 + 2 = 6 só soma arestas. O cubo tem volume de 8 cm³.",
+          "expressao": "Alternativa C — 8 cm³",
+          "foco": "8 cm³",
+          "titulo": "Confira e conclua"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Cálculos"
+      ],
+      "versao": 1
+    },
+    "mat03078371": {
+      "alternativas": {
+        "A": "27 cm³",
+        "B": "9 cm³",
+        "C": "15 cm³",
+        "D": "30 cm³"
+      },
+      "aprender": "mat86369559",
+      "atualizadaEm": "2026-12-21T18:45:06.132Z",
+      "chavesAntigas": {
+        "desempenho": "geometry-calculation-85",
+        "prova": "geometry-calculation-85"
+      },
+      "correta": "A",
+      "editadaPor": "agente",
+      "enunciado": "Calcule o volume do cubo.",
+      "explicacao": "V = aresta³ = 3 × 3 × 3 = 27 cm³.",
+      "figura": {
+        "dados": {
+          "aresta": "3 cm"
+        },
+        "origem": "questao",
+        "tipo": "cubo"
+      },
+      "nivel": "Fácil",
+      "resolucao": [
+        {
+          "explicacao": "O volume mede quantos cubinhos de 1 cm de aresta (1 cm³ cada) enchem o cubo. No cubo, comprimento, largura e altura são arestas, e todas medem 3 cm. No fundo cabem 3 fileiras de 3 cubinhos, formando uma camada de 1 cm de altura. Como a altura é 3 cm, empilham-se 3 camadas iguais.",
+          "expressao": "V = 3 · 3 · 3",
+          "foco": "3 · 3 · 3",
+          "titulo": "Monte o volume do cubo"
+        },
+        {
+          "explicacao": "Primeiro, 3 · 3 = 9: são 9 cubinhos em cada camada. Depois, multiplique pelas 3 camadas. Como cm · cm · cm = cm³, o resultado está em centímetros cúbicos.",
+          "expressao": "V = 9 · 3 = 27 cm³",
+          "foco": "9 · 3",
+          "titulo": "Multiplique camada por camada"
+        },
+        {
+          "explicacao": "Contando de novo: 3 camadas de 9 cubinhos dão 9 + 9 + 9 = 27. Parar em 3 · 3 = 9 daria só a área de uma face, em cm². O cubo tem volume de 27 cm³.",
+          "expressao": "Alternativa A — 27 cm³",
+          "foco": "27 cm³",
+          "titulo": "Confira e conclua"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Cálculos"
+      ],
+      "versao": 1
+    },
+    "mat03080239": {
+      "alternativas": {
+        "A": "30 L",
+        "B": "3 L",
+        "C": "300 L",
+        "D": "50 L"
+      },
+      "aprender": "mat68379482",
+      "atualizadaEm": "2026-12-21T18:45:06.132Z",
+      "chavesAntigas": {
+        "desempenho": "geometry-calculation-89",
+        "prova": "geometry-calculation-89"
+      },
+      "correta": "A",
+      "editadaPor": "agente",
+      "enunciado": "Calcule a capacidade da caixa em litros.",
+      "explicacao": "Volume = 50 × 30 × 20 = 30000 cm³. Dividindo por 1.000, obtemos 30 L.",
+      "figura": {
+        "dados": {
+          "altura": "20 cm",
+          "comprimento": "50 cm",
+          "largura": "30 cm"
+        },
+        "origem": "questao",
+        "tipo": "bloco"
+      },
+      "nivel": "Médio",
+      "resolucao": [
+        {
+          "explicacao": "O volume mede quantos cubinhos de 1 cm de aresta (1 cm³ cada) enchem a caixa. No fundo, cada fileira ao longo do comprimento tem 50 cubinhos, e ao longo da largura cabem 30 fileiras: uma camada de 50 · 30 cubinhos, com 1 cm de altura. Como a altura é 20 cm, empilham-se 20 camadas iguais.",
+          "expressao": "V = 50 · 30 · 20",
+          "foco": "50 · 30 · 20",
+          "titulo": "Monte o volume da caixa"
+        },
+        {
+          "explicacao": "Primeiro, 50 · 30 = 1.500 cubinhos em cada camada. Depois, multiplique pelas 20 camadas: 15 · 2 = 30, seguido dos três zeros de 1.500 e 20. As medidas estão em cm, então o volume sai em cm³.",
+          "expressao": "V = 1.500 · 20 = 30.000 cm³",
+          "foco": "1.500 · 20",
+          "titulo": "Multiplique camada por camada"
+        },
+        {
+          "explicacao": "Um litro é o espaço de um cubo de 10 cm de aresta, que tem 10 · 10 · 10 = 1.000 cm³. Então, cada grupo de 1.000 cm³ forma 1 L. A capacidade C, em litros, é o número desses grupos que cabem nos 30.000 cm³ da caixa: divida por 1.000.",
+          "expressao": "C = 30.000 ÷ 1.000 = 30 L",
+          "foco": "30.000 ÷ 1.000",
+          "titulo": "Converta centímetros cúbicos em litros"
+        },
+        {
+          "explicacao": "Na volta, 30 · 1.000 = 30.000 cm³, o volume calculado. Dividir por 100, em vez de 1.000, daria 300 L, um erro comum. A caixa comporta 30 L.",
+          "expressao": "Alternativa A — 30 L",
+          "foco": "30 L",
+          "titulo": "Confira e conclua"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Cálculos",
+        "Problemas"
+      ],
+      "versao": 1
+    },
+    "mat03084296": {
+      "alternativas": {
+        "A": "12 cm³",
+        "B": "20 cm³",
+        "C": "60 cm³",
+        "D": "120 cm³"
+      },
+      "aprender": "mat16069595",
+      "atualizadaEm": "2026-12-21T18:45:06.124Z",
+      "chavesAntigas": {
+        "desempenho": "Geometria — 8º ano|||Revisão complementar — Áreas, capacidade e volume|||Áreas, capacidade e volume|||Uma caixa mede 5 cm × 4 cm × 3 cm. Qual é seu volume?",
+        "prova": "Uma caixa mede 5 cm × 4 cm × 3 cm. Qual é seu volume?"
+      },
+      "correta": "C",
+      "editadaPor": "agente",
+      "enunciado": "Uma caixa mede 5 cm × 4 cm × 3 cm. Qual é seu volume?",
+      "explicacao": "V = 5 × 4 × 3 = 60 cm³.",
+      "figura": {
+        "dados": {
+          "altura": "3 cm",
+          "comprimento": "5 cm",
+          "largura": "4 cm"
+        },
+        "origem": "questao",
+        "tipo": "bloco"
+      },
+      "nivel": "Médio",
+      "resolucao": [
+        {
+          "explicacao": "O volume mede quantos cubinhos de 1 cm de aresta (1 cm³ cada) enchem a caixa. No fundo, cada fileira ao longo do comprimento tem 5 cubinhos, e ao longo da largura cabem 4 fileiras: uma camada de 5 · 4 cubinhos, com 1 cm de altura. Como a altura é 3 cm, empilham-se 3 camadas iguais.",
+          "expressao": "V = 5 · 4 · 3",
+          "foco": "5 · 4 · 3",
+          "titulo": "Monte o volume da caixa"
+        },
+        {
+          "explicacao": "Primeiro, 5 · 4 = 20: são 20 cubinhos em cada camada. Depois, multiplique pelas 3 camadas. Como cm · cm · cm = cm³, o volume sai em centímetros cúbicos.",
+          "expressao": "V = 20 · 3 = 60 cm³",
+          "foco": "20 · 3",
+          "titulo": "Multiplique camada por camada"
+        },
+        {
+          "explicacao": "A ordem dos fatores não muda o produto: 4 · 3 = 12 e 12 · 5 = 60. Os números 20 e 12 são áreas de faces da caixa, em cm², e não volumes. A caixa tem volume de 60 cm³.",
+          "expressao": "Alternativa C — 60 cm³",
+          "foco": "60 cm³",
+          "titulo": "Confira e conclua"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Cálculos",
+        "Problemas"
+      ],
+      "versao": 1
+    },
+    "mat03087064": {
+      "alternativas": {
+        "A": "16 cm³",
+        "B": "64 cm³",
+        "C": "20 cm³",
+        "D": "68 cm³"
+      },
+      "aprender": "mat86369559",
+      "atualizadaEm": "2026-12-21T18:45:06.132Z",
+      "chavesAntigas": {
+        "desempenho": "geometry-calculation-86",
+        "prova": "geometry-calculation-86"
+      },
+      "correta": "B",
+      "editadaPor": "agente",
+      "enunciado": "Calcule o volume do cubo.",
+      "explicacao": "V = aresta³ = 4 × 4 × 4 = 64 cm³.",
+      "figura": {
+        "dados": {
+          "aresta": "4 cm"
+        },
+        "origem": "questao",
+        "tipo": "cubo"
+      },
+      "nivel": "Fácil",
+      "resolucao": [
+        {
+          "explicacao": "O volume mede quantos cubinhos de 1 cm de aresta (1 cm³ cada) enchem o cubo. No cubo, comprimento, largura e altura são arestas, e todas medem 4 cm. No fundo cabem 4 fileiras de 4 cubinhos, formando uma camada de 1 cm de altura. Como a altura é 4 cm, empilham-se 4 camadas iguais.",
+          "expressao": "V = 4 · 4 · 4",
+          "foco": "4 · 4 · 4",
+          "titulo": "Monte o volume do cubo"
+        },
+        {
+          "explicacao": "Primeiro, 4 · 4 = 16: são 16 cubinhos em cada camada. Depois, multiplique pelas 4 camadas. Como cm · cm · cm = cm³, o resultado está em centímetros cúbicos.",
+          "expressao": "V = 16 · 4 = 64 cm³",
+          "foco": "16 · 4",
+          "titulo": "Multiplique camada por camada"
+        },
+        {
+          "explicacao": "Contando de novo: 4 camadas de 16 cubinhos dão 16 + 16 + 16 + 16 = 64. Parar em 4 · 4 = 16 daria só a área de uma face, em cm². O cubo tem volume de 64 cm³.",
+          "expressao": "Alternativa B — 64 cm³",
+          "foco": "64 cm³",
+          "titulo": "Confira e conclua"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Cálculos"
+      ],
+      "versao": 1
+    },
+    "mat03098488": {
+      "alternativas": {
+        "A": "6.000 cm³",
+        "B": "12.000 cm³",
+        "C": "60.000 cm³",
+        "D": "120.000 cm³"
+      },
+      "aprender": "mat16069595",
+      "atualizadaEm": "2026-12-21T18:45:06.125Z",
+      "chavesAntigas": {
+        "desempenho": "Geometria — 8º ano|||Revisão complementar — Áreas, capacidade e volume|||Áreas, capacidade e volume|||Um aquário mede 50 cm × 30 cm × 40 cm. Qual é o volume?",
+        "prova": "Um aquário mede 50 cm × 30 cm × 40 cm. Qual é o volume?"
+      },
+      "correta": "C",
+      "editadaPor": "agente",
+      "enunciado": "Um aquário mede 50 cm × 30 cm × 40 cm. Qual é o volume?",
+      "explicacao": "V = 50 × 30 × 40 = 60.000 cm³.",
+      "figura": {
+        "dados": {
+          "altura": "40 cm",
+          "comprimento": "50 cm",
+          "largura": "30 cm"
+        },
+        "origem": "questao",
+        "tipo": "bloco"
+      },
+      "nivel": "Médio",
+      "resolucao": [
+        {
+          "explicacao": "O volume mede quantos cubinhos de 1 cm de aresta (1 cm³ cada) enchem o aquário. No fundo, cada fileira ao longo do comprimento tem 50 cubinhos, e ao longo da largura cabem 30 fileiras: uma camada de 50 · 30 cubinhos, com 1 cm de altura. Como a altura é 40 cm, empilham-se 40 camadas iguais.",
+          "expressao": "V = 50 · 30 · 40",
+          "foco": "50 · 30 · 40",
+          "titulo": "Monte o volume do aquário"
+        },
+        {
+          "explicacao": "Primeiro, 50 · 30 = 1.500 cubinhos em cada camada. Depois, multiplique pelas 40 camadas: 15 · 4 = 60, seguido dos três zeros de 1.500 e 40. As medidas estão em cm, então o volume sai em cm³.",
+          "expressao": "V = 1.500 · 40 = 60.000 cm³",
+          "foco": "1.500 · 40",
+          "titulo": "Multiplique camada por camada"
+        },
+        {
+          "explicacao": "A ordem dos fatores não muda o produto: 30 · 40 = 1.200 e 1.200 · 50 = 60.000. Esquecer um zero daria 6.000 cm³, um engano comum. O aquário tem volume de 60.000 cm³.",
+          "expressao": "Alternativa C — 60.000 cm³",
+          "foco": "60.000 cm³",
+          "titulo": "Confira em outra ordem e conclua"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Cálculos",
+        "Problemas"
+      ],
+      "versao": 1
+    }
+  },
+  "textos": {}
+}

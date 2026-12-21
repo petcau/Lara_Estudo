@@ -1,0 +1,101 @@
+{
+  "assunto": "mat029",
+  "atualizadaEm": "2026-12-21T18:45:06.125Z",
+  "cards": [
+    {
+      "apoio": {
+        "figura": {
+          "origem": "modelo",
+          "tipo": "area-composta"
+        }
+      },
+      "destaque": "A = B × H + (b × h) ÷ 2",
+      "id": "c1",
+      "papel": "ideia",
+      "texto": "Quando um retângulo e um triângulo se juntam sem sobreposição, a área total é A = B × H + (b × h) ÷ 2. B e H são a base e a altura do retângulo, e b e h são a base do triângulo e sua altura, medida a 90°. Somar funciona porque as peças só se tocam na borda, sem região repetida. O triângulo é metade de um paralelogramo de mesma base e altura, por isso seu produto é dividido por 2. Use todas as medidas na mesma unidade. Por exemplo, a fachada de uma casinha tem um retângulo de 9 m por 5 m e, sobre ele, um triângulo de base 9 m e altura 2 m. A área é 9 × 5 + (9 × 2) ÷ 2 = 45 + 9 = 54 m².",
+      "tipo": "texto",
+      "titulo": "A ideia que você precisa"
+    },
+    {
+      "alternativas": {
+        "A": "31 cm²",
+        "B": "36 cm²",
+        "C": "41 cm²",
+        "D": "46 cm²"
+      },
+      "correta": "C",
+      "feedbackCorreto": "Correto: o retângulo tem 12 cm × 3 cm = 36 cm², o triângulo tem (5 cm × 2 cm) ÷ 2 = 5 cm², e as duas peças somam 36 cm² + 5 cm² = 41 cm².",
+      "feedbackErro": "Ache as duas áreas separadamente e some. Confira se você dividiu o produto do triângulo por 2, se incluiu as duas peças e se somou em vez de subtrair.",
+      "id": "c2",
+      "papel": "pratica",
+      "pergunta": "Uma etiqueta de papel é formada por um retângulo de 12 cm × 3 cm e um triângulo de base 5 cm e altura 2 cm, unidos sem sobreposição. Qual é a área da etiqueta?",
+      "tipo": "questao",
+      "titulo": "Teste a ideia"
+    },
+    {
+      "id": "c3",
+      "itens": [
+        {
+          "titulo": "Separe as peças"
+        },
+        {
+          "titulo": "Escolha cada fórmula"
+        },
+        {
+          "titulo": "Ache cada área"
+        },
+        {
+          "titulo": "Some as áreas"
+        }
+      ],
+      "modelo": "etapas",
+      "papel": "explicacao",
+      "texto": "Uma figura formada por peças conhecidas, lado a lado e sem sobreposição, tem área igual à soma das áreas das peças.",
+      "tipo": "esquema",
+      "titulo": "Caminho do raciocínio"
+    },
+    {
+      "id": "c4",
+      "papel": "explicacao",
+      "texto": "Trace a linha que separa as peças e anote quais medidas pertencem a cada uma. Ache a área de cada peça com a fórmula dela, confira se as unidades são iguais e some. No fim, confira se nenhuma região foi esquecida ou contada duas vezes.",
+      "tipo": "texto",
+      "titulo": "Estratégia"
+    },
+    {
+      "id": "c5",
+      "itens": [
+        {
+          "exemplo": "14 × 8 menos o recorte 4 × 2",
+          "texto": "Divida a figura em retângulos, triângulos, círculos ou outras formas conhecidas.",
+          "titulo": "Decompor"
+        },
+        {
+          "exemplo": "10 × 6 + 4 × 3 → 72 cm²",
+          "texto": "Some áreas quando as partes se juntam sem sobreposição.",
+          "titulo": "Somar"
+        },
+        {
+          "exemplo": "parede 8 × 4 menos janela 2,5 × 2 → 27 m²",
+          "texto": "Retire áreas de portas, janelas, recortes ou regiões vazias.",
+          "titulo": "Subtrair"
+        }
+      ],
+      "modelo": "comparacao",
+      "papel": "explicacao",
+      "tipo": "esquema",
+      "titulo": "Quadro de consulta"
+    },
+    {
+      "id": "c6",
+      "papel": "armadilha",
+      "texto": "Erro comum: esquecer a divisão por 2 no triângulo. Na casinha do exemplo, seria somar 45 m² + 18 m² = 63 m². Parece plausível porque as duas peças usam base e altura, e a conta do retângulo termina na multiplicação. Está errado porque 9 m × 2 m = 18 m² é a área de um retângulo de 9 m por 2 m, e o triângulo ocupa só metade dele. O raciocínio correto é dividir por 2 apenas o produto do triângulo, obtendo 9 m², e depois somar: 45 m² + 9 m² = 54 m².",
+      "tipo": "texto",
+      "titulo": "Cuidado com esta armadilha"
+    }
+  ],
+  "editadaPor": "agente",
+  "materia": "mat",
+  "status": "publicada",
+  "titulo": "Some as áreas das partes de uma figura composta",
+  "versao": 1
+}

@@ -1,0 +1,101 @@
+{
+  "assunto": "mat016",
+  "atualizadaEm": "2026-12-21T18:45:06.125Z",
+  "cards": [
+    {
+      "apoio": {
+        "figura": {
+          "origem": "modelo",
+          "tipo": "triangulo-existencia"
+        }
+      },
+      "destaque": "BC < BA + AC (A fora da reta BC)",
+      "id": "c1",
+      "papel": "ideia",
+      "texto": "Considere o lado BC e um vértice A fora da reta BC. Ir de B até C em linha reta é mais curto do que passar por A, então BC < BA + AC. Isso funciona porque, entre dois pontos, o segmento de reta é o menor caminho, e qualquer desvio por um ponto fora dele fica mais longo. BC, BA e AC são as medidas dos lados, na mesma unidade. A comparação vale em qualquer triângulo, tomando qualquer lado como caminho direto. Escrevendo as comparações dos outros lados e isolando sempre o mesmo lado, aparecem um limite inferior e um limite superior para ele. Por exemplo, com BC = 5 cm, BA = 3 cm e AC = 4 cm, temos 3 + 4 = 7 e 5 < 7.",
+      "tipo": "texto",
+      "titulo": "A ideia que você precisa"
+    },
+    {
+      "alternativas": {
+        "A": "6 m",
+        "B": "8 m",
+        "C": "10 m",
+        "D": "13 m"
+      },
+      "correta": "D",
+      "feedbackCorreto": "Correto: o desvio por A fora da reta precisa ser maior que o caminho direto de 10 m; apenas 13 m é maior que 10 m.",
+      "feedbackErro": "Pela relação BC < BA + AC, a soma BA + AC deve ser estritamente maior que 10 m. Veja quais opções não cumprem isso.",
+      "id": "c2",
+      "papel": "pratica",
+      "pergunta": "De B até C há 10 m em linha reta. Uma pessoa vai de B até C passando por um ponto A fora dessa reta. Qual distância total ela pode ter percorrido?",
+      "tipo": "questao",
+      "titulo": "Teste a ideia"
+    },
+    {
+      "id": "c3",
+      "itens": [
+        {
+          "titulo": "Escolha um lado"
+        },
+        {
+          "titulo": "Compare com o desvio"
+        },
+        {
+          "titulo": "Repita para cada lado"
+        },
+        {
+          "titulo": "Junte os limites"
+        }
+      ],
+      "modelo": "etapas",
+      "papel": "explicacao",
+      "texto": "A condição de existência de um triângulo nasce de uma ideia simples: desviar por um terceiro ponto aumenta o caminho.",
+      "tipo": "esquema",
+      "titulo": "Caminho do raciocínio"
+    },
+    {
+      "id": "c4",
+      "papel": "explicacao",
+      "texto": "Escreva a comparação 'lado < soma dos outros dois' para um lado e pergunte se ela basta ou se precisa ser repetida para os demais. Quando a pergunta pede um intervalo, isole o mesmo lado em todas as comparações. Quando fala de igualdade, pergunte onde precisaria estar o terceiro ponto para que o desvio não aumentasse o caminho.",
+      "tipo": "texto",
+      "titulo": "Estratégia"
+    },
+    {
+      "id": "c5",
+      "itens": [
+        {
+          "exemplo": "8 < 5 + 6 → consegue fechar",
+          "texto": "O maior lado precisa ser menor que a soma dos outros dois.",
+          "titulo": "Condição"
+        },
+        {
+          "exemplo": "9 ≥ 4 + 5 → fica alinhado ou aberto",
+          "texto": "Se o maior for igual ou maior que a soma dos menores, não existe região triangular.",
+          "titulo": "Não forma"
+        },
+        {
+          "exemplo": "2, 7, 6 → teste 7 < 2 + 6",
+          "texto": "Ordene as três medidas e teste apenas o maior lado contra os dois menores.",
+          "titulo": "Atalho seguro"
+        }
+      ],
+      "modelo": "comparacao",
+      "papel": "explicacao",
+      "tipo": "esquema",
+      "titulo": "Quadro de consulta"
+    },
+    {
+      "id": "c6",
+      "papel": "armadilha",
+      "texto": "Erro comum: dizer que a soma dos lados deve ser 180. Parece plausível porque 180° é a soma conhecida dos ângulos internos do triângulo. Está errado porque essa soma se refere a ângulos, em graus; lados são comprimentos e podem somar qualquer valor positivo. O raciocínio correto é comparar cada lado com a soma dos outros dois.",
+      "tipo": "texto",
+      "titulo": "Cuidado com esta armadilha"
+    }
+  ],
+  "editadaPor": "agente",
+  "materia": "mat",
+  "status": "publicada",
+  "titulo": "O caminho reto é o mais curto",
+  "versao": 1
+}

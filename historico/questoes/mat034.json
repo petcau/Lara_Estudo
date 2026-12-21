@@ -1,0 +1,387 @@
+{
+  "materia": "mat",
+  "questoes": {
+    "mat03411241": {
+      "alternativas": {
+        "A": "Somando 45° ao ângulo reto",
+        "B": "Traçando a bissetriz do ângulo de 90°",
+        "C": "Dividindo 90° em três partes",
+        "D": "Traçando uma reta paralela"
+      },
+      "aprender": "mat11342313",
+      "atualizadaEm": "2026-12-21T18:45:06.123Z",
+      "chavesAntigas": {
+        "desempenho": "Geometria — 8º ano|||Capítulo 12 — Polígonos|||Polígonos: classificação, ângulos, diagonais e construções|||Como construir um ângulo de 45° a partir de um ângulo reto?",
+        "prova": "Como construir um ângulo de 45° a partir de um ângulo reto?"
+      },
+      "correta": "B",
+      "editadaPor": "agente",
+      "enunciado": "Como construir um ângulo de 45° a partir de um ângulo reto?",
+      "explicacao": "A bissetriz divide o ângulo de 90° em duas partes iguais: 90° ÷ 2 = 45°.",
+      "figura": {
+        "dados": {
+          "angulo": 90
+        },
+        "origem": "questao",
+        "tipo": "angulo-inicial-neutro"
+      },
+      "nivel": "Médio",
+      "resolucao": [
+        {
+          "estadoVisual": "base",
+          "explicacao": "O ângulo reto mede 90°. Ao dividir 90° por 2, obtemos 45°. Portanto, a medida pedida é exatamente a metade do ângulo que já temos.",
+          "expressao": "90° ÷ 2 = 45°",
+          "foco": "90°",
+          "titulo": "Compare 45° com o ângulo reto"
+        },
+        {
+          "estadoVisual": "partes-iguais",
+          "explicacao": "Para ficar com a metade, trace uma semirreta, isto é, uma linha que começa no vértice e segue em um só sentido. Ela deve passar por dentro do ângulo e deixar a mesma abertura dos dois lados. Na figura, essas aberturas são chamadas de α (alfa) e β (beta).",
+          "expressao": "α = β",
+          "foco": "α = β",
+          "titulo": "Reparta o ângulo reto em duas partes iguais"
+        },
+        {
+          "estadoVisual": "verificacao",
+          "explicacao": "As duas partes precisam ser iguais e, juntas, completar o ângulo reto. Com 45° em cada uma, as duas condições são atendidas.",
+          "expressao": "45° + 45° = 90°",
+          "foco": "45° + 45°",
+          "titulo": "Confira a medida das duas partes"
+        },
+        {
+          "estadoVisual": "final",
+          "explicacao": "A semirreta que sai do vértice e divide um ângulo em duas partes iguais é chamada de bissetriz. Ao traçar a bissetriz do ângulo reto, obtemos dois ângulos de 45°. Já somar 45° ao ângulo reto daria 135°, e dividi-lo em três partes iguais daria 30°.",
+          "expressao": "Alternativa B — Traçando a bissetriz do ângulo de 90°",
+          "foco": "bissetriz",
+          "titulo": "Dê nome à semirreta que divide o ângulo ao meio"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Conceitos"
+      ],
+      "versao": 1
+    },
+    "mat03424446": {
+      "alternativas": {
+        "A": "Quadrado",
+        "B": "Triângulo equilátero",
+        "C": "Retângulo",
+        "D": "Trapézio"
+      },
+      "aprender": "mat10195028",
+      "atualizadaEm": "2026-12-21T18:45:06.123Z",
+      "chavesAntigas": {
+        "desempenho": "Geometria — 8º ano|||Capítulo 12 — Polígonos|||Polígonos: classificação, ângulos, diagonais e construções|||Para construir um ângulo de 60° com régua e compasso, usa-se diretamente a propriedade do:",
+        "prova": "Para construir um ângulo de 60° com régua e compasso, usa-se diretamente a propriedade do:"
+      },
+      "correta": "B",
+      "editadaPor": "agente",
+      "enunciado": "Para construir um ângulo de 60° com régua e compasso, usa-se diretamente a propriedade do:",
+      "explicacao": "Todo ângulo interno de um triângulo equilátero mede 60°. A construção usa arcos de mesmo raio.",
+      "figura": {
+        "dados": {},
+        "origem": "questao",
+        "tipo": "construcao-60-neutra"
+      },
+      "nivel": "Médio",
+      "resolucao": [
+        {
+          "estadoVisual": "primeiro-arco",
+          "explicacao": "Na figura, a semirreta é a linha que começa em O e segue em um só sentido. O primeiro arco foi traçado com a ponta seca do compasso, que é a ponta sem grafite, apoiada em O; ele corta a semirreta no ponto Q. Chame de r a abertura usada. Todo ponto desse arco está à distância r de O, inclusive Q.",
+          "expressao": "OQ = r",
+          "foco": "OQ = r",
+          "titulo": "Entenda o que o primeiro arco garante"
+        },
+        {
+          "estadoVisual": "segundo-arco",
+          "explicacao": "Sem mexer na abertura do compasso, coloque a ponta seca em Q e trace o segundo arco. Ele cruza o primeiro no ponto P. Como P está nos dois arcos, sua distância até O é r e sua distância até Q também é r.",
+          "expressao": "OP = r e PQ = r",
+          "foco": "OP = r e PQ = r",
+          "titulo": "Trace outro arco com a mesma abertura"
+        },
+        {
+          "estadoVisual": "lados-congruentes",
+          "explicacao": "Ligando O, P e Q, formamos um triângulo. Seus três lados medem r, a abertura que foi mantida no compasso; portanto, são iguais.",
+          "expressao": "OP = OQ = PQ",
+          "foco": "OP = OQ = PQ",
+          "titulo": "Ligue os pontos e compare os lados"
+        },
+        {
+          "estadoVisual": "lados-congruentes",
+          "explicacao": "Em um triângulo, lados iguais ficam em frente a ângulos iguais. Como os três lados são iguais, os três ângulos também são. A soma dos ângulos internos de qualquer triângulo é 180°; então, divida esse total por 3.",
+          "expressao": "180° ÷ 3 = 60°",
+          "foco": "60°",
+          "titulo": "Calcule os ângulos desse triângulo"
+        },
+        {
+          "estadoVisual": "verificacao",
+          "explicacao": "O ângulo em O é um dos três ângulos de 60°; por isso, a construção funciona. O triângulo que tem os três lados iguais é chamado de equilátero, e é a propriedade dos seus ângulos que usamos aqui.",
+          "expressao": "Alternativa B — Triângulo equilátero",
+          "foco": "Triângulo equilátero",
+          "titulo": "Identifique o triângulo usado na construção"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Conceitos"
+      ],
+      "versao": 1
+    },
+    "mat03433950": {
+      "alternativas": {
+        "A": "Alterar livremente a abertura do compasso",
+        "B": "Marcar, com a mesma abertura, um segundo arco a partir da primeira interseção",
+        "C": "Traçar imediatamente uma perpendicular",
+        "D": "Dividir a semirreta em seis partes"
+      },
+      "aprender": "mat15628946",
+      "atualizadaEm": "2026-12-21T18:45:06.128Z",
+      "chavesAntigas": {
+        "desempenho": "geometry-material-80",
+        "prova": "geometry-material-80"
+      },
+      "correta": "B",
+      "editadaPor": "agente",
+      "enunciado": "Para construir um ângulo de 60°, depois de traçar a semirreta e um arco com centro no vértice, qual é o próximo passo essencial?",
+      "explicacao": "A mesma abertura produz um triângulo equilátero; a nova interseção determina a segunda semirreta do ângulo de 60°.",
+      "figura": {
+        "dados": {},
+        "origem": "questao",
+        "tipo": "construcao-60-neutra"
+      },
+      "nivel": "Difícil",
+      "resolucao": [
+        {
+          "estadoVisual": "primeiro-arco",
+          "explicacao": "O vértice do ângulo é O, e a semirreta já é um de seus lados. O arco com centro em O corta a semirreta em Q: essa é a primeira interseção, isto é, o primeiro ponto de cruzamento. Chame de r a abertura usada no compasso; ela é a distância de O até Q.",
+          "expressao": "OQ = r",
+          "foco": "OQ = r",
+          "titulo": "Entenda o que já foi construído"
+        },
+        {
+          "estadoVisual": "primeiro-arco",
+          "explicacao": "Para traçar o outro lado do ângulo, falta um ponto. Chame esse ponto de P. Em um triângulo, lados iguais ficam em frente a ângulos iguais. Por isso, se os três lados do triângulo OPQ forem iguais, seus três ângulos também serão. Como a soma deles é 180°, cada um medirá 60°, inclusive o ângulo em O.",
+          "expressao": "180° ÷ 3 = 60°",
+          "foco": "60°",
+          "titulo": "Procure um triângulo que tenha ângulos de 60°"
+        },
+        {
+          "estadoVisual": "primeiro-arco",
+          "explicacao": "Como OQ mede r, os lados OP e PQ também precisam medir r. Para OP medir r, basta que P esteja no arco já traçado, pois todos os pontos desse arco estão à distância r de O. Falta garantir que P também esteja à distância r de Q.",
+          "expressao": "OP = r e PQ = r",
+          "foco": "PQ = r",
+          "titulo": "Descubra onde o ponto P deve ficar"
+        },
+        {
+          "estadoVisual": "segundo-arco",
+          "explicacao": "O compasso marca pontos a uma distância fixa do centro. Então, apoie em Q a ponta seca, que é a ponta sem grafite, conserve a abertura r e trace um arco. O ponto em que ele cruza o primeiro arco está à distância r de O e de Q: é o ponto P.",
+          "expressao": "centro em Q, abertura r → ponto P",
+          "foco": "ponto P",
+          "titulo": "Garanta a distância que falta"
+        },
+        {
+          "estadoVisual": "angulo-60",
+          "explicacao": "Ligue O a P e P a Q. Os três lados do triângulo OPQ medem r. Ele é um triângulo equilátero, nome dado ao que tem os três lados iguais, e cada um de seus ângulos mede 60°, como calculamos. A semirreta que sai de O e passa por P é o segundo lado do ângulo procurado.",
+          "expressao": "ângulo POQ = 60°",
+          "foco": "60°",
+          "titulo": "Confira o ângulo formado"
+        },
+        {
+          "estadoVisual": "angulo-60",
+          "explicacao": "O que faltava era localizar P, e isso foi feito com um segundo arco, de centro na primeira interseção, Q. Manter a abertura é indispensável: com outra abertura, PQ não seria igual a OQ, e o ângulo não mediria 60°.",
+          "expressao": "Alternativa B — Marcar, com a mesma abertura, um segundo arco a partir da primeira interseção",
+          "foco": "mesma abertura",
+          "titulo": "Conclua qual é o passo essencial"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Cálculos"
+      ],
+      "versao": 1
+    },
+    "mat03449340": {
+      "alternativas": {
+        "A": "Duas retas perpendiculares",
+        "B": "Duas retas paralelas",
+        "C": "Uma diagonal qualquer",
+        "D": "Um círculo sem centro"
+      },
+      "aprender": "mat57996963",
+      "atualizadaEm": "2026-12-21T18:45:06.123Z",
+      "chavesAntigas": {
+        "desempenho": "Geometria — 8º ano|||Capítulo 12 — Polígonos|||Polígonos: classificação, ângulos, diagonais e construções|||Para construir um ângulo de 90°, deve-se traçar:",
+        "prova": "Para construir um ângulo de 90°, deve-se traçar:"
+      },
+      "correta": "A",
+      "editadaPor": "agente",
+      "enunciado": "Para construir um ângulo de 90°, deve-se traçar:",
+      "explicacao": "Retas perpendiculares encontram-se formando quatro ângulos retos de 90°.",
+      "figura": {
+        "dados": {},
+        "origem": "questao",
+        "tipo": "construcao-perpendicular-neutra"
+      },
+      "nivel": "Fácil",
+      "resolucao": [
+        {
+          "estadoVisual": "pontos-ab",
+          "explicacao": "A figura já traz uma reta com o ponto O. Ele será o vértice do ângulo, ou seja, o ponto de onde saem os seus dois lados. Apoie em O a ponta seca do compasso, que é a ponta sem grafite, e, sem mudar a abertura, marque na reta um ponto de cada lado de O. Chame esses pontos de A e B.",
+          "expressao": "AO = BO",
+          "foco": "AO = BO",
+          "titulo": "Marque dois pontos à mesma distância de O"
+        },
+        {
+          "estadoVisual": "arcos-comuns",
+          "explicacao": "Abra o compasso um pouco mais que a distância AO, para que os próximos arcos se cruzem fora da reta. Trace um arco com centro em A e, com essa mesma abertura, outro com centro em B. O ponto P, onde eles se cruzam, está à mesma distância de A e de B.",
+          "expressao": "AP = BP",
+          "foco": "AP = BP",
+          "titulo": "Encontre um ponto à mesma distância de A e de B"
+        },
+        {
+          "estadoVisual": "reta-perpendicular",
+          "explicacao": "Imagine também os segmentos que ligam P a A e P a B. Nos triângulos AOP e BOP, AO é igual a BO, AP é igual a BP, e o lado OP pertence aos dois. Como os três lados de um são iguais aos três lados do outro, os triângulos se encaixam exatamente. Por isso, os ângulos que eles têm em O são iguais.",
+          "expressao": "ângulo AOP = ângulo BOP",
+          "foco": "ângulo AOP = ângulo BOP",
+          "titulo": "Trace a reta OP e compare os ângulos em O"
+        },
+        {
+          "estadoVisual": "marcador-90",
+          "explicacao": "Os pontos A, O e B estão na mesma reta; então os ângulos AOP e BOP, juntos, formam meia-volta, que mede 180°. Como os dois são iguais, divida 180° por 2.",
+          "expressao": "180° ÷ 2 = 90°",
+          "foco": "90°",
+          "titulo": "Calcule a medida de cada ângulo em O"
+        },
+        {
+          "estadoVisual": "final",
+          "explicacao": "A reta inicial r e a reta traçada s se cruzam em O. Abaixo de r, os ângulos também são de 90°, pois cada um completa 180° com o ângulo de cima; os quatro somam uma volta inteira, 360°. Retas que se cruzam formando ângulos de 90° são chamadas de perpendiculares.",
+          "expressao": "Alternativa A — Duas retas perpendiculares",
+          "foco": "perpendiculares",
+          "titulo": "Dê nome às retas que formam 90°"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Conceitos"
+      ],
+      "versao": 1
+    },
+    "mat03451984": {
+      "alternativas": {
+        "A": "Traçando sua bissetriz",
+        "B": "Dobrando sua medida",
+        "C": "Somando 90°",
+        "D": "Traçando uma paralela"
+      },
+      "aprender": "mat10464721",
+      "atualizadaEm": "2026-12-21T18:45:06.123Z",
+      "chavesAntigas": {
+        "desempenho": "Geometria — 8º ano|||Capítulo 12 — Polígonos|||Polígonos: classificação, ângulos, diagonais e construções|||Como obter um ângulo de 30° depois de construir um de 60°?",
+        "prova": "Como obter um ângulo de 30° depois de construir um de 60°?"
+      },
+      "correta": "A",
+      "editadaPor": "agente",
+      "enunciado": "Como obter um ângulo de 30° depois de construir um de 60°?",
+      "explicacao": "A bissetriz divide 60° em duas partes iguais: 60° ÷ 2 = 30°.",
+      "figura": {
+        "dados": {
+          "angulo": 60
+        },
+        "origem": "questao",
+        "tipo": "angulo-inicial-neutro"
+      },
+      "nivel": "Médio",
+      "resolucao": [
+        {
+          "estadoVisual": "base",
+          "explicacao": "O ângulo já construído mede 60°, e queremos um de 30°. Como 60° dividido por 2 é 30°, precisamos ficar com a metade da abertura.",
+          "expressao": "60° ÷ 2 = 30°",
+          "foco": "60°",
+          "titulo": "Compare 30° com o ângulo de 60°"
+        },
+        {
+          "estadoVisual": "partes-iguais",
+          "explicacao": "Trace, a partir do vértice, uma semirreta por dentro do ângulo. Semirreta é uma linha que tem começo e segue em um só sentido. Ela deve deixar aberturas iguais dos dois lados: α (alfa) e β (beta), na figura.",
+          "expressao": "α = β",
+          "foco": "α = β",
+          "titulo": "Reparta o ângulo de 60° em duas partes iguais"
+        },
+        {
+          "estadoVisual": "verificacao",
+          "explicacao": "Cada parte é metade do ângulo, então mede 30°. Somando as duas, voltamos aos 60° do início, o que confirma a divisão.",
+          "expressao": "30° + 30° = 60°",
+          "foco": "30° + 30°",
+          "titulo": "Confira se as partes completam 60°"
+        },
+        {
+          "estadoVisual": "final",
+          "explicacao": "Essa semirreta, que sai do vértice e separa o ângulo em duas partes iguais, chama-se bissetriz. É ela que transforma o ângulo de 60° em dois de 30°. Dobrar a medida ou somar 90° aumentaria o ângulo, em vez de reduzi-lo à metade.",
+          "expressao": "Alternativa A — Traçando sua bissetriz",
+          "foco": "bissetriz",
+          "titulo": "Dê nome à semirreta usada na divisão"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Conceitos"
+      ],
+      "versao": 1
+    },
+    "mat03487305": {
+      "alternativas": {
+        "A": "Menor que a metade do segmento",
+        "B": "Maior que a metade do segmento",
+        "C": "Igual a zero",
+        "D": "Obrigatoriamente igual ao segmento"
+      },
+      "aprender": "mat88132008",
+      "atualizadaEm": "2026-12-21T18:45:06.122Z",
+      "chavesAntigas": {
+        "desempenho": "Geometria — 8º ano|||Capítulo 9 — Segmentos e pontos notáveis nos triângulos|||Segmentos e pontos notáveis nos triângulos|||Para construir a mediatriz de um segmento com compasso, os arcos devem ter abertura:",
+        "prova": "Para construir a mediatriz de um segmento com compasso, os arcos devem ter abertura:"
+      },
+      "correta": "B",
+      "editadaPor": "agente",
+      "enunciado": "Para construir a mediatriz de um segmento com compasso, os arcos devem ter abertura:",
+      "explicacao": "A abertura maior que a metade permite que os arcos traçados a partir das extremidades se cruzem em dois pontos.",
+      "figura": {
+        "origem": "modelo",
+        "tipo": "mediatriz"
+      },
+      "nivel": "Médio",
+      "resolucao": [
+        {
+          "explicacao": "Na construção, traçamos um arco com centro em A e outro com centro em B, sem mudar a abertura do compasso. Cada cruzamento dos arcos fica à mesma distância de A e de B, e todo ponto com essa propriedade pertence à mediatriz. Como dois pontos determinam uma reta, precisamos que os arcos se cruzem em dois pontos.",
+          "expressao": "dois cruzamentos → mediatriz",
+          "foco": "dois cruzamentos",
+          "titulo": "Entenda para que servem os arcos"
+        },
+        {
+          "explicacao": "O segmento AB da figura mede 6 + 6 = 12 cm. Um cruzamento fora de AB forma com A e B um triângulo: um lado mede 12 cm, e os outros dois têm a medida da abertura. Para esse triângulo existir, a soma dos dois lados iguais precisa ser maior que 12 cm.",
+          "expressao": "abertura + abertura > 12 cm",
+          "foco": "abertura + abertura",
+          "titulo": "Descubra quando os arcos se cruzam"
+        },
+        {
+          "explicacao": "Com 5 cm, os arcos não se alcançam, pois 5 + 5 = 10, menos que 12. Com 6 cm, eles apenas se tocam no meio de AB, pois 6 + 6 = 12: é um ponto só. Com 7 cm, temos 7 + 7 = 14, mais que 12, e os arcos se cruzam em dois pontos, um de cada lado de AB.",
+          "expressao": "5 + 5 < 12, mas 7 + 7 > 12",
+          "foco": "7 + 7 > 12",
+          "titulo": "Teste três aberturas"
+        },
+        {
+          "explicacao": "Duas aberturas iguais só superam o segmento inteiro quando cada uma supera metade dele. Na figura, a abertura precisa passar de 6 cm. Usar uma abertura igual ao segmento, 12 cm, também funciona, mas não é obrigatório: 7 cm já foram suficientes.",
+          "expressao": "Alternativa B — Maior que a metade do segmento",
+          "foco": "Maior que a metade",
+          "titulo": "Compare a abertura com o segmento"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Conceitos"
+      ],
+      "versao": 1
+    }
+  },
+  "textos": {}
+}

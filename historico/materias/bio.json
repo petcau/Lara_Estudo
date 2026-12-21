@@ -1,0 +1,1097 @@
+{
+  "area": "Ciências da Natureza e suas Tecnologias",
+  "ativo": true,
+  "itens": {
+    "bio001": {
+      "ativo": true,
+      "nome": "Membrana e transporte",
+      "oficial": false,
+      "ordem": 1,
+      "pai": "bio38628769",
+      "tipo": "assunto"
+    },
+    "bio002": {
+      "ativo": true,
+      "nome": "Citoplasma e organelas",
+      "oficial": false,
+      "ordem": 2,
+      "pai": "bio38628769",
+      "tipo": "assunto"
+    },
+    "bio003": {
+      "ativo": true,
+      "nome": "Núcleo",
+      "oficial": false,
+      "ordem": 3,
+      "pai": "bio38628769",
+      "tipo": "assunto"
+    },
+    "bio004": {
+      "ativo": true,
+      "nome": "Mitose",
+      "oficial": false,
+      "ordem": 1,
+      "pai": "bio95473369",
+      "tipo": "assunto"
+    },
+    "bio005": {
+      "ativo": true,
+      "nome": "Meiose",
+      "oficial": false,
+      "ordem": 2,
+      "pai": "bio95473369",
+      "tipo": "assunto"
+    },
+    "bio006": {
+      "ativo": true,
+      "nome": "Água e sais minerais",
+      "oficial": false,
+      "ordem": 1,
+      "pai": "bio62632142",
+      "tipo": "assunto"
+    },
+    "bio007": {
+      "ativo": true,
+      "nome": "Carboidratos, lipídios e proteínas",
+      "oficial": false,
+      "ordem": 2,
+      "pai": "bio62632142",
+      "tipo": "assunto"
+    },
+    "bio008": {
+      "ativo": true,
+      "nome": "Vitaminas",
+      "oficial": false,
+      "ordem": 3,
+      "pai": "bio62632142",
+      "tipo": "assunto"
+    },
+    "bio009": {
+      "ativo": true,
+      "nome": "Fotossíntese",
+      "oficial": false,
+      "ordem": 1,
+      "pai": "bio44667912",
+      "tipo": "assunto"
+    },
+    "bio010": {
+      "ativo": true,
+      "nome": "Respiração celular",
+      "oficial": false,
+      "ordem": 2,
+      "pai": "bio44667912",
+      "tipo": "assunto"
+    },
+    "bio011": {
+      "ativo": true,
+      "nome": "Fermentação",
+      "oficial": false,
+      "ordem": 3,
+      "pai": "bio44667912",
+      "tipo": "assunto"
+    },
+    "bio012": {
+      "ativo": true,
+      "nome": "DNA e RNA",
+      "oficial": false,
+      "ordem": 1,
+      "pai": "bio33879387",
+      "tipo": "assunto"
+    },
+    "bio013": {
+      "ativo": true,
+      "nome": "Código genético",
+      "oficial": false,
+      "ordem": 2,
+      "pai": "bio33879387",
+      "tipo": "assunto"
+    },
+    "bio014": {
+      "ativo": true,
+      "nome": "Tecidos animais",
+      "oficial": false,
+      "ordem": 1,
+      "pai": "bio05418437",
+      "tipo": "assunto"
+    },
+    "bio01485214": {
+      "ativo": true,
+      "nome": "Aspectos sociais da biologia: uso indevido de drogas, gravidez na adolescência, obesidade",
+      "oficial": true,
+      "ordem": 6,
+      "pai": "bio97237436",
+      "tipo": "conteudo"
+    },
+    "bio015": {
+      "ativo": true,
+      "nome": "Tecidos vegetais",
+      "oficial": false,
+      "ordem": 2,
+      "pai": "bio05418437",
+      "tipo": "assunto"
+    },
+    "bio016": {
+      "ativo": true,
+      "nome": "Primeira lei de Mendel",
+      "oficial": false,
+      "ordem": 1,
+      "pai": "bio80855010",
+      "tipo": "assunto"
+    },
+    "bio017": {
+      "ativo": true,
+      "nome": "Segunda lei de Mendel",
+      "oficial": false,
+      "ordem": 2,
+      "pai": "bio80855010",
+      "tipo": "assunto"
+    },
+    "bio018": {
+      "ativo": true,
+      "nome": "Herança ligada ao sexo",
+      "oficial": false,
+      "ordem": 3,
+      "pai": "bio80855010",
+      "tipo": "assunto"
+    },
+    "bio019": {
+      "ativo": true,
+      "nome": "Heredogramas",
+      "oficial": false,
+      "ordem": 4,
+      "pai": "bio80855010",
+      "tipo": "assunto"
+    },
+    "bio020": {
+      "ativo": true,
+      "nome": "Sistema imunológico",
+      "oficial": false,
+      "ordem": 1,
+      "pai": "bio68190590",
+      "tipo": "assunto"
+    },
+    "bio021": {
+      "ativo": true,
+      "nome": "Vacinas e soros",
+      "oficial": false,
+      "ordem": 2,
+      "pai": "bio68190590",
+      "tipo": "assunto"
+    },
+    "bio022": {
+      "ativo": true,
+      "nome": "Sistema ABO e fator Rh",
+      "oficial": false,
+      "ordem": 1,
+      "pai": "bio36865180",
+      "tipo": "assunto"
+    },
+    "bio023": {
+      "ativo": true,
+      "nome": "Transplantes",
+      "oficial": false,
+      "ordem": 2,
+      "pai": "bio36865180",
+      "tipo": "assunto"
+    },
+    "bio024": {
+      "ativo": true,
+      "nome": "Doenças autoimunes",
+      "oficial": false,
+      "ordem": 3,
+      "pai": "bio36865180",
+      "tipo": "assunto"
+    },
+    "bio025": {
+      "ativo": true,
+      "nome": "Classificação e nomenclatura",
+      "oficial": false,
+      "ordem": 1,
+      "pai": "bio22470641",
+      "tipo": "assunto"
+    },
+    "bio026": {
+      "ativo": true,
+      "nome": "Reinos",
+      "oficial": false,
+      "ordem": 2,
+      "pai": "bio22470641",
+      "tipo": "assunto"
+    },
+    "bio027": {
+      "ativo": true,
+      "nome": "Plantas",
+      "oficial": false,
+      "ordem": 3,
+      "pai": "bio22470641",
+      "tipo": "assunto"
+    },
+    "bio028": {
+      "ativo": true,
+      "nome": "Animais invertebrados",
+      "oficial": false,
+      "ordem": 4,
+      "pai": "bio22470641",
+      "tipo": "assunto"
+    },
+    "bio02847910": {
+      "ativo": true,
+      "nome": "Violência e segurança pública",
+      "oficial": true,
+      "ordem": 7,
+      "pai": "bio97237436",
+      "tipo": "conteudo"
+    },
+    "bio029": {
+      "ativo": true,
+      "nome": "Animais vertebrados",
+      "oficial": false,
+      "ordem": 5,
+      "pai": "bio22470641",
+      "tipo": "assunto"
+    },
+    "bio030": {
+      "ativo": true,
+      "nome": "Sistema digestório",
+      "oficial": false,
+      "ordem": 1,
+      "pai": "bio50743352",
+      "tipo": "assunto"
+    },
+    "bio031": {
+      "ativo": true,
+      "nome": "Nutrientes",
+      "oficial": false,
+      "ordem": 2,
+      "pai": "bio50743352",
+      "tipo": "assunto"
+    },
+    "bio032": {
+      "ativo": true,
+      "nome": "Sistemas excretor e urinário",
+      "oficial": false,
+      "ordem": 3,
+      "pai": "bio50743352",
+      "tipo": "assunto"
+    },
+    "bio033": {
+      "ativo": true,
+      "nome": "Sistema respiratório",
+      "oficial": false,
+      "ordem": 4,
+      "pai": "bio50743352",
+      "tipo": "assunto"
+    },
+    "bio034": {
+      "ativo": true,
+      "nome": "Sistema cardiovascular",
+      "oficial": false,
+      "ordem": 5,
+      "pai": "bio50743352",
+      "tipo": "assunto"
+    },
+    "bio035": {
+      "ativo": true,
+      "nome": "Sistema nervoso e sentidos",
+      "oficial": false,
+      "ordem": 6,
+      "pai": "bio50743352",
+      "tipo": "assunto"
+    },
+    "bio036": {
+      "ativo": true,
+      "nome": "Sistema endócrino",
+      "oficial": false,
+      "ordem": 7,
+      "pai": "bio50743352",
+      "tipo": "assunto"
+    },
+    "bio037": {
+      "ativo": true,
+      "nome": "Sistema reprodutor",
+      "oficial": false,
+      "ordem": 8,
+      "pai": "bio50743352",
+      "tipo": "assunto"
+    },
+    "bio038": {
+      "ativo": true,
+      "nome": "Ossos e músculos",
+      "oficial": false,
+      "ordem": 9,
+      "pai": "bio50743352",
+      "tipo": "assunto"
+    },
+    "bio039": {
+      "ativo": true,
+      "nome": "Embriologia",
+      "oficial": false,
+      "ordem": 10,
+      "pai": "bio50743352",
+      "tipo": "assunto"
+    },
+    "bio040": {
+      "ativo": true,
+      "nome": "Cadeia e teia alimentar",
+      "oficial": false,
+      "ordem": 1,
+      "pai": "bio13471804",
+      "tipo": "assunto"
+    },
+    "bio041": {
+      "ativo": true,
+      "nome": "Sucessão ecológica",
+      "oficial": false,
+      "ordem": 2,
+      "pai": "bio13471804",
+      "tipo": "assunto"
+    },
+    "bio042": {
+      "ativo": true,
+      "nome": "Relações harmônicas",
+      "oficial": false,
+      "ordem": 1,
+      "pai": "bio88378333",
+      "tipo": "assunto"
+    },
+    "bio043": {
+      "ativo": true,
+      "nome": "Relações desarmônicas",
+      "oficial": false,
+      "ordem": 2,
+      "pai": "bio88378333",
+      "tipo": "assunto"
+    },
+    "bio044": {
+      "ativo": true,
+      "nome": "Água",
+      "oficial": false,
+      "ordem": 1,
+      "pai": "bio56858304",
+      "tipo": "assunto"
+    },
+    "bio045": {
+      "ativo": true,
+      "nome": "Carbono",
+      "oficial": false,
+      "ordem": 2,
+      "pai": "bio56858304",
+      "tipo": "assunto"
+    },
+    "bio046": {
+      "ativo": true,
+      "nome": "Nitrogênio",
+      "oficial": false,
+      "ordem": 3,
+      "pai": "bio56858304",
+      "tipo": "assunto"
+    },
+    "bio047": {
+      "ativo": true,
+      "nome": "Oxigênio",
+      "oficial": false,
+      "ordem": 4,
+      "pai": "bio56858304",
+      "tipo": "assunto"
+    },
+    "bio048": {
+      "ativo": true,
+      "nome": "Amazônia",
+      "oficial": false,
+      "ordem": 1,
+      "pai": "bio91332625",
+      "tipo": "assunto"
+    },
+    "bio049": {
+      "ativo": true,
+      "nome": "Cerrado",
+      "oficial": false,
+      "ordem": 2,
+      "pai": "bio91332625",
+      "tipo": "assunto"
+    },
+    "bio050": {
+      "ativo": true,
+      "nome": "Mata Atlântica",
+      "oficial": false,
+      "ordem": 3,
+      "pai": "bio91332625",
+      "tipo": "assunto"
+    },
+    "bio051": {
+      "ativo": true,
+      "nome": "Caatinga",
+      "oficial": false,
+      "ordem": 4,
+      "pai": "bio91332625",
+      "tipo": "assunto"
+    },
+    "bio052": {
+      "ativo": true,
+      "nome": "Pantanal",
+      "oficial": false,
+      "ordem": 5,
+      "pai": "bio91332625",
+      "tipo": "assunto"
+    },
+    "bio053": {
+      "ativo": true,
+      "nome": "Pampa",
+      "oficial": false,
+      "ordem": 6,
+      "pai": "bio91332625",
+      "tipo": "assunto"
+    },
+    "bio054": {
+      "ativo": true,
+      "nome": "Mudanças climáticas e efeito estufa",
+      "oficial": false,
+      "ordem": 1,
+      "pai": "bio38597164",
+      "tipo": "assunto"
+    },
+    "bio05418437": {
+      "ativo": true,
+      "nome": "Principais tecidos animais e vegetais",
+      "oficial": true,
+      "ordem": 9,
+      "pai": "bio44978958",
+      "tipo": "conteudo"
+    },
+    "bio055": {
+      "ativo": true,
+      "nome": "Desmatamento e erosão",
+      "oficial": false,
+      "ordem": 2,
+      "pai": "bio38597164",
+      "tipo": "assunto"
+    },
+    "bio056": {
+      "ativo": true,
+      "nome": "Poluição",
+      "oficial": false,
+      "ordem": 3,
+      "pai": "bio38597164",
+      "tipo": "assunto"
+    },
+    "bio057": {
+      "ativo": true,
+      "nome": "Viroses",
+      "oficial": false,
+      "ordem": 1,
+      "pai": "bio42398053",
+      "tipo": "assunto"
+    },
+    "bio058": {
+      "ativo": true,
+      "nome": "Bacterioses",
+      "oficial": false,
+      "ordem": 2,
+      "pai": "bio42398053",
+      "tipo": "assunto"
+    },
+    "bio059": {
+      "ativo": true,
+      "nome": "Protozooses",
+      "oficial": false,
+      "ordem": 3,
+      "pai": "bio42398053",
+      "tipo": "assunto"
+    },
+    "bio060": {
+      "ativo": true,
+      "nome": "Verminoses",
+      "oficial": false,
+      "ordem": 4,
+      "pai": "bio42398053",
+      "tipo": "assunto"
+    },
+    "bio06603086": {
+      "ativo": true,
+      "nome": "Biologia como ciência: história, métodos, técnicas e experimentação",
+      "oficial": true,
+      "ordem": 1,
+      "pai": "bio72397756",
+      "tipo": "conteudo"
+    },
+    "bio08406617": {
+      "ativo": true,
+      "nome": "Habitat e nicho ecológico",
+      "oficial": true,
+      "ordem": 3,
+      "pai": "bio89391340",
+      "tipo": "conteudo"
+    },
+    "bio08912158": {
+      "ativo": true,
+      "nome": "Conservação e recuperação de ecossistemas",
+      "oficial": true,
+      "ordem": 13,
+      "pai": "bio89391340",
+      "tipo": "conteudo"
+    },
+    "bio12282103": {
+      "ativo": true,
+      "nome": "Biogeografia",
+      "oficial": true,
+      "ordem": 9,
+      "pai": "bio89391340",
+      "tipo": "conteudo"
+    },
+    "bio13157047": {
+      "ativo": true,
+      "nome": "Síntese proteica",
+      "oficial": true,
+      "ordem": 7,
+      "pai": "bio44978958",
+      "tipo": "conteudo"
+    },
+    "bio13471804": {
+      "ativo": true,
+      "nome": "Comunidade biológica: teia alimentar, sucessão e comunidade clímax",
+      "oficial": true,
+      "ordem": 4,
+      "pai": "bio89391340",
+      "tipo": "conteudo"
+    },
+    "bio19724210": {
+      "ativo": true,
+      "nome": "Aspectos genéticos do funcionamento do corpo humano",
+      "oficial": true,
+      "ordem": 3,
+      "pai": "bio87114523",
+      "tipo": "conteudo"
+    },
+    "bio22197512": {
+      "ativo": true,
+      "nome": "Aspectos biológicos da pobreza e do desenvolvimento humano",
+      "oficial": true,
+      "ordem": 1,
+      "pai": "bio97237436",
+      "tipo": "conteudo"
+    },
+    "bio22470641": {
+      "ativo": true,
+      "nome": "Sistemática e as grandes linhas da evolução dos seres vivos",
+      "oficial": true,
+      "ordem": 5,
+      "pai": "bio73941842",
+      "tipo": "conteudo"
+    },
+    "bio22568910": {
+      "ativo": true,
+      "nome": "Noções de legislação ambiental: água, florestas, unidades de conservação, biodiversidade",
+      "oficial": true,
+      "ordem": 17,
+      "pai": "bio89391340",
+      "tipo": "conteudo"
+    },
+    "bio24558688": {
+      "ativo": true,
+      "nome": "Teoria evolutiva de Charles Darwin",
+      "oficial": true,
+      "ordem": 5,
+      "pai": "bio72397756",
+      "tipo": "conteudo"
+    },
+    "bio24923594": {
+      "ativo": true,
+      "nome": "Ecossistemas",
+      "oficial": true,
+      "ordem": 1,
+      "pai": "bio89391340",
+      "tipo": "conteudo"
+    },
+    "bio26596452": {
+      "ativo": true,
+      "nome": "Noções sobre células-tronco, clonagem e tecnologia do DNA recombinante",
+      "oficial": true,
+      "ordem": 11,
+      "pai": "bio44978958",
+      "tipo": "conteudo"
+    },
+    "bio28543076": {
+      "ativo": true,
+      "nome": "Noções de primeiros socorros",
+      "oficial": true,
+      "ordem": 4,
+      "pai": "bio97237436",
+      "tipo": "conteudo"
+    },
+    "bio28710604": {
+      "ativo": true,
+      "nome": "Fundamentos genéticos da evolução",
+      "oficial": true,
+      "ordem": 9,
+      "pai": "bio87114523",
+      "tipo": "conteudo"
+    },
+    "bio30874084": {
+      "ativo": true,
+      "nome": "Seleção artificial e seu impacto sobre ambientes naturais e sobre populações humanas",
+      "oficial": true,
+      "ordem": 7,
+      "pai": "bio72397756",
+      "tipo": "conteudo"
+    },
+    "bio32659617": {
+      "ativo": true,
+      "nome": "Níveis de organização dos seres vivos",
+      "oficial": true,
+      "ordem": 1,
+      "pai": "bio73941842",
+      "tipo": "conteudo"
+    },
+    "bio32834999": {
+      "ativo": true,
+      "nome": "Indicadores sociais, ambientais e econômicos. Índice de desenvolvimento humano",
+      "oficial": true,
+      "ordem": 2,
+      "pai": "bio97237436",
+      "tipo": "conteudo"
+    },
+    "bio33879387": {
+      "ativo": true,
+      "nome": "Codificação da informação genética",
+      "oficial": true,
+      "ordem": 6,
+      "pai": "bio44978958",
+      "tipo": "conteudo"
+    },
+    "bio34641529": {
+      "ativo": true,
+      "nome": "Aspectos éticos relacionados ao desenvolvimento biotecnológico",
+      "oficial": true,
+      "ordem": 14,
+      "pai": "bio44978958",
+      "tipo": "conteudo"
+    },
+    "bio36865180": {
+      "ativo": true,
+      "nome": "Grupos sanguíneos, transplantes e doenças autoimunes",
+      "oficial": true,
+      "ordem": 5,
+      "pai": "bio87114523",
+      "tipo": "conteudo"
+    },
+    "bio36916467": {
+      "ativo": true,
+      "nome": "Aspectos biológicos do desenvolvimento sustentável",
+      "oficial": true,
+      "ordem": 9,
+      "pai": "bio97237436",
+      "tipo": "conteudo"
+    },
+    "bio38597164": {
+      "ativo": true,
+      "nome": "Problemas ambientais: mudanças climáticas, efeito estufa, desmatamento, erosão, poluição da água, do solo e do ar",
+      "oficial": true,
+      "ordem": 12,
+      "pai": "bio89391340",
+      "tipo": "conteudo"
+    },
+    "bio38628769": {
+      "ativo": true,
+      "nome": "Estrutura e fisiologia celular: membrana, citoplasma e núcleo",
+      "oficial": true,
+      "ordem": 1,
+      "pai": "bio44978958",
+      "tipo": "conteudo"
+    },
+    "bio39873227": {
+      "ativo": true,
+      "nome": "Funções vitais dos seres vivos e sua relação com a adaptação desses organismos a diferentes ambientes",
+      "oficial": true,
+      "ordem": 8,
+      "pai": "bio73941842",
+      "tipo": "conteudo"
+    },
+    "bio42398053": {
+      "ativo": true,
+      "nome": "Principais doenças que afetam a população brasileira: caracterização, prevenção e profilaxia",
+      "oficial": true,
+      "ordem": 3,
+      "pai": "bio97237436",
+      "tipo": "conteudo"
+    },
+    "bio43879055": {
+      "ativo": true,
+      "nome": "Dinâmica de populações",
+      "oficial": true,
+      "ordem": 5,
+      "pai": "bio89391340",
+      "tipo": "conteudo"
+    },
+    "bio44667912": {
+      "ativo": true,
+      "nome": "Metabolismo energético: fotossíntese e respiração",
+      "oficial": true,
+      "ordem": 5,
+      "pai": "bio44978958",
+      "tipo": "conteudo"
+    },
+    "bio44914719": {
+      "ativo": true,
+      "nome": "Tecnologias ambientais",
+      "oficial": true,
+      "ordem": 15,
+      "pai": "bio89391340",
+      "tipo": "conteudo"
+    },
+    "bio44978958": {
+      "ativo": true,
+      "nome": "Moléculas, células e tecidos",
+      "oficial": true,
+      "ordem": 1,
+      "pai": "bio",
+      "tipo": "capitulo"
+    },
+    "bio45522814": {
+      "ativo": true,
+      "nome": "Evolução e padrões anatômicos e fisiológicos observados nos seres vivos",
+      "oficial": true,
+      "ordem": 7,
+      "pai": "bio73941842",
+      "tipo": "conteudo"
+    },
+    "bio47577468": {
+      "ativo": true,
+      "nome": "Aconselhamento genético",
+      "oficial": true,
+      "ordem": 8,
+      "pai": "bio87114523",
+      "tipo": "conteudo"
+    },
+    "bio48102341": {
+      "ativo": true,
+      "nome": "Infecções Sexualmente Transmissíveis",
+      "oficial": true,
+      "ordem": 5,
+      "pai": "bio97237436",
+      "tipo": "conteudo"
+    },
+    "bio48112188": {
+      "ativo": true,
+      "nome": "Vírus, procariontes e eucariontes",
+      "oficial": true,
+      "ordem": 2,
+      "pai": "bio73941842",
+      "tipo": "conteudo"
+    },
+    "bio48799118": {
+      "ativo": true,
+      "nome": "Teoria sintética da evolução",
+      "oficial": true,
+      "ordem": 6,
+      "pai": "bio72397756",
+      "tipo": "conteudo"
+    },
+    "bio49201113": {
+      "ativo": true,
+      "nome": "Aspectos gerais do metabolismo celular",
+      "oficial": true,
+      "ordem": 4,
+      "pai": "bio44978958",
+      "tipo": "conteudo"
+    },
+    "bio50743352": {
+      "ativo": true,
+      "nome": "Embriologia, anatomia e fisiologia humana",
+      "oficial": true,
+      "ordem": 9,
+      "pai": "bio73941842",
+      "tipo": "conteudo"
+    },
+    "bio51902503": {
+      "ativo": true,
+      "nome": "Neoplasias e a influência de fatores ambientais",
+      "oficial": true,
+      "ordem": 6,
+      "pai": "bio87114523",
+      "tipo": "conteudo"
+    },
+    "bio53224265": {
+      "ativo": true,
+      "nome": "Concepções pré-mendelianas sobre a hereditariedade",
+      "oficial": true,
+      "ordem": 2,
+      "pai": "bio87114523",
+      "tipo": "conteudo"
+    },
+    "bio54619886": {
+      "ativo": true,
+      "nome": "Noções de saneamento básico",
+      "oficial": true,
+      "ordem": 16,
+      "pai": "bio89391340",
+      "tipo": "conteudo"
+    },
+    "bio55617691": {
+      "ativo": true,
+      "nome": "Fatores bióticos e abióticos",
+      "oficial": true,
+      "ordem": 2,
+      "pai": "bio89391340",
+      "tipo": "conteudo"
+    },
+    "bio56858304": {
+      "ativo": true,
+      "nome": "Ciclos biogeoquímicos",
+      "oficial": true,
+      "ordem": 7,
+      "pai": "bio89391340",
+      "tipo": "conteudo"
+    },
+    "bio57306539": {
+      "ativo": true,
+      "nome": "Autótrofos e heterótrofos",
+      "oficial": true,
+      "ordem": 3,
+      "pai": "bio73941842",
+      "tipo": "conteudo"
+    },
+    "bio57975459": {
+      "ativo": true,
+      "nome": "Aplicações de tecnologias relacionadas ao DNA a investigações científicas, determinação da paternidade, investigação criminal e identificação de indivíduos",
+      "oficial": true,
+      "ordem": 13,
+      "pai": "bio44978958",
+      "tipo": "conteudo"
+    },
+    "bio59221668": {
+      "ativo": true,
+      "nome": "Aplicações de biotecnologia na produção de alimentos, fármacos e componentes biológicos",
+      "oficial": true,
+      "ordem": 12,
+      "pai": "bio44978958",
+      "tipo": "conteudo"
+    },
+    "bio59596523": {
+      "ativo": true,
+      "nome": "Exercícios físicos e vida saudável",
+      "oficial": true,
+      "ordem": 8,
+      "pai": "bio97237436",
+      "tipo": "conteudo"
+    },
+    "bio60429521": {
+      "ativo": true,
+      "nome": "Fluxo de energia no ecossistema",
+      "oficial": true,
+      "ordem": 8,
+      "pai": "bio89391340",
+      "tipo": "conteudo"
+    },
+    "bio62268672": {
+      "ativo": true,
+      "nome": "Explicações pré-darwinistas para a modificação das espécies",
+      "oficial": true,
+      "ordem": 4,
+      "pai": "bio72397756",
+      "tipo": "conteudo"
+    },
+    "bio62632142": {
+      "ativo": true,
+      "nome": "Aspectos bioquímicos das estruturas celulares",
+      "oficial": true,
+      "ordem": 3,
+      "pai": "bio44978958",
+      "tipo": "conteudo"
+    },
+    "bio64052043": {
+      "ativo": true,
+      "nome": "Teorias de evolução",
+      "oficial": true,
+      "ordem": 3,
+      "pai": "bio72397756",
+      "tipo": "conteudo"
+    },
+    "bio68190590": {
+      "ativo": true,
+      "nome": "Antígenos e anticorpos",
+      "oficial": true,
+      "ordem": 4,
+      "pai": "bio87114523",
+      "tipo": "conteudo"
+    },
+    "bio70642667": {
+      "ativo": true,
+      "nome": "Tipos de ciclo de vida",
+      "oficial": true,
+      "ordem": 6,
+      "pai": "bio73941842",
+      "tipo": "conteudo"
+    },
+    "bio72205865": {
+      "ativo": true,
+      "nome": "Aspectos genéticos da formação e manutenção da diversidade biológica",
+      "oficial": true,
+      "ordem": 10,
+      "pai": "bio87114523",
+      "tipo": "conteudo"
+    },
+    "bio72397756": {
+      "ativo": true,
+      "nome": "Origem e evolução da vida",
+      "oficial": true,
+      "ordem": 5,
+      "pai": "bio",
+      "tipo": "capitulo"
+    },
+    "bio73358334": {
+      "ativo": true,
+      "nome": "Mutações gênicas e cromossômicas",
+      "oficial": true,
+      "ordem": 7,
+      "pai": "bio87114523",
+      "tipo": "conteudo"
+    },
+    "bio73816115": {
+      "ativo": true,
+      "nome": "Legislação e cidadania",
+      "oficial": true,
+      "ordem": 10,
+      "pai": "bio97237436",
+      "tipo": "conteudo"
+    },
+    "bio73941842": {
+      "ativo": true,
+      "nome": "Identidade dos seres vivos",
+      "oficial": true,
+      "ordem": 3,
+      "pai": "bio",
+      "tipo": "capitulo"
+    },
+    "bio77385584": {
+      "ativo": true,
+      "nome": "Conservação da biodiversidade",
+      "oficial": true,
+      "ordem": 14,
+      "pai": "bio89391340",
+      "tipo": "conteudo"
+    },
+    "bio80855010": {
+      "ativo": true,
+      "nome": "Princípios básicos que regem a transmissão de características hereditárias",
+      "oficial": true,
+      "ordem": 1,
+      "pai": "bio87114523",
+      "tipo": "conteudo"
+    },
+    "bio83937215": {
+      "ativo": true,
+      "nome": "Seres unicelulares e pluricelulares",
+      "oficial": true,
+      "ordem": 4,
+      "pai": "bio73941842",
+      "tipo": "conteudo"
+    },
+    "bio84789647": {
+      "ativo": true,
+      "nome": "Origem e evolução das células",
+      "oficial": true,
+      "ordem": 10,
+      "pai": "bio44978958",
+      "tipo": "conteudo"
+    },
+    "bio87054781": {
+      "ativo": true,
+      "nome": "Evolução humana",
+      "oficial": true,
+      "ordem": 10,
+      "pai": "bio73941842",
+      "tipo": "conteudo"
+    },
+    "bio87114523": {
+      "ativo": true,
+      "nome": "Hereditariedade e diversidade da vida",
+      "oficial": true,
+      "ordem": 2,
+      "pai": "bio",
+      "tipo": "capitulo"
+    },
+    "bio88378333": {
+      "ativo": true,
+      "nome": "Interações entre os seres vivos",
+      "oficial": true,
+      "ordem": 6,
+      "pai": "bio89391340",
+      "tipo": "conteudo"
+    },
+    "bio89391340": {
+      "ativo": true,
+      "nome": "Ecologia e ciências ambientais",
+      "oficial": true,
+      "ordem": 4,
+      "pai": "bio",
+      "tipo": "capitulo"
+    },
+    "bio89875482": {
+      "ativo": true,
+      "nome": "Diferenciação celular",
+      "oficial": true,
+      "ordem": 8,
+      "pai": "bio44978958",
+      "tipo": "conteudo"
+    },
+    "bio91332625": {
+      "ativo": true,
+      "nome": "Biomas brasileiros",
+      "oficial": true,
+      "ordem": 10,
+      "pai": "bio89391340",
+      "tipo": "conteudo"
+    },
+    "bio91358846": {
+      "ativo": true,
+      "nome": "Biotecnologia e sustentabilidade",
+      "oficial": true,
+      "ordem": 15,
+      "pai": "bio44978958",
+      "tipo": "conteudo"
+    },
+    "bio94304910": {
+      "ativo": true,
+      "nome": "Hipóteses sobre a origem do Universo, da Terra e dos seres vivos",
+      "oficial": true,
+      "ordem": 2,
+      "pai": "bio72397756",
+      "tipo": "conteudo"
+    },
+    "bio94537015": {
+      "ativo": true,
+      "nome": "Exploração e uso de recursos naturais",
+      "oficial": true,
+      "ordem": 11,
+      "pai": "bio89391340",
+      "tipo": "conteudo"
+    },
+    "bio95380081": {
+      "ativo": true,
+      "nome": "Biotecnologia e sistemática",
+      "oficial": true,
+      "ordem": 11,
+      "pai": "bio73941842",
+      "tipo": "conteudo"
+    },
+    "bio95473369": {
+      "ativo": true,
+      "nome": "Divisão celular",
+      "oficial": true,
+      "ordem": 2,
+      "pai": "bio44978958",
+      "tipo": "conteudo"
+    },
+    "bio97237436": {
+      "ativo": true,
+      "nome": "Qualidade de vida das populações humanas",
+      "oficial": true,
+      "ordem": 6,
+      "pai": "bio",
+      "tipo": "capitulo"
+    }
+  },
+  "matriz": "Inep 2026",
+  "nome": "Biologia",
+  "ordem": 16
+}

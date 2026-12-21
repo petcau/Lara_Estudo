@@ -1,0 +1,106 @@
+{
+  "assunto": "mat042",
+  "atualizadaEm": "2026-12-21T18:45:06.125Z",
+  "cards": [
+    {
+      "apoio": {
+        "figura": {
+          "origem": "modelo",
+          "tipo": "triangulo-congruencia"
+        }
+      },
+      "destaque": "c = √(a² − b²)",
+      "id": "c1",
+      "papel": "ideia",
+      "texto": "Num triângulo retângulo, a hipotenusa a é o lado oposto ao ângulo de 90°, e os catetos b e c são os dois lados que formam esse ângulo. Pelo teorema de Pitágoras, a² = b² + c²; isolando c, obtém-se c = √(a² − b²). A relação calcula o cateto que falta a partir da hipotenusa e do outro cateto, todos na mesma unidade. Ela mostra por que dois lados bastam: com hipotenusas iguais e um par de catetos iguais, o outro cateto também coincide, e três lados iguais garantem a congruência. Vale só com um ângulo de 90°; fora disso, dois lados e um ângulo que não fica entre eles podem formar dois triângulos diferentes. Por exemplo, com a = 17 cm e b = 8 cm, c = √(289 − 64) = √225 = 15 cm.",
+      "tipo": "texto",
+      "titulo": "A ideia que você precisa"
+    },
+    {
+      "alternativas": {
+        "A": "4 cm",
+        "B": "8 cm",
+        "C": "16 cm",
+        "D": "√136 cm"
+      },
+      "correta": "B",
+      "feedbackCorreto": "Correto: c = √(10² − 6²) = √(100 − 36) = √64 = 8 cm.",
+      "feedbackErro": "Use c = √(a² − b²) com a = 10 cm (hipotenusa) e b = 6 cm: eleve ao quadrado, subtraia e só então tire a raiz. Não subtraia os lados diretamente nem some os quadrados.",
+      "id": "c2",
+      "papel": "pratica",
+      "pergunta": "Um triângulo retângulo tem hipotenusa de 10 cm e um cateto de 6 cm. Quanto mede o outro cateto?",
+      "tipo": "questao",
+      "titulo": "Teste a ideia"
+    },
+    {
+      "id": "c3",
+      "itens": [
+        {
+          "titulo": "Ache o ângulo de 90°"
+        },
+        {
+          "titulo": "Nomeie os lados"
+        },
+        {
+          "titulo": "Aplique Pitágoras"
+        },
+        {
+          "titulo": "Compare os três lados"
+        }
+      ],
+      "modelo": "etapas",
+      "papel": "explicacao",
+      "texto": "O ângulo reto permite usar o teorema de Pitágoras, e isso reduz os dados necessários para garantir a congruência.",
+      "tipo": "esquema",
+      "titulo": "Caminho do raciocínio"
+    },
+    {
+      "id": "c4",
+      "papel": "explicacao",
+      "texto": "Leia o nome do caso letra por letra e conte quantos ângulos e quantos lados ele compara. Em seguida, pergunte qual ângulo todo triângulo retângulo tem garantido e quais dois lados, pela relação de Pitágoras, determinam o terceiro.",
+      "tipo": "texto",
+      "titulo": "Estratégia"
+    },
+    {
+      "id": "c5",
+      "itens": [
+        {
+          "exemplo": "3, 4 e 5 cm nos dois triângulos → LLL",
+          "texto": "Os três lados de um triângulo são respectivamente iguais aos três lados do outro.",
+          "titulo": "LLL"
+        },
+        {
+          "exemplo": "5 cm, 60° e 7 cm nos dois → LAL",
+          "texto": "Dois lados e o ângulo compreendido entre eles são respectivamente iguais.",
+          "titulo": "LAL"
+        },
+        {
+          "exemplo": "45°, 8 cm e 70° nos dois → ALA",
+          "texto": "Um lado e os dois ângulos junto a ele são respectivamente iguais.",
+          "titulo": "ALA"
+        },
+        {
+          "exemplo": "6, 8 e 10 cm → mesma forma e tamanho",
+          "texto": "Mesma forma e mesmo tamanho; lados e ângulos correspondentes possuem medidas iguais.",
+          "titulo": "O que congruência garante"
+        }
+      ],
+      "modelo": "comparacao",
+      "papel": "explicacao",
+      "tipo": "esquema",
+      "titulo": "Quadro de consulta"
+    },
+    {
+      "id": "c6",
+      "papel": "armadilha",
+      "texto": "Erro comum: achar que este caso especial compara dois ângulos agudos e um lado. Parece plausível porque esses dados também aparecem em triângulos retângulos e também garantem congruência. Está errado porque eles formam dois ângulos e um lado, ou seja, outra sigla; o nome deste caso tem um único ângulo e dois lados. O raciocínio correto é contar as letras do nome e localizar cada elemento no triângulo retângulo.",
+      "tipo": "texto",
+      "titulo": "Cuidado com esta armadilha"
+    }
+  ],
+  "editadaPor": "agente",
+  "materia": "mat",
+  "status": "publicada",
+  "titulo": "No triângulo retângulo, dois lados fixam o terceiro",
+  "versao": 1
+}

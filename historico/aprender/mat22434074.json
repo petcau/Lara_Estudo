@@ -1,0 +1,101 @@
+{
+  "assunto": "mat028",
+  "atualizadaEm": "2026-12-21T18:45:06.122Z",
+  "cards": [
+    {
+      "apoio": {
+        "figura": {
+          "origem": "modelo",
+          "tipo": "trapezio"
+        }
+      },
+      "destaque": "A = (B + b) · h ÷ 2; h = (2 · A) ÷ (B + b)",
+      "id": "c1",
+      "papel": "ideia",
+      "texto": "Em um trapézio, B é a base maior e b é a base menor, que são os dois lados paralelos, e h é a altura, a distância medida a 90° entre elas. A área é A = (B + b) · h ÷ 2. Isso funciona porque duas cópias iguais do trapézio, uma delas virada, se encaixam e formam um paralelogramo de base B + b e altura h. Cada trapézio ocupa metade desse paralelogramo. Para achar a altura, desfaça as contas: dobre a área e divida pela soma das bases, h = (2 · A) ÷ (B + b). Com as medidas em m, a área fica em m². Por exemplo, com B = 13 m, b = 9 m e h = 3 m, a área é A = 22 · 3 ÷ 2 = 33 m².",
+      "tipo": "texto",
+      "titulo": "A ideia que você precisa"
+    },
+    {
+      "alternativas": {
+        "A": "2,5 m",
+        "B": "5 m",
+        "C": "10 m",
+        "D": "13 m"
+      },
+      "correta": "B",
+      "feedbackCorreto": "Correto: somando as bases temos 15 + 11 = 26 m e dobrando a área temos 2 · 65 = 130; logo, h = 130 ÷ 26 = 5 m.",
+      "feedbackErro": "Some as duas bases (15 + 11 = 26) e multiplique a área por 2 (2 · 65 = 130) antes de dividir. Fazer 65 ÷ 26 (2,5 m) esquece de desfazer a divisão por 2 da fórmula.",
+      "id": "c2",
+      "papel": "pratica",
+      "pergunta": "Um trapézio tem área de 65 m² e bases paralelas de 15 m e 11 m. Qual é a medida de sua altura?",
+      "tipo": "questao",
+      "titulo": "Teste a ideia"
+    },
+    {
+      "id": "c3",
+      "itens": [
+        {
+          "titulo": "Some as bases B + b"
+        },
+        {
+          "titulo": "Multiplique pela altura h"
+        },
+        {
+          "titulo": "Divida por 2 (ou dobre A)"
+        },
+        {
+          "titulo": "No inverso, isole h"
+        }
+      ],
+      "modelo": "etapas",
+      "papel": "explicacao",
+      "texto": "Dois trapézios idênticos encaixados em sentidos opostos formam um paralelogramo cuja base é a soma B + b e cuja altura é h; por isso a área do trapézio é metade desse produto.",
+      "tipo": "esquema",
+      "titulo": "Caminho do raciocínio"
+    },
+    {
+      "id": "c4",
+      "papel": "explicacao",
+      "texto": "No cálculo direto, resolva primeiro os parênteses (B + b), multiplique pela altura h e divida por 2. No problema inverso (achar h), some B + b, multiplique a área A por 2 para desfazer a divisão por 2, e divida o resultado por (B + b).",
+      "tipo": "texto",
+      "titulo": "Estratégia"
+    },
+    {
+      "id": "c5",
+      "itens": [
+        {
+          "exemplo": "B = 10 cm e b = 6 cm",
+          "texto": "São os dois lados paralelos: base maior B e base menor b.",
+          "titulo": "Bases"
+        },
+        {
+          "exemplo": "h = 4 cm e forma 90° com as bases",
+          "texto": "É a distância perpendicular entre as bases.",
+          "titulo": "Altura"
+        },
+        {
+          "exemplo": "B = 10, b = 6, h = 4 → área 32",
+          "texto": "Some as bases, multiplique pela altura e divida por 2.",
+          "titulo": "Área"
+        }
+      ],
+      "modelo": "comparacao",
+      "papel": "explicacao",
+      "tipo": "esquema",
+      "titulo": "Quadro de consulta"
+    },
+    {
+      "id": "c6",
+      "papel": "armadilha",
+      "texto": "Erro comum: na ida, calcular (B + b) · h sem dividir por 2; na volta, dividir A diretamente por (B + b) sem dobrar A. Parece plausível porque a soma das bases já parece compensar o formato inclinado. Está errado porque dois trapézios idênticos são necessários para formar o paralelogramo de área (B + b) · h: com B = 13 m, b = 9 m e h = 3 m, fazer 22 · 3 = 66 m² dá o dobro da área real (33 m²), e fazer 33 ÷ 22 daria 1,5 m (metade da altura real de 3 m). O raciocínio correto é considerar sempre o fator 2 da fórmula.",
+      "tipo": "texto",
+      "titulo": "Cuidado com esta armadilha"
+    }
+  ],
+  "editadaPor": "agente",
+  "materia": "mat",
+  "status": "publicada",
+  "titulo": "Some as bases paralelas, multiplique pela altura e divida por 2",
+  "versao": 1
+}

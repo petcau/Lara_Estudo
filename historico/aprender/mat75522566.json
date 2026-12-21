@@ -1,0 +1,106 @@
+{
+  "assunto": "mat024",
+  "atualizadaEm": "2026-12-21T18:45:06.123Z",
+  "cards": [
+    {
+      "apoio": {
+        "figura": {
+          "origem": "modelo",
+          "tipo": "volume-capacidade"
+        }
+      },
+      "destaque": "unidade do volume = u × u × u = u³",
+      "id": "c1",
+      "papel": "ideia",
+      "texto": "Um objeto que ocupa espaço se estende em três dimensões: comprimento, largura e altura. Seu volume diz quantos cubos de aresta 1 u cabem nele, em que u é a unidade de comprimento usada nas três medidas. No bloco retangular, o volume é o produto do comprimento pela largura e pela altura. Como cada medida traz sua unidade, as unidades também se multiplicam: u × u × u = u³. O expoente 3 conta quantas vezes u aparece como fator; ele não multiplica a medida por 3. Isso vale para qualquer sólido. O litro (L) já é uma unidade de volume, usada para capacidade, e por isso não leva expoente. Por exemplo, uma borracha de 40 mm por 20 mm por 10 mm tem volume 40 mm × 20 mm × 10 mm = 8.000 mm³.",
+      "tipo": "texto",
+      "titulo": "A ideia que você precisa"
+    },
+    {
+      "alternativas": {
+        "A": "dm",
+        "B": "3 dm",
+        "C": "dm²",
+        "D": "dm³"
+      },
+      "correta": "D",
+      "feedbackCorreto": "Correto: dm aparece uma vez em cada medida. Com três medidas multiplicadas, dm × dm × dm = dm³.",
+      "feedbackErro": "Conte quantas vezes dm aparece como fator no produto. Esse número é o expoente da unidade; o produto das unidades não é uma soma, e nenhuma dimensão pode ficar de fora.",
+      "id": "c2",
+      "papel": "pratica",
+      "pergunta": "Um baú tem 8 dm de comprimento, 4 dm de largura e 6 dm de altura. Em que unidade fica o produto dessas três medidas?",
+      "tipo": "questao",
+      "titulo": "Teste a ideia"
+    },
+    {
+      "id": "c3",
+      "itens": [
+        {
+          "titulo": "Reconheça o espaço ocupado"
+        },
+        {
+          "titulo": "Conte as dimensões"
+        },
+        {
+          "titulo": "Escolha a unidade linear"
+        },
+        {
+          "titulo": "Multiplique as unidades"
+        }
+      ],
+      "modelo": "etapas",
+      "papel": "explicacao",
+      "texto": "Para medir o espaço ocupado por um objeto, observe todas as direções em que ele se estende.",
+      "tipo": "esquema",
+      "titulo": "Caminho do raciocínio"
+    },
+    {
+      "id": "c4",
+      "papel": "explicacao",
+      "texto": "Liste as direções em que o objeto se estende. Escolha uma unidade de comprimento adequada ao tamanho do objeto, use-a como fator uma vez para cada dimensão e compare o resultado com as alternativas.",
+      "tipo": "texto",
+      "titulo": "Estratégia"
+    },
+    {
+      "id": "c5",
+      "itens": [
+        {
+          "exemplo": "5 × 4 × 3 → 60 cm³",
+          "texto": "Volume = comprimento × largura × altura.",
+          "titulo": "Bloco retangular"
+        },
+        {
+          "exemplo": "aresta 3 cm → 27 cm³",
+          "texto": "As três dimensões são iguais: volume = aresta³.",
+          "titulo": "Cubo"
+        },
+        {
+          "exemplo": "5 dm³ → 5 L",
+          "texto": "1 L corresponde exatamente a 1 dm³.",
+          "titulo": "Litro e decímetro"
+        },
+        {
+          "exemplo": "20 000 cm³ → 20 L",
+          "texto": "1 L = 1000 cm³ e 1 m³ = 1000 L.",
+          "titulo": "Conversões"
+        }
+      ],
+      "modelo": "comparacao",
+      "papel": "explicacao",
+      "tipo": "esquema",
+      "titulo": "Quadro de consulta"
+    },
+    {
+      "id": "c6",
+      "papel": "armadilha",
+      "texto": "Erro comum: escolher uma unidade de superfície para o espaço ocupado. No exemplo da borracha, escrever que o volume é 8.000 mm². Parece plausível porque as faces que vemos na borracha são superfícies. Está errado porque mm² só considera duas das três medidas multiplicadas. Pôr um expoente no litro também não funciona: L já mede capacidade, e L² não mede nem volume nem capacidade. O raciocínio correto é incluir as três dimensões: mm × mm × mm = mm³.",
+      "tipo": "texto",
+      "titulo": "Cuidado com esta armadilha"
+    }
+  ],
+  "editadaPor": "agente",
+  "materia": "mat",
+  "status": "publicada",
+  "titulo": "Descubra a unidade do espaço ocupado",
+  "versao": 1
+}

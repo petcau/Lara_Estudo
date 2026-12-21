@@ -1,0 +1,77 @@
+{
+  "assunto": "mat019",
+  "atualizadaEm": "2026-12-21T18:45:06.123Z",
+  "cards": [
+    {
+      "apoio": {
+        "figura": {
+          "origem": "modelo",
+          "tipo": "poligono-diagonais"
+        }
+      },
+      "destaque": "D = n · (n − 3) ÷ 2; n · (n − 3) = 2 · D",
+      "id": "c1",
+      "papel": "ideia",
+      "texto": "O total D de diagonais de um polígono de n lados é D = n · (n − 3) ÷ 2. De cada vértice saem n − 3 diagonais, porque ele não se liga a si mesmo nem aos dois vizinhos, que formam lados. Multiplicando pelos n vértices, obtemos n · (n − 3), mas cada diagonal entra duas vezes nessa conta, uma por ponta; por isso dividimos por 2. D e n são contagens, sem unidade. Para achar n a partir de D, procure o n que torna n · (n − 3) igual a 2 · D. Por exemplo, num polígono de 11 lados, D = 11 · 8 ÷ 2 = 88 ÷ 2 = 44 diagonais. No caminho inverso, 2 · 44 = 88 = 11 · 8, então n = 11.",
+      "tipo": "texto",
+      "titulo": "A ideia que você precisa"
+    },
+    {
+      "alternativas": {
+        "A": "45 diagonais",
+        "B": "90 diagonais",
+        "C": "105 diagonais",
+        "D": "180 diagonais"
+      },
+      "correta": "B",
+      "feedbackCorreto": "Correto: de cada vértice saem 15 − 3 = 12 diagonais; multiplicando por 15 e dividindo por 2, temos 15 · 12 ÷ 2 = 180 ÷ 2 = 90 diagonais.",
+      "feedbackErro": "Subtraia 3 de 15 (não 2), multiplique por 15 e não se esqueça de dividir o produto por 2 para não contar cada diagonal duas vezes.",
+      "id": "c2",
+      "papel": "pratica",
+      "pergunta": "Quantas diagonais possui um polígono de 15 lados?",
+      "tipo": "questao",
+      "titulo": "Teste a ideia"
+    },
+    {
+      "id": "c3",
+      "itens": [
+        {
+          "titulo": "Exclua 3 pontos por vértice"
+        },
+        {
+          "titulo": "Multiplique n por (n − 3)"
+        },
+        {
+          "titulo": "Divida o produto por 2"
+        },
+        {
+          "titulo": "No inverso, resolva a equação"
+        }
+      ],
+      "modelo": "etapas",
+      "papel": "explicacao",
+      "texto": "Uma diagonal une dois vértices não consecutivos de um polígono; ao contar quantas saem de cada vértice, cada segmento é percorrido nos dois sentidos e precisa ser dividido por 2.",
+      "tipo": "esquema",
+      "titulo": "Caminho do raciocínio"
+    },
+    {
+      "id": "c4",
+      "papel": "explicacao",
+      "texto": "Para achar D dado n, calcule primeiro n − 3, multiplique por n e divida por 2. Para achar n dado D, monte n · (n − 3) ÷ 2 = D, multiplique por 2 para obter n² − 3n − 2D = 0 e encontre a raiz positiva n.",
+      "tipo": "texto",
+      "titulo": "Estratégia"
+    },
+    {
+      "id": "c5",
+      "papel": "armadilha",
+      "texto": "Erro comum: calcular n · (n − 3) sem dividir por 2, ou usar (n − 2) no lugar de (n − 3). Parece plausível porque n − 3 realmente representa as diagonais de um vértice e n − 2 aparece na fórmula dos ângulos internos. Está errado porque multiplicar n − 3 por n conta cada diagonal duas vezes (uma de cada extremidade), e um vértice não forma diagonal nem consigo mesmo nem com seus dois vizinhos (3 vértices excluídos); no polígono de 16 lados, 16 · 13 = 208 é o dobro do total real (104). O raciocínio correto é sempre subtrair 3, multiplicar por n e dividir por 2.",
+      "tipo": "texto",
+      "titulo": "Cuidado com esta armadilha"
+    }
+  ],
+  "editadaPor": "agente",
+  "materia": "mat",
+  "status": "publicada",
+  "titulo": "Conte as diagonais sem repetir cada segmento duas vezes",
+  "versao": 1
+}

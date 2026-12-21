@@ -1,0 +1,1017 @@
+{
+  "area": "Ciências da Natureza e suas Tecnologias",
+  "ativo": true,
+  "itens": {
+    "fis001": {
+      "ativo": true,
+      "nome": "Movimento uniforme",
+      "oficial": false,
+      "ordem": 1,
+      "pai": "fis15838694",
+      "tipo": "assunto"
+    },
+    "fis002": {
+      "ativo": true,
+      "nome": "Movimento uniformemente variado",
+      "oficial": false,
+      "ordem": 2,
+      "pai": "fis15838694",
+      "tipo": "assunto"
+    },
+    "fis003": {
+      "ativo": true,
+      "nome": "Gráficos do movimento",
+      "oficial": false,
+      "ordem": 3,
+      "pai": "fis15838694",
+      "tipo": "assunto"
+    },
+    "fis004": {
+      "ativo": true,
+      "nome": "Queda livre",
+      "oficial": false,
+      "ordem": 1,
+      "pai": "fis14459989",
+      "tipo": "assunto"
+    },
+    "fis005": {
+      "ativo": true,
+      "nome": "Lançamentos",
+      "oficial": false,
+      "ordem": 2,
+      "pai": "fis14459989",
+      "tipo": "assunto"
+    },
+    "fis006": {
+      "ativo": true,
+      "nome": "Movimento circular",
+      "oficial": false,
+      "ordem": 3,
+      "pai": "fis14459989",
+      "tipo": "assunto"
+    },
+    "fis007": {
+      "ativo": true,
+      "nome": "Primeira lei",
+      "oficial": false,
+      "ordem": 1,
+      "pai": "fis14486679",
+      "tipo": "assunto"
+    },
+    "fis008": {
+      "ativo": true,
+      "nome": "Segunda lei",
+      "oficial": false,
+      "ordem": 2,
+      "pai": "fis14486679",
+      "tipo": "assunto"
+    },
+    "fis009": {
+      "ativo": true,
+      "nome": "Terceira lei",
+      "oficial": false,
+      "ordem": 3,
+      "pai": "fis14486679",
+      "tipo": "assunto"
+    },
+    "fis010": {
+      "ativo": true,
+      "nome": "Impulso",
+      "oficial": false,
+      "ordem": 1,
+      "pai": "fis54333483",
+      "tipo": "assunto"
+    },
+    "fis011": {
+      "ativo": true,
+      "nome": "Colisões",
+      "oficial": false,
+      "ordem": 2,
+      "pai": "fis54333483",
+      "tipo": "assunto"
+    },
+    "fis012": {
+      "ativo": true,
+      "nome": "Alavancas",
+      "oficial": false,
+      "ordem": 1,
+      "pai": "fis29204524",
+      "tipo": "assunto"
+    },
+    "fis013": {
+      "ativo": true,
+      "nome": "Densidade",
+      "oficial": false,
+      "ordem": 1,
+      "pai": "fis92067732",
+      "tipo": "assunto"
+    },
+    "fis01360231": {
+      "ativo": true,
+      "nome": "Empuxo",
+      "oficial": true,
+      "ordem": 20,
+      "pai": "fis16422646",
+      "tipo": "conteudo"
+    },
+    "fis014": {
+      "ativo": true,
+      "nome": "Pressão",
+      "oficial": false,
+      "ordem": 2,
+      "pai": "fis92067732",
+      "tipo": "assunto"
+    },
+    "fis015": {
+      "ativo": true,
+      "nome": "Pascal",
+      "oficial": false,
+      "ordem": 1,
+      "pai": "fis40694975",
+      "tipo": "assunto"
+    },
+    "fis016": {
+      "ativo": true,
+      "nome": "Arquimedes",
+      "oficial": false,
+      "ordem": 2,
+      "pai": "fis40694975",
+      "tipo": "assunto"
+    },
+    "fis017": {
+      "ativo": true,
+      "nome": "Stevin",
+      "oficial": false,
+      "ordem": 3,
+      "pai": "fis40694975",
+      "tipo": "assunto"
+    },
+    "fis018": {
+      "ativo": true,
+      "nome": "Eletrização",
+      "oficial": false,
+      "ordem": 1,
+      "pai": "fis36239279",
+      "tipo": "assunto"
+    },
+    "fis019": {
+      "ativo": true,
+      "nome": "Corrente elétrica",
+      "oficial": false,
+      "ordem": 2,
+      "pai": "fis36239279",
+      "tipo": "assunto"
+    },
+    "fis01938807": {
+      "ativo": true,
+      "nome": "Formação de imagens",
+      "oficial": true,
+      "ordem": 4,
+      "pai": "fis60031690",
+      "tipo": "conteudo"
+    },
+    "fis020": {
+      "ativo": true,
+      "nome": "Associação em série",
+      "oficial": false,
+      "ordem": 1,
+      "pai": "fis47317346",
+      "tipo": "assunto"
+    },
+    "fis02076039": {
+      "ativo": true,
+      "nome": "Fenômenos Elétricos e Magnéticos",
+      "oficial": true,
+      "ordem": 5,
+      "pai": "fis",
+      "tipo": "capitulo"
+    },
+    "fis021": {
+      "ativo": true,
+      "nome": "Associação em paralelo",
+      "oficial": false,
+      "ordem": 2,
+      "pai": "fis47317346",
+      "tipo": "assunto"
+    },
+    "fis022": {
+      "ativo": true,
+      "nome": "Circuitos mistos",
+      "oficial": false,
+      "ordem": 3,
+      "pai": "fis47317346",
+      "tipo": "assunto"
+    },
+    "fis023": {
+      "ativo": true,
+      "nome": "Espelhos planos e esféricos",
+      "oficial": false,
+      "ordem": 1,
+      "pai": "fis45068441",
+      "tipo": "assunto"
+    },
+    "fis024": {
+      "ativo": true,
+      "nome": "Lentes",
+      "oficial": false,
+      "ordem": 2,
+      "pai": "fis45068441",
+      "tipo": "assunto"
+    },
+    "fis025": {
+      "ativo": true,
+      "nome": "Difração",
+      "oficial": false,
+      "ordem": 1,
+      "pai": "fis42949818",
+      "tipo": "assunto"
+    },
+    "fis026": {
+      "ativo": true,
+      "nome": "Interferência",
+      "oficial": false,
+      "ordem": 2,
+      "pai": "fis42949818",
+      "tipo": "assunto"
+    },
+    "fis027": {
+      "ativo": true,
+      "nome": "Polarização",
+      "oficial": false,
+      "ordem": 3,
+      "pai": "fis42949818",
+      "tipo": "assunto"
+    },
+    "fis02788472": {
+      "ativo": true,
+      "nome": "Conservação de energia mecânica e dissipação de energia",
+      "oficial": true,
+      "ordem": 3,
+      "pai": "fis32154640",
+      "tipo": "conteudo"
+    },
+    "fis028": {
+      "ativo": true,
+      "nome": "Ressonância",
+      "oficial": false,
+      "ordem": 4,
+      "pai": "fis42949818",
+      "tipo": "assunto"
+    },
+    "fis029": {
+      "ativo": true,
+      "nome": "Efeito Doppler",
+      "oficial": false,
+      "ordem": 5,
+      "pai": "fis42949818",
+      "tipo": "assunto"
+    },
+    "fis030": {
+      "ativo": true,
+      "nome": "Som",
+      "oficial": false,
+      "ordem": 1,
+      "pai": "fis04780632",
+      "tipo": "assunto"
+    },
+    "fis03002016": {
+      "ativo": true,
+      "nome": "Condução do calor",
+      "oficial": true,
+      "ordem": 5,
+      "pai": "fis92747190",
+      "tipo": "conteudo"
+    },
+    "fis031": {
+      "ativo": true,
+      "nome": "Ondas eletromagnéticas",
+      "oficial": false,
+      "ordem": 2,
+      "pai": "fis04780632",
+      "tipo": "assunto"
+    },
+    "fis032": {
+      "ativo": true,
+      "nome": "Condução, convecção e irradiação",
+      "oficial": false,
+      "ordem": 1,
+      "pai": "fis61232106",
+      "tipo": "assunto"
+    },
+    "fis033": {
+      "ativo": true,
+      "nome": "Equilíbrio térmico",
+      "oficial": false,
+      "ordem": 2,
+      "pai": "fis61232106",
+      "tipo": "assunto"
+    },
+    "fis04260927": {
+      "ativo": true,
+      "nome": "Medidores elétricos",
+      "oficial": true,
+      "ordem": 15,
+      "pai": "fis02076039",
+      "tipo": "conteudo"
+    },
+    "fis04780632": {
+      "ativo": true,
+      "nome": "Ondas em diferentes meios de propagação",
+      "oficial": true,
+      "ordem": 10,
+      "pai": "fis60031690",
+      "tipo": "conteudo"
+    },
+    "fis06163466": {
+      "ativo": true,
+      "nome": "Poder das pontas",
+      "oficial": true,
+      "ordem": 6,
+      "pai": "fis02076039",
+      "tipo": "conteudo"
+    },
+    "fis10024635": {
+      "ativo": true,
+      "nome": "Reflexão e refração",
+      "oficial": true,
+      "ordem": 2,
+      "pai": "fis60031690",
+      "tipo": "conteudo"
+    },
+    "fis11085489": {
+      "ativo": true,
+      "nome": "Campo magnético terrestre",
+      "oficial": true,
+      "ordem": 22,
+      "pai": "fis02076039",
+      "tipo": "conteudo"
+    },
+    "fis11636951": {
+      "ativo": true,
+      "nome": "Movimentos de corpos celestes",
+      "oficial": true,
+      "ordem": 5,
+      "pai": "fis26681515",
+      "tipo": "conteudo"
+    },
+    "fis14358398": {
+      "ativo": true,
+      "nome": "Representação gráfica de circuitos",
+      "oficial": true,
+      "ordem": 16,
+      "pai": "fis02076039",
+      "tipo": "conteudo"
+    },
+    "fis14459989": {
+      "ativo": true,
+      "nome": "Casos especiais de movimentos e suas regularidades observáveis",
+      "oficial": true,
+      "ordem": 4,
+      "pai": "fis16422646",
+      "tipo": "conteudo"
+    },
+    "fis14486679": {
+      "ativo": true,
+      "nome": "Leis de Newton",
+      "oficial": true,
+      "ordem": 9,
+      "pai": "fis16422646",
+      "tipo": "conteudo"
+    },
+    "fis15838694": {
+      "ativo": true,
+      "nome": "Descrições do movimento e sua interpretação: quantificação do movimento e sua descrição matemática e gráfica",
+      "oficial": true,
+      "ordem": 3,
+      "pai": "fis16422646",
+      "tipo": "conteudo"
+    },
+    "fis16422646": {
+      "ativo": true,
+      "nome": "O movimento, o equilíbrio e a descoberta de leis físicas",
+      "oficial": true,
+      "ordem": 2,
+      "pai": "fis",
+      "tipo": "capitulo"
+    },
+    "fis17065467": {
+      "ativo": true,
+      "nome": "Identificação das forças que atuam nos movimentos circulares",
+      "oficial": true,
+      "ordem": 17,
+      "pai": "fis16422646",
+      "tipo": "conteudo"
+    },
+    "fis17601008": {
+      "ativo": true,
+      "nome": "Influência na Terra: marés e variações climáticas",
+      "oficial": true,
+      "ordem": 6,
+      "pai": "fis26681515",
+      "tipo": "conteudo"
+    },
+    "fis18108577": {
+      "ativo": true,
+      "nome": "Condições de equilíbrio estático de ponto material e de corpos rígidos",
+      "oficial": true,
+      "ordem": 14,
+      "pai": "fis16422646",
+      "tipo": "conteudo"
+    },
+    "fis18841590": {
+      "ativo": true,
+      "nome": "Aplicações e fenômenos térmicos de uso cotidiano",
+      "oficial": true,
+      "ordem": 12,
+      "pai": "fis92747190",
+      "tipo": "conteudo"
+    },
+    "fis19965188": {
+      "ativo": true,
+      "nome": "Capacitores",
+      "oficial": true,
+      "ordem": 8,
+      "pai": "fis02076039",
+      "tipo": "conteudo"
+    },
+    "fis20059949": {
+      "ativo": true,
+      "nome": "Blindagem",
+      "oficial": true,
+      "ordem": 7,
+      "pai": "fis02076039",
+      "tipo": "conteudo"
+    },
+    "fis20436588": {
+      "ativo": true,
+      "nome": "Comportamento de gases ideais",
+      "oficial": true,
+      "ordem": 8,
+      "pai": "fis92747190",
+      "tipo": "conteudo"
+    },
+    "fis21452589": {
+      "ativo": true,
+      "nome": "Símbolos convencionais",
+      "oficial": true,
+      "ordem": 17,
+      "pai": "fis02076039",
+      "tipo": "conteudo"
+    },
+    "fis22028407": {
+      "ativo": true,
+      "nome": "Conceitos de calor e de temperatura",
+      "oficial": true,
+      "ordem": 1,
+      "pai": "fis92747190",
+      "tipo": "conteudo"
+    },
+    "fis24465723": {
+      "ativo": true,
+      "nome": "Observações e mensurações: representação de grandezas físicas como grandezas mensuráveis",
+      "oficial": true,
+      "ordem": 5,
+      "pai": "fis91744416",
+      "tipo": "conteudo"
+    },
+    "fis26003905": {
+      "ativo": true,
+      "nome": "Lei da Gravitação Universal",
+      "oficial": true,
+      "ordem": 3,
+      "pai": "fis26681515",
+      "tipo": "conteudo"
+    },
+    "fis26505528": {
+      "ativo": true,
+      "nome": "Pulsos e ondas",
+      "oficial": true,
+      "ordem": 7,
+      "pai": "fis60031690",
+      "tipo": "conteudo"
+    },
+    "fis26641045": {
+      "ativo": true,
+      "nome": "Feixes e frentes de ondas",
+      "oficial": true,
+      "ordem": 1,
+      "pai": "fis60031690",
+      "tipo": "conteudo"
+    },
+    "fis26681515": {
+      "ativo": true,
+      "nome": "A Mecânica e o funcionamento do Universo",
+      "oficial": true,
+      "ordem": 4,
+      "pai": "fis",
+      "tipo": "capitulo"
+    },
+    "fis26706082": {
+      "ativo": true,
+      "nome": "Leis de Kepler",
+      "oficial": true,
+      "ordem": 4,
+      "pai": "fis26681515",
+      "tipo": "conteudo"
+    },
+    "fis27853123": {
+      "ativo": true,
+      "nome": "Noção de força centrípeta e sua quantificação",
+      "oficial": true,
+      "ordem": 18,
+      "pai": "fis16422646",
+      "tipo": "conteudo"
+    },
+    "fis29204524": {
+      "ativo": true,
+      "nome": "Momento de uma força (torque)",
+      "oficial": true,
+      "ordem": 13,
+      "pai": "fis16422646",
+      "tipo": "conteudo"
+    },
+    "fis32154640": {
+      "ativo": true,
+      "nome": "Energia, trabalho e potência",
+      "oficial": true,
+      "ordem": 3,
+      "pai": "fis",
+      "tipo": "capitulo"
+    },
+    "fis32178076": {
+      "ativo": true,
+      "nome": "Força de atrito, força peso, força normal de contato e tração",
+      "oficial": true,
+      "ordem": 15,
+      "pai": "fis16422646",
+      "tipo": "conteudo"
+    },
+    "fis32526089": {
+      "ativo": true,
+      "nome": "Operações básicas com vetores",
+      "oficial": true,
+      "ordem": 8,
+      "pai": "fis91744416",
+      "tipo": "conteudo"
+    },
+    "fis33403504": {
+      "ativo": true,
+      "nome": "Centro de massa e a ideia de ponto material",
+      "oficial": true,
+      "ordem": 10,
+      "pai": "fis16422646",
+      "tipo": "conteudo"
+    },
+    "fis33722792": {
+      "ativo": true,
+      "nome": "Capacidade calorífica e calor específico",
+      "oficial": true,
+      "ordem": 4,
+      "pai": "fis92747190",
+      "tipo": "conteudo"
+    },
+    "fis34375023": {
+      "ativo": true,
+      "nome": "Mudanças de estado físico e calor latente de transformação",
+      "oficial": true,
+      "ordem": 7,
+      "pai": "fis92747190",
+      "tipo": "conteudo"
+    },
+    "fis36239279": {
+      "ativo": true,
+      "nome": "Carga elétrica e corrente elétrica",
+      "oficial": true,
+      "ordem": 1,
+      "pai": "fis02076039",
+      "tipo": "conteudo"
+    },
+    "fis37943790": {
+      "ativo": true,
+      "nome": "Trabalho da força gravitacional e energia potencial gravitacional",
+      "oficial": true,
+      "ordem": 4,
+      "pai": "fis32154640",
+      "tipo": "conteudo"
+    },
+    "fis40407708": {
+      "ativo": true,
+      "nome": "Ciclo de Carnot",
+      "oficial": true,
+      "ordem": 10,
+      "pai": "fis92747190",
+      "tipo": "conteudo"
+    },
+    "fis40694975": {
+      "ativo": true,
+      "nome": "Princípios de Pascal, Arquimedes e Stevin: condições de flutuação, relação entre diferença de nível e pressão hidrostática",
+      "oficial": true,
+      "ordem": 21,
+      "pai": "fis16422646",
+      "tipo": "conteudo"
+    },
+    "fis42949818": {
+      "ativo": true,
+      "nome": "Fenômenos ondulatórios",
+      "oficial": true,
+      "ordem": 6,
+      "pai": "fis60031690",
+      "tipo": "conteudo"
+    },
+    "fis45068441": {
+      "ativo": true,
+      "nome": "Óptica geométrica: lentes e espelhos",
+      "oficial": true,
+      "ordem": 3,
+      "pai": "fis60031690",
+      "tipo": "conteudo"
+    },
+    "fis45925955": {
+      "ativo": true,
+      "nome": "Resistência elétrica e resistividade",
+      "oficial": true,
+      "ordem": 11,
+      "pai": "fis02076039",
+      "tipo": "conteudo"
+    },
+    "fis46778342": {
+      "ativo": true,
+      "nome": "Correntes contínua e alternada",
+      "oficial": true,
+      "ordem": 14,
+      "pai": "fis02076039",
+      "tipo": "conteudo"
+    },
+    "fis47317346": {
+      "ativo": true,
+      "nome": "Circuitos elétricos simples",
+      "oficial": true,
+      "ordem": 13,
+      "pai": "fis02076039",
+      "tipo": "conteudo"
+    },
+    "fis47954408": {
+      "ativo": true,
+      "nome": "Instrumentos ópticos simples",
+      "oficial": true,
+      "ordem": 5,
+      "pai": "fis60031690",
+      "tipo": "conteudo"
+    },
+    "fis48465253": {
+      "ativo": true,
+      "nome": "Imãs permanentes",
+      "oficial": true,
+      "ordem": 20,
+      "pai": "fis02076039",
+      "tipo": "conteudo"
+    },
+    "fis48589255": {
+      "ativo": true,
+      "nome": "Escalas termométricas",
+      "oficial": true,
+      "ordem": 2,
+      "pai": "fis92747190",
+      "tipo": "conteudo"
+    },
+    "fis49971023": {
+      "ativo": true,
+      "nome": "Superfícies equipotenciais",
+      "oficial": true,
+      "ordem": 5,
+      "pai": "fis02076039",
+      "tipo": "conteudo"
+    },
+    "fis54333483": {
+      "ativo": true,
+      "nome": "Lei da conservação da quantidade de movimento (momento linear) e teorema do impulso",
+      "oficial": true,
+      "ordem": 12,
+      "pai": "fis16422646",
+      "tipo": "conteudo"
+    },
+    "fis54436418": {
+      "ativo": true,
+      "nome": "Noção de sistemas de referência inerciais e não inerciais",
+      "oficial": true,
+      "ordem": 6,
+      "pai": "fis16422646",
+      "tipo": "conteudo"
+    },
+    "fis54509993": {
+      "ativo": true,
+      "nome": "Lei de Coulomb",
+      "oficial": true,
+      "ordem": 2,
+      "pai": "fis02076039",
+      "tipo": "conteudo"
+    },
+    "fis56097167": {
+      "ativo": true,
+      "nome": "Força e variação da quantidade de movimento",
+      "oficial": true,
+      "ordem": 8,
+      "pai": "fis16422646",
+      "tipo": "conteudo"
+    },
+    "fis56588280": {
+      "ativo": true,
+      "nome": "Notação Científica",
+      "oficial": true,
+      "ordem": 2,
+      "pai": "fis91744416",
+      "tipo": "conteudo"
+    },
+    "fis57447051": {
+      "ativo": true,
+      "nome": "Conceito de inércia",
+      "oficial": true,
+      "ordem": 5,
+      "pai": "fis16422646",
+      "tipo": "conteudo"
+    },
+    "fis58983404": {
+      "ativo": true,
+      "nome": "Relação histórica entre força e movimento",
+      "oficial": true,
+      "ordem": 2,
+      "pai": "fis16422646",
+      "tipo": "conteudo"
+    },
+    "fis60031690": {
+      "ativo": true,
+      "nome": "Oscilações, ondas, óptica e radiação",
+      "oficial": true,
+      "ordem": 6,
+      "pai": "fis",
+      "tipo": "capitulo"
+    },
+    "fis60103065": {
+      "ativo": true,
+      "nome": "Relações entre grandezas elétricas: tensão, corrente, potência e energia",
+      "oficial": true,
+      "ordem": 12,
+      "pai": "fis02076039",
+      "tipo": "conteudo"
+    },
+    "fis61232106": {
+      "ativo": true,
+      "nome": "Transferência de calor e equilíbrio térmico",
+      "oficial": true,
+      "ordem": 3,
+      "pai": "fis92747190",
+      "tipo": "conteudo"
+    },
+    "fis63608816": {
+      "ativo": true,
+      "nome": "Linhas de campo",
+      "oficial": true,
+      "ordem": 4,
+      "pai": "fis02076039",
+      "tipo": "conteudo"
+    },
+    "fis64168976": {
+      "ativo": true,
+      "nome": "Potência e consumo de energia em dispositivos elétricos",
+      "oficial": true,
+      "ordem": 18,
+      "pai": "fis02076039",
+      "tipo": "conteudo"
+    },
+    "fis66724970": {
+      "ativo": true,
+      "nome": "Noção dinâmica de massa e quantidade de movimento (momento linear)",
+      "oficial": true,
+      "ordem": 7,
+      "pai": "fis16422646",
+      "tipo": "conteudo"
+    },
+    "fis68199208": {
+      "ativo": true,
+      "nome": "Metodologia de investigação: a procura de regularidades e de sinais na interpretação física do mundo",
+      "oficial": true,
+      "ordem": 4,
+      "pai": "fis91744416",
+      "tipo": "conteudo"
+    },
+    "fis68723604": {
+      "ativo": true,
+      "nome": "Máquinas térmicas",
+      "oficial": true,
+      "ordem": 9,
+      "pai": "fis92747190",
+      "tipo": "conteudo"
+    },
+    "fis70100566": {
+      "ativo": true,
+      "nome": "Sistema Internacional de Unidades",
+      "oficial": true,
+      "ordem": 3,
+      "pai": "fis91744416",
+      "tipo": "conteudo"
+    },
+    "fis70775658": {
+      "ativo": true,
+      "nome": "Leis da Termodinâmica",
+      "oficial": true,
+      "ordem": 11,
+      "pai": "fis92747190",
+      "tipo": "conteudo"
+    },
+    "fis71267588": {
+      "ativo": true,
+      "nome": "Conceituação de trabalho, energia e potência",
+      "oficial": true,
+      "ordem": 1,
+      "pai": "fis32154640",
+      "tipo": "conteudo"
+    },
+    "fis73424107": {
+      "ativo": true,
+      "nome": "Aceleração gravitacional",
+      "oficial": true,
+      "ordem": 2,
+      "pai": "fis26681515",
+      "tipo": "conteudo"
+    },
+    "fis73590008": {
+      "ativo": true,
+      "nome": "Dilatação térmica",
+      "oficial": true,
+      "ordem": 6,
+      "pai": "fis92747190",
+      "tipo": "conteudo"
+    },
+    "fis76326318": {
+      "ativo": true,
+      "nome": "Conceito de forças externas e internas",
+      "oficial": true,
+      "ordem": 11,
+      "pai": "fis16422646",
+      "tipo": "conteudo"
+    },
+    "fis78922034": {
+      "ativo": true,
+      "nome": "Efeito Joule",
+      "oficial": true,
+      "ordem": 9,
+      "pai": "fis02076039",
+      "tipo": "conteudo"
+    },
+    "fis79410624": {
+      "ativo": true,
+      "nome": "Diagramas de forças",
+      "oficial": true,
+      "ordem": 16,
+      "pai": "fis16422646",
+      "tipo": "conteudo"
+    },
+    "fis79985030": {
+      "ativo": true,
+      "nome": "Período, frequência, ciclo",
+      "oficial": true,
+      "ordem": 8,
+      "pai": "fis60031690",
+      "tipo": "conteudo"
+    },
+    "fis81646520": {
+      "ativo": true,
+      "nome": "Força peso",
+      "oficial": true,
+      "ordem": 1,
+      "pai": "fis26681515",
+      "tipo": "conteudo"
+    },
+    "fis82459681": {
+      "ativo": true,
+      "nome": "Conceito de energia potencial e de energia cinética",
+      "oficial": true,
+      "ordem": 2,
+      "pai": "fis32154640",
+      "tipo": "conteudo"
+    },
+    "fis83577697": {
+      "ativo": true,
+      "nome": "Grandezas fundamentais da mecânica: tempo, espaço, velocidade e aceleração",
+      "oficial": true,
+      "ordem": 1,
+      "pai": "fis16422646",
+      "tipo": "conteudo"
+    },
+    "fis90230543": {
+      "ativo": true,
+      "nome": "Forças conservativas e dissipativas",
+      "oficial": true,
+      "ordem": 5,
+      "pai": "fis32154640",
+      "tipo": "conteudo"
+    },
+    "fis90763615": {
+      "ativo": true,
+      "nome": "Lei de Ohm",
+      "oficial": true,
+      "ordem": 10,
+      "pai": "fis02076039",
+      "tipo": "conteudo"
+    },
+    "fis91744416": {
+      "ativo": true,
+      "nome": "Conhecimentos básicos e fundamentais",
+      "oficial": true,
+      "ordem": 1,
+      "pai": "fis",
+      "tipo": "capitulo"
+    },
+    "fis92067732": {
+      "ativo": true,
+      "nome": "A hidrostática: aspectos históricos e variáveis relevantes",
+      "oficial": true,
+      "ordem": 19,
+      "pai": "fis16422646",
+      "tipo": "conteudo"
+    },
+    "fis92747190": {
+      "ativo": true,
+      "nome": "O calor e os fenômenos térmicos",
+      "oficial": true,
+      "ordem": 7,
+      "pai": "fis",
+      "tipo": "capitulo"
+    },
+    "fis93822402": {
+      "ativo": true,
+      "nome": "Ferramentas básicas: gráficos e vetores",
+      "oficial": true,
+      "ordem": 6,
+      "pai": "fis91744416",
+      "tipo": "conteudo"
+    },
+    "fis93906496": {
+      "ativo": true,
+      "nome": "Noções de ordem de grandeza",
+      "oficial": true,
+      "ordem": 1,
+      "pai": "fis91744416",
+      "tipo": "conteudo"
+    },
+    "fis94060246": {
+      "ativo": true,
+      "nome": "Campo magnético",
+      "oficial": true,
+      "ordem": 19,
+      "pai": "fis02076039",
+      "tipo": "conteudo"
+    },
+    "fis96187516": {
+      "ativo": true,
+      "nome": "Conceituação de grandezas vetoriais e escalares",
+      "oficial": true,
+      "ordem": 7,
+      "pai": "fis91744416",
+      "tipo": "conteudo"
+    },
+    "fis98100901": {
+      "ativo": true,
+      "nome": "Linhas de campo magnético",
+      "oficial": true,
+      "ordem": 21,
+      "pai": "fis02076039",
+      "tipo": "conteudo"
+    },
+    "fis98103381": {
+      "ativo": true,
+      "nome": "Campo elétrico e potencial elétrico",
+      "oficial": true,
+      "ordem": 3,
+      "pai": "fis02076039",
+      "tipo": "conteudo"
+    },
+    "fis98263586": {
+      "ativo": true,
+      "nome": "Propagação: relação entre velocidade, frequência e comprimento de onda",
+      "oficial": true,
+      "ordem": 9,
+      "pai": "fis60031690",
+      "tipo": "conteudo"
+    },
+    "fis98329328": {
+      "ativo": true,
+      "nome": "Compreensão de fenômenos climáticos relacionados ao ciclo da água",
+      "oficial": true,
+      "ordem": 13,
+      "pai": "fis92747190",
+      "tipo": "conteudo"
+    },
+    "fis99884604": {
+      "ativo": true,
+      "nome": "Concepções históricas sobre a origem do universo e sua evolução",
+      "oficial": true,
+      "ordem": 7,
+      "pai": "fis26681515",
+      "tipo": "conteudo"
+    }
+  },
+  "matriz": "Inep 2026",
+  "nome": "Física",
+  "ordem": 14
+}

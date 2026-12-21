@@ -1,0 +1,106 @@
+{
+  "assunto": "mat025",
+  "atualizadaEm": "2026-12-21T18:45:06.124Z",
+  "cards": [
+    {
+      "apoio": {
+        "figura": {
+          "origem": "modelo",
+          "tipo": "volume-capacidade"
+        }
+      },
+      "destaque": "se 1 U = f × u, então 1 U³ = f³ × u³",
+      "id": "c1",
+      "papel": "ideia",
+      "texto": "Ao trocar uma unidade de volume, como m³, dm³ ou mm³, o fator de conversão do comprimento entra três vezes. Se uma unidade de comprimento maior U equivale a f unidades menores u, então 1 U³ = f³ × u³. Isso funciona porque um cubo de aresta 1 U tem f cubinhos de aresta 1 u em cada fileira. Há f fileiras em cada camada e f camadas, ou seja, f × f × f cubinhos. O número f não tem unidade. Para chegar à capacidade, escreva o volume em dm³ e use 1 dm³ = 1 L, pois um cubo de aresta interna 1 dm comporta exatamente 1 litro. Por exemplo, como 1 dm = 100 mm, temos f = 100 e 1 dm³ = 100 × 100 × 100 mm³ = 1.000.000 mm³.",
+      "tipo": "texto",
+      "titulo": "A ideia que você precisa"
+    },
+    {
+      "alternativas": {
+        "A": "5 L",
+        "B": "15 L",
+        "C": "25 L",
+        "D": "125 L"
+      },
+      "correta": "D",
+      "feedbackCorreto": "Correto: o fator 5 vale para as três dimensões. Assim, 5 × 5 × 5 = 125, e a caixa tem 125 dm³, ou seja, 125 L.",
+      "feedbackErro": "Pense nos cubinhos de 1 dm³: quantos formam uma fileira, quantas fileiras há na camada e quantas camadas há na caixa? Multiplique as três quantidades e troque cada dm³ por 1 L.",
+      "id": "c2",
+      "papel": "pratica",
+      "pergunta": "Em uma oficina, uma vara de medição tem 5 dm. Uma caixa cúbica tem aresta interna igual a 1 vara. Sabendo que 1 dm³ = 1 L, qual é a capacidade da caixa?",
+      "tipo": "questao",
+      "titulo": "Teste a ideia"
+    },
+    {
+      "id": "c3",
+      "itens": [
+        {
+          "titulo": "Converta uma aresta"
+        },
+        {
+          "titulo": "Use o fator nas 3 dimensões"
+        },
+        {
+          "titulo": "Escreva o volume em dm³"
+        },
+        {
+          "titulo": "Passe para litros"
+        }
+      ],
+      "modelo": "etapas",
+      "papel": "explicacao",
+      "texto": "Ao trocar a unidade das arestas de um cubo, a troca acontece nas três dimensões.",
+      "tipo": "esquema",
+      "titulo": "Caminho do raciocínio"
+    },
+    {
+      "id": "c4",
+      "papel": "explicacao",
+      "texto": "Na sequência metro, decímetro, centímetro e milímetro, cada unidade de comprimento vale 10 vezes a seguinte. Converta a aresta para a unidade ligada ao litro, imagine cubinhos dessa aresta e conte-os por fileira, por camada e no total. Só então passe para litros.",
+      "tipo": "texto",
+      "titulo": "Estratégia"
+    },
+    {
+      "id": "c5",
+      "itens": [
+        {
+          "exemplo": "5 × 4 × 3 → 60 cm³",
+          "texto": "Volume = comprimento × largura × altura.",
+          "titulo": "Bloco retangular"
+        },
+        {
+          "exemplo": "aresta 3 cm → 27 cm³",
+          "texto": "As três dimensões são iguais: volume = aresta³.",
+          "titulo": "Cubo"
+        },
+        {
+          "exemplo": "5 dm³ → 5 L",
+          "texto": "1 L corresponde exatamente a 1 dm³.",
+          "titulo": "Litro e decímetro"
+        },
+        {
+          "exemplo": "20 000 cm³ → 20 L",
+          "texto": "1 L = 1000 cm³ e 1 m³ = 1000 L.",
+          "titulo": "Conversões"
+        }
+      ],
+      "modelo": "comparacao",
+      "papel": "explicacao",
+      "tipo": "esquema",
+      "titulo": "Quadro de consulta"
+    },
+    {
+      "id": "c6",
+      "papel": "armadilha",
+      "texto": "Erro comum: usar o fator do comprimento só uma ou duas vezes. No exemplo de dm³ para mm³, responder 100 mm³ ou 10.000 mm³. Parece plausível porque 1 dm = 100 mm e porque, em uma camada, há mesmo 100 × 100 = 10.000 cubinhos. Está errado porque 100 conta somente uma fileira e 10.000 conta somente uma camada. O raciocínio correto é contar também as camadas: 100 × 100 × 100 = 1.000.000 cubinhos de 1 mm³.",
+      "tipo": "texto",
+      "titulo": "Cuidado com esta armadilha"
+    }
+  ],
+  "editadaPor": "agente",
+  "materia": "mat",
+  "status": "publicada",
+  "titulo": "Converta uma unidade cúbica e chegue aos litros",
+  "versao": 1
+}

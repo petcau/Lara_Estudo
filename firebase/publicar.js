@@ -1,17 +1,31 @@
-// Envia ao Firestore os documentos de tmp-revisao/firestore.json (formato { "questoes/mat044": {...} }):
-// cria os que faltam e atualiza só o que mudou.
-// O que o gestor editou (editadaPor: "gestor") nunca é sobrescrito, nada é apagado e materias só é criada.
-// Uso: node firebase/publicar.js [filtro]      ex.: node firebase/publicar.js questoes/mat044
-//      node firebase/publicar.js --conferir    compara o banco com os documentos do arquivo, sem gravar
-// Usa a conta já conectada no programa do Firebase (firebase login). Nenhuma chave fica no projeto.
-const { spawn, execSync } = require("child_process");
-const { isDeepStrictEqual } = require("util");
+// Publica uma proposta aprovada no Firestore. Só roda no computador com o Firebase conectado
+// (firebase login, conta do projeto decola-enem); as outras IAs entregam a proposta em propostas/.
+// Uso:
+//   node firebase/publicar.js propostas/<arquivo>.json --simular  → mostra o que mudaria, sem gravar
+//   node firebase/publicar.js propostas/<arquivo>.json            → grava, regrava historico/ e faz o commit
+//   --forcar  publica mesmo sobre o que o gestor editou (só com autorização do usuário)
+// Passos: baixa o banco agora, confere a proposta, grava só os documentos que mudam (versão + 1 em cada
+// questão ou Aprender alterado), baixa de novo para conferir, regrava esses documentos em historico/,
+// move a proposta (e o parecer <proposta>.parecer.md) para propostas/publicadas/ e faz um commit. O push fica com quem publicou.
+const fs = require("fs");
+const path = require("path");
+const { spawn, execSync, execFileSync } = require("child_process");
+const { documentos } = require("../tests/lib/banco.js");
+const proposta = require("../tests/lib/proposta.js");
+const historico = require("./historico.js");
 
 const args = process.argv.slice(2);
-const conferir = args.includes("--conferir");
-const filtro = args.find((a) => !a.startsWith("--")) || "";
+const arquivo = args.find((arg) => !arg.startsWith("--"));
+const simular = args.includes("--simular");
+const forcar = args.includes("--forcar");
+const raiz = path.join(__dirname, "..");
 const base = "projects/decola-enem/databases/(default)/documents";
+if (!arquivo) {
+  console.log("Uso: node firebase/publicar.js propostas/<arquivo>.json [--simular] [--forcar]");
+  process.exit(1);
+}
 
+// ---------- Formato do Firestore ----------
 const valor = (v, campo) => {
   if (campo === "atualizadaEm") return { timestampValue: v };
   if (v === null) return { nullValue: null };
@@ -22,38 +36,46 @@ const valor = (v, campo) => {
   return { stringValue: v };
 };
 const campos = (o) => Object.fromEntries(Object.entries(o).map(([k, v]) => [k, valor(v, k)]));
-const simples = (v) => {
-  if ("mapValue" in v) return Object.fromEntries(Object.entries(v.mapValue.fields || {}).map(([k, x]) => [k, simples(x)]));
-  if ("arrayValue" in v) return (v.arrayValue.values || []).map(simples);
-  if ("integerValue" in v) return Number(v.integerValue);
-  if ("timestampValue" in v) return v.timestampValue;
-  return Object.values(v)[0];
-};
-
-// Junta o documento do banco (tem) com o gerado (novo). Devolve o resultado e o que aconteceu com cada parte.
-const semControle = ({ versao, atualizadaEm, editadaPor, status, ...resto }) => JSON.stringify(ordenar(resto));
 const ordenar = (v) => (Array.isArray(v) ? v.map(ordenar) : v && typeof v === "object" ? Object.fromEntries(Object.keys(v).sort().map((k) => [k, ordenar(v[k])])) : v);
-const juntarParte = (tem, novo, conta) => {
-  if (!tem) { conta.novas += 1; return novo; }
-  if (semControle(tem) === semControle(novo)) return tem;
-  if (tem.editadaPor === "gestor") { conta.doGestor += 1; return tem; }
-  conta.mudadas += 1;
-  return { ...novo, status: tem.status, versao: tem.versao + 1 };
-};
-const juntar = (colecao, tem, novo, conta) => {
-  if (colecao === "materias") return tem;
-  if (colecao === "aprender") return juntarParte(tem, novo, conta);
-  const questoes = { ...tem.questoes };
-  for (const [codigo, q] of Object.entries(novo.questoes)) questoes[codigo] = juntarParte(questoes[codigo], q, conta);
-  const textos = { ...tem.textos, ...novo.textos };
-  if (semControle(textos) !== semControle(tem.textos || {})) conta.mudadas += 1;
-  return { ...tem, textos, questoes };
-};
-module.exports = { juntar };
-if (require.main !== module) return;
+const igual = (a, b) => JSON.stringify(ordenar(a)) === JSON.stringify(ordenar(b));
+const semControle = ({ status, versao, editadaPor, atualizadaEm, chavesAntigas, ...resto }) => resto;
 
-const docs = require("../tmp-revisao/firestore.json");
-const servidor = spawn(`firebase mcp --dir "${__dirname}" --tools firestore_add_document,firestore_get_document,firestore_update_document`, { shell: true, stdio: ["pipe", "pipe", "ignore"] });
+// ---------- O que muda ----------
+const lida = proposta.ler(arquivo);
+const antes = documentos({ atualizar: true });
+const erros = proposta.conferir(antes, lida, { forcar });
+if (erros.length) {
+  console.log(`A proposta tem ${erros.length} erro(s):\n  ${erros.join("\n  ")}`);
+  process.exit(1);
+}
+const agora = new Date().toISOString();
+const { docs: depois, tocados } = proposta.aplicar(antes, lida, agora);
+const resumo = [];
+// Questão ou Aprender alterado ganha versão nova e a marca do agente; o que ficou igual mantém o controle antigo.
+const marcar = (novo, antigo, nome) => {
+  if (!antigo) { resumo.push(`novo: ${nome}`); return { ...novo, versao: 1, editadaPor: "agente", atualizadaEm: agora }; }
+  if (igual(semControle(novo), semControle(antigo))) return antigo;
+  resumo.push(`alterado: ${nome} (versão ${antigo.versao + 1})`);
+  return { ...novo, versao: antigo.versao + 1, editadaPor: "agente", atualizadaEm: agora };
+};
+for (const caminho of tocados) {
+  if (caminho.startsWith("questoes/")) {
+    for (const codigo of Object.keys(lida.questoes).filter((c) => caminho === `questoes/${c.slice(0, 6)}`)) {
+      depois[caminho].questoes[codigo] = marcar(depois[caminho].questoes[codigo], antes[caminho]?.questoes[codigo], `questão ${codigo}`);
+    }
+  } else if (caminho.startsWith("aprender/")) {
+    depois[caminho] = marcar(depois[caminho], antes[caminho], `Aprender ${caminho.split("/")[1]}`);
+  } else if (!igual(depois[caminho], antes[caminho])) {
+    resumo.push(`mapa: ${caminho} (${Object.keys(lida.itens[caminho.split("/")[1]] || {}).join(", ")})`);
+  }
+}
+const mudados = tocados.filter((caminho) => !igual(depois[caminho], antes[caminho]));
+console.log(`Proposta: ${lida.titulo || path.basename(arquivo)}`);
+console.log(resumo.length ? `  ${resumo.join("\n  ")}` : "  nada muda no banco");
+if (simular || !mudados.length) process.exit(0);
+
+// ---------- Gravação (firebase mcp, com a conta conectada no programa do Firebase) ----------
+const servidor = spawn(`firebase mcp --dir "${__dirname}" --tools firestore_add_document,firestore_update_document`, { shell: true, stdio: ["pipe", "pipe", "ignore"] });
 const espera = new Map();
 let resto = "", numero = 0;
 servidor.stdout.setEncoding("utf8");
@@ -72,40 +94,56 @@ const pedir = (method, params) => new Promise((ok, erro) => {
 });
 const chamar = async (name, argumentos) => {
   const { result, error } = await pedir("tools/call", { name, arguments: argumentos });
-  return { falhou: Boolean(error || result.isError), texto: error?.message || result.content.map((c) => c.text).join("\n"), dados: result?.structuredContent };
+  return { falhou: Boolean(error || result.isError), texto: error?.message || result.content.map((c) => c.text).join("\n") };
+};
+const encerrar = () => {
+  if (process.platform === "win32") { try { execSync(`taskkill /pid ${servidor.pid} /t /f`, { stdio: "ignore" }); } catch { /* já encerrou */ } } else servidor.kill();
 };
 
 (async () => {
-  await pedir("initialize", { protocolVersion: "2024-11-05", capabilities: {}, clientInfo: { name: "publicar", version: "1" } });
+  await pedir("initialize", { protocolVersion: "2024-11-05", capabilities: {}, clientInfo: { name: "publicar", version: "2" } });
   servidor.stdin.write(JSON.stringify({ jsonrpc: "2.0", method: "notifications/initialized" }) + "\n");
-  const total = { criados: 0, atualizados: 0, iguais: 0, diferentes: 0, erros: 0 };
-  const conta = { novas: 0, mudadas: 0, doGestor: 0 };
-  for (const [caminho, dados] of Object.entries(docs).filter(([k]) => k.startsWith(filtro))) {
+  for (const caminho of mudados) {
     const [colecao, id] = caminho.split("/");
-    if (conferir) {
-      const r = await chamar("firestore_get_document", { name: `${base}/${caminho}` });
-      const doc = r.falhou ? null : r.dados?.fields ? r.dados : JSON.parse(r.texto);
-      const semData = (o) => JSON.parse(JSON.stringify(o, (k, v) => (["atualizadaEm", "versao"].includes(k) ? undefined : v)));
-      const igual = doc && isDeepStrictEqual(semData(simples({ mapValue: { fields: doc.fields } })), semData(dados));
-      total[igual ? "iguais" : "diferentes"] += 1;
-      if (!igual) console.log("DIFERENTE", caminho, r.falhou ? r.texto.slice(0, 200) : "");
-      continue;
-    }
-    const r = await chamar("firestore_add_document", { parent: base, collectionId: colecao, documentId: id, document: { fields: campos(dados) }, mask: { fieldPaths: ["materia"] } });
-    if (!r.falhou) total.criados += 1;
-    else if (/already exists/i.test(r.texto)) {
-      const lido = await chamar("firestore_get_document", { name: `${base}/${caminho}` });
-      const doc = lido.dados?.fields ? lido.dados : JSON.parse(lido.texto);
-      const antes = conta.novas + conta.mudadas;
-      const junto = juntar(colecao, simples({ mapValue: { fields: doc.fields } }), dados, conta);
-      if (conta.novas + conta.mudadas === antes) { total.iguais += 1; continue; }
-      const enviado = await chamar("firestore_update_document", { document: { name: `${base}/${caminho}`, fields: campos(junto) } });
-      if (enviado.falhou) { total.erros += 1; console.log("ERRO", caminho, enviado.texto.slice(0, 300)); } else total.atualizados += 1;
-    } else { total.erros += 1; console.log("ERRO", caminho, r.texto.slice(0, 300)); if (total.erros === 3) break; }
+    const r = antes[caminho]
+      ? await chamar("firestore_update_document", { document: { name: `${base}/${caminho}`, fields: campos(depois[caminho]) } })
+      : await chamar("firestore_add_document", { parent: base, collectionId: colecao, documentId: id, document: { fields: campos(depois[caminho]) } });
+    if (r.falhou) throw new Error(`Falhou ao gravar ${caminho}: ${r.texto.slice(0, 300)}`);
+    console.log(`  gravado: ${caminho}`);
   }
-  console.log(JSON.stringify(total), conferir ? "" : JSON.stringify(conta));
-  process.exitCode = total.erros || total.diferentes ? 1 : 0;
-})().catch((e) => { console.error(e.message); process.exitCode = 1; }).finally(() => {
-  if (process.platform === "win32") { try { execSync(`taskkill /pid ${servidor.pid} /t /f`, { stdio: "ignore" }); } catch { /* já encerrou */ } } else servidor.kill();
-  setTimeout(() => process.exit(), 300);
+})().then(() => {
+  encerrar();
+  // Confere no banco, registra no histórico e faz o commit.
+  const conferido = documentos({ atualizar: true });
+  const diferentes = mudados.filter((caminho) => !igual(conferido[caminho], depois[caminho]));
+  if (diferentes.length) throw new Error(`O banco não ficou como esperado em: ${diferentes.join(", ")}`);
+  const gravados = historico.gravar(conferido, mudados);
+  const destino = path.join(raiz, "propostas", "publicadas", path.basename(arquivo));
+  fs.mkdirSync(path.dirname(destino), { recursive: true });
+  fs.writeFileSync(destino, JSON.stringify({ ...lida, publicadaEm: agora }, null, 2) + "\n");
+  if (path.resolve(arquivo) !== destino) fs.rmSync(path.resolve(arquivo));
+  // O commit leva só o histórico, a proposta publicada e a remoção da original, mesmo que haja outras mudanças.
+  const git = (...comando) => execFileSync("git", comando, { cwd: raiz, encoding: "utf8", stdio: ["ignore", "pipe", "inherit"] });
+  const relativo = (caminho) => path.relative(raiz, caminho).replace(/\\/g, "/");
+  const caminhos = [...gravados, relativo(destino)];
+  if (git("ls-files", "--", relativo(path.resolve(arquivo))).trim()) caminhos.push(relativo(path.resolve(arquivo)));
+  // O parecer do Revisor (<proposta>.parecer.md) acompanha a proposta.
+  const parecer = path.resolve(arquivo).replace(/\.json$/, ".parecer.md");
+  if (fs.existsSync(parecer)) {
+    const parecerDestino = path.join(path.dirname(destino), path.basename(parecer));
+    if (parecer !== parecerDestino) {
+      fs.renameSync(parecer, parecerDestino);
+      if (git("ls-files", "--", relativo(parecer)).trim()) caminhos.push(relativo(parecer));
+    }
+    caminhos.push(relativo(parecerDestino));
+  }
+  git("add", "-A", "--", ...caminhos);
+  git("commit", "-q", "-m", `Publica no banco: ${lida.titulo || path.basename(arquivo)}\n\n${resumo.join("\n")}`, "--", ...caminhos);
+  console.log(`Publicado e registrado em historico/ (${gravados.length} arquivo(s)). Falta o git push.`);
+  setTimeout(() => process.exit(0), 300);
+}).catch((erro) => {
+  encerrar();
+  console.error(erro.message);
+  console.error("Confira com: node firebase/historico.js --conferir");
+  setTimeout(() => process.exit(1), 300);
 });

@@ -1,0 +1,76 @@
+{
+  "materia": "mat",
+  "questoes": {
+    "mat04484068": {
+      "alternativas": {
+        "A": "2",
+        "B": "3",
+        "C": "4",
+        "D": "8"
+      },
+      "aprender": "mat98562244",
+      "atualizadaEm": "2026-12-21T21:24:50.308Z",
+      "chavesAntigas": {
+        "desempenho": "Geometria — 8º ano|||Capítulo 10 — Quadriláteros|||Quadriláteros: propriedades, classificação e áreas|||As diagonais de um losango medem 16 cm e 12 cm. Se ambas dobrarem, a área será multiplicada por:",
+        "prova": "As diagonais de um losango medem 16 cm e 12 cm. Se ambas dobrarem, a área será multiplicada por:"
+      },
+      "correta": "C",
+      "editadaPor": "agente",
+      "enunciado": "As diagonais de um losango medem 16 cm e 12 cm. Se ambas dobrarem, a área será multiplicada por:",
+      "explicacao": "A = Dd/2. Dobrar as duas diagonais produz (2D × 2d)/2, isto é, quatro vezes a área original.",
+      "figura": {
+        "dados": {
+          "diagonalMaior": "16 cm",
+          "diagonalMenor": "12 cm"
+        },
+        "origem": "questao",
+        "tipo": "losango-calculo"
+      },
+      "nivel": "Difícil",
+      "resolucao": [
+        {
+          "explicacao": "Imagine um retângulo em volta do losango, com lados paralelos às diagonais e passando pelos vértices. Seus lados medem o mesmo que as diagonais D e d. Elas são perpendiculares e separam esse retângulo em quatro retângulos menores, e o losango ocupa metade de cada um. Por isso, a área do losango é a metade do produto das diagonais.",
+          "expressao": "área = (D · d) ÷ 2",
+          "foco": "D · d",
+          "titulo": "Entenda a fórmula da área do losango"
+        },
+        {
+          "explicacao": "As diagonais medem 16 cm e 12 cm. O produto é 16 · 12 = 192, e a metade de 192 é 96. Como multiplicamos centímetros por centímetros, a área fica em cm².",
+          "expressao": "(16 · 12) ÷ 2 = 96 cm²",
+          "foco": "16 · 12",
+          "titulo": "Calcule a área original"
+        },
+        {
+          "explicacao": "Dobrar é multiplicar por 2. A diagonal de 16 cm passa a medir 32 cm, e a de 12 cm passa a medir 24 cm.",
+          "expressao": "2 · 16 = 32 e 2 · 12 = 24",
+          "foco": "16 = 32 e 2 · 12",
+          "titulo": "Dobre as duas diagonais"
+        },
+        {
+          "explicacao": "A figura continua sendo um losango, então a fórmula é a mesma; só as medidas mudam. O produto das novas diagonais é 32 · 24 = 768, e a metade de 768 é 384.",
+          "expressao": "(32 · 24) ÷ 2 = 384 cm²",
+          "foco": "384 cm²",
+          "titulo": "Calcule a nova área"
+        },
+        {
+          "explicacao": "Para saber por quanto a área foi multiplicada, divida a área nova pela original. O resultado diz quantas vezes 96 cm² cabem em 384 cm².",
+          "expressao": "384 ÷ 96 = 4",
+          "foco": "384 ÷ 96",
+          "titulo": "Compare as duas áreas"
+        },
+        {
+          "explicacao": "Cada diagonal dobrou; por isso, o produto delas ficou multiplicado por 2 · 2 = 4. A divisão por 2 da fórmula não muda esse fator. Logo, a área é multiplicada por 4.",
+          "expressao": "Alternativa C — 4",
+          "foco": "4",
+          "titulo": "Confira o fator e conclua"
+        }
+      ],
+      "status": "publicada",
+      "tipos": [
+        "Cálculos"
+      ],
+      "versao": 7
+    }
+  },
+  "textos": {}
+}

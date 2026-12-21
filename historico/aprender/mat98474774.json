@@ -1,0 +1,77 @@
+{
+  "assunto": "mat018",
+  "atualizadaEm": "2026-12-21T18:45:06.122Z",
+  "cards": [
+    {
+      "apoio": {
+        "figura": {
+          "origem": "modelo",
+          "tipo": "quadrilateros-tipos"
+        }
+      },
+      "destaque": "alternos internos: α = β ;  colaterais internos: α + γ = 180°",
+      "id": "c1",
+      "papel": "ideia",
+      "texto": "Considere duas retas paralelas r e s (escreve-se r ∥ s) cortadas por uma transversal t. Os alternos internos ficam entre as paralelas, em lados opostos de t, e têm a mesma medida: α = β. Os colaterais internos ficam entre as paralelas, do mesmo lado de t, e somam 180°: α + γ = 180°. Isso ocorre porque as paralelas têm a mesma inclinação em relação a t, e β e γ ficam lado a lado sobre s, formando meia volta. No paralelogramo ABCD, cada lado é transversal de um par de lados paralelos. A diagonal AC forma os triângulos ABC e CDA, comparáveis pelo caso ALA: um lado e os dois ângulos junto a ele iguais garantem a igualdade das demais medidas correspondentes. Por exemplo, se t forma 64° com r, o alterno interno mede 64° e o colateral interno, 180° − 64° = 116°.",
+      "tipo": "texto",
+      "titulo": "A ideia que você precisa"
+    },
+    {
+      "alternativas": {
+        "A": "50°",
+        "B": "130°",
+        "C": "180°",
+        "D": "230°"
+      },
+      "correta": "A",
+      "feedbackCorreto": "Correto: colaterais internos somam 180°, e 180° − 130° = 50°.",
+      "feedbackErro": "Colaterais internos ficam do mesmo lado da transversal e não são iguais: eles se completam até 180°. Calcule 180° − 130°.",
+      "id": "c2",
+      "papel": "pratica",
+      "pergunta": "As retas r e s são paralelas e cortadas pela transversal t. Um ângulo colateral interno mede 130°. Quanto mede o outro colateral interno?",
+      "tipo": "questao",
+      "titulo": "Teste a ideia"
+    },
+    {
+      "id": "c3",
+      "itens": [
+        {
+          "titulo": "Marque as paralelas"
+        },
+        {
+          "titulo": "Escolha a transversal"
+        },
+        {
+          "titulo": "Alternos ou colaterais"
+        },
+        {
+          "titulo": "Compare os triângulos"
+        }
+      ],
+      "modelo": "etapas",
+      "papel": "explicacao",
+      "texto": "No paralelogramo, cada lado é transversal de um par de paralelas; isso gera igualdades de ângulos e, com uma diagonal, triângulos de mesmas medidas.",
+      "tipo": "esquema",
+      "titulo": "Caminho do raciocínio"
+    },
+    {
+      "id": "c4",
+      "papel": "explicacao",
+      "texto": "Nomeie os vértices em ordem (A, B, C, D), marque os dois pares de paralelas e, para cada par de elementos pedido, decida: eles têm um lado em comum (use colaterais internos) ou não têm (use a diagonal e compare os triângulos)?",
+      "tipo": "texto",
+      "titulo": "Estratégia"
+    },
+    {
+      "id": "c5",
+      "papel": "armadilha",
+      "texto": "Erro comum: trocar as relações e dizer que ângulos sem lado em comum somam 180° ou que ângulos com lado em comum são sempre iguais. Parece plausível porque as duas relações aparecem juntas no paralelogramo. Está errado porque a soma 180° vale para colaterais internos, que estão do mesmo lado de uma única transversal; ângulos sem lado em comum exigem outra ferramenta, a comparação dos triângulos formados pela diagonal. O raciocínio correto é localizar os ângulos antes de escolher a relação.",
+      "tipo": "texto",
+      "titulo": "Cuidado com esta armadilha"
+    }
+  ],
+  "editadaPor": "agente",
+  "materia": "mat",
+  "status": "publicada",
+  "titulo": "Use as paralelas para comparar lados e ângulos do paralelogramo",
+  "versao": 1
+}

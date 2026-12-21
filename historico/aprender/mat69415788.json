@@ -1,0 +1,77 @@
+{
+  "assunto": "mat030",
+  "atualizadaEm": "2026-12-21T18:45:06.124Z",
+  "cards": [
+    {
+      "apoio": {
+        "figura": {
+          "origem": "modelo",
+          "tipo": "volume-capacidade"
+        }
+      },
+      "destaque": "V = a · b · c",
+      "id": "c1",
+      "papel": "ideia",
+      "texto": "Em um bloco retangular, três arestas partem do mesmo vértice e formam ângulos retos entre si: a e b ficam na base, e c sobe na vertical. O volume, que conta quantos cubos de aresta 1 cabem no bloco, é V = a · b · c. Isso funciona porque a base acomoda a · b cubos, formando uma camada, e o bloco tem c camadas iguais empilhadas. Vale para todo bloco retangular, com as três medidas na mesma unidade, e o volume sai em unidade cúbica, pois m · m · m = m³. Por exemplo, um bloco com a = 7 m, b = 2 m e c = 5 m tem 7 · 2 = 14 cubos de 1 m³ por camada. Com 5 camadas, V = 7 · 2 · 5 = 70 m³.",
+      "tipo": "texto",
+      "titulo": "A ideia que você precisa"
+    },
+    {
+      "alternativas": {
+        "A": "13 cm³",
+        "B": "24 cm³",
+        "C": "48 cm³",
+        "D": "72 cm³"
+      },
+      "correta": "D",
+      "feedbackCorreto": "Correto: na base cabem 6 · 4 = 24 cubinhos de 1 cm³ por camada e, com 3 camadas na vertical, o volume é V = 6 · 4 · 3 = 72 cm³.",
+      "feedbackErro": "Para contar os cubos unitários em 3D, multiplique as três dimensões perpendiculares (6 · 4 · 3). Somar 6 + 4 + 3 = 13 dá medida linear, 6 · 4 = 24 conta apenas uma camada e 2 · 6 · 4 = 48 considera só duas camadas.",
+      "id": "c2",
+      "papel": "pratica",
+      "pergunta": "Um bloco retangular tem três arestas perpendiculares medindo a = 6 cm, b = 4 cm e c = 3 cm. Qual é o volume desse bloco?",
+      "tipo": "questao",
+      "titulo": "Teste a ideia"
+    },
+    {
+      "id": "c3",
+      "itens": [
+        {
+          "titulo": "Identifique as 3 arestas"
+        },
+        {
+          "titulo": "Conte cubos na base (a · b)"
+        },
+        {
+          "titulo": "Empilhe c camadas"
+        },
+        {
+          "titulo": "Multiplique a · b · c"
+        }
+      ],
+      "modelo": "etapas",
+      "papel": "explicacao",
+      "texto": "O volume de um bloco retangular conta quantos cubos unitários preenchem todo o seu espaço interno, multiplicando a quantidade de cubos da base pelo número de camadas na vertical.",
+      "tipo": "esquema",
+      "titulo": "Caminho do raciocínio"
+    },
+    {
+      "id": "c4",
+      "papel": "explicacao",
+      "texto": "Localize no enunciado ou na figura as três arestas perpendiculares que partem de um mesmo vértice (duas na base e uma na vertical). Confira se todas estão na mesma unidade linear e multiplique as três dimensões entre si, obtendo uma unidade cúbica. Descarte alternativas que somam dimensões, usam apenas duas medidas ou dividem por 2.",
+      "tipo": "texto",
+      "titulo": "Estratégia"
+    },
+    {
+      "id": "c5",
+      "papel": "armadilha",
+      "texto": "Erro comum: somar as três dimensões (a + b + c) ou dobrar o produto de apenas duas delas (2 · a · b). Parece plausível porque a soma reúne as três medidas citadas no bloco e 2 · a · b lembra a base inferior somada à tampa superior. Está errado porque somar comprimentos mede apenas uma extensão em linha reta (unidade linear) e 2 · a · b mede apenas a área de duas faces planas (unidade quadrada), sem preencher as camadas internas: no exemplo de a = 7 m, b = 2 m e c = 5 m, fazer 7 + 2 + 5 = 14 m ou 2 · 7 · 2 = 28 m² fica longe dos 7 · 2 · 5 = 70 cubos de 1 m³ que preenchem o sólido. O raciocínio correto é multiplicar as três dimensões perpendiculares para contar todas as camadas no espaço tridimensional.",
+      "tipo": "texto",
+      "titulo": "Cuidado com esta armadilha"
+    }
+  ],
+  "editadaPor": "agente",
+  "materia": "mat",
+  "status": "publicada",
+  "titulo": "Multiplique as três dimensões perpendiculares do bloco",
+  "versao": 1
+}

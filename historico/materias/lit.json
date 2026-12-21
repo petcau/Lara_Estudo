@@ -1,0 +1,289 @@
+{
+  "area": "Linguagens, Códigos e suas Tecnologias",
+  "ativo": true,
+  "itens": {
+    "lit001": {
+      "ativo": true,
+      "nome": "Literatura e contexto histórico",
+      "oficial": false,
+      "ordem": 1,
+      "pai": "lit19943377",
+      "tipo": "assunto"
+    },
+    "lit002": {
+      "ativo": true,
+      "nome": "Crítica social na literatura",
+      "oficial": false,
+      "ordem": 2,
+      "pai": "lit19943377",
+      "tipo": "assunto"
+    },
+    "lit003": {
+      "ativo": true,
+      "nome": "Quinhentismo",
+      "oficial": false,
+      "ordem": 1,
+      "pai": "lit61134625",
+      "tipo": "assunto"
+    },
+    "lit004": {
+      "ativo": true,
+      "nome": "Barroco",
+      "oficial": false,
+      "ordem": 2,
+      "pai": "lit61134625",
+      "tipo": "assunto"
+    },
+    "lit005": {
+      "ativo": true,
+      "nome": "Arcadismo",
+      "oficial": false,
+      "ordem": 3,
+      "pai": "lit61134625",
+      "tipo": "assunto"
+    },
+    "lit006": {
+      "ativo": true,
+      "nome": "Romantismo e identidade nacional",
+      "oficial": false,
+      "ordem": 4,
+      "pai": "lit61134625",
+      "tipo": "assunto"
+    },
+    "lit007": {
+      "ativo": true,
+      "nome": "Autores e obras fundamentais",
+      "oficial": false,
+      "ordem": 1,
+      "pai": "lit33078948",
+      "tipo": "assunto"
+    },
+    "lit008": {
+      "ativo": true,
+      "nome": "Literatura indígena e afro-brasileira",
+      "oficial": false,
+      "ordem": 2,
+      "pai": "lit33078948",
+      "tipo": "assunto"
+    },
+    "lit009": {
+      "ativo": true,
+      "nome": "Regionalismo",
+      "oficial": false,
+      "ordem": 1,
+      "pai": "lit78794762",
+      "tipo": "assunto"
+    },
+    "lit010": {
+      "ativo": true,
+      "nome": "Influências estrangeiras",
+      "oficial": false,
+      "ordem": 2,
+      "pai": "lit78794762",
+      "tipo": "assunto"
+    },
+    "lit011": {
+      "ativo": true,
+      "nome": "Realismo e Naturalismo",
+      "oficial": false,
+      "ordem": 1,
+      "pai": "lit58225377",
+      "tipo": "assunto"
+    },
+    "lit012": {
+      "ativo": true,
+      "nome": "Parnasianismo e Simbolismo",
+      "oficial": false,
+      "ordem": 2,
+      "pai": "lit58225377",
+      "tipo": "assunto"
+    },
+    "lit013": {
+      "ativo": true,
+      "nome": "Pré-Modernismo",
+      "oficial": false,
+      "ordem": 3,
+      "pai": "lit58225377",
+      "tipo": "assunto"
+    },
+    "lit014": {
+      "ativo": true,
+      "nome": "Modernismo",
+      "oficial": false,
+      "ordem": 4,
+      "pai": "lit58225377",
+      "tipo": "assunto"
+    },
+    "lit015": {
+      "ativo": true,
+      "nome": "Literatura contemporânea",
+      "oficial": false,
+      "ordem": 5,
+      "pai": "lit58225377",
+      "tipo": "assunto"
+    },
+    "lit016": {
+      "ativo": true,
+      "nome": "Gênero narrativo: romance, conto e crônica",
+      "oficial": false,
+      "ordem": 1,
+      "pai": "lit79227027",
+      "tipo": "assunto"
+    },
+    "lit017": {
+      "ativo": true,
+      "nome": "Gênero lírico: poema",
+      "oficial": false,
+      "ordem": 2,
+      "pai": "lit79227027",
+      "tipo": "assunto"
+    },
+    "lit018": {
+      "ativo": true,
+      "nome": "Gênero dramático: teatro",
+      "oficial": false,
+      "ordem": 3,
+      "pai": "lit79227027",
+      "tipo": "assunto"
+    },
+    "lit019": {
+      "ativo": true,
+      "nome": "Linguagem figurada",
+      "oficial": false,
+      "ordem": 1,
+      "pai": "lit63574798",
+      "tipo": "assunto"
+    },
+    "lit020": {
+      "ativo": true,
+      "nome": "Verso, estrofe, rima e ritmo",
+      "oficial": false,
+      "ordem": 2,
+      "pai": "lit63574798",
+      "tipo": "assunto"
+    },
+    "lit021": {
+      "ativo": true,
+      "nome": "Narrador e foco narrativo",
+      "oficial": false,
+      "ordem": 1,
+      "pai": "lit92252871",
+      "tipo": "assunto"
+    },
+    "lit022": {
+      "ativo": true,
+      "nome": "Personagem, tempo e espaço",
+      "oficial": false,
+      "ordem": 2,
+      "pai": "lit92252871",
+      "tipo": "assunto"
+    },
+    "lit023": {
+      "ativo": true,
+      "nome": "Enredo",
+      "oficial": false,
+      "ordem": 3,
+      "pai": "lit92252871",
+      "tipo": "assunto"
+    },
+    "lit024": {
+      "ativo": true,
+      "nome": "Intertextualidade",
+      "oficial": false,
+      "ordem": 1,
+      "pai": "lit36064859",
+      "tipo": "assunto"
+    },
+    "lit025": {
+      "ativo": true,
+      "nome": "Literatura, música, pintura e cinema",
+      "oficial": false,
+      "ordem": 2,
+      "pai": "lit36064859",
+      "tipo": "assunto"
+    },
+    "lit19943377": {
+      "ativo": true,
+      "nome": "Produção literária e processo social",
+      "oficial": true,
+      "ordem": 1,
+      "pai": "lit21854189",
+      "tipo": "conteudo"
+    },
+    "lit21854189": {
+      "ativo": true,
+      "nome": "Estudo do texto literário: relações entre produção literária e processo social, concepções artísticas, procedimentos de construção e recepção de textos",
+      "oficial": true,
+      "ordem": 1,
+      "pai": "lit",
+      "tipo": "capitulo"
+    },
+    "lit33078948": {
+      "ativo": true,
+      "nome": "Produção de textos literários, sua recepção e a constituição do patrimônio literário nacional",
+      "oficial": true,
+      "ordem": 3,
+      "pai": "lit21854189",
+      "tipo": "conteudo"
+    },
+    "lit36064859": {
+      "ativo": true,
+      "nome": "Relações entre literatura, outras artes e outros saberes",
+      "oficial": true,
+      "ordem": 9,
+      "pai": "lit21854189",
+      "tipo": "conteudo"
+    },
+    "lit58225377": {
+      "ativo": true,
+      "nome": "Elementos de continuidade e ruptura entre os diversos momentos da literatura brasileira",
+      "oficial": true,
+      "ordem": 5,
+      "pai": "lit21854189",
+      "tipo": "conteudo"
+    },
+    "lit61134625": {
+      "ativo": true,
+      "nome": "Processos de formação literária e de formação nacional",
+      "oficial": true,
+      "ordem": 2,
+      "pai": "lit21854189",
+      "tipo": "conteudo"
+    },
+    "lit63574798": {
+      "ativo": true,
+      "nome": "Articulações entre os recursos expressivos e estruturais do texto literário e o processo social relacionado ao momento de sua produção",
+      "oficial": true,
+      "ordem": 7,
+      "pai": "lit21854189",
+      "tipo": "conteudo"
+    },
+    "lit78794762": {
+      "ativo": true,
+      "nome": "Relações entre a dialética cosmopolitismo/localismo e a produção literária nacional",
+      "oficial": true,
+      "ordem": 4,
+      "pai": "lit21854189",
+      "tipo": "conteudo"
+    },
+    "lit79227027": {
+      "ativo": true,
+      "nome": "Associações entre concepções artísticas e procedimentos de construção do texto literário em seus gêneros (épico/narrativo, lírico e dramático) e formas diversas",
+      "oficial": true,
+      "ordem": 6,
+      "pai": "lit21854189",
+      "tipo": "conteudo"
+    },
+    "lit92252871": {
+      "ativo": true,
+      "nome": "Representação literária: natureza, função, organização e estrutura do texto literário",
+      "oficial": true,
+      "ordem": 8,
+      "pai": "lit21854189",
+      "tipo": "conteudo"
+    }
+  },
+  "matriz": "Inep 2026",
+  "nome": "Literatura",
+  "ordem": 2
+}

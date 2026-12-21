@@ -1,0 +1,106 @@
+{
+  "assunto": "mat030",
+  "atualizadaEm": "2026-12-21T18:45:06.125Z",
+  "cards": [
+    {
+      "apoio": {
+        "figura": {
+          "origem": "modelo",
+          "tipo": "volume-capacidade"
+        }
+      },
+      "destaque": "V = a × b × h ;   C = V ÷ 1.000 ;   Q = (p ÷ 100) × C",
+      "id": "c1",
+      "papel": "ideia",
+      "texto": "Para saber quantos litros há em um bloco parcialmente cheio, faça três contas em sequência. Primeiro, o volume interno é V = a × b × h, com comprimento a, largura b e altura h em cm. Ele funciona porque a × b conta os cubinhos de 1 cm³ de uma camada, e h conta as camadas. Depois, a capacidade em litros é C = V ÷ 1.000, porque 1.000 cm³ formam 1 L. Por fim, a quantidade que há no bloco é Q = (p ÷ 100) × C, em que p é o número da porcentagem ocupada. Isso vale porque p% são p partes de cada 100. Por exemplo, um bloco de 30 cm × 30 cm × 10 cm tem 9.000 cm³, ou seja, 9 L. Com 70% ocupados, há 0,70 × 9 L = 6,3 L.",
+      "tipo": "texto",
+      "titulo": "A ideia que você precisa"
+    },
+    {
+      "alternativas": {
+        "A": "7 L",
+        "B": "28 L",
+        "C": "35 L",
+        "D": "280 L"
+      },
+      "correta": "B",
+      "feedbackCorreto": "Correto: 70 × 50 × 10 = 35.000, então o volume é 35.000 cm³. Como 35.000 ÷ 1.000 = 35, a capacidade é 35 L. A parte ocupada é 0,80 × 35 L = 28 L.",
+      "feedbackErro": "Siga a ordem: multiplique as três medidas, divida o volume em cm³ por 1.000 e multiplique a capacidade pela porcentagem em forma decimal. Confira se você não parou no total, não calculou a parte vazia nem errou a conversão.",
+      "id": "c2",
+      "papel": "pratica",
+      "pergunta": "Uma jardineira em forma de bloco retangular tem medidas internas de 70 cm, 50 cm e 10 cm. A água ocupa 80% de sua capacidade. Quantos litros de água há nela?",
+      "tipo": "questao",
+      "titulo": "Teste a ideia"
+    },
+    {
+      "id": "c3",
+      "itens": [
+        {
+          "titulo": "Multiplique as medidas"
+        },
+        {
+          "titulo": "Converta cm³ em L"
+        },
+        {
+          "titulo": "Porcentagem em decimal"
+        },
+        {
+          "titulo": "Ache a parte ocupada"
+        }
+      ],
+      "modelo": "etapas",
+      "papel": "explicacao",
+      "texto": "As medidas do bloco dão o volume em cm³. Esse volume vira capacidade em litros, e a porcentagem mostra que parte dessa capacidade está ocupada.",
+      "tipo": "esquema",
+      "titulo": "Caminho do raciocínio"
+    },
+    {
+      "id": "c4",
+      "papel": "explicacao",
+      "texto": "Confira se as medidas estão em cm. Calcule o volume total, converta cm³ em L e escreva a porcentagem como número decimal. Multiplique esse decimal pela capacidade. Para conferir, divida a quantidade encontrada pela capacidade: o resultado deve ser o mesmo decimal. Se a porcentagem for menor que 100%, a quantidade deve ser menor que a capacidade.",
+      "tipo": "texto",
+      "titulo": "Estratégia"
+    },
+    {
+      "id": "c5",
+      "itens": [
+        {
+          "exemplo": "5 × 4 × 3 → 60 cm³",
+          "texto": "Volume = comprimento × largura × altura.",
+          "titulo": "Bloco retangular"
+        },
+        {
+          "exemplo": "aresta 3 cm → 27 cm³",
+          "texto": "As três dimensões são iguais: volume = aresta³.",
+          "titulo": "Cubo"
+        },
+        {
+          "exemplo": "5 dm³ → 5 L",
+          "texto": "1 L corresponde exatamente a 1 dm³.",
+          "titulo": "Litro e decímetro"
+        },
+        {
+          "exemplo": "20 000 cm³ → 20 L",
+          "texto": "1 L = 1000 cm³ e 1 m³ = 1000 L.",
+          "titulo": "Conversões"
+        }
+      ],
+      "modelo": "comparacao",
+      "papel": "explicacao",
+      "tipo": "esquema",
+      "titulo": "Quadro de consulta"
+    },
+    {
+      "id": "c6",
+      "papel": "armadilha",
+      "texto": "O erro: responder com a capacidade total. No bloco de 30 cm × 30 cm × 10 cm com 70% ocupados, seria responder 9 L. Parece plausível porque 9 L já está em litros e aparece depois das contas mais longas, o volume e a conversão. Está errado porque 9 L é quanto caberia no bloco cheio, e só 70% da capacidade está ocupada. O raciocínio correto é calcular a parte ocupada: 0,70 × 9 L = 6,3 L.",
+      "tipo": "texto",
+      "titulo": "Cuidado com esta armadilha"
+    }
+  ],
+  "editadaPor": "agente",
+  "materia": "mat",
+  "status": "publicada",
+  "titulo": "Das medidas do bloco aos litros que estão nele",
+  "versao": 1
+}

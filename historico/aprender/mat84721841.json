@@ -1,0 +1,101 @@
+{
+  "assunto": "mat017",
+  "atualizadaEm": "2026-12-21T18:45:06.122Z",
+  "cards": [
+    {
+      "apoio": {
+        "figura": {
+          "origem": "modelo",
+          "tipo": "triangulo-baricentro"
+        }
+      },
+      "destaque": "AG = 2 · GM e AM = AG + GM = 3 · GM",
+      "id": "c1",
+      "papel": "ideia",
+      "texto": "Na mediana AM do triângulo ABC, M é o ponto médio de BC, e G é o baricentro, onde as três medianas se cruzam. O trecho AG, do vértice ao baricentro, mede o dobro do trecho GM, do baricentro ao lado. Assim, a mediana inteira AM equivale a três partes iguais a GM. Isso vem de uma semelhança: se N é o ponto médio de AC, o segmento MN é paralelo a AB e mede metade dele; então os triângulos GMN e GAB são semelhantes, e GM é metade de GA. Vale em qualquer triângulo e em qualquer mediana, com todos os trechos na mesma unidade. Por exemplo, se AM = 57 cm, então GM = 57 ÷ 3 = 19 cm e AG = 2 · 19 = 38 cm; confira: 38 + 19 = 57.",
+      "tipo": "texto",
+      "titulo": "A ideia que você precisa"
+    },
+    {
+      "alternativas": {
+        "A": "6,5 cm",
+        "B": "13 cm",
+        "C": "26 cm",
+        "D": "39 cm"
+      },
+      "correta": "C",
+      "feedbackCorreto": "Correto: AG = 2 · GM = 2 · 13 = 26 cm. A mediana inteira mediria 26 + 13 = 39 cm.",
+      "feedbackErro": "O trecho junto ao vértice é o maior: AG = 2 · GM. Não divida GM por 2 nem tome GM igual a AG; 39 cm seria a mediana inteira, não AG.",
+      "id": "c2",
+      "papel": "pratica",
+      "pergunta": "Na mediana AM de um triângulo, G é o baricentro e GM = 13 cm. Quanto mede AG?",
+      "tipo": "questao",
+      "titulo": "Teste a ideia"
+    },
+    {
+      "id": "c3",
+      "itens": [
+        {
+          "titulo": "Nomeie AG, GM e AM"
+        },
+        {
+          "titulo": "Escreva AG = 2 · GM"
+        },
+        {
+          "titulo": "Some: AM = 3 · GM"
+        },
+        {
+          "titulo": "Substitua e resolva"
+        }
+      ],
+      "modelo": "etapas",
+      "papel": "explicacao",
+      "texto": "O baricentro G não fica no meio da mediana: o trecho do vértice é o dobro do trecho do lado.",
+      "tipo": "esquema",
+      "titulo": "Caminho do raciocínio"
+    },
+    {
+      "id": "c4",
+      "papel": "explicacao",
+      "texto": "Nomeie o trecho dado (AG, GM ou a mediana inteira AM) e o trecho pedido. Escreva AG = 2 · GM e AM = 3 · GM, substitua o dado e resolva. Confira se AG + GM dá a mediana inteira e se AG é o dobro de GM.",
+      "tipo": "texto",
+      "titulo": "Estratégia"
+    },
+    {
+      "id": "c5",
+      "itens": [
+        {
+          "exemplo": "10 cm e 5 cm → razão 2:1",
+          "texto": "O trecho entre o vértice e o baricentro é duas vezes o trecho entre o baricentro e o lado.",
+          "titulo": "Razão 2:1"
+        },
+        {
+          "exemplo": "? = 18 × 2 ÷ 3 = 12 cm",
+          "texto": "Corresponde a 2/3 do comprimento total da mediana.",
+          "titulo": "Do vértice ao centro"
+        },
+        {
+          "exemplo": "? = 18 ÷ 3 = 6 cm",
+          "texto": "Corresponde a 1/3 do comprimento total da mediana.",
+          "titulo": "Do centro ao lado"
+        }
+      ],
+      "modelo": "comparacao",
+      "papel": "explicacao",
+      "tipo": "esquema",
+      "titulo": "Quadro de consulta"
+    },
+    {
+      "id": "c6",
+      "papel": "armadilha",
+      "texto": "Erro comum: tratar G como ponto médio da mediana (dividir a mediana por 2) ou trocar as partes, dando 2/3 ao trecho junto ao lado. Parece plausível porque a mediana já está ligada à ideia de 'meio' e porque o baricentro fica 'no centro' do triângulo. Está errado porque o meio é o ponto M do lado, não o ponto G da mediana: G divide a mediana na razão 2 : 1, com a parte maior junto ao vértice. O raciocínio correto é usar AG = 2 · GM e AM = 3 · GM.",
+      "tipo": "texto",
+      "titulo": "Cuidado com esta armadilha"
+    }
+  ],
+  "editadaPor": "agente",
+  "materia": "mat",
+  "status": "publicada",
+  "titulo": "Use a razão 2 para 1 que o baricentro cria na mediana",
+  "versao": 1
+}

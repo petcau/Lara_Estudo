@@ -1,0 +1,77 @@
+{
+  "assunto": "mat019",
+  "atualizadaEm": "2026-12-21T18:45:06.123Z",
+  "cards": [
+    {
+      "apoio": {
+        "figura": {
+          "origem": "modelo",
+          "tipo": "poligonos-nomes"
+        }
+      },
+      "destaque": "n = número de lados do contorno;   nome = prefixo de n + gono (ou ângulo, látero)",
+      "id": "c1",
+      "papel": "ideia",
+      "texto": "O nome de um polígono diz quantos lados ele tem. O número n de lados é a quantidade de segmentos do contorno fechado, sempre a partir de 3, e não tem unidade de medida. O nome junta um prefixo que indica n a uma terminação: gono, como em decágono, ou ângulo e látero, como em triângulo e quadrilátero. Os prefixos são fixos: tri é 3, quadri é 4, hepta é 7, octo é 8, enea é 9 e deca é 10. Por isso, basta contar só os lados do contorno para escolher o nome, ou ler o prefixo para descobrir n. Linhas traçadas por dentro da figura não contam. Por exemplo, uma placa com 8 lados no contorno é um octógono; se o nome for eneágono, o prefixo enea indica que n = 9.",
+      "tipo": "texto",
+      "titulo": "A ideia que você precisa"
+    },
+    {
+      "alternativas": {
+        "A": "Quadrilátero",
+        "B": "Heptágono",
+        "C": "Octógono",
+        "D": "Decágono"
+      },
+      "correta": "B",
+      "feedbackCorreto": "Correto: o prefixo que representa o número 7 é hepta; juntando com -gono, forma-se heptágono.",
+      "feedbackErro": "Releia a lista de prefixos numéricos no primeiro card: qual radical grego indica exatamente 7 unidades?",
+      "id": "c2",
+      "papel": "pratica",
+      "pergunta": "Uma figura plana fechada possui exatamente 7 segmentos retos formando seu contorno. Qual é o nome desse polígono?",
+      "tipo": "questao",
+      "titulo": "Teste a ideia"
+    },
+    {
+      "id": "c3",
+      "itens": [
+        {
+          "titulo": "Conte os lados"
+        },
+        {
+          "titulo": "Isole o prefixo"
+        },
+        {
+          "titulo": "Associe ao número"
+        },
+        {
+          "titulo": "Junte a terminação"
+        }
+      ],
+      "modelo": "etapas",
+      "papel": "explicacao",
+      "texto": "Os nomes dos polígonos básicos juntam um prefixo que indica quantos segmentos formam o contorno fechado a uma terminação de forma geométrica.",
+      "tipo": "esquema",
+      "titulo": "Caminho do raciocínio"
+    },
+    {
+      "id": "c4",
+      "papel": "explicacao",
+      "texto": "Conte uma única vez cada segmento da borda externa da figura (ou leia o número informado no enunciado) e faça a correspondência direta com o prefixo numérico da tabela de 3 a 10.",
+      "tipo": "texto",
+      "titulo": "Estratégia"
+    },
+    {
+      "id": "c5",
+      "papel": "armadilha",
+      "texto": "Erro comum: trocar os prefixos hepta (7) e enea (9) ou contar segmentos internos como lados. Parece plausível quando se olha rápido para uma figura dividida por diagonais ou quando os nomes parecem semelhantes. Está errado porque o nome do polígono depende exclusivamente dos lados do contorno fechado, e cada prefixo grego corresponde a uma única quantidade. O raciocínio correto é percorrer apenas a borda, contar os n lados e ligar n ao seu prefixo.",
+      "tipo": "texto",
+      "titulo": "Cuidado com esta armadilha"
+    }
+  ],
+  "editadaPor": "agente",
+  "materia": "mat",
+  "status": "publicada",
+  "titulo": "Leia o prefixo grego para descobrir o número de lados",
+  "versao": 1
+}

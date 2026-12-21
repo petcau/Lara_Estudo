@@ -1,0 +1,106 @@
+{
+  "assunto": "mat017",
+  "atualizadaEm": "2026-12-21T18:45:06.126Z",
+  "cards": [
+    {
+      "apoio": {
+        "figura": {
+          "origem": "modelo",
+          "tipo": "triangulo-segmentos"
+        }
+      },
+      "destaque": "x + x = V, então x = V ÷ 2 (no equilátero, V = 180° ÷ 3)",
+      "id": "c1",
+      "papel": "ideia",
+      "texto": "Num triângulo isósceles, a altura relativa à base também é bissetriz do ângulo do vértice; no equilátero, isso vale para a altura que sai de qualquer vértice. Seja V o ângulo do vértice de onde sai a altura, e x cada uma das duas partes. Então x + x = V, isto é, x = V ÷ 2, em graus. Funciona porque a altura corta o triângulo em dois triângulos retângulos com hipotenusas iguais, que são os lados iguais, e um cateto comum, a própria altura. Essas metades são congruentes, e os dois ângulos junto ao vértice ficam iguais. No equilátero, os três ângulos são iguais e somam 180°, então V = 180° ÷ 3 = 60°. Por exemplo, num isósceles com vértice de 50°, a altura relativa à base divide esse ângulo em 25° + 25°.",
+      "tipo": "texto",
+      "titulo": "A ideia que você precisa"
+    },
+    {
+      "alternativas": {
+        "A": "19°",
+        "B": "38°",
+        "C": "52°",
+        "D": "76°"
+      },
+      "correta": "B",
+      "feedbackCorreto": "Correto: a altura relativa à base também é bissetriz, então cada parte mede 76° ÷ 2 = 38°.",
+      "feedbackErro": "A altura relativa à base divide o ângulo do vértice em duas partes iguais: divida 76° por 2. 52° é um ângulo da base, e 76° é o ângulo inteiro.",
+      "id": "c2",
+      "papel": "pratica",
+      "pergunta": "Em um triângulo isósceles, o ângulo do vértice mede 76°. A altura relativa à base divide esse ângulo em duas partes. Quanto mede cada parte?",
+      "tipo": "questao",
+      "titulo": "Teste a ideia"
+    },
+    {
+      "id": "c3",
+      "itens": [
+        {
+          "titulo": "Ache o ângulo do vértice"
+        },
+        {
+          "titulo": "Use altura = bissetriz"
+        },
+        {
+          "titulo": "Divida por 2"
+        },
+        {
+          "titulo": "Confira"
+        }
+      ],
+      "modelo": "etapas",
+      "papel": "explicacao",
+      "texto": "No equilátero, a altura que sai de um vértice também é bissetriz: corta o ângulo desse vértice em duas partes iguais.",
+      "tipo": "esquema",
+      "titulo": "Caminho do raciocínio"
+    },
+    {
+      "id": "c4",
+      "papel": "explicacao",
+      "texto": "Descubra primeiro o ângulo do vértice de onde sai a altura e depois divida-o por 2, já que a altura também é bissetriz.",
+      "tipo": "texto",
+      "titulo": "Estratégia"
+    },
+    {
+      "id": "c5",
+      "itens": [
+        {
+          "exemplo": "lado 12 cm → 6 cm + 6 cm",
+          "texto": "Parte de um vértice e chega ao ponto médio do lado oposto.",
+          "titulo": "Mediana"
+        },
+        {
+          "exemplo": "altura 8 cm e encontro de 90°",
+          "texto": "Parte de um vértice e encontra o lado oposto, ou seu prolongamento, formando 90°.",
+          "titulo": "Altura"
+        },
+        {
+          "exemplo": "80° vira 40° + 40°",
+          "texto": "Parte de um vértice e divide aquele ângulo em duas medidas iguais.",
+          "titulo": "Bissetriz"
+        },
+        {
+          "exemplo": "segmento 10 cm → 5 cm + 5 cm e 90°",
+          "texto": "Não precisa partir de vértice: corta um lado no ponto médio e forma 90°.",
+          "titulo": "Mediatriz"
+        }
+      ],
+      "modelo": "comparacao",
+      "papel": "explicacao",
+      "tipo": "esquema",
+      "titulo": "Quadro de consulta"
+    },
+    {
+      "id": "c6",
+      "papel": "armadilha",
+      "texto": "Erro comum: responder o ângulo inteiro do vértice. Parece plausível porque o ângulo do equilátero é uma medida bem conhecida e aparece na figura. Está errado porque a pergunta é sobre cada uma das duas partes criadas pela altura. O raciocínio correto é dividir o ângulo do vértice por 2.",
+      "tipo": "texto",
+      "titulo": "Cuidado com esta armadilha"
+    }
+  ],
+  "editadaPor": "agente",
+  "materia": "mat",
+  "status": "publicada",
+  "titulo": "Divida o ângulo do vértice pela altura",
+  "versao": 1
+}
