@@ -7,7 +7,6 @@
   const onlyFilled = document.querySelector("#est-so-questoes");
   const result = document.querySelector("#est-resultado");
   const summary = document.querySelector("#est-resumo");
-  const ALL = "todas";
 
   const plain = (text) => text.normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
   const slug = (text) => plain(text).replace(/[^a-z0-9]+/g, "-");
@@ -55,10 +54,8 @@
   const contents = chapters.flatMap((chapter) => chapter.conteudos);
   summary.textContent = `${subjects.length} matérias, ${chapters.length} capítulos, ${contents.length} conteúdos e ${sum(contents, (content) => content.assuntos.length)} assuntos.`;
 
-  menu.innerHTML = areas.map((area) => `<h2>${escape(area.nome)}</h2>${area.materias.map((subject) => `<button type="button" data-materia="${subject.id}">${escape(subject.nome)}<span>${subjectCount(subject) || ""}</span></button>`).join("")}`).join("")
-    + `<h2>Visão completa</h2><button type="button" data-materia="${ALL}">Todas as matérias</button>`;
-  select.innerHTML = areas.map((area) => `<optgroup label="${escape(area.nome)}">${area.materias.map((subject) => `<option value="${subject.id}">${escape(subject.nome)}</option>`).join("")}</optgroup>`).join("")
-    + `<option value="${ALL}">Todas as matérias</option>`;
+  menu.innerHTML = areas.map((area) => `<h2>${escape(area.nome)}</h2>${area.materias.map((subject) => `<button type="button" data-materia="${subject.id}">${escape(subject.nome)}<span>${subjectCount(subject) || ""}</span></button>`).join("")}`).join("");
+  select.innerHTML = areas.map((area) => `<optgroup label="${escape(area.nome)}">${area.materias.map((subject) => `<option value="${subject.id}">${escape(subject.nome)}</option>`).join("")}</optgroup>`).join("");
 
   function highlight(text, term) {
     const index = term ? plain(text).indexOf(term) : -1;
@@ -91,7 +88,7 @@
 
   function render() {
     const term = plain(search.value.trim());
-    const markup = subjects.filter((subject) => term || current === ALL || current === subject.id).map((subject) => {
+    const markup = subjects.filter((subject) => term || current === subject.id).map((subject) => {
       const list = subject.capitulos
         .map((chapter) => ({ chapter, contents: visibleContents(chapter, term) }))
         .filter((item) => item.contents.length);
@@ -113,7 +110,7 @@
 
   function readHash() {
     const id = location.hash.slice(1);
-    if (id === ALL || subjects.some((subject) => subject.id === id)) current = id;
+    if (subjects.some((subject) => subject.id === id)) current = id;
     render();
   }
 
