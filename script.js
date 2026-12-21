@@ -65,7 +65,6 @@ const performanceQuestionList = document.querySelector("#performance-question-li
 const performanceEmpty = document.querySelector("#performance-empty");
 
 const ALL = "__all";
-const PORTUGUESE_SUBJECT = "Português — 8º ano";
 const GEOMETRY_SUBJECT = "Matemática";
 const STORAGE_KEY = "estuda-plus-quiz-progress-v1";
 const PERFORMANCE_STORAGE_KEY = "estuda-plus-question-performance-v1";
@@ -464,8 +463,8 @@ function populateSubjects() {
   subjectOptions.classList.add("is-areas");
   subjectOptions.setAttribute("role", "group");
   subjectOptions.appendChild(createGroup("", [createChoice(ALL, "Todas as matérias")]));
-  (window.AREAS_ENEM || []).forEach((area) => {
-    const choices = area.materias.map(([name]) => {
+  window.decolaBanco.areas.forEach((area) => {
+    const choices = area.materias.map((name) => {
       const subject = findSubject(name);
       if (!subject) return createChoice(null, name, false);
       used.add(subject);
@@ -1511,44 +1510,6 @@ function createGeometryLearnIllustration(visual) {
     <text x="145" y="105">lado</text><text x="350" y="105">lado</text><text x="260" y="207" text-anchor="middle">compare lados e ângulos</text>${close}`;
 }
 
-function createLearnIllustration(subject, visual) {
-  if (subject === "Português — 8º ano") {
-    return `
-      <svg viewBox="0 0 520 170" role="img" aria-label="Ilustração de análise de uma frase">
-        <rect x="28" y="26" width="464" height="118" rx="24" fill="#ffffff" opacity=".9"/>
-        <rect x="58" y="55" width="112" height="38" rx="12" fill="#eee9ff"/>
-        <rect x="184" y="55" width="112" height="38" rx="12" fill="#e8f8f1"/>
-        <rect x="310" y="55" width="150" height="38" rx="12" fill="#fff5d7"/>
-        <text x="114" y="80" text-anchor="middle">TERMO</text>
-        <text x="240" y="80" text-anchor="middle">VERBO</text>
-        <text x="385" y="80" text-anchor="middle">INFORMAÇÃO</text>
-        <path d="M112 112h276" stroke="#7157d9" stroke-width="4" stroke-linecap="round" stroke-dasharray="7 10"/>
-        <circle cx="112" cy="112" r="7" fill="#7157d9"/><circle cx="240" cy="112" r="7" fill="#57b995"/><circle cx="388" cy="112" r="7" fill="#f6c850"/>
-      </svg>`;
-  }
-  if (subject === GEOMETRY_SUBJECT) {
-    return createGeometryLearnIllustration(visual);
-  }
-  if (subject === "Ciências") {
-    return `
-      <svg viewBox="0 0 520 170" role="img" aria-label="Ilustração de um sistema científico">
-        <circle cx="92" cy="85" r="48" fill="#eee9ff"/><circle cx="260" cy="85" r="58" fill="#e8f8f1"/><circle cx="428" cy="85" r="48" fill="#fff5d7"/>
-        <path d="M144 85h52M324 85h52" stroke="#7157d9" stroke-width="5" stroke-linecap="round"/>
-        <path d="m184 72 14 13-14 13M364 72l14 13-14 13" fill="none" stroke="#7157d9" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
-        <path d="M72 85c12-26 30-26 42 0-12 26-30 26-42 0ZM235 57v56M217 85h86" fill="none" stroke="#5640bc" stroke-width="6" stroke-linecap="round"/>
-        <path d="M404 105c8-36 36-36 44 0" fill="none" stroke="#d8a61f" stroke-width="7" stroke-linecap="round"/>
-      </svg>`;
-  }
-  return `
-    <svg viewBox="0 0 520 170" role="img" aria-label="Ilustração de aprendizagem de inglês">
-      <path d="M42 37h210a18 18 0 0 1 18 18v55a18 18 0 0 1-18 18H133l-35 25 8-25H42a18 18 0 0 1-18-18V55a18 18 0 0 1 18-18Z" fill="#eee9ff"/>
-      <path d="M298 50h180a18 18 0 0 1 18 18v49a18 18 0 0 1-18 18h-54l8 20-31-20H298a18 18 0 0 1-18-18V68a18 18 0 0 1 18-18Z" fill="#e8f8f1"/>
-      <text x="146" y="91" text-anchor="middle">READ · NOTICE · CONNECT</text>
-      <text x="388" y="97" text-anchor="middle">THINK IN CONTEXT</text>
-      <circle cx="53" cy="66" r="6" fill="#7157d9"/><circle cx="75" cy="66" r="6" fill="#7157d9"/><circle cx="97" cy="66" r="6" fill="#7157d9"/>
-    </svg>`;
-}
-
 function appendMiniExample(card, example) {
   if (!example) return;
   const exampleBox = document.createElement("div");
@@ -1568,54 +1529,6 @@ function appendMiniExample(card, example) {
     exampleBox.appendChild(result);
   }
   card.appendChild(exampleBox);
-}
-
-function renderPortugueseConceptMap(guide) {
-  const foundations = document.createElement("section");
-  foundations.className = "learn-foundations";
-  const foundationHeading = document.createElement("div");
-  foundationHeading.className = "learn-visual-heading";
-  foundationHeading.innerHTML = "<strong>Comece do zero</strong><span>Estas palavras aparecem no guia. Entenda-as antes de continuar.</span>";
-  const foundationGrid = document.createElement("div");
-  foundationGrid.className = "learn-foundation-grid";
-
-  guide.fundamentos.forEach((item, index) => {
-    const card = document.createElement("article");
-    card.className = `learn-foundation-card tone-${["roxo", "verde", "amarelo"][index % 3]}`;
-    const term = document.createElement("strong");
-    const meaning = document.createElement("span");
-    term.textContent = item.termo;
-    meaning.textContent = item.significado;
-    card.append(term, meaning);
-    appendMiniExample(card, item.exemplo);
-    foundationGrid.appendChild(card);
-  });
-  foundations.append(foundationHeading, foundationGrid);
-
-  const map = document.createElement("section");
-  map.className = "portuguese-concept-map";
-  const mapHeading = document.createElement("div");
-  mapHeading.className = "learn-visual-heading";
-  mapHeading.innerHTML = "<strong>Mapa dos conceitos</strong><span>Compare as caixas: a cor ajuda a separar cada ideia.</span>";
-  const mapGrid = document.createElement("div");
-  mapGrid.className = "concept-map-grid";
-
-  guide.conceitos.forEach((concept, index) => {
-    const card = document.createElement("article");
-    card.className = `concept-card tone-${concept.tom || "roxo"}`;
-    const marker = document.createElement("span");
-    const term = document.createElement("strong");
-    const summary = document.createElement("small");
-    marker.className = "concept-marker";
-    marker.textContent = String(index + 1).padStart(2, "0");
-    term.textContent = concept.termo;
-    summary.textContent = concept.resumo;
-    card.append(marker, term, summary);
-    appendMiniExample(card, concept.exemplo);
-    mapGrid.appendChild(card);
-  });
-  map.append(mapHeading, mapGrid);
-  learnIllustration.append(foundations, map);
 }
 
 function getGeometryWorkedSpecs(visual) {
@@ -2068,18 +1981,14 @@ function renderLearnGuide() {
     return;
   }
 
-  const isPortuguese = question.materia === PORTUGUESE_SUBJECT;
   const isGeometry = question.materia === GEOMETRY_SUBJECT;
-  learnPanel.classList.toggle("is-portuguese-guide", isPortuguese);
   learnPanel.classList.toggle("is-geometry-guide", isGeometry);
   learnKicker.textContent = isGeometry ? "AULA VISUAL · CONTEÚDO COMPLETO" : "GUIA DE APRENDIZAGEM";
 
   learnTitle.textContent = guide.titulo;
   learnIntro.textContent = guide.introducao;
   learnIllustration.replaceChildren();
-  if (isPortuguese) renderPortugueseConceptMap(guide);
-  else if (isGeometry) renderGeometryVisualLesson(guide, question);
-  else learnIllustration.innerHTML = createLearnIllustration(question.materia, guide.visual);
+  if (isGeometry) renderGeometryVisualLesson(guide, question);
 
   learnSections.replaceChildren();
   guide.secoes.forEach((section, sectionIndex) => {

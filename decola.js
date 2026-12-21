@@ -1,5 +1,5 @@
 /* Decola ENEM — comportamento compartilhado entre o site (index.html)
-   e o Portal Educacional (portal.html).
+   e a Plataforma de Voo (portal.html).
    Não altera o conteúdo das questões: apenas lê `perguntas` e, no portal,
    aciona os controles já existentes do quiz (script.js). */
 (() => {
@@ -12,8 +12,6 @@
   const ICONS = {
     ingles: '<svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3Z"/></svg>',
     portugues: '<svg viewBox="0 0 24 24"><path d="M3 5.5C5.5 4.5 8.5 4.5 12 6.5c3.5-2 6.5-2 9-1V19c-2.5-1-5.5-1-9 1-3.5-2-6.5-2-9-1V5.5Z"/><path d="M12 6.5V20"/></svg>',
-    ciencias: '<svg viewBox="0 0 24 24"><path d="M9 3h6M10 3v6.5L4.6 18.4A1.7 1.7 0 0 0 6 21h12a1.7 1.7 0 0 0 1.4-2.6L14 9.5V3"/><path d="M7.5 15h9"/></svg>',
-    geometria: '<svg viewBox="0 0 24 24"><path d="M12 3 21 20H3L12 3Z"/><path d="M12 20v-6M9.5 20a2.5 2.5 0 0 1 5 0"/></svg>',
     matematica: '<svg viewBox="0 0 24 24"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 7h8M8 12h2M14 12h2M8 16h2M14 16h2"/></svg>',
     historia: '<svg viewBox="0 0 24 24"><path d="M4 21h16M5 21V10M19 21V10M9 21V10M15 21V10M3 10l9-6 9 6H3Z"/></svg>',
     geografia: '<svg viewBox="0 0 24 24"><path d="M9 4 3 6v14l6-2 6 2 6-2V4l-6 2-6-2Z"/><path d="M9 4v14M15 6v14"/></svg>',
@@ -29,8 +27,6 @@
     biologia: '<svg viewBox="0 0 24 24"><path d="M7 3c0 6 10 6 10 12s-10 0-10 6M17 3c0 6-10 6-10 12s10 0 10 6"/><path d="M8 7h8M8 17h8"/></svg>',
     quimica: '<svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="2"/><ellipse cx="12" cy="12" rx="9" ry="3.5"/><ellipse cx="12" cy="12" rx="9" ry="3.5" transform="rotate(60 12 12)"/><ellipse cx="12" cy="12" rx="9" ry="3.5" transform="rotate(120 12 12)"/></svg>',
     fisica: '<svg viewBox="0 0 24 24"><path d="M13 2 4 14h7l-1 8 9-12h-7l1-8Z"/></svg>',
-    estatistica: '<svg viewBox="0 0 24 24"><path d="M4 20V4M4 20h16"/><path d="M8 16v-4M12 16V8M16 16v-6"/></svg>',
-    algebra: '<svg viewBox="0 0 24 24"><path d="M4 20 20 4M4 4c4 0 6 4 8 8s4 8 8 8"/></svg>',
     padrao: '<svg viewBox="0 0 24 24"><path d="M4 19V5a2 2 0 0 1 2-2h14v16H6a2 2 0 0 0-2 2Zm0 0a2 2 0 0 0 2 2h14"/></svg>',
   };
 
@@ -38,16 +34,17 @@
   const unique = (values) => [...new Set(values)];
   const plural = (count, one, many) => `${count.toLocaleString("pt-BR")} ${count === 1 ? one : many}`;
 
+  // Ícone e cor de cada matéria, pela sigla do banco.
+  const THEMES = {
+    por: ["portugues", "violet"], lit: ["literatura", "violet"], ing: ["ingles", "blue"], esp: ["espanhol", "blue"],
+    art: ["artes", "violet"], edf: ["educacaoFisica", "blue"], tic: ["tecnologia", "navy"], red: ["redacao", "orange"],
+    his: ["historia", "brown"], geo: ["geografia", "teal"], fil: ["filosofia", "brown"], soc: ["sociologia", "teal"],
+    bio: ["biologia", "green"], qui: ["quimica", "green"], fis: ["fisica", "green"], mat: ["matematica", "orange"],
+  };
   function subjectTheme(subject) {
-    const key = normalize(subject);
-    if (key.includes("ingles")) return { icon: "ingles", tone: "blue" };
-    if (key.includes("portugues")) return { icon: "portugues", tone: "violet" };
-    if (key.includes("ciencia") || key.includes("biolog") || key.includes("quimic") || key.includes("fisic")) return { icon: "ciencias", tone: "green" };
-    if (key.includes("geometr")) return { icon: "geometria", tone: "orange" };
-    if (key.includes("matemat")) return { icon: "matematica", tone: "orange" };
-    if (key.includes("histor")) return { icon: "historia", tone: "brown" };
-    if (key.includes("geograf")) return { icon: "geografia", tone: "teal" };
-    return { icon: "padrao", tone: "navy" };
+    const sigla = window.decolaBanco?.materias.find((materia) => materia.nome === subject)?.sigla;
+    const [icon, tone] = THEMES[sigla] || ["padrao", "navy"];
+    return { icon, tone };
   }
 
   function splitName(subject) {
@@ -98,8 +95,8 @@
   }
 
   /* ---------- Matérias do ENEM no portal (por área) ---------- */
-  // Lista compartilhada com a tela Montar prova (areas-enem.js).
-  const AREAS_ENEM = window.AREAS_ENEM || [];
+  // Áreas e matérias vêm do banco (coleção materias), na mesma ordem da tela Montar prova.
+  const AREAS = window.decolaBanco?.areas || [];
 
   // Matéria ainda sem questões: cartão esmaecido, sem ação.
   function buildSoonCard(name, icon, tone) {
@@ -116,10 +113,13 @@
   function renderPortalAreas(container) {
     const subjects = unique(questions.map((q) => q.materia));
     const used = new Set();
-    const groups = AREAS_ENEM.map((area) => {
-      const cards = area.materias.map(([name, icon, tone]) => {
-        const subject = subjects.find((item) => normalize(splitName(item).name) === normalize(name));
-        if (!subject) return buildSoonCard(name, icon, tone);
+    const groups = AREAS.map((area) => {
+      const cards = area.materias.map((name) => {
+        const subject = subjects.find((item) => item === name);
+        if (!subject) {
+          const { icon, tone } = subjectTheme(name);
+          return buildSoonCard(name, icon, tone);
+        }
         used.add(subject);
         return buildSubjectCard(subject, questions.filter((q) => q.materia === subject), false);
       });

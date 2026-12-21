@@ -1142,9 +1142,7 @@ summary:focus-visible {
 .is-geometry-guide .geometry-main-figure { background: #f7f9fb; border-color: var(--line); }
 .is-geometry-guide .geometry-main-figure > strong { color: var(--navy); }
 .is-geometry-guide .geometry-main-figure text { fill: var(--navy); }
-.geometry-reference,
-.learn-foundations,
-.portuguese-concept-map { background: #f7f9fb; border-color: var(--line); }
+.geometry-reference { background: #f7f9fb; border-color: var(--line); }
 
 /* ---------- Desempenho ---------- */
 .performance-screen { padding: 36px 0 64px; }

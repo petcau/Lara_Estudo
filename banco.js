@@ -12,7 +12,7 @@ window.decolaBanco = (() => {
   const VALIDADE = 10 * 60 * 1000;
   const ESPERA = 10000;
   const TEXTO_MICRO = "Resolva esta microquestão. Ela serve apenas para treinar e não altera sua pontuação ou seu progresso.";
-  const estado = { materias: [], mapas: {}, guias: new Map(), carregarGuia };
+  const estado = { materias: [], areas: [], mapas: {}, guias: new Map(), carregarGuia };
 
   const simples = (valor) => {
     if (valor.mapValue) return campos(valor.mapValue.fields);
@@ -113,7 +113,10 @@ window.decolaBanco = (() => {
     Object.entries(materias).filter(([, materia]) => materia.ativo).sort(([, a], [, b]) => a.ordem - b.ordem).forEach(([sigla, materia]) => {
       const mapa = montarMapa(materia)(sigla);
       estado.mapas[materia.nome] = mapa;
-      estado.materias.push({ nome: materia.nome, area: materia.area, capitulos: mapa });
+      estado.materias.push({ sigla, nome: materia.nome, area: materia.area, capitulos: mapa });
+      const area = estado.areas.find((item) => item.nome === materia.area);
+      if (area) area.materias.push(materia.nome);
+      else estado.areas.push({ nome: materia.area, materias: [materia.nome] });
       mapa.forEach((capitulo) => capitulo.conteudos.forEach((conteudo) => conteudo.assuntos.forEach((assunto) => {
         const doc = questoes[assunto.codigo];
         const lugar = { materia: materia.nome, capitulo: capitulo.nome, conteudo: conteudo.nome, assunto: assunto.nome };
