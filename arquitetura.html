@@ -126,7 +126,7 @@
 </section>
 <section id="geral" aria-labelledby="t-geral">
 <h2 id="t-geral">Visão geral</h2>
-<p>São 4 coleções no Firestore, e uma delas (<code>usuarios</code>) guarda mais 2 dentro de cada pessoa. O projeto <code>decola-enem</code> e o banco já existem no Firebase, em São Paulo (<code>southamerica-east1</code>). O banco está vazio e bloqueado, e o site ainda não o usa.</p>
+<p>São 4 coleções no Firestore, e uma delas (<code>usuarios</code>) guarda mais 2 dentro de cada pessoa. O projeto <code>decola-enem</code> e o banco já existem no Firebase, em São Paulo (<code>southamerica-east1</code>). O banco já tem o mapa de Matemática, as 280 questões de Geometria, em 15 assuntos, e os 116 conjuntos do Aprender. O acesso está bloqueado, e o site ainda não o usa.</p>
 <pre tabindex="0"><b>materias/{matéria}</b>        <i>← mapa de capítulos, conteúdos e assuntos</i>
 <b>questoes/{assunto}</b>        <i>← questões e textos-base do assunto</i>
 <b>aprender/{aprender}</b>       <i>← cards que ensinam a ideia da questão</i>
@@ -272,13 +272,13 @@
 <h3>Sugestões ainda sem a sua confirmação</h3>
 <ul><li>Entrar também com Microsoft desde o início; Apple depois. O login com Google já está ativado no Firebase.</li><li>Apagar contas paradas há 24 meses.</li><li>Levar as provas salvas no navegador para a conta, no primeiro acesso.</li></ul>
 <h3>Ordem de trabalho sugerida</h3>
-<ol><li>Conferir o assunto das 812 questões atuais. Precisa vir antes dos códigos.</li><li>Gerar os códigos de assuntos e questões.</li><li>Escrever e testar as regras de acesso.</li><li>Fazer o script de publicação e testar com um único assunto.</li><li>Carregar o restante e ligar o site.</li></ol>
+<ol><li>Escrever e testar as regras de acesso.</li><li>Criar a tela de entrada e ligar o site ao banco.</li></ol>
 <h3>Antes de abrir aos estudantes</h3>
 <ul><li>Tela de entrada.</li><li>Política de privacidade e termos de uso, com revisão jurídica, porque há menores de idade.</li></ul>
 <h3>Para depois</h3>
 <ul><li>Pagamento, com a coleção <code>assinaturas</code>.</li><li>Quinta alternativa nas questões atuais, que hoje têm 4.</li><li>Números gerais para o gestor, sem identificar estudantes.</li></ul>
 <h3>Descartado</h3>
-<ul><li>Coleção <code>alteracoes</code>, com o histórico de edições do gestor.</li><li>Coleção <code>gestores</code>: o perfil fica em <code>usuarios</code>.</li></ul>
+<ul><li>Carga das 532 questões atuais de Inglês, Português e Ciências. Só Geometria foi carregada.</li><li>Coleção <code>alteracoes</code>, com o histórico de edições do gestor.</li><li>Coleção <code>gestores</code>: o perfil fica em <code>usuarios</code>.</li></ul>
 </section>
           </div>
         </div>

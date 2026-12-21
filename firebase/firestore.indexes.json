@@ -1,4 +1,12 @@
 {
   "indexes": [],
-  "fieldOverrides": []
+  "fieldOverrides": [
+    { "collectionGroup": "materias", "fieldPath": "itens", "indexes": [] },
+    { "collectionGroup": "questoes", "fieldPath": "textos", "indexes": [] },
+    { "collectionGroup": "questoes", "fieldPath": "questoes", "indexes": [] },
+    { "collectionGroup": "aprender", "fieldPath": "cards", "indexes": [] },
+    { "collectionGroup": "provas", "fieldPath": "questoes", "indexes": [] },
+    { "collectionGroup": "provas", "fieldPath": "respostas", "indexes": [] },
+    { "collectionGroup": "desempenho", "fieldPath": "questoes", "indexes": [] }
+  ]
 }

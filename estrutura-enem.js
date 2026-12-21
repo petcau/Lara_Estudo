@@ -158,16 +158,16 @@ window.ESTRUTURA_ENEM = `
 # Matemática
 ## Conhecimentos numéricos
 - Operações em conjuntos numéricos (naturais, inteiros, racionais e reais) :: Números naturais e inteiros; Frações e decimais; Potências e raízes; Números reais
-- Desigualdades, divisibilidade, fatoração, razões e proporções, porcentagem e juros :: Múltiplos, divisores, MMC e MDC; Razão e proporção; Regra de três; Porcentagem; Juros simples e compostos
+- Desigualdades, divisibilidade, fatoração, razões e proporções, porcentagem e juros :: Múltiplos, divisores, MMC e MDC; Razão e proporção; Regra de três; Porcentagem (2); Juros simples e compostos
 - Relações de dependência entre grandezas, sequências e progressões, princípios de contagem :: Grandezas direta e inversamente proporcionais; Sequências; Progressão aritmética; Progressão geométrica; Princípio multiplicativo; Permutação, arranjo e combinação
 ## Conhecimentos geométricos
-- Características das figuras geométricas planas e espaciais :: Triângulos: classificação e ângulos (48); Triângulos: mediana, bissetriz, altura e mediatriz (48); Quadriláteros (36); Polígonos regulares (49); Polígonos inscritos e circunscritos (2); Poliedros e relação de Euler; Planificações; Vistas e projeções
-- Grandezas, unidades de medida e escalas :: Unidades e conversões (5); Litro, massa, tempo e velocidade (6); Escalas; Precisão e arredondamento
-- Comprimentos, áreas e volumes :: Áreas de figuras planas (37); Figuras compostas (2); Problemas do cotidiano (4); Prismas e cubo (15); Pirâmides; Cilindro, cone e esfera; Troncos e sólidos compostos
-- Ângulos :: Construção com régua e compasso (5); Classificação dos ângulos; Complementares, suplementares e opostos pelo vértice
+- Características das figuras geométricas planas e espaciais :: Triângulos: classificação e ângulos (44); Triângulos: mediana, bissetriz, altura e mediatriz (52); Quadriláteros (36); Polígonos: ângulos e diagonais (49); Polígonos inscritos e circunscritos (2); Poliedros e relação de Euler; Planificações; Vistas e projeções
+- Grandezas, unidades de medida e escalas :: Unidades e conversões (2); Litro, massa, tempo e velocidade (6); Escalas; Precisão e arredondamento
+- Comprimentos, áreas e volumes :: Áreas de figuras planas (39); Figuras compostas (4); Prismas e cubo (16); Pirâmides; Cilindro, cone e esfera; Troncos e sólidos compostos
+- Ângulos :: Construção com régua e compasso (6); Classificação dos ângulos; Complementares, suplementares e opostos pelo vértice
 - Posições de retas :: Paralelas, perpendiculares e concorrentes; Paralelas cortadas por transversal
 - Simetrias de figuras planas ou espaciais :: Reflexão; Rotação; Translação
-- Congruência e semelhança de triângulos :: Congruência (14); Semelhança; Razão entre áreas e volumes (1)
+- Congruência e semelhança de triângulos :: Congruência (13); Semelhança; Razão entre áreas e volumes (1)
 - Teorema de Tales :: Feixe de retas paralelas
 - Relações métricas nos triângulos :: Teorema de Pitágoras; Relações métricas no triângulo retângulo; Leis dos senos e dos cossenos
 - Circunferências :: Comprimento e área do círculo (8); Elementos da circunferência; Ângulo central e inscrito
